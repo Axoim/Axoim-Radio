@@ -1,6 +1,6 @@
-# The Daily Brief
+# Axoim Radio
 
-[![ON AIR — The Daily Brief](https://img.shields.io/badge/%E2%96%B6%20ON%20AIR-The%20Daily%20Brief-ffd028?style=for-the-badge&labelColor=ff4468)](https://axoim.github.io/MyRadio/)
+[![ON AIR — Axoim Radio](https://img.shields.io/badge/%E2%96%B6%20ON%20AIR-Axoim%20Radio-ffd028?style=for-the-badge&labelColor=ff4468)](https://axoim.github.io/Axoim-Radio/)
 
 A [myradio](docs/myradio-README.ja.md) station hosted on GitHub Pages. A character reads one episode every morning at 6:00 AM (America/Toronto), in two parts:
 

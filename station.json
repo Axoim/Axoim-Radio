@@ -1,11 +1,11 @@
 {
  "format": "myradio/station-1",
- "name": "The Daily Brief",
+ "name": "Axoim Radio",
  "description": "Every morning: the top world, business and tech headlines with overnight markets and a regional sweep, then a war and conflict intelligence brief.",
  "tagline": "World · Business · Tech · Conflict",
  "logo": "logo.svg",
- "url": "https://axoim.github.io/MyRadio/",
- "repo": "https://github.com/Axoim/MyRadio",
+ "url": "https://axoim.github.io/Axoim-Radio/",
+ "repo": "https://github.com/Axoim/Axoim-Radio",
  "language": "en",
  "languages": [
   "en"
