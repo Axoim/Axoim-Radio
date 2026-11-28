@@ -1,296 +1,1613 @@
 {
- "title": "AI Meets the Real World: The OpenFlaps Split-Flap Display",
+ "title": "US Proposes Tariffs on 14 Economies; Massive Drone Wave Hits Moscow",
  "opening": [
   {
-   "say": "Good morning, this is Mono Radio. It's Saturday, November twenty-eighth, and here's your news.",
-   "show": "Good morning, this is Mono Radio. It's Saturday, November 28, and here's your news."
+   "say": "Good morning, this is The Daily Brief. It's Saturday, November twenty-eighth.",
+   "show": "Good morning, this is The Daily Brief. It's Saturday, November 28."
   },
   {
-   "say": "We have five stories today, so let's jump right in.",
-   "show": "We have five stories today, so let's jump right in."
-  }
- ],
- "closing": [
-  {
-   "say": "Today's pick is Open Flaps. It's an especially fun project that connects AI with something you can actually see and hear.",
-   "show": "Today's pick is OpenFlaps, an especially fun project connecting AI to the real world."
+   "say": "In part one, the top world, business and tech headlines, overnight markets, and a full regional sweep.",
+   "show": "In part one: top world, business and tech headlines, overnight markets, and a full regional sweep."
   },
   {
-   "say": "That's all from Mono Radio. See you next time.",
-   "show": "That's all from Mono Radio. See you next time."
+   "say": "Then in part two, our daily intelligence brief on war and conflict, ending with a deep dive into Ukraine's long-range strike campaign.",
+   "show": "Then in part two: our war and conflict intelligence brief, ending with a deep dive into Ukraine's long-range strike campaign."
   }
  ],
  "news": [
   {
-   "label": "OpenFlaps released",
+   "section": "Business & Tech",
+   "label": "US proposes Section 301 tariffs on 14 nations",
    "points": [
-    "Split-flap display you can run from Claude",
-    "45 flaps per character",
-    "STL and PCB files also released"
+    "Targets 14 economies over alleged excess capacity",
+    "China faces 20%, rising to 40% if truce lapses",
+    "Follows Supreme Court striking down earlier duties"
    ],
    "details": [
-    "Besides a web UI and a JSON API, an MCP server for controlling it from Claude is also available.",
-    "A Pico W connects over I2C to character modules built with an ATtiny84 and a stepper motor.",
-    "STL files, PCB manufacturing data, firmware, and an assembly guide are all included."
+    "U.S. Trade Representative Jamieson Greer announced findings targeting China, the EU, Japan, India, South Korea, Vietnam and eight other partners, set to take effect early next year.",
+    "Vietnam faces proposed duties of up to 35%; China's Commerce Ministry said Beijing reserves the right to take necessary measures.",
+    "The Section 301 Trade Act pathway aims to reinstate broad levies after the U.S. Supreme Court struck down earlier emergency tariffs in February."
    ],
    "lines": [
     {
-     "say": "First up, a mechanical split-flap display you can control from Claude. It's called Open Flaps.",
-     "show": "First up, a mechanical split-flap display you can control from Claude: OpenFlaps."
+     "say": "First up, trade tensions are flaring after the United States proposed new Section three-oh-one tariffs on fourteen trading partners, including China, the European Union, Japan and India.",
+     "show": "First up, trade tensions are flaring after the U.S. proposed new Section 301 tariffs on 14 trading partners, including China, the EU, Japan and India."
     },
     {
-     "say": "The design files and assembly instructions are all public, and watching an AI's reply flip into place is a lot of fun.",
-     "show": "All design files and assembly steps are public, and watching AI replies flip into place is fun."
+     "say": "China faces a twenty percent rate that could double to forty percent if an existing truce lapses, while Vietnam faces up to thirty-five percent.",
+     "show": "China faces a 20% rate that could double to 40% if a trade truce lapses, while Vietnam faces up to 35%."
+    },
+    {
+     "say": "Beijing warned it reserves the right to retaliate, as Washington uses the trade probe to rebuild levies the Supreme Court struck down in February.",
+     "show": "Beijing warned it reserves the right to retaliate as Washington rebuilds levies struck down by the Supreme Court in February."
     }
    ],
-   "url": "https://github.com/ivan-marchand/openflaps#features",
+   "url": "https://time.com/article/2026/11/26/china-brazil-eu-push-back-against-trump-tariffs/",
    "link": {
-    "url": "https://github.com/ivan-marchand/openflaps#features",
-    "title": "GitHub - ivan-marchand/openflaps: Open-source 3D-printed split-flap display: a Raspberry Pi Pico W with a WiFi web UI drives ATtiny84 character modules over I²C",
-    "site": "GitHub",
-    "description": "Open-source 3D-printed split-flap display: a Raspberry Pi Pico W with a WiFi web UI drives ATtiny84 character modules over I²C. Includes firmware, STL models, PCB files and an illustrated build gui...",
-    "image": "https://repository-images.githubusercontent.com/1170296774/0e09b487-1159-4ea5-9a33-df53a581fd9f",
+    "url": "https://time.com/article/2026/11/26/china-brazil-eu-push-back-against-trump-tariffs/",
+    "title": "China and Brazil Lead Pushback Against Trump’s ‘Unacceptable’ Tariff Threats",
+    "site": "TIME",
+    "description": "Beijing warned that it reserves the right to take “necessary measures” to retaliate against the Trump Administration’s proposed new tariffs, which have reignited global trade tensions.",
+    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt25686f8fe426f64d/6b084ec3e196fd0fc0dc4996/GettyImages-2207581122.jpg?branch=production&width=3840&quality=75&auto=webp&crop=16:9",
+    "icon": "https://time.com/favicon/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Kuwait drone strike kills two Italians",
+   "points": [
+    "Rheinmetall Italia radar technicians killed",
+    "Kuwait and Italy blame Iran; Tehran denies role",
+    "Arab states and EU condemn Persian Gulf strike"
+   ],
+   "details": [
+    "The two technicians were servicing Skyguard air-defense radar antennas at a Kuwaiti military facility; a Kuwaiti army captain and a Pakistani national were wounded.",
+    "Iranian Foreign Minister Abbas Araghchi denied involvement, suggested a possible false flag, and offered a joint investigation.",
+    "European Commission President Ursula von der Leyen and Gulf states condemned the attack; Kuwait cited Article 51 self-defense rights."
+   ],
+   "lines": [
+    {
+     "say": "In the Gulf, two Italian technicians working for Rheinmetall Italia were killed in a drone attack on a Kuwaiti air-defense site.",
+     "show": "In the Gulf, two Rheinmetall Italia technicians were killed in a drone attack on a Kuwaiti air-defense site."
+    },
+    {
+     "say": "Kuwait and Italy blamed Iran, while Tehran denied any role, suggested a false flag, and offered to join an investigation.",
+     "show": "Kuwait and Italy blamed Iran, while Tehran denied any role, suggested a false flag, and offered a joint investigation."
+    }
+   ],
+   "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089",
+   "sources": [
+    {
+     "url": "https://www.iranintl.com/en/202611267797",
+     "title": "Iran faces global condemnation over Kuwait attack that killed two Italians",
+     "site": "Iran International"
+    }
+   ],
+   "link": {
+    "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089",
+    "title": "Iran denies involvement after 2 Italian technicians killed in attack on Kuwait site | CBC News",
+    "site": "CBC",
+    "description": "Two Italians were killed in a drone attack in Kuwait on Thursday that Italy and Kuwait blamed on Iran, although Tehran has denied any involvement.",
+    "image": "https://i.cbc.ca/ais/9eb3c171-16e5-4072-89a2-bad62147bbc4,1795708348214/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C321%2C6163%2C3466%29%3BResize%3D620",
+    "icon": "https://www.cbc.ca/a/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "WHO: measles deaths hit historic low",
+   "points": [
+    "Estimated 72,000 deaths in 2025, down 91% since 2000",
+    "29 million children unvaccinated or under-immunized",
+    "59 countries saw disruptive outbreaks in 2025"
+   ],
+   "details": [
+    "The World Health Organization estimates measles vaccines have saved more than 60 million lives over the past 25 years.",
+    "Global coverage stayed flat at 84% for a first dose and 77% for a second, with low-income countries at 69% and 57%.",
+    "Cases in the Americas rose eight-fold since 2000 to 73,000 in 2025, and several countries recently lost measles elimination status."
+   ],
+   "lines": [
+    {
+     "say": "The World Health Organization says global measles deaths fell to a historic low of about seventy-two thousand in twenty twenty-five, down ninety-one percent since two thousand.",
+     "show": "The WHO says global measles deaths fell to a historic low of about 72,000 in 2025, down 91% since 2000."
+    },
+    {
+     "say": "Still, the agency warns that twenty-nine million children remain under-immunized, and fifty-nine countries suffered major outbreaks last year.",
+     "show": "Still, 29 million children remain under-immunized, and 59 countries suffered major outbreaks last year."
+    }
+   ],
+   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+   "link": {
+    "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+    "title": "Historic low in measles deaths, but immunization gaps threaten progress",
+    "site": "www.who.int",
+    "description": "Worldwide measles deaths are at a historic low as more children are vaccinated, the World Health Organization (WHO) said in a report released today. In 2025, an estimated 72 000 people died from me...",
+    "image": "https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/measles/mother-and-child-after-vaccination-in-bangladesh.tmb-1200v.jpg?sfvrsn=fcd5340_1",
+    "icon": "https://www.who.int/apple-touch-icon-precomposed.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Wall Street caps best week in a year",
+   "points": [
+    "S&P 500 +1.6% Friday to 7,297; up 5.6% on week",
+    "Dow +1.2% to 50,775; Nasdaq +2.3% to 24,130",
+    "Asia rallies: Shanghai +3.7%, Kospi +4.3%, Nikkei +2.1%",
+    "Europe higher; India's Sensex bucks trend, down 1.2%"
+   ],
+   "details": [
+    "In Friday's shortened Black Friday session, four of every five S&P 500 stocks rose, giving Wall Street its strongest week since April 2025.",
+    "Tech and chipmakers led the rebound, with Broadcom up 3.8% and Microsoft up 0.6%; Treasury yields rose while oil held steady.",
+    "Japan's Nikkei 225 closed at 58,711, Hong Kong's Hang Seng rose 2.1% to 22,695, and Shanghai jumped on Beijing's state-fund pledge.",
+    "Britain's FTSE 100 and Germany's DAX each rose 0.7%, France's CAC 40 added 0.3%, while India's BSE Sensex fell 989 points on IT profit-booking."
+   ],
+   "lines": [
+    {
+     "say": "Checking markets, U S stocks rallied in Friday's shortened Black Friday session to cap their best week since April twenty twenty-five.",
+     "show": "Checking markets, U.S. stocks rallied in Friday's shortened session to cap their best week since April 2025."
+    },
+    {
+     "say": "The S and P five hundred gained one point six percent to seven thousand two hundred ninety-seven, the Dow rose one point two percent, and the Nasdaq climbed two point three percent.",
+     "show": "The S&P 500 gained 1.6% to 7,297, the Dow rose 1.2%, and the Nasdaq climbed 2.3%."
+    },
+    {
+     "say": "In Asia, South Korea's Kospi surged four point three percent, Shanghai jumped three point seven percent, and Japan's Nikkei added two point one percent.",
+     "show": "In Asia, South Korea's Kospi surged 4.3%, Shanghai jumped 3.7%, and Japan's Nikkei added 2.1%."
+    },
+    {
+     "say": "European shares edged higher, while India's Sensex bucked the trend, dropping one point two percent.",
+     "show": "European shares edged higher, while India's Sensex bucked the trend, dropping 1.2%."
+    }
+   ],
+   "url": "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/",
+   "sources": [
+    {
+     "url": "https://www.newindianexpress.com/business/2026/Nov/27/global-stocks-rise-keeping-key-indices-on-track-while-india-bucks-the-trend",
+     "title": "Global stocks rise, key indices on track, while India bucks the trend",
+     "site": "The New Indian Express"
+    }
+   ],
+   "link": {
+    "url": "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/",
+    "title": "U.S. stocks jump to close out an erratic week that was also Wall Street’s best in more than a year",
+    "site": "BNN Bloomberg",
+    "description": "U.S. stocks jumped on Wall Street Friday and nudged the market to its strongest week in more than a year, despite several days of erratic swings.",
+    "image": "https://www.bnnbloomberg.ca/resizer/v2/NPXZE6R275RVJYIBYIZB7OSHYU.jpg?smart=true&auth=0406758957ceac23ef52d9b1f8c2ab151ed2a4bd33d352b882144f2fc700a30e&width=1200&height=630",
     "icon": null
    }
   },
   {
-   "label": "SenseTime releases robot AI",
+   "section": "Business & Tech",
+   "label": "Business: SAP plans 10,000 AI-pivot job cuts",
    "points": [
-    "27B model built for robots",
-    "Block stacking: 9 of 10 trials",
-    "Weights released under Apache 2.0"
+    "At least 10,000 roles, roughly 9% of staff",
+    "Product, engineering and sales hit hardest",
+    "Banks shop AI data-center loan risk to investors"
    ],
    "details": [
-    "It switches between VLA-based motion generation and a control method where it writes its own code to calculate target positions.",
-    "These results come without extra training on real robots, and grasping and moving objects reportedly succeeded in 6 of 10 trials.",
-    "Note that the success rates are manufacturer-reported, from limited experiments."
+    "Bloomberg and CNBC report CEO Christian Klein is driving an AI-first restructuring across SAP's 110,000-person workforce, though labor talks could still alter the final count.",
+    "The cuts target core software product, engineering and sales divisions.",
+    "Separately, Semafor reports Citi and JPMorgan are marketing AI data-center loan portfolios via synthetic risk transfers as investors signal debt fatigue."
    ],
    "lines": [
     {
-     "say": "Next, robots. SenseTime has released an AI that learned in simulation.",
-     "show": "Next, robots. SenseTime has released an AI that learned in simulation."
+     "say": "In business news, German software giant S A P is preparing to cut at least ten thousand jobs, about nine percent of its workforce, in an A I first restructuring.",
+     "show": "In business news, SAP is preparing to cut at least 10,000 jobs, about 9% of its workforce, in an AI-first restructuring."
     },
     {
-     "say": "Without any extra training on real robots, it reportedly stacked blocks successfully nine times out of ten.",
-     "show": "With no extra training on real robots, it reportedly stacked blocks 9 times out of 10."
-    },
-    {
-     "say": "The weights are public too.",
-     "show": "The weights are public too."
+     "say": "Bloomberg and C N B C report product, engineering and sales teams will take the heaviest hit, though labor talks could still move the final number.",
+     "show": "Bloomberg and CNBC report product, engineering and sales teams will take the heaviest hit, though labor talks continue."
     }
    ],
-   "url": "https://sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
    "link": {
-    "url": "https://sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
-    "title": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pu",
-    "site": "SenseTime",
-    "description": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-ImprovementCan a robotic arm learn entirely in s",
-    "image": "https://oss.sensetime.com/strapi/uploads/Sense_Nova_Robo_RSI_27_B_English_16x9_539518c042.jpg",
+    "url": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
+    "title": "AI News for November 27, 2026 — Daily Edition | AI Weekly",
+    "site": "aiweekly.co",
+    "description": "What happened in AI on November 27, 2026: the day's expert-shared stories, under-the-radar finds, and consumer trends, curated by AI Weekly.",
+    "image": null,
+    "icon": "https://aiweekly.co/themes/custom/aiweekly/images/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: investor opposes Advantage sale",
+   "points": [
+    "Letko, Brosseau holds 5.5% of Advantage Energy",
+    "Opposes $2.53B takeover by Canadian Natural",
+    "Argues deal undervalues Alberta Montney assets"
+   ],
+   "details": [
+    "The Montreal investment manager announced Friday it plans to vote against the friendly acquisition, valued at $2.53 billion including debt.",
+    "It called the timing opportunistic while Advantage searches for a new CEO.",
+    "Letko, Brosseau said Advantage is in strong financial shape in northwestern Alberta's Montney and Charlie Lake regions."
+   ],
+   "lines": [
+    {
+     "say": "In energy deals, investment manager Letko, Brosseau says it will vote its five point five percent stake against Advantage Energy's two point five three billion dollar sale to Canadian Natural Resources.",
+     "show": "In energy deals, Letko, Brosseau says it will vote its 5.5% stake against Advantage Energy's $2.53B sale to Canadian Natural Resources."
+    },
+    {
+     "say": "The firm argues the friendly takeover is opportunistic and undervalues Advantage's Alberta natural gas assets while the company searches for a new chief executive.",
+     "show": "The firm argues the friendly takeover is opportunistic and undervalues Advantage's Alberta assets during a CEO search."
+    }
+   ],
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/investment-manager-opposes-advantage-energy-sale-to-canadian-natural/",
+   "link": {
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/investment-manager-opposes-advantage-energy-sale-to-canadian-natural/",
+    "title": "Investment manager opposes Advantage Energy sale to Canadian Natural",
+    "site": "BNN Bloomberg",
+    "description": "An investment manager that controls 5.5 per cent of Advantage Energy Ltd.’s shares says it plans to vote against a takeover by oil and gas giant Canadian Natural Resources Ltd.",
+    "image": "https://www.bnnbloomberg.ca/resizer/v2/P2Y2XWYZCO3COA5V4DMCWZRSF4.jpg?smart=true&auth=5d383d37030c5f4b47374cc2a239f086a618a449e94145e60d701401f4254490&width=1200&height=630",
     "icon": null
    }
   },
   {
-   "label": "Video generation on Trainium3",
+   "section": "Business & Tech",
+   "label": "Tech: Q.ANT pilots photonic AI processors",
    "points": [
-    "10-second video in 22 to 23 seconds",
-    "LTX-2.5 running on AWS",
-    "Shots defined in JSON"
+    "German startup Q.ANT pairs with cloud firm IONOS",
+    "Light-based chips aim to slash AI energy draw",
+    "Trainium3 generates 10-second video in 22 seconds"
    ],
    "details": [
-    "In this example, a 10-second video with audio at 2048 by 1024 was generated using 32 NeuronCores.",
-    "The timings are measured after the model is loaded, and they don't reflect the performance of personal GPUs.",
-    "It also covers a method for building continuous scenes by referencing frames before and after each shot."
+    "Photonic processors compute with light instead of electrons and are designed to complement traditional GPUs on complex non-linear math.",
+    "Separately, researchers ran Lightricks' LTX-2.5 video model on AWS Trainium3, generating 10-second 2048x1024 clips with audio in 22 to 23 seconds.",
+    "Meanwhile, Google made its eight Workspace MCP servers generally available and said AI agents must use them starting February 1, 2027."
    ],
    "lines": [
     {
-     "say": "Now for video generation. Hugging Face showed an example of making a ten-second video in about twenty-two seconds on Trainium three.",
-     "show": "Now, video generation. Hugging Face showed a 10-second video made in about 22 seconds on Trainium3."
+     "say": "In tech hardware, German startup Q Ant has begun pilot deployments of photonic processors with cloud provider Ionos.",
+     "show": "In tech hardware, German startup Q.ANT has begun pilot deployments of photonic processors with cloud provider IONOS."
     },
     {
-     "say": "The fact that it comes with audio is pretty neat too.",
-     "show": "The fact that it comes with audio is pretty neat too."
+     "say": "The chips compute with light instead of electrons to cut data-center power use alongside traditional G P Us.",
+     "show": "The chips compute with light instead of electrons to cut data-center power use alongside traditional GPUs."
     }
    ],
-   "url": "https://huggingface.co/blog/video-trainium3",
+   "url": "https://aitimes.fyi/edition/2026-11-27",
    "link": {
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "site": "huggingface.co",
-    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-    "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+    "url": "https://aitimes.fyi/edition/2026-11-27",
+    "title": "AI News for November 27, 2026 | The AI Times",
+    "site": "The AI Times",
+    "description": "6 AI stories from November 27, 2026: A New Breed of Chip Runs AI Models Using Waves of Light; Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "image": "https://aitimes.fyi/edition/2026-11-27/opengraph-image?eb29cd8a4878e2fd",
     "icon": null
    }
   },
   {
-   "label": "Wanderer CAD update",
+   "section": "Business & Tech",
+   "label": "Tech: Ottawa defends secret Cohere deal terms",
    "points": [
-    "Free Blender add-on",
-    "Improved toolbar switching",
-    "Works with Blender 4.2 LTS or later"
+    "Federal $1.6B stake in Toronto AI firm Cohere",
+    "AI Minister Evan Solomon defends confidentiality",
+    "U.S. Congress stalls on frontier AI legislation"
    ],
    "details": [
-    "This GPL add-on brings Rhino and AutoCAD style command input, coordinate and dimension entry, snapping, and drawing output to Blender.",
-    "Version 2.96.130 improves switching between the standard and dedicated toolbars, along with choosing display tools.",
-    null
+    "Solomon spoke to BetaKit on Friday about Budget 2026 and why Canadians will not see the detailed terms of Ottawa's $1.6-billion Cohere investment.",
+    "In Washington, the New York Times reports months of hearings have failed to produce a consensus frontier AI bill amid committee turf battles.",
+    "Proposals include a Senate select committee on AI and a House plan for an Office of AI Security at Commerce."
    ],
    "lines": [
     {
-     "say": "Next, an update to Wanderer CAD, a free add-on for Blender.",
-     "show": "Next, an update to Wanderer CAD, a free add-on for Blender."
+     "say": "In tech policy, Canada's A I Minister Evan Solomon defended keeping the terms of Ottawa's one point six billion dollar investment in Toronto's Cohere confidential.",
+     "show": "In tech policy, Canada's AI Minister Evan Solomon defended keeping the terms of Ottawa's $1.6B Cohere investment confidential."
     },
     {
-     "say": "Switching between precise drafting and your everyday workflow is now easier.",
-     "show": "Switching between precise drafting and everyday work is now easier."
-    },
-    {
-     "say": "It works with Blender four point two L T S or later.",
-     "show": "It works with Blender 4.2 LTS or later."
+     "say": "South of the border, congressional efforts to pass a unified frontier A I bill remain stalled over committee turf battles.",
+     "show": "South of the border, congressional efforts to pass a unified frontier AI bill remain stalled over committee turf battles."
     }
    ],
-   "url": "https://extensions.blender.org/add-ons/wanderer/",
+   "url": "https://betakit.com/qa-ai-minister-evan-solomon-on-why-canadians-wont-know-the-terms-of-the-feds-1-6-billion-cohere-investment/",
+   "sources": [
+    {
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
+     "title": "AI News for November 27, 2026",
+     "site": "AI Weekly"
+    }
+   ],
    "link": {
-    "url": "https://extensions.blender.org/add-ons/wanderer/",
-    "title": "Wanderer CAD",
-    "site": "Blender Extensions",
-    "description": "Precision CAD modeling with snapping and a command line",
-    "image": "https://extensions.blender.org//media/thumbnails/90/903e79b1809ca4c36b8f970e4a6f2718ebc970768405220c0f0f082bdd6a74b4_1920x1080.webp",
-    "icon": "https://extensions.blender.org/static/icons/apple-touch-icon.1131f253faf5.png"
+    "url": "https://betakit.com/qa-ai-minister-evan-solomon-on-why-canadians-wont-know-the-terms-of-the-feds-1-6-billion-cohere-investment/",
+    "title": "Q&A: AI Minister Evan Solomon on why Canadians won’t know the terms of the feds’ $1.6-billion Cohere investment | BetaKit",
+    "site": "BetaKit",
+    "description": "Solomon joined The BetaKit Podcast to debrief on Budget 2026 and dissect the big Cohere deal.",
+    "image": "https://cdn.betakit.com/wp-content/uploads/2026/11/Evan-Solomon-1.webp",
+    "icon": "https://betakit.com/wp-content/uploads/fbrfg/apple-touch-icon.png"
    }
   },
   {
-   "label": "ToughONE BlackS launches",
+   "section": "Business & Tech",
+   "label": "Canada: Mackenzie Highway fast-tracked",
    "points": [
-    "Black added to the tough material line",
-    "For enclosures and jigs",
-    "On sale in Japan November 25"
+    "800-km northern highway named national interest",
+    "Ottawa unveils $6.5B Forest Sector Strategy",
+    "Supreme Court largely upholds Quebec's Bill 21"
    ],
    "details": [
-    "It's a material for the PolyJet based J55 Prime, J55 Pro, and J35 Pro printers.",
-    "It can be used for appearance checks and functional testing of electronics enclosures, snap-fits, jigs, and more.",
-    "This is a new color for an existing material, not a resin for home MSLA printers."
+    "Prime Minister Mark Carney listed the Mackenzie Valley Highway under the Building Canada Act and pledged over $120 million for the Arctic Economic and Security Corridor.",
+    "Natural Resources Minister Tim Hodgson announced $4 billion for mill upgrades, $2 billion for productivity and $500 million for wood fibre amid U.S. tariff pressure.",
+    "In a 6-1 decision Friday, the Supreme Court ruled Quebec validly invoked the notwithstanding clause for its secularism law, striking down only one section affecting elected legislators."
    ],
    "lines": [
     {
-     "say": "Last up, materials news from Japan. Stratasys Japan has added a black color to its tough material.",
-     "show": "Last up, materials news from Japan: Stratasys Japan adds black to its tough material."
+     "say": "Now our five-country focus, starting in Canada. Prime Minister Mark Carney designated the eight-hundred-kilometre Mackenzie Valley Highway a project of national interest to speed federal approvals in the North.",
+     "show": "Now our five-country focus, starting in Canada. PM Mark Carney designated the 800-km Mackenzie Valley Highway a project of national interest."
     },
     {
-     "say": "That gives you one more color for prototyping enclosures and testing how parts fit together.",
-     "show": "That's one more color for prototyping enclosures and testing how parts fit together."
+     "say": "Ottawa also rolled out a six point five billion dollar forestry strategy to modernize mills hit by U S tariffs.",
+     "show": "Ottawa also rolled out a $6.5B forestry strategy to modernize mills hit by U.S. tariffs."
+    },
+    {
+     "say": "And the Supreme Court of Canada voted six to one to largely uphold Quebec's Bill twenty-one secularism law under the notwithstanding clause.",
+     "show": "And the Supreme Court voted 6-1 to largely uphold Quebec's Bill 21 secularism law under the notwithstanding clause."
     }
    ],
-   "url": "https://prtimes.jp/main/html/rd/p/000000099.000050375.html",
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/11/27/prime-minister-carney-lists-mackenzie-valley-highway-project-national",
+   "sources": [
+    {
+     "url": "https://canadianinquirer.net/2026/11/28/ottawa-launches-6-5-billion-plan-to-revive-canadas-struggling-forestry-industry/",
+     "title": "Ottawa launches $6.5-billion plan to revive Canada's struggling forestry industry",
+     "site": "Canadian Inquirer"
+    },
+    {
+     "url": "https://www.catholicregister.org/item/4799-canadian-bishops-rights-groups-voice-concerns-over-bill-21-ruling",
+     "title": "Canadian bishops, rights groups voice concerns over Bill 21 ruling",
+     "site": "The Catholic Register"
+    }
+   ],
    "link": {
-    "url": "https://prtimes.jp/main/html/rd/p/000000099.000050375.html",
-    "title": "ストラタシス、PolyJet方式 J5シリーズ、J3シリーズ3Dプリンタ向け高靭性材料「ToughONE」に新色「ToughONE BlackS」を追加",
-    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
-    "description": "株式会社ストラタシス・ジャパンのプレスリリース（2026年11月25日 10時10分）ストラタシス、PolyJet方式 J5シリーズ、J3シリーズ3Dプリンタ向け高靭性材料「ToughONE」に新色「ToughONE BlackS」を追加",
-    "image": "https://prcdn.freetls.fastly.net/release_image/50375/99/50375-99-4f30c089e18815ab203083fdf8526fb9-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+    "url": "https://www.pm.gc.ca/en/news/news-releases/2026/11/27/prime-minister-carney-lists-mackenzie-valley-highway-project-national",
+    "title": "Prime Minister Carney lists the Mackenzie Valley Highway as a project of national interest to connect and transform Canada’s North",
+    "site": "Prime Minister of Canada",
+    "description": "Today, the Prime Minister, Mark Carney, announced that the Mackenzie Valley Highway is now listed as a project of national interest under the Building Canada Act – the first in Canada’s North.",
+    "image": "https://www.pm.gc.ca/sites/pm/files/media/override_sharing/2025-11/PM_NewsRelease_EN.png",
+    "icon": null
    }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: tariffs face fresh bipartisan scrutiny",
+   "points": [
+    "Some Republicans weigh joining Democrats on tariffs",
+    "Follows midterm shift and cost-of-living backlash",
+    "Mexico and Norway left out while probes continue"
+   ],
+   "details": [
+    "The Los Angeles Times reports lawmakers are scrutinizing the administration's new Section 301 levies ahead of the next Congress.",
+    "Incoming Senate Finance Democrats vowed to challenge the duties, citing voter anger over inflation.",
+    "USTR excluded Mexico and Norway from Wednesday's 14-nation list because investigations into their trade practices remain ongoing."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, the White House's new tariff push is drawing fresh scrutiny on Capitol Hill, with some Republicans weighing whether to join Democrats in checking executive tariff power.",
+     "show": "In the U.S., the White House's new tariff push faces fresh Capitol Hill scrutiny as some Republicans weigh joining Democrats."
+    },
+    {
+     "say": "The pushback follows voter frustration over living costs in this month's midterms, while trade probes into Mexico and Norway remain ongoing.",
+     "show": "The pushback follows voter frustration over living costs in this month's midterms, while probes into Mexico and Norway continue."
+    }
+   ],
+   "url": "https://www.latimes.com/world-nation/story/2026-11-27/tariffs-face-new-scrutiny-as-republicans-weigh-joining-democrats",
+   "sources": [
+    {
+     "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans/",
+     "title": "China and other U.S. trading partners hit back at Trump's new tariff plans",
+     "site": "CTV News"
+    }
+   ],
+   "link": {
+    "url": "https://www.latimes.com/world-nation/story/2026-11-27/tariffs-face-new-scrutiny-as-republicans-weigh-joining-democrats",
+    "title": "Tariffs face new scrutiny as Republicans weigh joining Democrats",
+    "site": "Los Angeles Times",
+    "description": "Democrats may have some Republican support as they look to blunt some of President Trump's tariffs when they take control of Congress.",
+    "image": "https://ca-times.brightspotcdn.com/dims4/default/93564f1/2147483647/strip/true/crop/5197x2728+0+97/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F88%2F62%2F9571d28d4a5996523cabfedbc05a%2Fcfc8d877ff8243439241039fb8a0db43.jpg",
+    "icon": "https://www.latimes.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Defense AI keeps humans in command",
+   "points": [
+    "Defense AI Vision mandates ultimate human command",
+    "Panel drafts AI law revision adding legal penalties",
+    "Upper House rejects censure of Education Minister"
+   ],
+   "details": [
+    "Revising its 2024 policy, the Defense Ministry will expand AI in radar, satellite imagery, cyber defense and logistics while barring blind acceptance of AI advice.",
+    "A government strategy panel outlined an amendment requiring advanced AI providers to take cyberattack-prevention steps, backed by penalties.",
+    "Japan's upper house voted 124 to 120 against a censure motion targeting Education Minister Yoshihiro Seki over fundraising parties; PM Sanae Takaichi said he will stay."
+   ],
+   "lines": [
+    {
+     "say": "In Japan, the Defense Ministry adopted an updated Defense A I Vision that expands military A I in imagery and cyber defense while stating humans hold ultimate command and responsibility.",
+     "show": "In Japan, the Defense Ministry adopted a Defense AI Vision expanding military AI while keeping humans in ultimate command."
+    },
+    {
+     "say": "Separately, a government panel drafted penalties for advanced A I providers that fail to guard against cyberattacks.",
+     "show": "Separately, a government panel drafted penalties for advanced AI providers that fail to guard against cyberattacks."
+    },
+    {
+     "say": "And Japan's upper house narrowly voted down a censure motion against Education Minister Yoshihiro Seki, one hundred twenty-four to one hundred twenty.",
+     "show": "And Japan's upper house narrowly rejected a censure motion against Education Minister Yoshihiro Seki, 124 to 120."
+    }
+   ],
+   "url": "https://mlq.ai/news/japans-defense-ministry-adopts-ai-vision-that-keeps-humans-in-command/",
+   "sources": [
+    {
+     "url": "https://www.nippon.com/en/articles/-/58131",
+     "title": "Japan to Revise AI Law to Introduce Penalties",
+     "site": "Nippon.com"
+    },
+    {
+     "url": "https://www.nippon.com/en/articles/-/58121",
+     "title": "Japan Upper House Rejects Censure Motion against Minister Seki",
+     "site": "Nippon.com"
+    }
+   ],
+   "link": {
+    "url": "https://mlq.ai/news/japans-defense-ministry-adopts-ai-vision-that-keeps-humans-in-command/",
+    "title": "Japan's defense ministry adopts AI vision that keeps humans in command",
+    "site": "MLQ.ai",
+    "description": "Japan's Defense Ministry released its Defense AI Vision on Friday, Nov. 27, replacing its 2024 Basic Policy for Promoting the Use of Artificial Intelligence, Kyodo News reported. The document expands…",
+    "image": "https://mlq.ai/media/news_images/japans-defense-ministry-adopts-ai-vision-that-keeps-humans-in-command.jpg",
+    "icon": "https://mlq.ai/static/landkit/dist/assets/favicon/mlq-favicon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: rough sleeping hits record in England",
+   "points": [
+    "9,798 people seen sleeping rough in July 2026",
+    "Long-term rough sleepers rose 6% year-on-year",
+    "Royal Marines complete Arctic boarding drills"
+   ],
+   "details": [
+    "Official housing ministry figures analyzed by the Centre for Social Justice showed July topped the prior record by 221, with 9,369 recorded in September.",
+    "Frontline charities cited rising ketamine use, prisoners released with no fixed address, and strained homelessness systems.",
+    "In Northern Norway, around 40 Royal Marines wrapped up three weeks of Exercise Arctic Advance vessel-boarding drills with Norwegian commandos."
+   ],
+   "lines": [
+    {
+     "say": "In the United Kingdom, official data shows rough sleeping in England hit a record nine thousand seven hundred ninety-eight people in July, putting the government's homelessness pledge under strain.",
+     "show": "In the UK, official data shows rough sleeping in England hit a record 9,798 people in July, straining the government's pledge."
+    },
+    {
+     "say": "A Centre for Social Justice report says long-term rough sleeping rose six percent over the past year.",
+     "show": "A Centre for Social Justice report says long-term rough sleeping rose 6% over the past year."
+    },
+    {
+     "say": "In defense, British Royal Marines completed three weeks of Arctic fjord vessel-boarding drills alongside Norwegian commandos to counter hybrid maritime threats.",
+     "show": "In defense, Royal Marines completed three weeks of Arctic fjord boarding drills with Norwegian commandos."
+    }
+   ],
+   "url": "https://www.centreforsocialjustice.org.uk/newsroom/record-high-rough-sleeping-puts-pms-pledge-in-peril-new-report",
+   "sources": [
+    {
+     "url": "https://www.royalnavy.mod.uk/news/2026/november/27/20261127-royal-marines-begin-arctic-winter-with-fjord-boarding-operations",
+     "title": "Royal Marines begin Arctic winter with fjord boarding drills",
+     "site": "Royal Navy"
+    }
+   ],
+   "link": {
+    "url": "https://www.centreforsocialjustice.org.uk/newsroom/record-high-rough-sleeping-puts-pms-pledge-in-peril-new-report",
+    "title": "Record high rough sleeping puts PM’s pledge in peril – new report - The Centre for Social Justice",
+    "site": "The Centre for Social Justice",
+    "description": "Rough sleeping has reached a record high, official data reveals.",
+    "image": "https://www.centreforsocialjustice.org.uk/wp-content/uploads/2026/11/CSJ-Record_High_Rough_Sleeping.webp",
+    "icon": "https://www.centreforsocialjustice.org.uk/wp-content/themes/csj/inc/images/favicons/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Beijing taps state fund for markets",
+   "points": [
+    "State Council backs Central Huijin stabilization role",
+    "Business group urges US to drop Section 301 tariffs",
+    "Final blockchain digital ID rules set for March 2027"
+   ],
+   "details": [
+    "Premier Li Qiang chaired a Friday State Council meeting calling for higher dividends, share buybacks, and stronger liquidity from state-owned Central Huijin Investment.",
+    "The China Council for the Promotion of International Trade rejected U.S. excess-capacity claims and warned tariffs would disrupt global supply chains.",
+    "Eleven Chinese agencies finalized rules for a national blockchain digital identity system taking effect March 1, 2027."
+   ],
+   "lines": [
+    {
+     "say": "In China, Premier Li Qiang chaired a State Council meeting Friday calling on state-owned Central Huijin Investment to strengthen its role as a quasi stabilization fund for domestic stocks.",
+     "show": "In China, Premier Li Qiang chaired a State Council meeting urging Central Huijin Investment to bolster stock-market stability."
+    },
+    {
+     "say": "The move helped power a three point seven percent rally in Shanghai shares, as Chinese trade groups urged Washington to drop its proposed tariffs.",
+     "show": "The move helped power a 3.7% rally in Shanghai shares, as Chinese trade groups urged Washington to drop its proposed tariffs."
+    }
+   ],
+   "url": "https://english.www.gov.cn/news/202611/27/content_WS6b091065c6d00ca5f9a0ea19.html",
+   "sources": [
+    {
+     "url": "https://www.chinadailyasia.com/hk/article/643373",
+     "title": "Chinese biz community urges US to withdraw proposed tariffs",
+     "site": "China Daily Asia"
+    },
+    {
+     "url": "https://cryptonews.com/news/china-blockchain-identity-regulations-march-2027/",
+     "title": "China finalizes blockchain digital identity rules",
+     "site": "CryptoNews"
+    }
+   ],
+   "link": {
+    "url": "https://english.www.gov.cn/news/202611/27/content_WS6b091065c6d00ca5f9a0ea19.html",
+    "title": "Chinese premier chairs State Council executive meeting",
+    "site": "english.www.gov.cn",
+    "description": "Chinese Premier Li Qiang on Friday chaired a State Council executive meeting, which heard a report on the comprehensive inspection of efforts to promote high-quality development and studied work on...",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: EU budget summit ends without deal",
+   "points": [
+    "Leaders split on 2028-2034 budget and Ukraine loan",
+    "Frugal seven vs. cohesion states; talks move to Dec 17",
+    "Costa's €1.78T compromise rejected by both sides"
+   ],
+   "details": [
+    "German Chancellor Friedrich Merz announced the early end of the Brussels summit, saying positions remain far apart and insisting all 27 members share Ukraine's financing.",
+    "Net contributors including Germany, the Netherlands, Sweden and Finland pushed for deeper cuts and defense priority, while Italy, Spain and Poland defended farm and regional funds.",
+    "Analysts warn missing a year-end deal could push talks into late 2027 after France's presidential election."
+   ],
+   "lines": [
+    {
+     "say": "Moving to our regional sweep, starting in Europe. A special European Union summit in Brussels ended early Friday with no deal on the bloc's next seven-year budget or Ukraine financing.",
+     "show": "Moving to our regional sweep, starting in Europe. A special EU summit in Brussels ended early with no deal on the 2028-2034 budget or Ukraine aid."
+    },
+    {
+     "say": "Net-contributor states led by Germany clashed with southern and eastern members over a one point seven eight trillion euro compromise, pushing talks to December seventeenth.",
+     "show": "Net contributors led by Germany clashed with cohesion states over a €1.78T compromise, pushing talks to December 17."
+    }
+   ],
+   "url": "https://m.aa.com.tr/en/europe/german-chancellor-merz-announces-early-end-to-eu-budget-summit-over-deep-divisions/4139930",
+   "sources": [
+    {
+     "url": "https://english.news.cn/europe/20261128/59692cc4dcd44f37b8fe2c78d881d9b4/c.html",
+     "title": "Special EU summit lays bare divisions over long-term budget, Ukraine funding",
+     "site": "Xinhua"
+    }
+   ],
+   "link": {
+    "url": "https://m.aa.com.tr/en/europe/german-chancellor-merz-announces-early-end-to-eu-budget-summit-over-deep-divisions/4139930",
+    "title": "German Chancellor Merz announces early end to EU budget summit over deep divisions",
+    "site": "Anadolu",
+    "description": "Merz says views on shaping the EU’s 2028-2034 budget remain far apart as leaders prepare for December talks | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/27/thumbs_b_c_fc379e11b1be348a0ea59c2597be2949.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: UN hunger warning",
+   "points": [
+    "UN flags worsening hunger in 16 countries",
+    "Yemen and Sudan among five at gravest risk",
+    "Egypt arrests driver after Cairo tanker crash kills 31"
+   ],
+   "details": [
+    "The FAO and World Food Program cited regional conflict, rising fuel costs tied to Middle East hostilities, and steep international aid cuts.",
+    "Yemen, Sudan, South Sudan, Somalia and northern Nigeria were placed at the highest alert level for the next six months.",
+    "In North Africa, Egyptian authorities arrested a motorist accused of triggering a Cairo highway fuel-tanker fire that killed 31 people and injured 21."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East and North Africa, United Nations food agencies warned Friday that hunger will worsen across sixteen countries, with Yemen and Sudan among five at gravest risk.",
+     "show": "In the Middle East and North Africa, UN food agencies warned hunger will worsen in 16 countries, with Yemen and Sudan at gravest risk."
+    },
+    {
+     "say": "In Egypt, authorities arrested a motorist after a Cairo highway fuel-tanker crash and fire killed thirty-one people and injured twenty-one.",
+     "show": "In Egypt, authorities arrested a motorist after a Cairo highway fuel-tanker fire killed 31 people and injured 21."
+    }
+   ],
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+   "sources": [
+    {
+     "url": "https://allafrica.com/stories/202611270160.html",
+     "title": "Egypt Arrests Motorist Over Cairo Tanker Crash That Killed 31",
+     "site": "AllAfrica"
+    }
+   ],
+   "link": {
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+    "title": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports",
+    "site": "CBS News",
+    "description": "A U.S. military aircraft struck a Palau-flagged ship with precision munitions after giving multiple warnings, U.S. Central Command said.",
+    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/1f58a910-a9c0-43d8-b4a8-bc3c6bdbb8db/thumbnail/1200x630/e185cec840a9392e3216f2d32ecc8f2f/2026-11-27t175632z-1120193469-rc2bwoa2ofji-rtrmadp-3-iran-crisis-usa-ship.jpg",
+    "icon": "https://www.cbsnews.com/fly/bundles/cbsnewscore/icons/icon-192x192.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Uganda Ebola mRNA trial",
+   "points": [
+    "Uganda starts Africa's first mRNA Ebola vaccine trial",
+    "Uganda to withdraw troops from Lubero in eastern DRC",
+    "Sahel: armed men kill 13 soldiers in western Niger"
+   ],
+   "details": [
+    "The trial targets the Bundibugyo Ebola strain driving the outbreak in neighboring Democratic Republic of the Congo.",
+    "Uganda's army said Friday it will pull out of Lubero in North Kivu within two weeks, days after a diplomatic row over remarks by its military chief.",
+    "In the Sahel, Niger's defense ministry said an attack on an outpost in Tillaberi region killed 13 National Guard members and wounded 20."
+   ],
+   "lines": [
+    {
+     "say": "In Sub-Saharan Africa, Uganda has launched Africa's first clinical trial of an m R N A vaccine for the Bundibugyo Ebola strain.",
+     "show": "In Sub-Saharan Africa, Uganda launched Africa's first clinical trial of an mRNA vaccine for the Bundibugyo Ebola strain."
+    },
+    {
+     "say": "In Central Africa, Uganda announced it will pull its troops from Lubero in eastern Congo within two weeks amid diplomatic friction with Kinshasa.",
+     "show": "In Central Africa, Uganda announced it will withdraw troops from Lubero in eastern DRC within two weeks amid a diplomatic row."
+    },
+    {
+     "say": "And in the Sahel, Niger's defense ministry says armed men killed thirteen National Guard soldiers and wounded twenty in an outpost attack in western Tillaberi.",
+     "show": "In the Sahel, Niger's defense ministry says armed men killed 13 National Guard soldiers in western Tillaberi."
+    }
+   ],
+   "url": "https://www.ctvnews.ca/health/article/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/",
+   "sources": [
+    {
+     "url": "https://www.okayafrica.com/today-in-africa-nov-27-2026-uganda-plans-to-withdraw-troops-from-eastern-dr-congo-kenyan-court-convicts-paul-mackenzie-of-manslaughter/1442373",
+     "title": "Uganda Plans to Withdraw Troops From Eastern DR Congo",
+     "site": "OkayAfrica"
+    },
+    {
+     "url": "https://africacenter.org/daily-media-review/africa-media-review-for-november-27-2026/",
+     "title": "Armed Group Kills 13 Soldiers in Western Niger Attack",
+     "site": "Africa Center for Strategic Studies"
+    }
+   ],
+   "link": {
+    "url": "https://www.ctvnews.ca/health/article/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine/",
+    "title": "Uganda launches Africa’s first trial of an mRNA Bundibugyo Ebola vaccine",
+    "site": "CTVNews",
+    "description": "Uganda said on Friday that it had launched Africa’s first clinical trial of an mRNA vaccine against the Bundibugyo species of the Ebola virus, which is behind the outbreak centered on Congo that is...",
+    "image": "https://www.ctvnews.ca/resizer/v2/XK6J6SR3CFCT5HXIYUJYPXVCMU.jpg?smart=true&auth=633b88aee9dab917db84e2e2ecd1b47a7b76c4586bc28957d53169990d17d664&width=1200&height=630",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Makkah pact talks wrap",
+   "points": [
+    "Pakistan, Saudi Arabia and Türkiye wrap defense talks",
+    "India says U.S. trade deal is nearing completion",
+    "Karachi building collapse toll rises to 8, 10 missing"
+   ],
+   "details": [
+    "Delegations met in Islamabad to operationalize August's Makkah mutual defense pact after Türkiye formally ratified the treaty on Friday.",
+    "Indian Trade Minister Piyush Goyal said talks are close to culmination after Washington signaled tariffs on India could be capped at 17% instead of 25%.",
+    "Rescuers in Karachi's Baloch Colony recovered four more bodies Friday from a six-story building under construction that collapsed Wednesday."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, Pakistan, Saudi Arabia and Turkey wrapped up talks in Islamabad on putting their Makkah mutual defense pact into practice, just after Ankara ratified the treaty.",
+     "show": "In South Asia, Pakistan, Saudi Arabia and Türkiye wrapped up Islamabad talks on their Makkah mutual defense pact after Ankara ratified it."
+    },
+    {
+     "say": "In New Delhi, Trade Minister Piyush Goyal said a U S trade deal is close to completion, which could cap American tariffs on India at seventeen percent.",
+     "show": "In India, Trade Minister Piyush Goyal said a U.S. trade deal is nearing completion, potentially capping U.S. tariffs at 17%."
+    },
+    {
+     "say": "And in Karachi, the death toll from a six-story building collapse rose to eight, with ten people still missing.",
+     "show": "In Karachi, the death toll from a six-story building collapse rose to eight, with 10 still missing."
+    }
+   ],
+   "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-and-t%C3%BCrkiye-conclude-makkah-defense-pact-talks-in-islamabad-3008236",
+   "sources": [
+    {
+     "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/27/india-us-trade-deal-is-nearing-completion-minister-says/",
+     "title": "India-U.S. trade deal is nearing completion, minister says",
+     "site": "BNN Bloomberg"
+    },
+    {
+     "url": "https://www.newindianexpress.com/world/2026/Nov/27/death-toll-in-pakistan-building-collapse-rises-to-8-with-about-10-missing",
+     "title": "Death toll in Pakistan building collapse rises to 8 with about 10 missing",
+     "site": "The New Indian Express"
+    }
+   ],
+   "link": {
+    "url": "https://www.arabnews.pk/pakistan/pakistan-saudi-arabia-and-t%C3%BCrkiye-conclude-makkah-defense-pact-talks-in-islamabad-3008236",
+    "title": "Pakistan, Saudi Arabia and Türkiye conclude Makkah defense pact talks in Islamabad",
+    "site": "www.arabnews.pk",
+    "description": null,
+    "image": "https://assets.maestronewsroom.com/media/276c92c3-d1b1-4810-a5a9-8c5a6a4488ae/proxies/e31b0e24-ef28-4b08-ad27-c8f953808c61.webp",
+    "icon": "https://www.arabnews.pk/favicon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Kospi jumps, NZ coalition falls",
+   "points": [
+    "NZ PM Luxon's coalition loses parliamentary majority",
+    "Southeast Asia faces Nvidia AI server supply pause",
+    "South Korea and Australia stocks rebound on chip rally"
+   ],
+   "details": [
+    "New Zealand's stock exchange slipped Friday as a centrist party emerged as kingmaker for forming the next government.",
+    "Following tightened U.S. Commerce Department rules on AI chip access, reports say Nvidia chip restrictions have disrupted server shipments to Southeast Asian tech hubs.",
+    "South Korea's Kospi jumped 4.3% and Australia's S&P/ASX 200 rose 0.8% as semiconductor shares recovered."
+   ],
+   "lines": [
+    {
+     "say": "Across the rest of Asia-Pacific, New Zealand faces political uncertainty after Prime Minister Christopher Luxon's right-wing coalition lost its parliamentary majority, leaving a centrist party as kingmaker.",
+     "show": "In Asia-Pacific, New Zealand faces political uncertainty after PM Christopher Luxon's coalition lost its parliamentary majority."
+    },
+    {
+     "say": "In Southeast Asia, tightened U S chip rules have hit Nvidia server supplies across the region, even as shares in South Korea and Australia rebounded.",
+     "show": "In Southeast Asia, tightened U.S. chip rules hit Nvidia server supplies, even as stocks in South Korea and Australia rebounded."
+    }
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/11/27/asian-stock-markets-rise-after-earlier-tech-rout",
+   "sources": [
+    {
+     "url": "https://www.businessinsurance.com/nvidia-chip-restrictions-hit-southeast-asian-server-supplies/",
+     "title": "Nvidia chip restrictions hit Southeast Asian server supplies",
+     "site": "Business Insurance"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/economy/2026/11/27/asian-stock-markets-rise-after-earlier-tech-rout",
+    "title": "Asian stock markets rise after earlier tech rout",
+    "site": "Al Jazeera",
+    "description": "Indices in Japan, South Korea, Australia and Hong Kong rise as New Zealand stocks dip on election uncertainty.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26330128296029-1-1795748879.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America: Venezuela to repeal ban law",
+   "points": [
+    "Caracas moving to repeal 2024 opposition-ban law",
+    "Follows opposition leader Machado's return from exile",
+    "Mexico files formal complaint over DEA tip lines"
+   ],
+   "details": [
+    "National Assembly chief Jorge Rodriguez announced the repeal of the 2024 law barring politicians who backed foreign sanctions, following U.S.-backed transition talks.",
+    "Nobel Peace Prize laureate Maria Corina Machado returned last month and launched neighbourhood assemblies in Caracas on Thursday.",
+    "In North America's southern corridor, Mexico lodged a formal diplomatic protest over a U.S. DEA anonymous tip line targeting Sinaloa corruption."
+   ],
+   "lines": [
+    {
+     "say": "Wrapping up part one in Latin America, Venezuela's National Assembly chief says the interim government will repeal a twenty twenty-four law that barred opposition figures from office.",
+     "show": "Wrapping up part one in Latin America, Venezuela's National Assembly chief says the interim government will repeal a 2024 law barring opposition figures."
+    },
+    {
+     "say": "The move follows transition talks and opposition leader Maria Corina Machado's return from exile last month.",
+     "show": "The move follows transition talks and opposition leader Maria Corina Machado's return from exile last month."
+    },
+    {
+     "say": "In Mexico, the government filed a formal diplomatic complaint with Washington over a D E A anonymous tip line targeting corruption in Sinaloa.",
+     "show": "In Mexico, the government filed a formal complaint over a U.S. DEA anonymous tip line targeting corruption in Sinaloa."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office",
+   "sources": [
+    {
+     "url": "https://mexiconewsdaily.com/politics/mexico-files-formal-complaint-over-deas-sinaloa-tip-lines-fridays-mananera-recapped/",
+     "title": "Mexico files formal complaint over DEA's Sinaloa tip lines",
+     "site": "Mexico News Daily"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office",
+    "title": "Venezuela to repeal law that bans opposition figures from office",
+    "site": "Al Jazeera",
+    "description": "It comes a month after opposition leader Maria Corina Machado returned to Venezuela.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b09e7e49444-1795811300.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: massive drone wave hits Moscow area",
+   "points": [
+    "Moscow mayor reports 460 drones targeted region",
+    "Russia claims 1,246 drones downed across 14 regions",
+    "At least 9 civilians reported killed across Ukraine"
+   ],
+   "details": [
+    "Flight restrictions hit Vnukovo and Domodedovo airports in Moscow, plus four regional Russian airports; Kyiv has not commented on the reported strike.",
+    "Russia's Defense Ministry claimed 1,246 interceptions overnight; independent verification of interception counts is not available.",
+    "Ukraine's emergency service said seven died in a Russian strike in Nizhyn, while Russian-installed officials in Zaporizhzhia said a Ukrainian drone killed two in a hospital vehicle; Ukraine reported 136 front-line clashes."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Starting with kinetic operations, Moscow Mayor Sergey Sobyanin says four hundred sixty Ukrainian drones targeted the Moscow region overnight, forcing flight restrictions at Vnukovo and Domodedovo airports.",
+     "show": "Now to part two: war and conflict. Moscow Mayor Sergey Sobyanin says 460 Ukrainian drones targeted the Moscow region overnight, disrupting airports."
+    },
+    {
+     "say": "Russia's Defense Ministry claimed it intercepted one thousand two hundred forty-six drones across fourteen regions, figures that cannot be independently verified, and Ukraine has not commented.",
+     "show": "Russia's Defense Ministry claimed 1,246 drones intercepted across 14 regions — unverified — and Kyiv has not commented."
+    },
+    {
+     "say": "Inside Ukraine, authorities report seven killed in a Russian strike in northern Chernihiv, while Russian-installed officials in Zaporizhzhia say a Ukrainian drone killed two in a hospital vehicle.",
+     "show": "Inside Ukraine, seven were reported killed in a Russian strike in Chernihiv, while occupied Zaporizhzhia officials say a Ukrainian drone killed two."
+    }
+   ],
+   "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
+     "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
+     "site": "The Hindu"
+    },
+    {
+     "url": "https://www.ukrinform.net/rubric-ato/4189177-war-update-136-clashes-on-front-line-over-past-day-two-sectors-see-fiercest-fighting.html",
+     "title": "War update: 136 clashes on front line over past day",
+     "site": "Ukrinform"
+    }
+   ],
+   "link": {
+    "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+    "title": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones",
+    "site": "The Kyiv Independent",
+    "description": "The reported Ukrainian attack prompted flight restrictions at several airports, including Vnukovo and Domodedovo in Moscow Oblast.",
+    "image": "https://assets.kyivindependent.com/content/images/2026/09/GettyImages-2272571775_20260921-160901.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Houthi strikes hit Saudi refinery",
+   "points": [
+    "Strike on Aramco's Jazan refinery kills 1 worker",
+    "Saudi defenses intercept 5 ballistic missiles Saturday",
+    "Coalition hits Hodeidah launcher and sites in Sanaa"
+   ],
+   "details": [
+    "Saudi Arabia's Energy Ministry said a hostile projectile ignited a fire and paused some operations at the 400,000-barrel-per-day Jazan refinery, killing a Nepalese worker.",
+    "On Saturday, coalition spokesperson Turki Al-Maliki said Saudi air defenses intercepted five Houthi ballistic missiles in 12 hours, plus a cruise missile toward Riyadh.",
+    "The Saudi-led coalition said it destroyed a launch platform in Hodeidah; Houthi media reported coalition strikes damaged homes and shops in Sanaa."
+   ],
+   "lines": [
+    {
+     "say": "In the Red Sea theatre, fighting between Saudi Arabia and Yemen's Iran-backed Houthis escalated sharply.",
+     "show": "In the Red Sea theatre, fighting between Saudi Arabia and Yemen's Iran-backed Houthis escalated sharply."
+    },
+    {
+     "say": "A projectile strike killed a Nepalese worker and briefly halted parts of Saudi Aramco's Jazan oil refinery, following strikes near Ras Tanura earlier in the week.",
+     "show": "A projectile strike killed a Nepalese worker and briefly halted parts of Aramco's Jazan refinery, following strikes on Ras Tanura."
+    },
+    {
+     "say": "On Saturday, Saudi defenses said they intercepted five ballistic missiles and a cruise missile aimed at Riyadh, as coalition airstrikes hit Hodeidah and Sanaa.",
+     "show": "On Saturday, Saudi defenses reported intercepting five ballistic missiles and a cruise missile toward Riyadh, as coalition strikes hit Hodeidah and Sanaa."
+    }
+   ],
+   "url": "https://www.jpost.com/middle-east/article-916252",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+     "title": "Iran War Updates: Saudi-led coalition intercepts Houthi missile attacks",
+     "site": "CBS News"
+    }
+   ],
+   "link": {
+    "url": "https://www.jpost.com/middle-east/article-916252",
+    "title": "Saudi coalition says Houthis attacked Aramco Jazan refinery | The Jerusalem Post",
+    "site": "The Jerusalem Post | JPost.com",
+    "description": "The Houthi attack followed Wednesday strikes in which the Iran-backed terrorist group targeted Ras Tanura, Saudi Arabia's largest refinery and a major crude export hub.",
+    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/740281",
+    "icon": "https://images.jpost.com/image/upload/f_auto,fl_lossy/Icons/PNG/jp-favicon-180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Kordofan clashes displace thousands",
+   "points": [
+    "Over 383,000 displaced in Kordofan in past year",
+    "15,310 more fled in November, 90% in West Kordofan",
+    "70% of surveyed West Kordofan households need protection"
+   ],
+   "details": [
+    "The International Organization for Migration reported 21 displacement incidents across Kordofan in November alone, including 12,720 people fleeing Abu Zabad locality.",
+    "Repeated displacement is overwhelming host communities in North Kordofan, White Nile and Khartoum.",
+    "IOM said 38% of surveyed households across Sudan lack adequate shelter as fighting strains aid access."
+   ],
+   "lines": [
+    {
+     "say": "In Sudan, the International Organization for Migration says renewed fighting in Kordofan drove more than fifteen thousand people from their homes in November alone, mostly in West Kordofan.",
+     "show": "In Sudan, the IOM says renewed Kordofan fighting displaced more than 15,000 people in November alone, mostly in West Kordofan."
+    },
+    {
+     "say": "That pushes total displacement from the region past three hundred eighty-three thousand over the past year, leaving host towns severely stretched.",
+     "show": "That pushes Kordofan displacement past 383,000 over the past year, stretching host communities."
+    }
+   ],
+   "url": "https://reliefweb.int/report/sudan/over-380000-displaced-sudans-kordofan-violence-forces-thousands-more-flee",
+   "link": {
+    "url": "https://reliefweb.int/report/sudan/over-380000-displaced-sudans-kordofan-violence-forces-thousands-more-flee",
+    "title": "Over 380,000 Displaced from Sudan’s Kordofan as Violence Forces Thousands More to Flee - Sudan",
+    "site": "ReliefWeb",
+    "description": "News and Press Release in English on Sudan about Protection and Human Rights and Shelter and Non-Food Items; published on 26 Nov 2026 by IOM",
+    "image": "https://reliefweb.int/sites/default/files/styles/large/public/images/reports/b1/ed/b1edede9-5855-4171-8b00-28bd4a5cbf2a.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: SAP confirms GitHub token intrusion",
+   "points": [
+    "Hackers used stolen employee tokens on GitHub",
+    "SAP replaced signing keys, paused dev automation",
+    "No evidence customer data or shipped code affected"
+   ],
+   "details": [
+    "German media reported attackers copied and altered code in SAP's GitHub repositories; SAP confirmed suspicious activity and security containment.",
+    "Handelsblatt reported SAP rotated signing keys and restricted GitHub access across development teams.",
+    "Der Spiegel sources suggested the intrusion may have been AI-assisted, though neither AI use nor threat-actor attribution has been confirmed."
+   ],
+   "lines": [
+    {
+     "say": "Turning to cyber operations, enterprise software giant S A P confirmed a security incident after hackers reportedly used stolen employee tokens to access and alter code on GitHub.",
+     "show": "Turning to cyber operations, SAP confirmed a security incident after hackers reportedly used stolen employee tokens on GitHub."
+    },
+    {
+     "say": "S A P says it found no evidence customer data was exposed, though German reports say it rotated signing keys and paused automated development.",
+     "show": "SAP says it found no evidence customer data was exposed, while rotating signing keys and pausing automated development."
+    },
+    {
+     "say": "Der Spiegel cited sources suggesting the breach may have been A I assisted, though attribution and methods remain unconfirmed.",
+     "show": "Der Spiegel cited sources suggesting possible AI assistance, though attribution remains unconfirmed."
+    }
+   ],
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+   "link": {
+    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+    "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+    "site": "SecurityWeek",
+    "description": "SAP is investigating suspicious GitHub activity after reports that hackers stole employee tokens and tampered with its source code.",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/09/SAP_vulnerability-patches.jpg",
+    "icon": "https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-180x180.jpeg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Booba ransomware hits US water plant",
+   "points": [
+    "Spread from unmonitored plant to local government",
+    "Responders saved 45 of 48 machines; water unaffected",
+    "High-profile breaches hit US Air Force, UK welfare"
+   ],
+   "details": [
+    "ThreatDown said the attack staged on an East Coast water plant managed by a separate provider with no endpoint monitoring, then crossed into municipal systems; Booba accounted for 44% of its recent ransomware cases.",
+    "Analysts attribute Booba to cybercrime rather than a nation-state, highlighting IT-OT boundary gaps in public utilities.",
+    "Separately, Newsweek noted recent high-profile disruptions including a breach of the U.S. Air Force's Cloud One platform and an incident that took UK welfare portals offline."
+   ],
+   "lines": [
+    {
+     "say": "In critical infrastructure, researchers at ThreatDown revealed that Booba ransomware hit a U S East Coast water plant and jumped onto the local government network.",
+     "show": "In critical infrastructure, ThreatDown revealed Booba ransomware hit a U.S. East Coast water plant and spread to a local government network."
+    },
+    {
+     "say": "Defenders isolated forty-eight machines and saved forty-five, with water operations unaffected, exposing how split I T and plant networks create blind spots.",
+     "show": "Defenders isolated 48 machines and saved 45, with water unaffected, exposing IT-OT blind spots."
+    },
+    {
+     "say": "Analysts link Booba to cybercrime rather than a state actor, even as separate breaches at the U S Air Force's Cloud One and Britain's welfare department draw scrutiny.",
+     "show": "Analysts link Booba to cybercrime, as separate breaches at the U.S. Air Force's Cloud One and UK welfare systems draw scrutiny."
+    }
+   ],
+   "url": "https://industrialcyber.co/threats-attacks/booba-ransomware-spreads-from-us-water-treatment-plant-to-local-government-network-exposing-it-ot-network-security-gap/",
+   "sources": [
+    {
+     "url": "https://www.newsweek.com/2026-cyberattack-timeline-data-rise-threats-12775618",
+     "title": "Timeline of major 2026 cyberattacks as threats surge",
+     "site": "Newsweek"
+    }
+   ],
+   "link": {
+    "url": "https://industrialcyber.co/threats-attacks/booba-ransomware-spreads-from-us-water-treatment-plant-to-local-government-network-exposing-it-ot-network-security-gap/",
+    "title": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap - Industrial Cyber",
+    "site": "Industrial Cyber",
+    "description": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2025/10/2025.10.10-Forescout-exposes-TwoNet-hacktivists-targeting-water-utility-honeypot-in-latest-OT-cyberattack-findings.webp",
+    "icon": "https://industrialcyber.co/wp-content/themes/industrialcyber/favicon/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Russian sabotage in Europe up 16%",
+   "points": [
+    "IISS: arson doubled, explosive plots nearly tripled",
+    "Germany and Poland remain top logistics targets",
+    "UK, Germany, Estonia warn defense and drone firms"
+   ],
+   "details": [
+    "In the 12 months through September 2026, IISS recorded arson attacks rising from 7 to 14 and explosive incidents from 4 to 11, with over half hitting defense, transport or energy.",
+    "IISS said Russian intelligence increasingly relies on online-recruited, unskilled proxies for 'violence-as-a-service' tasks, alongside semi-skilled operatives using IEDs.",
+    "This week Britain's MI5-linked security agency and defense ministry warned firms supplying Ukraine they could face targeting or intimidation, following an Estonian attribution against a drone maker."
+   ],
+   "lines": [
+    {
+     "say": "In irregular and hybrid warfare, a new study by the International Institute for Strategic Studies finds Russian-linked sabotage incidents in Europe rose sixteen percent over the past year.",
+     "show": "In irregular warfare, a new IISS study finds Russian-linked sabotage incidents in Europe rose 16% over the past year."
+    },
+    {
+     "say": "Arson attacks doubled to fourteen and explosive plots nearly tripled to eleven, with Germany and Poland remaining the top targets along Ukraine's supply corridors.",
+     "show": "Arson doubled to 14 and explosive plots nearly tripled to 11, with Germany and Poland the top targets."
+    },
+    {
+     "say": "Researchers note Moscow relies heavily on online-recruited criminal proxies for deniability, prompting fresh warnings from British, German and Estonian intelligence to defense firms.",
+     "show": "Researchers note Moscow relies on online-recruited proxies for deniability, prompting fresh UK, German and Estonian alerts to defense firms."
+    }
+   ],
+   "url": "https://theins.press/en/news/300080",
+   "sources": [
+    {
+     "url": "https://news.clearancejobs.com/2026/11/27/kremlins-appetite-for-sabotage-and-wet-operations-is-on-full-display/",
+     "title": "Kremlin's Appetite for Sabotage and Wet Operations Is on Full Display",
+     "site": "ClearanceJobs"
+    }
+   ],
+   "link": {
+    "url": "https://theins.press/en/news/300080",
+    "title": "Russian acts of sabotage in Europe up 16% over the past year, with Germany and Poland remaining the top targets",
+    "site": "The Insider in English",
+    "description": "The number of sabotage incidents in Europe linked to Russian intelligence activity rose 16% in the 12 months through September 2026, according to a new…",
+    "image": "https://theins.press/storage/share/300/300080/d31140c974c4.png",
+    "icon": "https://theins.press/apple-icon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Ukraine's 2026 deep-strike surge",
+   "points": [
+    "Nearly 500 strikes beyond 500 km in 2026 alone",
+    "Exceeds first four years of the war combined",
+    "Reach now spans Siberia and ships off Libya",
+    "Forces air-defense strain and new Russian censorship"
+   ],
+   "details": [
+    "AFP analysis of ACLED conflict monitor data through November 20 shows a sharp asymmetric leap in Ukrainian long-range strike volume.",
+    "Overnight's reported 460-drone wave on Moscow Oblast follows November 16-17 barrages where Russia claimed over 2,700 interceptions across two nights.",
+    "Targets have reached 1,500 km away, including marine drone strikes Ukraine claimed against vessels off the Libyan coast.",
+    "The campaign disrupts civil aviation and energy logistics deep inside Russia, forcing Moscow to stretch air defenses far from the Donetsk front."
+   ],
+   "lines": [
+    {
+     "say": "Finally, our strategic deep dive: Ukraine's surge in long-range asymmetric strikes.",
+     "show": "Finally, our strategic deep dive: Ukraine's surge in long-range asymmetric strikes."
+    },
+    {
+     "say": "New data from the conflict monitor A C L E D, analyzed by A F P, shows Kyiv launched nearly five hundred strikes at targets more than five hundred kilometers away in twenty twenty-six.",
+     "show": "New ACLED data analyzed by AFP shows Kyiv launched nearly 500 strikes beyond 500 km in 2026."
+    },
+    {
+     "say": "That single-year total exceeds the first four years of the war combined, with drones reaching Moscow, Saint Petersburg, Siberia, and even vessels off the coast of Libya.",
+     "show": "That single-year total exceeds the first four years combined, reaching Moscow, St. Petersburg, Siberia, and ships off Libya."
+    },
+    {
+     "say": "Paired with overnight's reported four-hundred-sixty-drone wave toward Moscow, the shift shows how low-cost, mass-produced drones have turned geography itself into a contested front.",
+     "show": "Paired with overnight's reported 460-drone wave on Moscow, mass-produced drones have turned geography into a contested front."
+    },
+    {
+     "say": "Strategically, this matters for two reasons. First, even when most drones are shot down, repeated saturation waves close civilian airports and force Russia to pull air defenses away from front-line troops.",
+     "show": "First, even when intercepted, saturation waves close airports and pull Russian air defenses away from the front."
+    },
+    {
+     "say": "Second, extending maritime drone strikes into the Mediterranean signals that shadow-fleet shipping and distant logistics are no longer safe sanctuaries.",
+     "show": "Second, maritime strikes in the Mediterranean signal that distant shipping and logistics are no longer sanctuaries."
+    },
+    {
+     "say": "What to watch next is whether Russia can scale cheaper counter-drone defenses faster than Ukraine scales swarm production, and how both sides endure another winter of infrastructure strikes.",
+     "show": "Watch whether Russia can scale cheap counter-drone defenses faster than Ukraine scales swarms through another winter."
+    }
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/27/ukraine-war-briefing-kyiv-launched-more-long-range-strikes-in-2026-than-rest-of-war-combined-data-shows",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+     "title": "Ukraine reportedly launches massive attack on Moscow Oblast with 460 drones",
+     "site": "The Kyiv Independent"
+    }
+   ],
+   "link": {
+    "url": "https://www.theguardian.com/world/2026/nov/27/ukraine-war-briefing-kyiv-launched-more-long-range-strikes-in-2026-than-rest-of-war-combined-data-shows",
+    "title": "Ukraine war briefing: Kyiv launched more long-range strikes in 2026 than rest of war combined, data shows",
+    "site": "the Guardian",
+    "description": "Ukrainian strikes on targets more than 500km away increased, with Siberia and Libya among the locations hit. What we know on day 1,738",
+    "image": "https://i.guim.co.uk/img/media/c10cc6445cd39424c0c0cb73f0fbf9a109fcd9a6/44_0_2066_1654/master/2066.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3eb43678e8e5798fe9d028f0b667061a",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, our part-one story worth reading in depth is the United States' new Section three-oh-one tariff push against fourteen trading partners.",
+   "show": "Our Part 1 story worth reading in depth: the U.S. Section 301 tariff push against 14 trading partners."
+  },
+  {
+   "say": "It's worth the time because it shows how Washington is rebuilding global tariffs through a new legal route after February's Supreme Court ruling, while testing alliances across Asia and Europe.",
+   "show": "It shows how Washington is rebuilding tariffs via a new legal route after February's Supreme Court ruling, testing Asian and European alliances."
+  },
+  {
+   "say": "With China warning of retaliation and Congress eyeing bipartisan checks, the outcome will shape prices and supply chains into twenty twenty-seven.",
+   "show": "With China warning of retaliation and Congress eyeing bipartisan checks, the outcome will shape prices and supply chains into 2027."
+  },
+  {
+   "say": "That's The Daily Brief. See you tomorrow.",
+   "show": "That's The Daily Brief. See you tomorrow."
   }
  ],
  "highlight": 0,
  "format": "monoradio/news-1",
  "date": "2026-11-28",
  "lang": "en",
- "seconds": 90.52,
+ "seconds": 804.88,
  "lines_timed": [
   {
    "start": 0.6,
-   "end": 5.955,
-   "show": "Good morning, this is Mono Radio. It's Saturday, November 28, and here's your news.",
+   "end": 4.84,
+   "show": "Good morning, this is The Daily Brief. It's Saturday, November 28.",
    "part": 0
   },
   {
-   "start": 6.205,
-   "end": 9.149,
-   "show": "We have five stories today, so let's jump right in.",
+   "start": 5.09,
+   "end": 11.179,
+   "show": "In part one: top world, business and tech headlines, overnight markets, and a full regional sweep.",
    "part": 0
   },
   {
-   "start": 10.199,
-   "end": 16.065,
-   "show": "First up, a mechanical split-flap display you can control from Claude: OpenFlaps.",
+   "start": 11.429,
+   "end": 19.885,
+   "show": "Then in part two: our war and conflict intelligence brief, ending with a deep dive into Ukraine's long-range strike campaign.",
+   "part": 0
+  },
+  {
+   "start": 20.935,
+   "end": 32.918,
+   "show": "First up, trade tensions are flaring after the U.S. proposed new Section 301 tariffs on 14 trading partners, including China, the EU, Japan and India.",
    "part": 1
   },
   {
-   "start": 16.315,
-   "end": 23.974,
-   "show": "All design files and assembly steps are public, and watching AI replies flip into place is fun.",
+   "start": 33.168,
+   "end": 42.246,
+   "show": "China faces a 20% rate that could double to 40% if a trade truce lapses, while Vietnam faces up to 35%.",
    "part": 1
   },
   {
-   "start": 25.024,
-   "end": 29.973,
-   "show": "Next, robots. SenseTime has released an AI that learned in simulation.",
+   "start": 42.496,
+   "end": 51.642,
+   "show": "Beijing warned it reserves the right to retaliate as Washington rebuilds levies struck down by the Supreme Court in February.",
+   "part": 1
+  },
+  {
+   "start": 52.692,
+   "end": 60.402,
+   "show": "In the Gulf, two Rheinmetall Italia technicians were killed in a drone attack on a Kuwaiti air-defense site.",
    "part": 2
   },
   {
-   "start": 30.223,
-   "end": 36.879,
-   "show": "With no extra training on real robots, it reportedly stacked blocks 9 times out of 10.",
+   "start": 60.652,
+   "end": 68.612,
+   "show": "Kuwait and Italy blamed Iran, while Tehran denied any role, suggested a false flag, and offered a joint investigation.",
    "part": 2
   },
   {
-   "start": 37.129,
-   "end": 38.559,
-   "show": "The weights are public too.",
-   "part": 2
-  },
-  {
-   "start": 39.609,
-   "end": 47.929,
-   "show": "Now, video generation. Hugging Face showed a 10-second video made in about 22 seconds on Trainium3.",
+   "start": 69.662,
+   "end": 80.476,
+   "show": "The WHO says global measles deaths fell to a historic low of about 72,000 in 2025, down 91% since 2000.",
    "part": 3
   },
   {
-   "start": 48.179,
-   "end": 50.888,
-   "show": "The fact that it comes with audio is pretty neat too.",
+   "start": 80.726,
+   "end": 89.621,
+   "show": "Still, 29 million children remain under-immunized, and 59 countries suffered major outbreaks last year.",
    "part": 3
   },
   {
-   "start": 51.938,
-   "end": 55.778,
-   "show": "Next, an update to Wanderer CAD, a free add-on for Blender.",
+   "start": 90.671,
+   "end": 98.802,
+   "show": "Checking markets, U.S. stocks rallied in Friday's shortened session to cap their best week since April 2025.",
    "part": 4
   },
   {
-   "start": 56.028,
-   "end": 60.444,
-   "show": "Switching between precise drafting and everyday work is now easier.",
+   "start": 99.052,
+   "end": 110.402,
+   "show": "The S&P 500 gained 1.6% to 7,297, the Dow rose 1.2%, and the Nasdaq climbed 2.3%.",
    "part": 4
   },
   {
-   "start": 60.694,
-   "end": 63.958,
-   "show": "It works with Blender 4.2 LTS or later.",
+   "start": 110.652,
+   "end": 120.138,
+   "show": "In Asia, South Korea's Kospi surged 4.3%, Shanghai jumped 3.7%, and Japan's Nikkei added 2.1%.",
    "part": 4
   },
   {
-   "start": 65.008,
-   "end": 71.451,
-   "show": "Last up, materials news from Japan: Stratasys Japan adds black to its tough material.",
+   "start": 120.388,
+   "end": 126.234,
+   "show": "European shares edged higher, while India's Sensex bucked the trend, dropping 1.2%.",
+   "part": 4
+  },
+  {
+   "start": 127.284,
+   "end": 137.719,
+   "show": "In business news, SAP is preparing to cut at least 10,000 jobs, about 9% of its workforce, in an AI-first restructuring.",
    "part": 5
   },
   {
-   "start": 71.701,
-   "end": 76.97,
-   "show": "That's one more color for prototyping enclosures and testing how parts fit together.",
+   "start": 137.969,
+   "end": 146.993,
+   "show": "Bloomberg and CNBC report product, engineering and sales teams will take the heaviest hit, though labor talks continue.",
    "part": 5
   },
   {
-   "start": 78.02,
-   "end": 85.487,
-   "show": "Today's pick is OpenFlaps, an especially fun project connecting AI to the real world.",
+   "start": 148.043,
+   "end": 161.195,
+   "show": "In energy deals, Letko, Brosseau says it will vote its 5.5% stake against Advantage Energy's $2.53B sale to Canadian Natural Resources.",
    "part": 6
   },
   {
-   "start": 85.737,
-   "end": 88.467,
-   "show": "That's all from Mono Radio. See you next time.",
+   "start": 161.445,
+   "end": 171.729,
+   "show": "The firm argues the friendly takeover is opportunistic and undervalues Advantage's Alberta assets during a CEO search.",
    "part": 6
+  },
+  {
+   "start": 172.779,
+   "end": 181.013,
+   "show": "In tech hardware, German startup Q.ANT has begun pilot deployments of photonic processors with cloud provider IONOS.",
+   "part": 7
+  },
+  {
+   "start": 181.263,
+   "end": 188.374,
+   "show": "The chips compute with light instead of electrons to cut data-center power use alongside traditional GPUs.",
+   "part": 7
+  },
+  {
+   "start": 189.424,
+   "end": 200.385,
+   "show": "In tech policy, Canada's AI Minister Evan Solomon defended keeping the terms of Ottawa's $1.6B Cohere investment confidential.",
+   "part": 8
+  },
+  {
+   "start": 200.635,
+   "end": 207.696,
+   "show": "South of the border, congressional efforts to pass a unified frontier AI bill remain stalled over committee turf battles.",
+   "part": 8
+  },
+  {
+   "start": 208.746,
+   "end": 222.169,
+   "show": "Now our five-country focus, starting in Canada. PM Mark Carney designated the 800-km Mackenzie Valley Highway a project of national interest.",
+   "part": 9
+  },
+  {
+   "start": 222.419,
+   "end": 229.949,
+   "show": "Ottawa also rolled out a $6.5B forestry strategy to modernize mills hit by U.S. tariffs.",
+   "part": 9
+  },
+  {
+   "start": 230.199,
+   "end": 239.132,
+   "show": "And the Supreme Court voted 6-1 to largely uphold Quebec's Bill 21 secularism law under the notwithstanding clause.",
+   "part": 9
+  },
+  {
+   "start": 240.182,
+   "end": 251.477,
+   "show": "In the U.S., the White House's new tariff push faces fresh Capitol Hill scrutiny as some Republicans weigh joining Democrats.",
+   "part": 10
+  },
+  {
+   "start": 251.727,
+   "end": 260.139,
+   "show": "The pushback follows voter frustration over living costs in this month's midterms, while probes into Mexico and Norway continue.",
+   "part": 10
+  },
+  {
+   "start": 261.189,
+   "end": 274.121,
+   "show": "In Japan, the Defense Ministry adopted a Defense AI Vision expanding military AI while keeping humans in ultimate command.",
+   "part": 11
+  },
+  {
+   "start": 274.371,
+   "end": 281.484,
+   "show": "Separately, a government panel drafted penalties for advanced AI providers that fail to guard against cyberattacks.",
+   "part": 11
+  },
+  {
+   "start": 281.734,
+   "end": 291.492,
+   "show": "And Japan's upper house narrowly rejected a censure motion against Education Minister Yoshihiro Seki, 124 to 120.",
+   "part": 11
+  },
+  {
+   "start": 292.542,
+   "end": 303.963,
+   "show": "In the UK, official data shows rough sleeping in England hit a record 9,798 people in July, straining the government's pledge.",
+   "part": 12
+  },
+  {
+   "start": 304.213,
+   "end": 310.378,
+   "show": "A Centre for Social Justice report says long-term rough sleeping rose 6% over the past year.",
+   "part": 12
+  },
+  {
+   "start": 310.628,
+   "end": 320.655,
+   "show": "In defense, Royal Marines completed three weeks of Arctic fjord boarding drills with Norwegian commandos.",
+   "part": 12
+  },
+  {
+   "start": 321.705,
+   "end": 334.097,
+   "show": "In China, Premier Li Qiang chaired a State Council meeting urging Central Huijin Investment to bolster stock-market stability.",
+   "part": 13
+  },
+  {
+   "start": 334.347,
+   "end": 343.227,
+   "show": "The move helped power a 3.7% rally in Shanghai shares, as Chinese trade groups urged Washington to drop its proposed tariffs.",
+   "part": 13
+  },
+  {
+   "start": 344.277,
+   "end": 355.998,
+   "show": "Moving to our regional sweep, starting in Europe. A special EU summit in Brussels ended early with no deal on the 2028-2034 budget or Ukraine aid.",
+   "part": 14
+  },
+  {
+   "start": 356.248,
+   "end": 367.1,
+   "show": "Net contributors led by Germany clashed with cohesion states over a €1.78T compromise, pushing talks to December 17.",
+   "part": 14
+  },
+  {
+   "start": 368.15,
+   "end": 379.649,
+   "show": "In the Middle East and North Africa, UN food agencies warned hunger will worsen in 16 countries, with Yemen and Sudan at gravest risk.",
+   "part": 15
+  },
+  {
+   "start": 379.899,
+   "end": 388.791,
+   "show": "In Egypt, authorities arrested a motorist after a Cairo highway fuel-tanker fire killed 31 people and injured 21.",
+   "part": 15
+  },
+  {
+   "start": 389.841,
+   "end": 398.697,
+   "show": "In Sub-Saharan Africa, Uganda launched Africa's first clinical trial of an mRNA vaccine for the Bundibugyo Ebola strain.",
+   "part": 16
+  },
+  {
+   "start": 398.947,
+   "end": 407.93,
+   "show": "In Central Africa, Uganda announced it will withdraw troops from Lubero in eastern DRC within two weeks amid a diplomatic row.",
+   "part": 16
+  },
+  {
+   "start": 408.18,
+   "end": 418.159,
+   "show": "In the Sahel, Niger's defense ministry says armed men killed 13 National Guard soldiers in western Tillaberi.",
+   "part": 16
+  },
+  {
+   "start": 419.209,
+   "end": 430.935,
+   "show": "In South Asia, Pakistan, Saudi Arabia and Türkiye wrapped up Islamabad talks on their Makkah mutual defense pact after Ankara ratified it.",
+   "part": 17
+  },
+  {
+   "start": 431.185,
+   "end": 440.758,
+   "show": "In India, Trade Minister Piyush Goyal said a U.S. trade deal is nearing completion, potentially capping U.S. tariffs at 17%.",
+   "part": 17
+  },
+  {
+   "start": 441.008,
+   "end": 447.491,
+   "show": "In Karachi, the death toll from a six-story building collapse rose to eight, with 10 still missing.",
+   "part": 17
+  },
+  {
+   "start": 448.541,
+   "end": 462.237,
+   "show": "In Asia-Pacific, New Zealand faces political uncertainty after PM Christopher Luxon's coalition lost its parliamentary majority.",
+   "part": 18
+  },
+  {
+   "start": 462.487,
+   "end": 472.479,
+   "show": "In Southeast Asia, tightened U.S. chip rules hit Nvidia server supplies, even as stocks in South Korea and Australia rebounded.",
+   "part": 18
+  },
+  {
+   "start": 473.529,
+   "end": 484.989,
+   "show": "Wrapping up part one in Latin America, Venezuela's National Assembly chief says the interim government will repeal a 2024 law barring opposition figures.",
+   "part": 19
+  },
+  {
+   "start": 485.239,
+   "end": 492.484,
+   "show": "The move follows transition talks and opposition leader Maria Corina Machado's return from exile last month.",
+   "part": 19
+  },
+  {
+   "start": 492.734,
+   "end": 502.225,
+   "show": "In Mexico, the government filed a formal complaint over a U.S. DEA anonymous tip line targeting corruption in Sinaloa.",
+   "part": 19
+  },
+  {
+   "start": 503.275,
+   "end": 519.989,
+   "show": "Now to part two: war and conflict. Moscow Mayor Sergey Sobyanin says 460 Ukrainian drones targeted the Moscow region overnight, disrupting airports.",
+   "part": 20
+  },
+  {
+   "start": 520.239,
+   "end": 532.147,
+   "show": "Russia's Defense Ministry claimed 1,246 drones intercepted across 14 regions — unverified — and Kyiv has not commented.",
+   "part": 20
+  },
+  {
+   "start": 532.397,
+   "end": 544.889,
+   "show": "Inside Ukraine, seven were reported killed in a Russian strike in Chernihiv, while occupied Zaporizhzhia officials say a Ukrainian drone killed two.",
+   "part": 20
+  },
+  {
+   "start": 545.939,
+   "end": 552.487,
+   "show": "In the Red Sea theatre, fighting between Saudi Arabia and Yemen's Iran-backed Houthis escalated sharply.",
+   "part": 21
+  },
+  {
+   "start": 552.737,
+   "end": 563.418,
+   "show": "A projectile strike killed a Nepalese worker and briefly halted parts of Aramco's Jazan refinery, following strikes on Ras Tanura.",
+   "part": 21
+  },
+  {
+   "start": 563.668,
+   "end": 573.505,
+   "show": "On Saturday, Saudi defenses reported intercepting five ballistic missiles and a cruise missile toward Riyadh, as coalition strikes hit Hodeidah and Sanaa.",
+   "part": 21
+  },
+  {
+   "start": 574.555,
+   "end": 586.647,
+   "show": "In Sudan, the IOM says renewed Kordofan fighting displaced more than 15,000 people in November alone, mostly in West Kordofan.",
+   "part": 22
+  },
+  {
+   "start": 586.897,
+   "end": 595.181,
+   "show": "That pushes Kordofan displacement past 383,000 over the past year, stretching host communities.",
+   "part": 22
+  },
+  {
+   "start": 596.231,
+   "end": 608.736,
+   "show": "Turning to cyber operations, SAP confirmed a security incident after hackers reportedly used stolen employee tokens on GitHub.",
+   "part": 23
+  },
+  {
+   "start": 608.986,
+   "end": 618.319,
+   "show": "SAP says it found no evidence customer data was exposed, while rotating signing keys and pausing automated development.",
+   "part": 23
+  },
+  {
+   "start": 618.569,
+   "end": 626.169,
+   "show": "Der Spiegel cited sources suggesting possible AI assistance, though attribution remains unconfirmed.",
+   "part": 23
+  },
+  {
+   "start": 627.219,
+   "end": 637.31,
+   "show": "In critical infrastructure, ThreatDown revealed Booba ransomware hit a U.S. East Coast water plant and spread to a local government network.",
+   "part": 24
+  },
+  {
+   "start": 637.56,
+   "end": 648.311,
+   "show": "Defenders isolated 48 machines and saved 45, with water unaffected, exposing IT-OT blind spots.",
+   "part": 24
+  },
+  {
+   "start": 648.561,
+   "end": 659.179,
+   "show": "Analysts link Booba to cybercrime, as separate breaches at the U.S. Air Force's Cloud One and UK welfare systems draw scrutiny.",
+   "part": 24
+  },
+  {
+   "start": 660.229,
+   "end": 672.175,
+   "show": "In irregular warfare, a new IISS study finds Russian-linked sabotage incidents in Europe rose 16% over the past year.",
+   "part": 25
+  },
+  {
+   "start": 672.425,
+   "end": 682.973,
+   "show": "Arson doubled to 14 and explosive plots nearly tripled to 11, with Germany and Poland the top targets.",
+   "part": 25
+  },
+  {
+   "start": 683.223,
+   "end": 694.817,
+   "show": "Researchers note Moscow relies on online-recruited proxies for deniability, prompting fresh UK, German and Estonian alerts to defense firms.",
+   "part": 25
+  },
+  {
+   "start": 695.867,
+   "end": 701.353,
+   "show": "Finally, our strategic deep dive: Ukraine's surge in long-range asymmetric strikes.",
+   "part": 26
+  },
+  {
+   "start": 701.603,
+   "end": 713.57,
+   "show": "New ACLED data analyzed by AFP shows Kyiv launched nearly 500 strikes beyond 500 km in 2026.",
+   "part": 26
+  },
+  {
+   "start": 713.82,
+   "end": 724.477,
+   "show": "That single-year total exceeds the first four years combined, reaching Moscow, St. Petersburg, Siberia, and ships off Libya.",
+   "part": 26
+  },
+  {
+   "start": 724.727,
+   "end": 735.762,
+   "show": "Paired with overnight's reported 460-drone wave on Moscow, mass-produced drones have turned geography into a contested front.",
+   "part": 26
+  },
+  {
+   "start": 736.012,
+   "end": 749.1,
+   "show": "First, even when intercepted, saturation waves close airports and pull Russian air defenses away from the front.",
+   "part": 26
+  },
+  {
+   "start": 749.35,
+   "end": 759.214,
+   "show": "Second, maritime strikes in the Mediterranean signal that distant shipping and logistics are no longer sanctuaries.",
+   "part": 26
+  },
+  {
+   "start": 759.464,
+   "end": 770.861,
+   "show": "Watch whether Russia can scale cheap counter-drone defenses faster than Ukraine scales swarms through another winter.",
+   "part": 26
+  },
+  {
+   "start": 771.911,
+   "end": 780.979,
+   "show": "Our Part 1 story worth reading in depth: the U.S. Section 301 tariff push against 14 trading partners.",
+   "part": 27
+  },
+  {
+   "start": 781.229,
+   "end": 792.84,
+   "show": "It shows how Washington is rebuilding tariffs via a new legal route after February's Supreme Court ruling, testing Asian and European alliances.",
+   "part": 27
+  },
+  {
+   "start": 793.09,
+   "end": 802.504,
+   "show": "With China warning of retaliation and Congress eyeing bipartisan checks, the outcome will shape prices and supply chains into 2027.",
+   "part": 27
+  },
+  {
+   "start": 802.754,
+   "end": 804.879,
+   "show": "That's The Daily Brief. See you tomorrow.",
+   "part": 27
   }
  ],
  "segments": [
@@ -298,44 +1615,170 @@
    "kind": "opening",
    "index": null,
    "start": 0.6,
-   "end": 10.199
+   "end": 20.935
   },
   {
    "kind": "news",
    "index": 0,
-   "start": 10.199,
-   "end": 25.024
+   "start": 20.935,
+   "end": 52.692
   },
   {
    "kind": "news",
    "index": 1,
-   "start": 25.024,
-   "end": 39.609
+   "start": 52.692,
+   "end": 69.662
   },
   {
    "kind": "news",
    "index": 2,
-   "start": 39.609,
-   "end": 51.938
+   "start": 69.662,
+   "end": 90.671
   },
   {
    "kind": "news",
    "index": 3,
-   "start": 51.938,
-   "end": 65.008
+   "start": 90.671,
+   "end": 127.284
   },
   {
    "kind": "news",
    "index": 4,
-   "start": 65.008,
-   "end": 78.02
+   "start": 127.284,
+   "end": 148.043
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 148.043,
+   "end": 172.779
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 172.779,
+   "end": 189.424
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 189.424,
+   "end": 208.746
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 208.746,
+   "end": 240.182
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 240.182,
+   "end": 261.189
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 261.189,
+   "end": 292.542
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 292.542,
+   "end": 321.705
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 321.705,
+   "end": 344.277
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 344.277,
+   "end": 368.15
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 368.15,
+   "end": 389.841
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 389.841,
+   "end": 419.209
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 419.209,
+   "end": 448.541
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 448.541,
+   "end": 473.529
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 473.529,
+   "end": 503.275
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 503.275,
+   "end": 545.939
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 545.939,
+   "end": 574.555
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 574.555,
+   "end": 596.231
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 596.231,
+   "end": 627.219
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 627.219,
+   "end": 660.229
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 660.229,
+   "end": 695.867
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 695.867,
+   "end": 771.911
   },
   {
    "kind": "closing",
    "index": null,
-   "start": 78.02,
-   "end": 90.517
+   "start": 771.911,
+   "end": 804.879
   }
  ],
- "made_at": "2026-11-28T06:12:41"
+ "made_at": "2026-11-28T12:10:14"
 }

@@ -41,6 +41,8 @@
 | `opening`、`closing` | 話す文の並び |
 | `news[]` | `label`（見出し）、`points`（要点の並び）、`lines`（話す文の並び）、`url`（出典）、`link`（リンクカード） |
 | `news[].details` | （任意）`points` と同じ並びの、要点ごとのくわしい説明（ない要点は `null`）。画面の要点を押すと、その下に説明が開く（ないときは「詳細なし」） |
+| `news[].section` | （任意）番組のどのパートか（例：`"Business & Tech"`）。スライドの見出しに NEWS の代わりに出る |
+| `news[].sources` | （任意）`url` のほかの出典の並び：`[{"url", "title", "site"}]`。下のニュース欄に出典として並ぶ |
 | `highlight` | （任意）締めで取り上げる「今日の注目」が `news` の何番目か（0 から）。締めの画面にそのニュースの画像が出る |
 | 話す文 | `{"say": "読み上げ用", "show": "字幕用"}` |
 | `news[].link` | `{"url", "title", "site", "description", "image", "icon"}`。`image` はそのサイトが共有用に出している画像（OGP）の URL。保存はしない。開けなかったときは `status`（404 など）。出典以外の記事を使ったときは `found_by: "search"` で、元の出典は `news[].source_link` |
