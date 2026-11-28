@@ -79,9 +79,12 @@ main{max-width:1280px;margin:0 auto;padding:16px}
 @keyframes blink{50%{opacity:.25}}
 /* left panel */
 /* the table of contents on the left edge: one number per topic, the current one lit; click to jump there */
-#toc{left:34px;top:150px;width:68px;display:flex;flex-direction:column;gap:14px}
+#toc{left:30px;top:150px;width:82px;max-height:780px;display:flex;flex-direction:column;gap:14px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding-right:6px;scrollbar-width:thin;scrollbar-color:rgba(255,208,40,.35) transparent}
 #toc{transition:width .45s cubic-bezier(.2,.8,.2,1)}
-#toc button{display:flex;align-items:center;gap:18px;height:68px;border:2px solid var(--line);border-radius:12px;background:rgba(22,25,35,.82);
+#toc::-webkit-scrollbar,#panel::-webkit-scrollbar,#panel ol::-webkit-scrollbar{width:8px;height:8px}
+#toc::-webkit-scrollbar-thumb,#panel::-webkit-scrollbar-thumb,#panel ol::-webkit-scrollbar-thumb{background:rgba(255,208,40,.32);border-radius:999px}
+#toc::-webkit-scrollbar-track,#panel::-webkit-scrollbar-track,#panel ol::-webkit-scrollbar-track{background:transparent}
+#toc button{flex:none;display:flex;align-items:center;gap:18px;height:68px;border:2px solid var(--line);border-radius:12px;background:rgba(22,25,35,.82);
   color:var(--muted);font:700 28px var(--mono);cursor:pointer;padding:0 0 0 17px;overflow:hidden;white-space:nowrap;text-align:left;
   transition:background .2s,color .2s,border-color .2s}
 #toc button span{font:700 30px var(--jp);opacity:0;transition:opacity .25s}
@@ -114,7 +117,7 @@ main{max-width:1280px;margin:0 auto;padding:16px}
 #stage.has-card:has(#card:hover) #cam{left:1530px;top:632px;width:358px;height:307px}
 #stage.has-card:has(#card:hover) #wx{opacity:0;pointer-events:none}
 }
-#panel{left:130px;top:150px;width:830px;height:780px;overflow:hidden;background:rgba(22,25,35,.82);border:1px solid var(--line);border-radius:18px;padding:56px 56px 40px}
+#panel{left:130px;top:150px;width:830px;height:780px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,208,40,.35) transparent;background:rgba(22,25,35,.82);border:1px solid var(--line);border-radius:18px;padding:56px 56px 40px}
 #panel .tag{font:700 28px var(--mono);color:var(--yellow);letter-spacing:4px;display:flex;align-items:center;gap:16px}
 #panel .tag::before{content:"";width:8px;height:34px;background:var(--red)}
 #panel h2{font-size:66px;line-height:1.28;margin:28px 0 40px;font-weight:800;word-break:auto-phrase;text-wrap:balance}
@@ -366,8 +369,8 @@ html.embed.v #frame,html.embed.v .controls{width:min(100%, calc((100vh - 64px) *
 html.v #stage{width:1080px;height:1920px}
 html.v .brand{left:48px;top:46px}
 html.v .onair{right:48px;top:46px}
-html.v #toc{left:48px;top:150px;width:auto;flex-direction:row;gap:16px}
-html.v #toc button{width:100px;height:76px;padding:0;justify-content:center;font-size:32px}
+html.v #toc{left:48px;top:150px;width:auto;max-width:984px;max-height:none;flex-direction:row;gap:16px;overflow-x:auto;overflow-y:hidden;padding-right:0;padding-bottom:6px}
+html.v #toc button{flex:none;width:100px;height:76px;padding:0;justify-content:center;font-size:32px}
 html.v #toc button span{display:none}
 html.v #panel{left:48px;top:256px;width:984px;height:744px;padding:44px 52px 32px}
 html.v #panel .tag{font-size:32px}
@@ -756,6 +759,7 @@ $("panel").addEventListener("click", async e => {
 // the panel's words shrink a little when they do not fit (a longer language, an opened detail)
 function fitPanel() {
   const el = $("panel"), f = el.querySelector(".fit"); if (!f) return;
+  if (f.classList.contains("opening")) { f.style.zoom = 1; return; }
   let z = 1; f.style.zoom = z;
   while (el.scrollHeight > el.clientHeight + 1 && z > .6) { z -= .04; f.style.zoom = z; }
 }
@@ -777,11 +781,31 @@ function showPart(i) {
   if (i === curPart) return;
   curPart = i;
   showDetail(null);
-  const el = $("panel"); el.innerHTML = `<div class="fit">${partHtml(ep.segments[i])}</div>`;
+  const el = $("panel"), isOpen = ep.segments[i].kind === "opening";
+  el.innerHTML = `<div class="fit${isOpen ? " opening" : ""}">${partHtml(ep.segments[i])}</div>`;
+  el.scrollTop = 0;
   fitPanel();
   el.classList.remove("enter"); void el.offsetWidth; el.classList.add("enter");
   showCard(ep.segments[i].kind === "news" ? ep.news[ep.segments[i].index].link : null);
-  document.querySelectorAll("#toc button").forEach(b => b.classList.toggle("cur", +b.dataset.seg === i));
+  const toc = $("toc");
+  let active = null;
+  toc.querySelectorAll("button").forEach(b => {
+    const on = +b.dataset.seg === i;
+    b.classList.toggle("cur", on);
+    if (on) active = b;
+  });
+  if (active) {
+    if (toc.scrollHeight > toc.clientHeight) {
+      const top = active.offsetTop, bot = top + active.offsetHeight;
+      if (top < toc.scrollTop) toc.scrollTop = top;
+      else if (bot > toc.scrollTop + toc.clientHeight) toc.scrollTop = bot - toc.clientHeight;
+    }
+    if (toc.scrollWidth > toc.clientWidth) {
+      const left = active.offsetLeft, right = left + active.offsetWidth;
+      if (left < toc.scrollLeft) toc.scrollLeft = left;
+      else if (right > toc.scrollLeft + toc.clientWidth) toc.scrollLeft = right - toc.clientWidth;
+    }
+  }
 }
 // jump to a part of the show (a topic)
 const newsSeg = j => ep.segments.findIndex(s => s.kind === "news" && s.index === j);
@@ -824,7 +848,7 @@ $("eplist").onkeydown = e => {
 document.addEventListener("click", e => { if (!e.target.closest("#epsel")) epOpen(false); });
 // a click on the stage away from anything clickable plays or stops, like a video
 $("stage").addEventListener("click", e => {
-  if (e.target.closest("a, button, li.more, [data-seg], #epsel, #wx")) return;
+  if (e.target.closest("a, button, li.more, [data-seg], #epsel, #wx, #toc, #panel")) return;
   const play = audio.paused;
   toggle();
   const f = $("flash");
