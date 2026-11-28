@@ -1,6 +1,6 @@
-# Daily Brief: run book
+# Axoim Radio: Daily Brief run book
 
-The **Daily Brief Radio** automation follows this file every morning. It makes one English episode for today's date (America/Toronto) and puts it in the station. Edit this file to change the show; the automation reads it fresh on every run.
+The daily automation follows this file every morning. It makes one English episode for today's date (America/Toronto) and publishes it to Axoim Radio. Edit this file to change the show; the automation reads it fresh on every run.
 
 ## The two briefs (what the listener asked for)
 
@@ -47,9 +47,9 @@ Part 2 — War & Conflict. Each story: `"section": "War & Conflict"`. The first 
 
 Skip a slot when there's no solid, sourced story for it. Never pad with old or unsourced news. If a single story counts as both "top world headline" and a country or region slot, use it once and fill the other slot with the next story.
 
-**Opening** (2–3 lines): "Good morning, this is The Daily Brief. It's <Weekday>, <Month> <day>." Then say what's in the show: part one world, business and tech; part two war and conflict.
+**Opening** (2–3 lines): "Good morning, this is Axoim Radio. It's <Weekday>, <Month> <day>." Then say what's in the show: part one world, business and tech; part two war and conflict.
 
-**Closing** (3–4 lines): the Part 1 **story worth reading in depth** and why it's worth the time. Set `highlight` to that story's index in `news`. End with "That's The Daily Brief. See you tomorrow."
+**Closing** (3–4 lines): the Part 1 **story worth reading in depth** and why it's worth the time. Set `highlight` to that story's index in `news`. End with "That's Axoim Radio. See you tomorrow."
 
 **Title:** a short headline for the day's lead story (under 70 characters).
 
