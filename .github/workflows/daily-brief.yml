@@ -118,5 +118,7 @@ jobs:
           SHARE_PYTHON: python
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          export SHARE_FONT=$(find /usr/share/fonts -name 'DejaVuSans-Bold.ttf' -o -name 'LiberationSans-Bold.ttf' | head -n 1)
+          echo "Using SHARE_FONT=$SHARE_FONT"
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           bash tools/publish.sh
