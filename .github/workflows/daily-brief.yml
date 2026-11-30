@@ -7,8 +7,8 @@ on:
     # (backup tick exits in seconds if today's episode is already voiced).
     - cron: '43 10 * * *'
     - cron: '17 11 * * *'
-    # Temporary test tick: 17:30 UTC = 12:30 PM EST (remove after verifying)
-    - cron: '30 17 * * *'
+    # Temporary test tick: 18:19 UTC = 1:19 PM EST (remove after verifying)
+    - cron: '19 18 * * *'
   workflow_dispatch:
     inputs:
       force:
