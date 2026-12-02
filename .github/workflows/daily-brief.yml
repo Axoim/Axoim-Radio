@@ -1,12 +1,7 @@
 name: Daily Brief (Axoim Radio)
 
 on:
-  schedule:
-    # Off-peak minutes to avoid GitHub's :00 cron congestion:
-    # 10:43 UTC = 5:43 AM EST (6:43 AM EDT), plus 11:17 UTC = 6:17 AM EST backup tick
-    # (backup tick exits in seconds if today's episode is already voiced).
-    - cron: '43 10 * * *'
-    - cron: '17 11 * * *'
+  # Triggered daily via external cron (workflow_dispatch) for reliable 6:00 AM America/Toronto runs.
   workflow_dispatch:
     inputs:
       force:
