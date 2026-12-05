@@ -1,0 +1,1769 @@
+{
+ "format": "monoradio/news-1",
+ "title": "UN Court Backs Falklands Oil; Air Force Cloud Breached",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Saturday, November twenty-eighth.",
+   "show": "Good morning, this is Axoim Radio. It's Saturday, November 28."
+  },
+  {
+   "say": "In part one, world, business, and tech news, plus regional updates. In part two, our daily intelligence brief on war and conflict.",
+   "show": "In part one, world, business, and tech news, plus regional updates. In part two, our daily intelligence brief on war and conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "World: Falklands oil bid rejected",
+   "points": [
+    "UN tribunal votes 18-3 against Argentina",
+    "Drilling cleared for March 2027",
+    "Rockhopper sees $3.1B net revenue"
+   ],
+   "details": [
+    "The International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures to suspend the Sea Lion oil project.",
+    "Britain told judges that offshore drilling will not begin before March 2027, with extraction slated for March 2028 or later.",
+    "Operator Rockhopper estimates $1.8 billion in funding to first oil and $3.1 billion in undiscounted net revenue."
+   ],
+   "lines": [
+    {
+     "say": "A United Nations maritime tribunal voted eighteen to three on Saturday to reject Argentina's bid to halt oil drilling near the Falkland Islands.",
+     "show": "A United Nations maritime tribunal voted 18-3 on Saturday to reject Argentina's bid to halt oil drilling near the Falkland Islands."
+    },
+    {
+     "say": "Judges ruled the dispute hinges on sovereignty, clearing Britain's Sea Lion project, which is estimated to bring three point one billion dollars in net revenue.",
+     "show": "Judges ruled the dispute hinges on sovereignty, clearing Britain's Sea Lion project, which is estimated to bring $3.1 billion in net revenue."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1tHXNgQrRWVhsYq_myOPeBe2eoN8dQR7a7mcKv8vC6QIjNo756aEHuhvvDNHLEMH8bjD7P595ARAFzEyMaRqtIxvp7TVc7RYMQKRK2-HyaGl2ni9o_u623379n7_SAtvaYpG5gnEJ9g45jYwrqJUcyp69PFviVCcmJrixulJxYHUymgRca5n5I3iA149TgBspW5iAzROwoe_cxVZx",
+     "title": "UN tribunal rejects Argentina bid to halt Falklands oil drilling",
+     "site": "Reuters / Taylor Tailored"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
+    "site": "BBC News",
+    "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "World: Zelenskyy slams Trump on Putin",
+   "points": [
+    "Slams 'my friend' remark from APEC",
+    "Cites Pentagon Patriot missile delays",
+    "Kremlin accuses Kyiv of stalling talks"
+   ],
+   "details": [
+    "Ukrainian President Volodymyr Zelenskyy told the BBC that Russian leader Vladimir Putin cannot be a friend, likening the remark to befriending Adolf Hitler.",
+    "Zelenskyy urged Washington to step up pressure on Moscow and voiced frustration over delayed deliveries of paid-for Patriot air-defense missiles.",
+    "Kremlin spokesman Dmitry Peskov said Zelenskyy insulted his counterpart and argued the comments show unwillingness to seek peace."
+   ],
+   "lines": [
+    {
+     "say": "In a B B C interview broadcast Friday, Ukrainian President Volodymyr Zelenskyy criticized President Donald Trump for calling Vladimir Putin my friend at A P E C.",
+     "show": "In a BBC interview broadcast Friday, Ukrainian President Volodymyr Zelenskyy criticized President Donald Trump for calling Vladimir Putin 'my friend' at APEC."
+    },
+    {
+     "say": "Zelenskyy also flagged Pentagon delays on paid Patriot missiles, while the Kremlin accused him of insulting his counterpart and rejecting peace talks.",
+     "show": "Zelenskyy also flagged Pentagon delays on paid Patriot missiles, while the Kremlin accused him of insulting his counterpart and rejecting peace talks."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-Z3u7oMaeb3n1ZSaXC4FKC--HlPKRi4r783nFgWhvBrTfAxLklYBz_l4W-dU9e4PkJALqBbc8D81u0PVFiYSUJ5_E73Ig0I9MQOePvf9uW4e0gRylW6Wz2YufttcwFM_7LUh4H5a61Nw5xEORdeZvxTL-E9y2q1pqVWEnXOr8kokSjhwAruuiDcDAqdsSIbQuHqM-RpoFhF19Kil83ZZThcPKlOrE",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2n2_WMUvnJBqejn69Aa1Z-oehFqbQaw533J6sXL4qbyhzwOVSNtHe2C75ciMNq4mZ_Uq3OernogvZybEd4xDQjxT5y-jY4RW6EBS7M1yrq2wXJ3ZqqhhLtQ5cJMvTABvNGxgw8FNzBt3D6ovVv899S6BfEG6BVmD3YhE3EefPsG_XDD8vf9YW0JRWA24V9nQTcZB1D0j3P0MbHYHm_yZoKkXQWhPq-iQR6_uI84b5ThcMUbMmxSU%3D",
+     "title": "Zelenskyy slams Trump's 'friend' remark on Putin",
+     "site": "AP / Japan Today"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-Z3u7oMaeb3n1ZSaXC4FKC--HlPKRi4r783nFgWhvBrTfAxLklYBz_l4W-dU9e4PkJALqBbc8D81u0PVFiYSUJ5_E73Ig0I9MQOePvf9uW4e0gRylW6Wz2YufttcwFM_7LUh4H5a61Nw5xEORdeZvxTL-E9y2q1pqVWEnXOr8kokSjhwAruuiDcDAqdsSIbQuHqM-RpoFhF19Kil83ZZThcPKlOrE",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "World: UN warns on 16 hunger hotspots",
+   "points": [
+    "Hotspots rise from 13 to 16",
+    "Famine risks in Sudan, Yemen, Somalia",
+    "Conflict drives 12 of 16 crises"
+   ],
+   "details": [
+    "A joint FAO and World Food Programme report projects acute food insecurity will worsen across 16 global hotspots from December 2026 through May 2027.",
+    "Sudan, South Sudan, Somalia, northern Nigeria, and Yemen face the gravest warnings, including possible famine in parts of Africa.",
+    "Armed conflict drives hunger in 12 hotspots, worsened by El Nino weather, high fuel costs, and shrinking humanitarian budgets."
+   ],
+   "lines": [
+    {
+     "say": "United Nations food agencies warned on Friday that acute hunger will worsen across sixteen global hotspots through May twenty twenty-seven, up from thirteen in June.",
+     "show": "United Nations food agencies warned on Friday that acute hunger will worsen across 16 global hotspots through May 2027, up from 13 in June."
+    },
+    {
+     "say": "Sudan, South Sudan, Somalia, northern Nigeria, and Yemen face the gravest famine risks, with conflict driving twelve of the sixteen emergencies.",
+     "show": "Sudan, South Sudan, Somalia, northern Nigeria, and Yemen face the gravest famine risks, with conflict driving 12 of the 16 emergencies."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfVo2-3yHwh9xeihFpesI8n1HGixKVMrbMzW_szvR_PfbYn4QHtIWUsnlAeL_rtDRVxcL8af9oFpbIipTFmHyDWSThQgJ3j3VtveSRSQSQdKVIIpLp19XubnDVrQzJUFluXfPbbCqmAMCxgiuXUYHfZcl3BeIXmFrlpKkqfGfbgSvjfHA10z_kPgE4z4P5xDvKckGyDssTg8ff7BpD7n3GeAxDesDBwSmcI8_sqdfagsskljw%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG44q7DJqy32Fp0k2WUHtIcIhcaHTy1fxFfYjeK-iDHKcXd90AHYwCQ9mwQxI3rvG8txdrDu_GpD5NkgQiMogGtlxcs8pPVJhQcO6h8Dg%3D%3D",
+     "title": "UN agencies warn of worsening hunger hotspots",
+     "site": "CBC News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfVo2-3yHwh9xeihFpesI8n1HGixKVMrbMzW_szvR_PfbYn4QHtIWUsnlAeL_rtDRVxcL8af9oFpbIipTFmHyDWSThQgJ3j3VtveSRSQSQdKVIIpLp19XubnDVrQzJUFluXfPbbCqmAMCxgiuXUYHfZcl3BeIXmFrlpKkqfGfbgSvjfHA10z_kPgE4z4P5xDvKckGyDssTg8ff7BpD7n3GeAxDesDBwSmcI8_sqdfagsskljw%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Global stocks rally on AI bounce",
+   "points": [
+    "US stocks surge in Friday close",
+    "Nikkei jumps 2.11%, Europe gains 1.08%",
+    "Gold hits $3,653; Brent at $95.44"
+   ],
+   "details": [
+    "In Friday's 1:00 p.m. ET close, the S&P 500 rose 1.60% to 7,297.49, the Nasdaq climbed 2.31% to 24,129.50, and Canada's TSX gained 1.20% to 34,839.87.",
+    "Japan's Nikkei 225 closed up 2.11% at 58,711.11, China's CSI 300 jumped 4.2%, and Europe's STOXX 600 added 1.08% to 643.84.",
+    "Spot gold closed Friday at $3,653.53 an ounce, Brent crude settled at $95.44 a barrel, and the U.S. 10-year Treasury yield finished at 4.94%."
+   ],
+   "lines": [
+    {
+     "say": "Global stocks rallied on Friday, with the S and P five hundred up one point six percent and the Nasdaq up two point three one percent at the early U S close.",
+     "show": "Global stocks rallied on Friday, with the S&P 500 up 1.60% and the Nasdaq up 2.31% at the early U.S. close."
+    },
+    {
+     "say": "Japan's Nikkei climbed two point one one percent, China's C S I three hundred jumped four point two percent, and Europe's Stoxx six hundred added one point zero eight percent.",
+     "show": "Japan's Nikkei climbed 2.11%, China's CSI 300 jumped 4.2%, and Europe's STOXX 600 added 1.08%."
+    },
+    {
+     "say": "Spot gold closed at three thousand six hundred fifty-three dollars an ounce, Brent crude settled at ninety-five dollars forty-four cents, and the U S ten-year yield hit four point nine four percent.",
+     "show": "Spot gold closed at $3,653 an ounce, Brent crude settled at $95.44, and the U.S. 10-year yield hit 4.94%."
+    },
+    {
+     "say": "In currencies this morning, the dollar buys one hundred fifty-nine point five six yen, one point four two four seven Canadian dollars, and six point six five yuan, with sterling at one point three one.",
+     "show": "In currencies this morning, the dollar buys 159.56 yen, 1.4247 Canadian dollars, and 6.65 yuan, with sterling at $1.31."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIY4bvc-7DQYNsWz6aJVGogs5POzpsJMxEyPmUlh636MBCoX4odsfQekzdHsaSPgN2i2hHx9YEHJCxONFycXQ6qdpjRMwCF67eOd04D-PELo-nrlQOGx4Wic5BVVAkCWLpPGwqKrkRl9BkcLgYHuz0rDERMfJJcB1IWiY%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuIoC3WaHAMESnO7wO8AIkvCf60Wmuep4egE5l1yUlEdsbIwwG5h-ZJKBdMatOFMd8gM1N0MclLxoahLyTpOaTuiT21L_o2DOiyT0wr7soa6TFyJXTVE1LuisgPI1NjxukxyzfpZANdPcGkYecaQDQjq7REnMU",
+     "title": "North American Market Recap Nov 27",
+     "site": "Alain Guillot"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzrYd4FulqEV1JZRllSaEz2nU0HSAATZzRAfEdUmiySEzWB6jWS2CX7aM9dJLTO3FuUrGxN4wLJ_R8FK7-nU07ObgCsS-gaONgA5FNc1dl9VAXvwnrcn9zYA3RRRFEQ09tSfmy0GQGWFB4j9ALAPy3KuP1ONcUvakEElRC",
+     "title": "Commodities Close: Gold and Brent Nov 27",
+     "site": "MLQ.ai"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIY4bvc-7DQYNsWz6aJVGogs5POzpsJMxEyPmUlh636MBCoX4odsfQekzdHsaSPgN2i2hHx9YEHJCxONFycXQ6qdpjRMwCF67eOd04D-PELo-nrlQOGx4Wic5BVVAkCWLpPGwqKrkRl9BkcLgYHuz0rDERMfJJcB1IWiY%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: US pressed nations on OPEC exit",
+   "points": [
+    "US urged Venezuela and Iraq to quit",
+    "Blocked Venezuelan dues after Maduro raid",
+    "Saudi crown prince intervened on talks"
+   ],
+   "details": [
+    "Reuters reported Friday that the Trump administration urged OPEC founding members Venezuela and Iraq to exit the cartel and blocked Venezuela from paying annual dues.",
+    "Talks began after U.S. forces seized Nicolas Maduro in January, but Saudi Crown Prince Mohammed bin Salman stepped in to dissuade Washington from pushing further.",
+    "U.S. officials also discussed an exit with Iraqi Prime Minister Ali Faleh al-Zaidi as Exxon Mobil and Chevron planned investments ahead of Sunday's OPEC+ meeting."
+   ],
+   "lines": [
+    {
+     "say": "Reuters reported Friday that the Trump administration urged O P E C founders Venezuela and Iraq earlier this year to leave the oil cartel.",
+     "show": "Reuters reported Friday that the Trump administration urged OPEC founders Venezuela and Iraq earlier this year to leave the oil cartel."
+    },
+    {
+     "say": "Washington blocked Venezuela from paying dues after seizing Nicolas Maduro in January, though Saudi Crown Prince Mohammed bin Salman later urged the U S to back off.",
+     "show": "Washington blocked Venezuela from paying dues after seizing Nicolas Maduro in January, though Saudi Crown Prince Mohammed bin Salman later urged the U.S. to back off."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHunYAEXh9mTDBx5BDlJIUP3LsHc8SKFdDNTpZf2b3GSYnGnkza-s7PsyXI9A3iB4yIlh8OczJY1lKZpEhLVN-0f2xpE2na0NRe7xi_a9DTQz-xHux7nz9TblMMEIeR2tFLRZ4Xao3h9LvRMUJI7WHGdEj633zWOYN_mhm12rJUTlBos-XdBOz4y9igyuvYYC9reY0tbbayEv9PQP3fN8KodQCBdrfOeFm9O7gUEHcZrEoIev_-gkVU6ygLpyV-Wf0-a7Lm",
+   "sources": null,
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHunYAEXh9mTDBx5BDlJIUP3LsHc8SKFdDNTpZf2b3GSYnGnkza-s7PsyXI9A3iB4yIlh8OczJY1lKZpEhLVN-0f2xpE2na0NRe7xi_a9DTQz-xHux7nz9TblMMEIeR2tFLRZ4Xao3h9LvRMUJI7WHGdEj633zWOYN_mhm12rJUTlBos-XdBOz4y9igyuvYYC9reY0tbbayEv9PQP3fN8KodQCBdrfOeFm9O7gUEHcZrEoIev_-gkVU6ygLpyV-Wf0-a7Lm",
+    "title": "Trump encouraged Venezuela and Iraq to exit OPEC: Reuters exclusive",
+    "site": "BNN Bloomberg",
+    "description": "The U.S. pressured Venezuela and Iraq to consider leaving OPEC, sources say, in a move that could reshape the global oil market and weaken the group.",
+    "image": "https://www.bnnbloomberg.ca/resizer/v2/T3EDO32POQCTK3PXI4OGD7O5DE.jpg?smart=true&auth=812df1b2b8c9e32f9e6fdc892255567952f0b3461bc2d48d0f9987c49ac9406e&width=1200&height=630",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: SAP code breach and job cuts",
+   "points": [
+    "SAP confirms GitHub security incident",
+    "No customer data breach found so far",
+    "Reported 10,000-role AI restructuring"
+   ],
+   "details": [
+    "German software giant SAP confirmed on Friday that it detected suspicious activity and acted to protect services after Der Spiegel reported hackers accessed GitHub source code.",
+    "SAP said it found no evidence of unauthorized access to customer business data, though reports say it rotated signing keys and restricted developer access.",
+    "Separately, Bloomberg and Reuters reported Europe's largest software firm is considering cutting at least 10,000 roles as it reorganizes around artificial intelligence."
+   ],
+   "lines": [
+    {
+     "say": "German software giant S A P confirmed Friday that it took protective steps after reports attackers used stolen tokens to copy and alter source code on GitHub.",
+     "show": "German software giant SAP confirmed Friday that it took protective steps after reports attackers used stolen tokens to copy and alter source code on GitHub."
+    },
+    {
+     "say": "S A P found no customer data breach, while separate media reports say the company is weighing cutting at least ten thousand roles in an A I overhaul.",
+     "show": "SAP found no customer data breach, while separate media reports say the company is weighing cutting at least 10,000 roles in an AI overhaul."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfO_939286r_Anwx0-vl9vrQQVrAy6MGfEqds-u-keAXKqfv1PneUIre7UrOVLJELPcnDww8VbiSGWg_I-VeRBxnb56c-RD3toX15MtthxQYjAZ8vl0lbjIHreRH-P2zrYWLFWxibyoDxRmZ7I61GKoJWmt6obD1wEkbf6pk4dk66R",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcc3IkRfq-SLpOuQ36e2dqvEcGaQ9ZTlniuQO1GOjXqsPhdmC01tXYb8OU1XXx7a7RUIa_WhlVSb_rArTXL8PDNW6Ev8LxDUGvELDeoG0sgJrFLmMCeqJoP80%3D",
+     "title": "SAP weighs cutting 10,000 jobs in AI restructuring",
+     "site": "MACCUS / Bloomberg & Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfO_939286r_Anwx0-vl9vrQQVrAy6MGfEqds-u-keAXKqfv1PneUIre7UrOVLJELPcnDww8VbiSGWg_I-VeRBxnb56c-RD3toX15MtthxQYjAZ8vl0lbjIHreRH-P2zrYWLFWxibyoDxRmZ7I61GKoJWmt6obD1wEkbf6pk4dk66R",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: OpenAI countersues Apple on AI gear",
+   "points": [
+    "Files 12 counterclaims in San Jose",
+    "Alleges supplier coercion and secret theft",
+    "Apple calls claims a distraction"
+   ],
+   "details": [
+    "OpenAI and its io Products hardware unit filed 12 counterclaims against Apple on Friday in federal court in California.",
+    "OpenAI alleges Apple stole its AI device roadmap via a returning engineer and threatened shared hardware suppliers to keep them from building OpenAI gadgets.",
+    "Apple called the filing a distraction from its July 2026 lawsuit accusing OpenAI of poaching staff to steal Apple secrets ahead of a July 2027 trial."
+   ],
+   "lines": [
+    {
+     "say": "Open A I and its hardware unit filed twelve counterclaims against Apple on Friday, alleging Apple stole device secrets and pressured suppliers not to build Open A I gadgets.",
+     "show": "OpenAI and its hardware unit filed 12 counterclaims against Apple on Friday, alleging Apple stole device secrets and pressured suppliers not to build OpenAI gadgets."
+    },
+    {
+     "say": "Apple called the filing a distraction from its own July twenty twenty-six trade-secrets lawsuit against Open A I, with trial set for July twenty twenty-seven.",
+     "show": "Apple called the filing a distraction from its own July 2026 trade-secrets lawsuit against OpenAI, with trial set for July 2027."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoTL2O14IVgBGmOlmTM583Bu2GUZatJRelGDClhMXP5uW9Pf4BDkmRl-H-ZYo7pcZoAEJ-kQYivQENDtDJ7xglAWzz4URpcv4zOkBR6-CfkVCF1mKfplyKAdqycZ9OznCtneYSZ1yCxqt5pHOGoHFjNw%3D%3D",
+     "title": "OpenAI countersues Apple over trade secrets and supplier threats",
+     "site": "CNN Business"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "site": "BBC News",
+    "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: US bars RETN; Google-SpaceX talk",
+   "points": [
+    "Commerce orders RETN exit by Jan 1",
+    "Cites Eurasian network security risk",
+    "Google eyes extra SpaceX GPU power"
+   ],
+   "details": [
+    "A Commerce Department notice filed Friday bars Russia-linked bandwidth provider RETN US from operating U.S. networks and orders decommissioning by January 1, 2027.",
+    "Officials cited undue national security risks under Executive Order 13873 over RETN's Eurasian network linking Europe and Asia via Russia.",
+    "Separately, Elon Musk posted Saturday that Google wants to rent more SpaceX compute, building on a $920 million monthly GPU cloud contract."
+   ],
+   "lines": [
+    {
+     "say": "The U S Commerce Department ordered bandwidth provider R E T N to shut down its American network services by January first, citing risks from its Russian-linked backbone.",
+     "show": "The U.S. Commerce Department ordered bandwidth provider RETN to shut down its American network services by January 1, citing risks from its Russian-linked backbone."
+    },
+    {
+     "say": "Separately, Elon Musk said Saturday that Google wants to rent more SpaceX computing power, expanding a nine hundred twenty million dollar monthly deal.",
+     "show": "Separately, Elon Musk said Saturday that Google wants to rent more SpaceX computing power, expanding a $920 million monthly deal."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAOGNLRkIOSxR3ZvYNHvB4zJ8cLjicGZKX1Zhdz2m0YVwGYGYsz51cyKIIMk67a-aIk8N9Uxwf4o4hs9nUoKlLoxl7YpdeypES50fzzyRU3MYyXXta9JndvUxIGtJAGUSsFZZmOXdaHhXCkIvx2XkAKY8OnCCFkI2L02irsk7IZ7RCTpZlsspWig%3D%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDwbgF19MDX6Vi2cYJ2Eft2zw0s-wiZ7lf4pOikVPt_EousujdMGLnbNibXvfKrv1OmLVVuUrDp0hCJNlnQN0sbLKIHzBjuy-8Q4F-t89Dsdg5PWWDyqWmLNaAWRbZ",
+     "title": "Musk says Google interested in renting more SpaceX compute",
+     "site": "Digg / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAOGNLRkIOSxR3ZvYNHvB4zJ8cLjicGZKX1Zhdz2m0YVwGYGYsz51cyKIIMk67a-aIk8N9Uxwf4o4hs9nUoKlLoxl7YpdeypES50fzzyRU3MYyXXta9JndvUxIGtJAGUSsFZZmOXdaHhXCkIvx2XkAKY8OnCCFkI2L02irsk7IZ7RCTpZlsspWig%3D%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Bill 21 upheld, lumber aid",
+   "points": [
+    "Top court largely upholds Quebec Bill 21",
+    "Ottawa adds C$6.5B lumber relief",
+    "CRTC bans telecom setup junk fees"
+   ],
+   "details": [
+    "The Supreme Court of Canada ruled 4-3 on Friday to largely uphold Quebec's secularism law using the notwithstanding clause, exempting only provincial lawmakers.",
+    "Natural Resources Minister Tim Hodgson unveiled an added C$6.5 billion forestry package after U.S. duties near 35% triggered 12 sawmill closures.",
+    "The CRTC ruled Bell, Rogers, and Telus violated its junk-fee ban with $15 to $40 setup charges and ordered them dropped by December 27."
+   ],
+   "lines": [
+    {
+     "say": "Canada's Supreme Court ruled four to three on Friday to largely uphold Quebec's Bill twenty-one secularism ban, exempting only provincial legislators.",
+     "show": "Canada's Supreme Court ruled 4-3 on Friday to largely uphold Quebec's Bill 21 secularism ban, exempting only provincial legislators."
+    },
+    {
+     "say": "Ottawa also unveiled six point five billion Canadian dollars in extra forestry aid amid U S lumber tariffs, while the C R T C ordered big telecoms to drop setup junk fees.",
+     "show": "Ottawa also unveiled C$6.5 billion in extra forestry aid amid U.S. lumber tariffs, while the CRTC ordered big telecoms to drop setup junk fees."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy-SLrbeIL9bTNzvM7j4SGbNbmwRqZp6cqCWgmnJOheH6usc8un_m9OYNU0MWfQAm7TH81LokrkdpUytNomr5dUuzm7mhvKT6bt67nmkTH-EnN1Xgdww3QY5sbqopiTZ9-FWrlALEAVTqH3tp80UrloA5-jEuipd5SFd6ZO0c%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5TSnT40doiW1ETC0Fb92A45y-ExTXUnnYbnb-3X3--vBO5c6TyKiO4U-vsMPCkGmbp_Q7RRx7Cw69Ek77u4VOuts2VbxkjcuXkUGRwXovTof4xrtOEIqPQCZfqahmR_hSUiMxXtXV9R9W2IwsWre27xcaS_rPsA9vsYYmLW51hEbr1sJGIqoAdUOeUSf2I81P4k3aD9jCmKA_x5veY0U0SoDlJhg%3D",
+     "title": "Ottawa adds C$6.5B forestry support amid US duties",
+     "site": "Morningstar / Dow Jones"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFn3Zt4p0YZtwSf5mDgQOI3MOY6a8_dQ3lrDHHDeNB624XA0XDV2mU7qC3G_VwzaQW-yvXtNnmgLqdva4bOdTxKL_E3xXAlYseDEGKOhDzVlwiZy5qv8l7dkdmpXQ0JH6AzH0EQNWCIAOlvgEkz28GDUQ2pahK5A%3D%3D",
+     "title": "CRTC orders Bell, Rogers and Telus to drop setup fees",
+     "site": "CBC News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy-SLrbeIL9bTNzvM7j4SGbNbmwRqZp6cqCWgmnJOheH6usc8un_m9OYNU0MWfQAm7TH81LokrkdpUytNomr5dUuzm7mhvKT6bt67nmkTH-EnN1Xgdww3QY5sbqopiTZ9-FWrlALEAVTqH3tp80UrloA5-jEuipd5SFd6ZO0c%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Holiday spending defies storms",
+   "points": [
+    "Black Friday surge follows blackouts",
+    "Strong 4.3% Q3 GDP keeps rates high",
+    "White House targets 14 nations on tariffs"
+   ],
+   "details": [
+    "After Thanksgiving storms cut power to 961,000 customers and postponed the Macy's parade, online Thanksgiving sales hit a record $7.1 billion, with $12.9 billion projected for Black Friday.",
+    "Reported U.S. third-quarter GDP growth of 4.3% has kept inflation concerns alive, holding 30-year mortgage rates near 7.38%.",
+    "Trading partners are reviewing new White House tariff proposals targeting 14 countries, though proposed duties are not expected before February or March 2027."
+   ],
+   "lines": [
+    {
+     "say": "Despite a Thanksgiving storm that left nine hundred sixty-one thousand customers without power, Americans spent a record seven point one billion dollars online Thursday.",
+     "show": "Despite a Thanksgiving storm that left 961,000 customers without power, Americans spent a record $7.1 billion online Thursday."
+    },
+    {
+     "say": "Robust third-quarter growth of four point three percent keeps borrowing costs elevated, while fourteen trading partners brace for White House tariff plans next year.",
+     "show": "Robust Q3 growth of 4.3% keeps borrowing costs elevated, while 14 trading partners brace for White House tariff plans next year."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgLTHEySUHVwDi-j9gMzuk9VTQzC1OpXFu4DDEbj7C83kxVXLWw99pg4pS24TqnYrrzgO0ZmJQdX4Vp8Q3kwnLtN5oHnB0hFJ8gdR1Z4mCgnL3ay8Hg1-c6LeQ3AARgVVc6YsGw7aq6MRnJXCiVhf_ORT1jfCakP8XgeUC81LwIB3PRsT8o3JPMaTRiJgUKbIs4qi_jZ7XJ3U1kuYqwKagcZMu3r8Ml30dN_htUuWbVRZu0VAaCeIDjFTyPRT5laQcBRTe-2SB6ctz",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDXdr5Lot1bUxknbsgMNlSiFH1EfzdyjSFmwDEfo6u-MWBfaFgeumo5tGl-kHzfASWObKO4rmxBn_l79y9EBT2kgzfGDqZKg-peb2vTzWnOpF5NUWu0Sr-z7gs6Pr4ebwbqnubiO88r6gsRouEP6APK5zHNCXEhKL4kaRDkZOUxVJFsKSTNGeY",
+     "title": "Adobe tracks record Thanksgiving and Black Friday online spending",
+     "site": "SCV Signal / Adobe"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgLTHEySUHVwDi-j9gMzuk9VTQzC1OpXFu4DDEbj7C83kxVXLWw99pg4pS24TqnYrrzgO0ZmJQdX4Vp8Q3kwnLtN5oHnB0hFJ8gdR1Z4mCgnL3ay8Hg1-c6LeQ3AARgVVc6YsGw7aq6MRnJXCiVhf_ORT1jfCakP8XgeUC81LwIB3PRsT8o3JPMaTRiJgUKbIs4qi_jZ7XJ3U1kuYqwKagcZMu3r8Ml30dN_htUuWbVRZu0VAaCeIDjFTyPRT5laQcBRTe-2SB6ctz",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Tokyo inflation boosts BOJ bet",
+   "points": [
+    "Tokyo core CPI climbs 2.9% YoY",
+    "Senate rejects education minister censure",
+    "LDP weighs 10M yen child benefit"
+   ],
+   "details": [
+    "Tokyo core consumer prices rose 2.9% year-on-year in November, the fastest pace in 16 months, strengthening bets on a Bank of Japan hike in December.",
+    "Japan's Upper House voted 124-120 on Friday to defeat an opposition censure motion against Education Minister Yoshihiro Seki over fundraising parties.",
+    "Prime Minister Sanae Takaichi's LDP also drafted population incentives featuring 10 million yen benefits for third and subsequent children."
+   ],
+   "lines": [
+    {
+     "say": "Tokyo core inflation jumped two point nine percent year on year in November, a sixteen-month high that boosts expectations for a Bank of Japan rate hike next month.",
+     "show": "Tokyo core inflation jumped 2.9% year-on-year in November, a 16-month high that boosts expectations for a Bank of Japan rate hike next month."
+    },
+    {
+     "say": "In politics, the Upper House defeated a censure vote against the education minister, while the ruling party drafted ten million yen birth incentives.",
+     "show": "In politics, the Upper House defeated a censure vote against the education minister, while the ruling party drafted 10 million yen birth incentives."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBRLZOF7OJJRfbMZmKhJOhXSzv4K4C4AWZa7gFlAvULVtYVjgiXYHizonGtpwkXnpt6HqWj7302CCQhPzxNoP-QVH-f64UhKkWN2qexixlZFtLUu6UKnOufoH96_ibniCiUzqVQ8Y3_TTQb-F8dI81jttlWEMENGpb2Fs6_bS3KIt5R4drSlBdicj5F0ENvu3TRdL9PJAhq7eQP_Hk8VHEdjIUFB8GtJTL5RYtDQ%3D%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhJU03tl0FTWLkeT9DoQnpGI-o7uU3BCjmODCksuxSJAjCIgT6CG8NwDkrfx54x7wf7eScQkFnPhiTxMR780oeS_GZo_tj9sx_JNOggD3M3Oku3yi1QscX2dnB4-bc1vQ%3D",
+     "title": "Upper House rejects censure motion against Education Minister Seki",
+     "site": "Nippon.com / Jiji"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBRLZOF7OJJRfbMZmKhJOhXSzv4K4C4AWZa7gFlAvULVtYVjgiXYHizonGtpwkXnpt6HqWj7302CCQhPzxNoP-QVH-f64UhKkWN2qexixlZFtLUu6UKnOufoH96_ibniCiUzqVQ8Y3_TTQb-F8dI81jttlWEMENGpb2Fs6_bS3KIt5R4drSlBdicj5F0ENvu3TRdL9PJAhq7eQP_Hk8VHEdjIUFB8GtJTL5RYtDQ%3D%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Bank tax warning, mortgage squeeze",
+   "points": [
+    "BoE warns £1.5B tax may hit borrowers",
+    "Mortgage resets add £100 a month",
+    "UK faces EU deal participation fee"
+   ],
+   "details": [
+    "The Bank of England governor warned Friday that lenders could pass a £1.5 billion bank tax increase on to British borrowers and savers.",
+    "Millions of homeowners face average monthly mortgage jumps of £100, and 430,000 face increases of £500 or more, as fixed deals expire.",
+    "Separately, BBC reported the UK faces a new EU participation fee for post-Brexit deals, while Altria confirmed takeover interest in Imperial Brands."
+   ],
+   "lines": [
+    {
+     "say": "The Bank of England governor warned Friday that lenders may pass a one point five billion pound bank tax hike on to British households.",
+     "show": "The Bank of England governor warned Friday that lenders may pass a £1.5 billion bank tax hike on to British households."
+    },
+    {
+     "say": "Millions of homeowners also face hundred-pound monthly mortgage increases, while the U K faces a new E U participation fee and Imperial Brands draws U S takeover interest.",
+     "show": "Millions of homeowners also face £100 monthly mortgage increases, while the UK faces a new EU participation fee and Imperial Brands draws U.S. takeover interest."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhKN6bu7dYuHuDE4wQqiq5l0ll6wT4z559QZQURT66fFnuKEodV-kYXZutCrLDcFixb6CiV2Yy-KsW00nJ5Z-W_rwe-BJgg09j4YX0wQab-Mvp4sRMa0tEi39TAAw-9wsPaTiSMYLmHcUNeA2rfSPPIBmk9-y-tl99gGi3_EKUEZybV9vMqcaBEoeGamkRmW7LdwbrID4sdHJ0p5QGLKaFmLVHA7U19PKIJWBgjTAUl86WHSFaTZ9sRrie8ysIY8fJEF8M1XAbsg%3D%3D",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+     "title": "Millions to see average monthly mortgage payments rise by £100",
+     "site": "BBC Business"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+     "title": "UK to pay 'participation' fee to deliver EU deals",
+     "site": "BBC Business"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhKN6bu7dYuHuDE4wQqiq5l0ll6wT4z559QZQURT66fFnuKEodV-kYXZutCrLDcFixb6CiV2Yy-KsW00nJ5Z-W_rwe-BJgg09j4YX0wQab-Mvp4sRMa0tEi39TAAw-9wsPaTiSMYLmHcUNeA2rfSPPIBmk9-y-tl99gGi3_EKUEZybV9vMqcaBEoeGamkRmW7LdwbrID4sdHJ0p5QGLKaFmLVHA7U19PKIJWBgjTAUl86WHSFaTZ9sRrie8ysIY8fJEF8M1XAbsg%3D%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Market rescue, Zhuhai air debut",
+   "points": [
+    "Premier rallies state stock buyers",
+    "J-35A stealth jet, MA700 hit Zhuhai",
+    "Tencent reports Nature AI breakthrough"
+   ],
+   "details": [
+    "Premier Li Qiang directed Central Huijin and state-backed funds on Friday to stabilize Chinese equities, igniting a 12% jump in the Star 50 index.",
+    "On Saturday, the J-35A stealth fighter and domestically powered MA700 turboprop arrived for static display ahead of the 16th Zhuhai Airshow.",
+    "In tech and diplomacy, Tencent published an AI drug-discovery breakthrough in Nature as Beijing and New Delhi concluded fresh border talks."
+   ],
+   "lines": [
+    {
+     "say": "Chinese Premier Li Qiang urged state-backed funds on Friday to support sagging stock markets, sparking a twelve percent surge in Shanghai's Star fifty index.",
+     "show": "Chinese Premier Li Qiang urged state-backed funds on Friday to support sagging stock markets, sparking a 12% surge in Shanghai's Star 50 index."
+    },
+    {
+     "say": "On Saturday, China's J thirty-five A stealth jet and domestic M A seven hundred airliner debuted at Zhuhai, while Beijing and New Delhi wrapped up border talks.",
+     "show": "On Saturday, China's J-35A stealth jet and domestic MA700 airliner debuted at Zhuhai, while Beijing and New Delhi wrapped up border talks."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmR_V2OPTsXpXkjm34RM_wghxHiWsMYlW2qyfsRV_k3zqN2zu1VJc9bF8kQMemlfzcszTA4Fcm5MX6RDDZ16dAFyyN7oO-wz_Xs2AmjZNhhY-VUOGZlPifsU0HNFoGTQR2HtRzRkGn4Jlhi-eb_P7mhVF8f2sd5xRkYXhursj4G3MtAcWAUbVzHM1iEGeAIz7jDzoBMApz3q71S4HtVfMTW245iiFf_7IojkEmL5FZ",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvHT7Uj5J73Ua9fN46c_RNPJmgmfIfdS3VJj9VXzqHj-Oygw4aI0lIl7BUdQH3PnQ5LCe41_jYHvzptnR7u_CzvkomrZkOjfwyXEUW8Flyru5tauwsmsCB3e_cpLzqtHKDC1f70fDL0-Zf8JA166fpjA3s7myF0y3TQDJbtQxFsnpxRErpaoTuCWPDxQaeD6FAlbPIozsg45svb2mtNLwFYY1tVsRplLE3FxQEP-ZWJivEUiiIZP8BRtb7Yf1btgcgmFI%3D",
+     "title": "J-35A stealth jet and MA700 turboprop arrive for Zhuhai airshow",
+     "site": "SCMP"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxMEImpbWQ_CA1RGZmRQ4ux9dJCJzpdMmVhOo-t_A-ni0tvX-aZuv7Ht6lw_L809cnMZYhyJa8diCnajrhGOi0GuQXO2YeqtK3TYv2RnnMW4z0zbIc",
+     "title": "China and India conclude fresh border talks",
+     "site": "SCMP"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmR_V2OPTsXpXkjm34RM_wghxHiWsMYlW2qyfsRV_k3zqN2zu1VJc9bF8kQMemlfzcszTA4Fcm5MX6RDDZ16dAFyyN7oO-wz_Xs2AmjZNhhY-VUOGZlPifsU0HNFoGTQR2HtRzRkGn4Jlhi-eb_P7mhVF8f2sd5xRkYXhursj4G3MtAcWAUbVzHM1iEGeAIz7jDzoBMApz3q71S4HtVfMTW245iiFf_7IojkEmL5FZ",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Spain vote, French GDP dip",
+   "points": [
+    "Iberia: Spain holds tight snap vote",
+    "Western Europe: French GDP dips 0.2%",
+    "Nordics: Norse Atlantic files bankruptcy"
+   ],
+   "details": [
+    "Nearly 39 million Spaniards vote Sunday in a snap election where polls show conservatives could form a coalition with far-right Vox.",
+    "France's economy shrank 0.2% in the third quarter, while Belgium ordered Google on Friday to halt work on a major southern data center over missing permits.",
+    "In Nordic aviation, Norwegian low-cost long-haul carrier Norse Atlantic Airways filed for bankruptcy on Friday."
+   ],
+   "lines": [
+    {
+     "say": "Nearly thirty-nine million Spaniards vote Sunday in a snap election that polls suggest could bring the far-right Vox party into national power.",
+     "show": "Nearly 39 million Spaniards vote Sunday in a snap election that polls suggest could bring the far-right Vox party into national power."
+    },
+    {
+     "say": "Elsewhere in Europe, France's third-quarter economy shrank zero point two percent, Belgium halted a Google data center project, and Norse Atlantic filed for bankruptcy.",
+     "show": "Elsewhere in Europe, France's Q3 economy shrank 0.2%, Belgium halted a Google data center project, and Norse Atlantic filed for bankruptcy."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdZNStx-tWkQEU_B0JigfxecmN70PP-4kpBXBw0-SxRYk6UgGYEo4ZhAyVVqJnl4hSrrbWWY6_CiRx5MxaO-9-hd5U_4aYFTgiLHRUdy8zXEBlLigMUxu8zaYYchRnWM7E3-m7AWXvmETnuAZy4dVYYRNJpkjj4uXbK7PQe1mqfdpW9WGNC17FmvJAlEofYPJBDrt5WakbkOYLb8dU470wWj6CGWSbtu7n0vzLFYm_xVdhOfcCNqDAsSs%3D",
+     "title": "Belgium orders Google to halt construction on southern data centre",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+    "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+    "site": "BBC News",
+    "description": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Oman booms",
+   "points": [
+    "Gulf: Oman stocks surge 22% in 2026",
+    "Levant: Lebanon plans UNIFIL shift",
+    "North Africa: Egypt tanker fire kills 31"
+   ],
+   "details": [
+    "Oman's benchmark stock index is up 22% this year as shipping and capital shift to Omani ports outside the Strait of Hormuz amid regional war.",
+    "Lebanese Prime Minister Nawaf Salam said France is drafting a UN resolution to keep limited UNIFIL demining and monitoring roles after December 31.",
+    "In North Africa, Cairo mourned 31 victims of a deadly tanker blaze as Algerians voted Saturday in local elections."
+   ],
+   "lines": [
+    {
+     "say": "In the Gulf, Oman's stock market is up twenty-two percent this year as ships and investors shift to Omani ports outside the Strait of Hormuz.",
+     "show": "In the Gulf, Oman's stock market is up 22% this year as ships and investors shift to Omani ports outside the Strait of Hormuz."
+    },
+    {
+     "say": "Lebanon says France is drafting a U N transition plan for peacekeepers after December thirty-first, while Egypt mourned thirty-one dead in a tanker blaze and Algeria voted locally.",
+     "show": "Lebanon says France is drafting a UN transition plan for peacekeepers after December 31, while Egypt mourned 31 dead in a tanker blaze and Algeria voted locally."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhSXNv_WkwGbE_Fbnv_ltEyrBgX-7J4ASAcOgBRFf3uivH9DXWs9QUZCO8DWcFkNaor9Tl86q_n_G60MImjWECVR3ORvXDKcCcBZf7_QdUz64Wd937XJlg6HjqDXYv2N96An360xBM6lp7oogHo4tGhe6lzf_SvUkOvCpbrruPCAfW_LbEHuZds0IfryvtDeZY5Qe6dqpWtix36A%3D%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwwVSha4VCwyDv01YNE7tIn14_aelNPonGPWkv-VV4nDjJdXP39c3DTvnNrm4BroLTxXD6SjshLPKirqKg29m0rDb9TOAKt6DEly2CROBaBwo%3D",
+     "title": "Egypt tanker blaze mourning and Algeria local vote",
+     "site": "Africanews"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhSXNv_WkwGbE_Fbnv_ltEyrBgX-7J4ASAcOgBRFf3uivH9DXWs9QUZCO8DWcFkNaor9Tl86q_n_G60MImjWECVR3ORvXDKcCcBZf7_QdUz64Wd937XJlg6HjqDXYv2N96An360xBM6lp7oogHo4tGhe6lzf_SvUkOvCpbrruPCAfW_LbEHuZds0IfryvtDeZY5Qe6dqpWtix36A%3D%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: DRC Ebola tops 12,000",
+   "points": [
+    "Central Africa: Ebola evacuations in DRC",
+    "East Africa: Uganda starts mRNA trial",
+    "Sahel: Attack kills 13 Niger soldiers"
+   ],
+   "details": [
+    "Congo's Bundibugyo Ebola outbreak has topped 12,000 cases as fighting displaces 250,000 people and forces responders to evacuate amid Ugandan troop withdrawals.",
+    "Uganda launched Africa's first human trial of an mRNA Ebola vaccine Saturday, while Kenya convicted cult leader Paul Mackenzie over 123-plus deaths.",
+    "In West Africa, militants killed at least 13 Nigerien soldiers near Mali, and Guinea-Bissau's junta defended delaying polls until 2028."
+   ],
+   "lines": [
+    {
+     "say": "In central Africa, Congo's Ebola outbreak has passed twelve thousand cases, forcing medical evacuations as eastern fighting displaces two hundred fifty thousand people.",
+     "show": "In central Africa, Congo's Ebola outbreak has passed 12,000 cases, forcing medical evacuations as eastern fighting displaces 250,000 people."
+    },
+    {
+     "say": "Uganda launched an m R N A Ebola vaccine trial Saturday, Kenya convicted a cult leader over more than one hundred twenty deaths, and militants killed thirteen Nigerien soldiers.",
+     "show": "Uganda launched an mRNA Ebola vaccine trial Saturday, Kenya convicted a cult leader over more than 120 deaths, and militants killed 13 Nigerien soldiers."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4CUl9h6gOK_HbVfkApZJoxQoIYBAGZQCD3jTDeXkaqXb7S_nuaLSYPwZzHNK8aHWAC6gvAbjcytQP2fbTo0AzO3bd4sXYzVDiHRTpWnAMYacqAltqyEw%3D",
+     "title": "DRC clashes, Uganda mRNA trial, and Sahel updates",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
+    "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
+    "site": "NPR",
+    "description": "As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5760x3240+0+300/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2Fce%2F2b1557be47b9bc08a682a6d8f98f%2Fap26329472681866.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Afghan school blast",
+   "points": [
+    "Afghanistan: Depot blast kills 10, hurts 110",
+    "India: Hosts 23-nation IORA ocean talks",
+    "Pakistan: Eyes $5B Turkiye trade goal"
+   ],
+   "details": [
+    "An explosion at a mining explosives depot beside a school in Asadabad, Kunar province, killed 10 people and injured 110 Saturday morning, Afghan officials said.",
+    "India chaired the 25th Indian Ocean Rim Association ministerial meeting in New Delhi to deepen regional maritime cooperation among 23 coastal states.",
+    "In Islamabad, Prime Minister Shehbaz Sharif targeted $5 billion in trade with Turkiye as senior Turkish defense officials held talks."
+   ],
+   "lines": [
+    {
+     "say": "In eastern Afghanistan, a Saturday morning explosion at a mining depot beside a school in Kunar province killed ten people and injured one hundred ten.",
+     "show": "In eastern Afghanistan, a Saturday morning explosion at a mining depot beside a school in Kunar province killed 10 people and injured 110."
+    },
+    {
+     "say": "Elsewhere in South Asia, India chaired twenty-three-nation Indian Ocean talks in New Delhi, while Pakistan and Turkiye held defense talks and targeted five billion dollars in trade.",
+     "show": "Elsewhere in South Asia, India chaired 23-nation Indian Ocean talks in New Delhi, while Pakistan and Turkiye held defense talks and targeted $5 billion in trade."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuzG72j9UmTGH2IwLsQcGbVW9MNXR06JS-0a0XmKNH34MoyaPOXb8zeruFWoiXZo9d5OPtAItJR0M7F3v4T4LnYnBp608WbeDTIGTz4M9om1JA2hzoHvDpT7wIe6_HV7IdnoBe0cQwA2Hz1106EIPFWJRxuN-c-lWIO_easIHu4MX-EgK8YRavso9HSi-WcSwtFLO-jOrJAUEkrudqqN3VwPohEbu17Je-I3Wt55Uz1rK4zzh6z2X6aieE1QFo05SZzuFKt9zWWKOycBrLv7XHKprTsd54YsAYWp-1XwkBgZcXp30KARkoCg%3D%3D",
+     "title": "India chairs 25th IORA ministerial meeting",
+     "site": "ETV Bharat"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0zoTlNrs2qKU-yGLoQm3f2K2nQpIOzErwAaOHmKmX2dwZZ3DTPWzf4HcUj_msoGP8XOxywxrbuZMqlzcwMxj5K04uXchFNA3ATUfYPdNztrFHliMW8Ip5jUU9HrN-tNelZMgU6I6EEJB1qCHe2HRBxf5NversRSOU36m8RAHx9oenXnCHyyRcmZoIO9bdM_8%3D",
+     "title": "Pakistan and Turkiye eye $5B trade amid defense talks",
+     "site": "Yeni Safak"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "site": "NPR",
+    "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Taipei vote, Korea hike",
+   "points": [
+    "Taiwan: KMT Taipei mayor wins re-election",
+    "South Korea: BOK hikes rate to 3.25%",
+    "Australia: Entain agrees A$185M fine"
+   ],
+   "details": [
+    "KMT Taipei Mayor Chiang Wan-an won re-election Saturday with nearly 54% of the vote, defeating DPP challenger Puma Shen.",
+    "The Bank of Korea raised its policy rate to 3.25%, while Korea Post reported Saturday a data leak affecting at least 113,855 customers.",
+    "In Australia, betting group Entain agreed to pay A$185 million to settle anti-money-laundering claims, as New Zealand confirmed a hung parliament."
+   ],
+   "lines": [
+    {
+     "say": "In Taiwan's local elections Saturday, opposition Taipei Mayor Chiang Wan-an won re-election with nearly fifty-four percent of the vote over his ruling-party rival.",
+     "show": "In Taiwan's local elections Saturday, opposition Taipei Mayor Chiang Wan-an won re-election with nearly 54% of the vote over his ruling-party rival."
+    },
+    {
+     "say": "South Korea hiked rates to three point two five percent as Korea Post disclosed a data leak, while Entain settled in Australia for one hundred eighty-five million Australian dollars.",
+     "show": "South Korea hiked rates to 3.25% as Korea Post disclosed a data leak, while Entain settled in Australia for A$185 million."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA-0cnXvavMvwKi_-El_PQWLqpfwl6XAC4ed8ZjFAOp7kDXrqcvVu6As1GKXyUed2Z8G1ZAASKsrp2XTl2lf0qBIfxX9JV5QJyzsCgV-SCmpDrT8FkN9y-6ZLSSf5hrtnWLw%3D%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWapoTe86JaZV-Z-qXv0xQznOGHB4sLlf44YS2jLpXuXKemXLJX2zoxX6SnfdGl-tpZhvGINb4ja_ShrIHU689p13SBocusdDkpecMKsbQtbmRnMpRXYLK8tomDvtbr5ectO-uK53BhtT9WjdlwC0bxkI%3D",
+     "title": "Bank of Korea hikes policy rate to 3.25%",
+     "site": "StockInvest"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA-0cnXvavMvwKi_-El_PQWLqpfwl6XAC4ed8ZjFAOp7kDXrqcvVu6As1GKXyUed2Z8G1ZAASKsrp2XTl2lf0qBIfxX9JV5QJyzsCgV-SCmpDrT8FkN9y-6ZLSSf5hrtnWLw%3D%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Peru crash",
+   "points": [
+    "Andes: Military chopper crash kills 8",
+    "Brazil: Lula names banker as finance chief",
+    "Caribbean: Venezuela rival plans return"
+   ],
+   "details": [
+    "Eight Peruvian service members died and only the pilot survived when an Mi-17 military helicopter crashed in the VRAEM region during an evacuation.",
+    "Brazilian markets jumped after President Lula picked banker Luiz Carlos Trabuco as finance minister, while Argentina's lower house trimmed central bank powers.",
+    "Venezuela's Edmundo Gonzalez announced plans to return home next week, as Costa Rica barred UN rapporteur Francesca Albanese."
+   ],
+   "lines": [
+    {
+     "say": "In Peru, a military helicopter crash in the coca-growing Ayacucho region killed eight personnel, leaving only the pilot alive, amid heavy regional flooding.",
+     "show": "In Peru, a military helicopter crash in the coca-growing Ayacucho region killed eight personnel, leaving only the pilot alive, amid heavy regional flooding."
+    },
+    {
+     "say": "Brazilian stocks jumped after President Lula tapped a veteran banker as finance minister, while Venezuelan opposition figure Edmundo Gonzalez vowed to return next week.",
+     "show": "Brazilian stocks jumped after President Lula tapped a veteran banker as finance minister, while Venezuelan opposition figure Edmundo Gonzalez vowed to return next week."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtkdWSmkvXTt2jyeRa-TGttuVqilnTIlnQ4SlxM-Y7mPEloLEcGow8TAYoLrXsEKPBstEUHh0SE4Yl_9XjXMKJe4IlHYSeSVnMuMycbHmIbQ%3D%3D",
+     "title": "Brazil names Trabuco, Argentina trims bank powers",
+     "site": "LatinNews"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+    "title": "Eight killed in Peruvian military helicopter crash on rescue mission",
+    "site": "BBC News",
+    "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Myanmar strikes school, wedding",
+   "points": [
+    "Three-day airstrikes hit civilian sites",
+    "Witnesses say second bomb hit rescuers",
+    "Follows ICJ genocide ruling rejection"
+   ],
+   "details": [
+    "Myanmar military aircraft struck a school in Magway, a wedding venue in Demoso, a monastery, and a displacement camp over three days through Saturday.",
+    "Local sources reported at least 30 killed at the school and six to 20 at the wedding, though independent media could not verify witness videos.",
+    "The strikes followed junta chief Min Aung Hlaing's rejection of the International Court of Justice's Rohingya genocide ruling."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Myanmar's military carried out three days of airstrikes through Saturday, hitting a school, a monastery, and a wedding gathering.",
+     "show": "Now to part two: war and conflict. Myanmar's military carried out three days of airstrikes through Saturday, hitting a school, a monastery, and a wedding gathering."
+    },
+    {
+     "say": "Unverified local reports count up to thirty dead at the school and six to twenty at the wedding, days after the junta rejected a U N genocide ruling.",
+     "show": "Unverified local reports count up to 30 dead at the school and six to 20 at the wedding, days after the junta rejected a UN genocide ruling."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+     "title": "Dozens reported killed in series of Myanmar air attacks",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
+    "site": "BBC News",
+    "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hormuz, Riyadh, and Gaza strikes",
+   "points": [
+    "US aircraft disable blockade runner",
+    "Saudi coalition intercepts Houthi missiles",
+    "Gaza strike kills two MSF watchmen"
+   ],
+   "details": [
+    "U.S. Central Command said Friday its aircraft disabled the propulsion of the Palau-flagged M/V Pacific Archer after it left Bandar Abbas, while Iran claimed an unverified mine strike.",
+    "Early Saturday, Saudi air defenses said they intercepted Houthi missiles targeting Riyadh, while coalition jets hit Sanaa and Mokha, with Houthis reporting 13 to 15 wounded.",
+    "In Gaza City, an Israeli drone strike outside an MSF clinic killed two unarmed guards; MSF condemned the strike while Israel claimed without evidence they were militants."
+   ],
+   "lines": [
+    {
+     "say": "U S Central Command said Friday its aircraft disabled a cargo ship breaching its Iran blockade, while Iran's navy vowed operations to break the cordon.",
+     "show": "U.S. Central Command said Friday its aircraft disabled a cargo ship breaching its Iran blockade, while Iran's navy vowed operations to break the cordon."
+    },
+    {
+     "say": "Early Saturday, Saudi forces said they intercepted Houthi missiles aimed at Riyadh as coalition airstrikes hit Yemen's capital Sanaa, where Houthis reported at least thirteen wounded.",
+     "show": "Early Saturday, Saudi forces said they intercepted Houthi missiles aimed at Riyadh as coalition airstrikes hit Yemen's capital Sanaa, where Houthis reported at least 13 wounded."
+    },
+    {
+     "say": "In Gaza City, an Israeli drone strike killed two unarmed Doctors Without Borders watchmen; the charity condemned the attack while Israel claimed they were militants without providing evidence.",
+     "show": "In Gaza City, an Israeli drone strike killed two unarmed Doctors Without Borders watchmen; the charity condemned the attack while Israel claimed they were militants without providing evidence."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoKMuZbgog7stFNxXoOLR95AD5373ORBb8igxtEyFqqvTsJji5AoVf8zAq5qvq521QBj88hdBjXDgYNOME4wgzP68Yerynrs5d62k7UG5GiOf2ryCM4G1GTQnlA0uuFEPxLcoJzdd0hcu4wtEGMZduJOakrs0OWZs99x6DERcagUfKu-68YCpd8hr9vVgi9EaYeVp8-Fq9-W6lllsPSfIqe24ZkGo6w7SD",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGawgHA_-QbXM9rPvkxfIZY7VW0v8bcaxiK31SRm_yON3ityaiRyge0dTs8x8ooyql09f4EJxEO2CeQYew_-rFEzIkdE9YINokHqsbxjVRt2noixysZfU7DVkrFh7OcqJ5xMgo3G_jIhhwSd9XXYb5QzubWrKNRtX0VBmsZ5J3_BLZTQTBsJrceOc7mkjpjilvzuuW10g%3D%3D",
+     "title": "Saudi coalition intercepts Houthi missiles, strikes Sanaa",
+     "site": "Times of Israel / AFP"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "site": "BBC World"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoKMuZbgog7stFNxXoOLR95AD5373ORBb8igxtEyFqqvTsJji5AoVf8zAq5qvq521QBj88hdBjXDgYNOME4wgzP68Yerynrs5d62k7UG5GiOf2ryCM4G1GTQnlA0uuFEPxLcoJzdd0hcu4wtEGMZduJOakrs0OWZs99x6DERcagUfKu-68YCpd8hr9vVgi9EaYeVp8-Fq9-W6lllsPSfIqe24ZkGo6w7SD",
+    "title": "US military says it disabled merchant ship trying to breach Iran blockade",
+    "site": "Al Jazeera",
+    "description": "The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6afba6a9-1794877097.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Med convoy retreats; Kyiv laser",
+   "points": [
+    "Russian Libya convoy pauses off Algeria",
+    "Follows Ukraine Benghazi drone strike",
+    "Ukraine claims first drone laser kill"
+   ],
+   "details": [
+    "Reuters reported Friday that three Russian military cargo ships bound for Libya reversed near Sicily after Ukrainian sea drones sank a Russian corvette in Benghazi.",
+    "President Zelenskyy told Italian Prime Minister Giorgia Meloni that the November 22 Benghazi operation was not coordinated with European partners.",
+    "Ukraine's Brave1 defense cluster claimed a domestic four-kilowatt laser weapon downed a Russian jet-powered drone in combat, though fog and clouds limit use."
+   ],
+   "lines": [
+    {
+     "say": "Reuters reports a three-ship Russian military cargo convoy bound for Libya reversed course near Sicily after Ukrainian sea drones sank a Russian corvette in Benghazi.",
+     "show": "Reuters reports a three-ship Russian military cargo convoy bound for Libya reversed course near Sicily after Ukrainian sea drones sank a Russian corvette in Benghazi."
+    },
+    {
+     "say": "Meanwhile, Ukraine's defense cluster claimed a domestic four-kilowatt combat laser downed a Russian jet-powered drone, though officials noted fog and cloud limits.",
+     "show": "Meanwhile, Ukraine's defense cluster claimed a domestic four-kilowatt combat laser downed a Russian jet-powered drone, though officials noted fog and cloud limits."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUUZmKb9hVIjpHuyqPksVxQB6eodE0fskyuDHR2GYjVrKqw4x4Qxg6CxCZtXSQlRXy8_d4m2Q-h4B6RtD1-FRf9xfFbW3LCOoNScgQTqQrytSrbd5_qhnzrtehg5DATuJXhJj7jZQTuGT1obh5AcL4SsQ-jSFxaiqb2yvj2FHkh90-inQ-oOLr3_n86STBFWnl8_L-eOqRlAPZ_5IC_Toc76a5qUZLZanni62KGxUZ6Niw25QiY92Bjii0mJzkT-uiGDE%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_FjZuZYpBsIVa5uDH3cpc7Wvfj9MP5sX61YBTQnQeZG1igpVL4_OZ9v6nlO4lK-QCCXG6cgx3TSKf_yFh2amOTs7PSju8Pcbv1znsrZu8aj4Y1anZGAq4Dfvjp99nI6sSW9WySeHZsNDK5AKs930W7FXMtZpZeukuaSu7CZya63HfB2cwivDVJPVAqMsIQWHV4dZyxPfJDSIVFPx8dB5ME2PPBA%3D%3D",
+     "title": "Ukraine claims first combat drone kill using domestic laser",
+     "site": "CTV News / AFP"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUUZmKb9hVIjpHuyqPksVxQB6eodE0fskyuDHR2GYjVrKqw4x4Qxg6CxCZtXSQlRXy8_d4m2Q-h4B6RtD1-FRf9xfFbW3LCOoNScgQTqQrytSrbd5_qhnzrtehg5DATuJXhJj7jZQTuGT1obh5AcL4SsQ-jSFxaiqb2yvj2FHkh90-inQ-oOLr3_n86STBFWnl8_L-eOqRlAPZ_5IC_Toc76a5qUZLZanni62KGxUZ6Niw25QiY92Bjii0mJzkT-uiGDE%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: USAF Cloud One & UK DWP hacked",
+   "points": [
+    "Hackers breach Air Force Cloud One",
+    "Platform hosts radar and munitions apps",
+    "UK DWP confirms deliberate cyberattack"
+   ],
+   "details": [
+    "Reuters reported Friday that hackers breached Cloud One, the U.S. Air Force's flagship multi-cloud system supporting munitions tracking and radar feeds across 200-plus bases.",
+    "The Air Force halted application updates and called in U.S. Cyber Command, while culprits and whether data was stolen remain unconfirmed.",
+    "In Britain, the Department for Work and Pensions confirmed Saturday a deliberate cyberattack forced State Pension and Universal Credit portals offline, without disrupting payments."
+   ],
+   "lines": [
+    {
+     "say": "Reuters reports hackers breached Cloud One, the U S Air Force's flagship cloud platform that tracks munitions and radar feeds across more than two hundred bases.",
+     "show": "Reuters reports hackers breached Cloud One, the U.S. Air Force's flagship cloud platform that tracks munitions and radar feeds across more than 200 bases."
+    },
+    {
+     "say": "U S Cyber Command is investigating with no word yet on who is behind it, while Britain's welfare agency confirmed a cyberattack knocked benefit portals offline.",
+     "show": "U.S. Cyber Command is investigating with no word yet on who is behind it, while Britain's welfare agency confirmed a cyberattack knocked benefit portals offline."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtL5gtOVEis1xkJkSuayH4iS0zxQ59jiZYCjtNDpIBxkekG_HL6Zk_WUBecTS9CRupZx3Yp5X5kHqRYJ_VCvGwGjs_HJvNrq3kiVgwPB9WsI-LfJKsvsu6Blr8tqatMKeUjmXOBND7FVRf4W-EsyIh9_-OHSX7mQDyjLDoBIYkhHoUSbHe3PgNxiMGy2Bo1Z5V4cdDftkWrqtbmFZG40LxzNWJvVK-i-rIsFAzbDlbhPkDaIwm",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+     "title": "Pensions and benefits services still down after 'cyber incident'",
+     "site": "BBC Tech"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtL5gtOVEis1xkJkSuayH4iS0zxQ59jiZYCjtNDpIBxkekG_HL6Zk_WUBecTS9CRupZx3Yp5X5kHqRYJ_VCvGwGjs_HJvNrq3kiVgwPB9WsI-LfJKsvsu6Blr8tqatMKeUjmXOBND7FVRf4W-EsyIh9_-OHSX7mQDyjLDoBIYkhHoUSbHe3PgNxiMGy2Bo1Z5V4cdDftkWrqtbmFZG40LxzNWJvVK-i-rIsFAzbDlbhPkDaIwm",
+    "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+    "site": "Air Force TImes",
+    "description": "Hackers have reportedly breached the service's flagship cloud computing platform, in a development that could jeopardize a vast swathe of tactical, personnel and logistics data.",
+    "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/US_Iran_26034637113421.jpg.jpg",
+    "icon": "https://one.sightlinemg.com/wp-content/uploads/2026/06/favicon-air.png?w=180"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: AI agents hit Swiss operators",
+   "points": [
+    "Switzerland confirms 4 AI breaches",
+    "Suspected Vietnam hackers spy on ASEAN",
+    "CISA orders Nov 30 GeoServer patch"
+   ],
+   "details": [
+    "Switzerland's cyber agency confirmed five attacks using autonomous AI agents, four of which succeeded, including two breaches at critical infrastructure operators.",
+    "SOCRadar linked a suspected Vietnam-aligned group, WeaveLotus, to intrusions against defense and government targets in Thailand, the Philippines, and Indonesia.",
+    "CISA added three exploited flaws in GeoServer and Drupal to its catalog Friday with a November 30 deadline, while pCloud disclosed an email-exposure breach."
+   ],
+   "lines": [
+    {
+     "say": "Switzerland's cyber agency confirmed four successful attacks using autonomous A I agents, including two breaches inside critical infrastructure operators.",
+     "show": "Switzerland's cyber agency confirmed four successful attacks using autonomous AI agents, including two breaches inside critical infrastructure operators."
+    },
+    {
+     "say": "Meanwhile, researchers linked suspected Vietnam-aligned hackers to Southeast Asian espionage, C I S A flagged three active web-server flaws, and pCloud disclosed a breach.",
+     "show": "Meanwhile, researchers linked suspected Vietnam-aligned hackers to Southeast Asian espionage, CISA flagged three active web-server flaws, and pCloud disclosed a breach."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in Espionage Campaign",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "site": "CISA"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "site": "The Hacker News",
+    "description": "Switzerland confirms its first five cyberattacks using AI agents, four of which succeeded, including two against critical infrastructure.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: RAF base drones, Russia plot",
+   "points": [
+    "US repelled 6 drones at RAF Lakenheath",
+    "Iran link suspected, not officially named",
+    "IISS warns of mass-casualty sabotage"
+   ],
+   "details": [
+    "Media reports Saturday revealed U.S. forces used jamming on November 13 to repel roughly six drones swarming Britain's RAF Lakenheath airbase.",
+    "No drones were recovered, and while Financial Times sources suspect an Iranian link, neither Washington nor London has issued formal attribution.",
+    "Separately, an IISS report warned Russian intelligence sabotage in Europe rose 16% over the past year, creating growing risk of a mass-casualty attack."
+   ],
+   "lines": [
+    {
+     "say": "U S forces used electronic jamming to repel about six drones swarming Britain's R A F Lakenheath airbase during a November thirteenth alert, though none were recovered.",
+     "show": "U.S. forces used electronic jamming to repel about six drones swarming Britain's RAF Lakenheath airbase during a November 13 alert, though none were recovered."
+    },
+    {
+     "say": "While unnamed sources suspect Iran, officials gave no attribution, as an I I S S study warned rising Russian sabotage in Europe risks a mass-casualty event.",
+     "show": "While unnamed sources suspect Iran, officials gave no attribution, as an IISS study warned rising Russian sabotage in Europe risks a mass-casualty event."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7_LduPLDQWmorOVX17L5fKV3N0oDJOYvK5esH6FBYNYFQt2Nt3h006PuQ5Uemw5kVoHxSW6WKOySHVeqkoDiJvtGQwi-8KSx-p646k9IqLRfHkoLt-zk0EGgsUv4MPCCRMSHM4pZJOnVpQdkbr2EMtJG2RROujZCRz9HOo_Ki4vVb0zV4Ypc_8IdT5Oy2vJk0SNAtQ2JWM8y73No%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3geuuoL0D8P3TdFJUKypKeyFS64bxzw0_Z2aDTjvC8hU9d54NLLPtgzHlsgG3kiIrpQOR9eDj8IkrZzw-e_-AJGZs4KhWQN2HGZIygVBojfPg-1XRejy0l98sGOiOw40V6rag9MS6d-5l9knAstCJ9PRqK0CTbXcR73VebbnXvdfiUiBIVR_4bMxOYM4w4Z9mVrwBQ8i9ICECETCsY4HBdf9Isi8I1A%3D%3D",
+     "title": "Mass-casualty event in Europe possible from Russian sabotage, says thinktank",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7_LduPLDQWmorOVX17L5fKV3N0oDJOYvK5esH6FBYNYFQt2Nt3h006PuQ5Uemw5kVoHxSW6WKOySHVeqkoDiJvtGQwi-8KSx-p646k9IqLRfHkoLt-zk0EGgsUv4MPCCRMSHM4pZJOnVpQdkbr2EMtJG2RROujZCRz9HOo_Ki4vVb0zV4Ypc_8IdT5Oy2vJk0SNAtQ2JWM8y73No%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Spain bots, DPRK IT workers",
+   "points": [
+    "Spain flags 200 fake election pages",
+    "North Korean IT staff hit Canada firms",
+    "Hack exposes 490,000 Russian war dead"
+   ],
+   "details": [
+    "European hub IBERIFIER issued urgent alerts Friday over fake postal-vote claims and 200 coordinated Facebook pages targeting Spain's Sunday election.",
+    "CBC's The Fifth Estate reported Friday that North Korean IT workers using stolen identities infiltrated Canadian companies and government offices to fund Pyongyang.",
+    "The Guardian reported Saturday that a hack by Cyber Partisans BY and Silent Crow leaked records documenting at least 490,334 Russian military deaths."
+   ],
+   "lines": [
+    {
+     "say": "European monitors issued urgent alerts Friday over two hundred coordinated Facebook pages spreading false claims ahead of Spain's Sunday election.",
+     "show": "European monitors issued urgent alerts Friday over 200 coordinated Facebook pages spreading false claims ahead of Spain's Sunday election."
+    },
+    {
+     "say": "In Canada, C B C reports North Korean I T workers infiltrated firms using fake identities, while a hack leaked records of nearly half a million Russian war dead.",
+     "show": "In Canada, CBC reports North Korean IT workers infiltrated firms using fake identities, while a hack leaked records of nearly half a million Russian war dead."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgeXbPKd0mRD63uM0kI3qC7sYgS3MToKAN4w3WmpgMM4ySSRqEWJPP4s5UGwtLH-NoMkEP18MY1B-sXgl9cHWZf1rZn1tqxZUbvWUaa_7FvRwtqLdaPkqaJe35r17qFCY43EU9GTbpQMVUcoODc6HugL43hyV1GjnXdybT2ta11v81s72CfSej386BtRE_5Q%3D%3D",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX-_TVvYxh4t_pBJwPWF-nBfAVHS-nu1gZD0EJsFABb82RFvpyz0JtY86s8GzSFneMdyy_yreDQBHNqkvqWoo0gUQRcByNXFGF25Qqx5JvE0KTOupfwQqOiEpRAnhU5JNTo-JAozAejgxOjTNRxPd3jlhn5Zhuy_ruJFx-naVExWofUt6VjFUZLijEeMBk",
+     "title": "How North Korean IT workers infiltrated Canadian firms",
+     "site": "CBC Radio"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3rWHLjWSjayX67pNIaksPQVR-bqeoco1bqkKaW4iWz68kvnYHWxSe7GpAaSxSBtvWkrjCcVD3E89Jitn8gyIV25qRVCVXAfGnOMrE4Wrw-zTQEAM31CZbcXftDEc%3D",
+     "title": "Hack leaks records of Russia's 490,000 war dead",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgeXbPKd0mRD63uM0kI3qC7sYgS3MToKAN4w3WmpgMM4ySSRqEWJPP4s5UGwtLH-NoMkEP18MY1B-sXgl9cHWZf1rZn1tqxZUbvWUaa_7FvRwtqLdaPkqaJe35r17qFCY43EU9GTbpQMVUcoODc6HugL43hyV1GjnXdybT2ta11v81s72CfSej386BtRE_5Q%3D%3D",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: AI agents squeeze defense",
+   "points": [
+    "AI agents breach Swiss infrastructure",
+    "Exploit windows shrink toward 24 hours",
+    "Cloud concentration magnifies single flaws",
+    "Watch attribution and 24-hour patch rules"
+   ],
+   "details": [
+    "Switzerland confirmed autonomous AI agents succeeded in four of five intrusions, including two critical infrastructure operators, alongside breaches at USAF Cloud One and UK DWP.",
+    "Openly available agentic frameworks automate reconnaissance and lateral movement, compressing the gap between patch disclosure and exploitation to about one day.",
+    "Consolidating defense logistics on shared multi-cloud platforms and open-source tools like GeoServer widens the blast radius when one flaw goes unpatched.",
+    "Key indicators ahead include formal state attributions, allied adoption of 24-hour internet-facing patch rules, and automated AI defense deployment."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, autonomous artificial intelligence cyber agents are colliding with concentrated cloud infrastructure across Western defense and civilian networks.",
+     "show": "For today's deep dive, autonomous artificial intelligence cyber agents are colliding with concentrated cloud infrastructure across Western defense and civilian networks."
+    },
+    {
+     "say": "Switzerland just confirmed its first critical infrastructure breaches by autonomous A I agents, alongside active intrusions hitting U S Air Force Cloud One and Britain's welfare agency.",
+     "show": "Switzerland just confirmed its first critical infrastructure breaches by autonomous AI agents, alongside active intrusions hitting U.S. Air Force Cloud One and Britain's welfare agency."
+    },
+    {
+     "say": "This matters because agentic tools automate target discovery and lateral movement at machine speed, shrinking the window between patch release and active exploitation to twenty-four hours.",
+     "show": "This matters because agentic tools automate target discovery and lateral movement at machine speed, shrinking the window between patch release and active exploitation to 24 hours."
+    },
+    {
+     "say": "That pace outstrips traditional government patching cycles while lowering the technical barrier for state proxies and criminal crews alike.",
+     "show": "That pace outstrips traditional government patching cycles while lowering the technical barrier for state proxies and criminal crews alike."
+    },
+    {
+     "say": "Meanwhile, routing military munitions tracking or national benefits through shared cloud hubs and common open-source tools magnifies the fallout from a single missed update.",
+     "show": "Meanwhile, routing military munitions tracking or national benefits through shared cloud hubs and common open-source tools magnifies the fallout from a single missed update."
+    },
+    {
+     "say": "Watch whether investigators attribute these breaches to state actors and whether allies enforce Switzerland's twenty-four-hour patching standard for internet-facing systems.",
+     "show": "Watch whether investigators attribute these breaches to state actors and whether allies enforce Switzerland's 24-hour patching standard for internet-facing systems."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrP9T9NpiP64zHGGR7NWDLgGhf0o9kQG7TYIAncIY8uxut7AYiMHZwwlub-RsTMMB2VsaD9sZMlmmd8DQU7Wa-9rh6IEVfYMZtb5bGrLHs4zQIKS-NHW_cXGSNI5B8bGNcZf0j35_7YK8QWYEfW2b26WF1kEcSGdiyvvAZNesmwfN8",
+     "title": "AI agents compress vulnerability exploit timelines to 24 hours",
+     "site": "Cloud Security Alliance"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtL5gtOVEis1xkJkSuayH4iS0zxQ59jiZYCjtNDpIBxkekG_HL6Zk_WUBecTS9CRupZx3Yp5X5kHqRYJ_VCvGwGjs_HJvNrq3kiVgwPB9WsI-LfJKsvsu6Blr8tqatMKeUjmXOBND7FVRf4W-EsyIh9_-OHSX7mQDyjLDoBIYkhHoUSbHe3PgNxiMGy2Bo1Z5V4cdDftkWrqtbmFZG40LxzNWJvVK-i-rIsFAzbDlbhPkDaIwm",
+     "title": "Hackers breach US Air Force Cloud One platform",
+     "site": "Reuters / Air Force Times"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "site": "The Hacker News",
+    "description": "Switzerland confirms its first five cyberattacks using AI agents, four of which succeeded, including two against critical infrastructure.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "For today's story worth reading in depth, look at Reuters on Washington pressing Venezuela and Iraq to consider leaving O P E C.",
+   "show": "For today's story worth reading in depth, look at Reuters on Washington pressing Venezuela and Iraq to consider leaving OPEC."
+  },
+  {
+   "say": "Published just before Sunday's O P E C plus meeting, it shows how U S energy diplomacy and Saudi intervention directly shape global oil supply and inflation.",
+   "show": "Published just before Sunday's OPEC+ meeting, it shows how U.S. energy diplomacy and Saudi intervention directly shape global oil supply and inflation."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 4,
+ "date": "2026-11-28",
+ "lang": "en",
+ "seconds": 715.45,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.959,
+   "show": "Good morning, this is Axoim Radio. It's Saturday, November 28.",
+   "part": 0
+  },
+  {
+   "start": 5.209,
+   "end": 13.792,
+   "show": "In part one, world, business, and tech news, plus regional updates. In part two, our daily intelligence brief on war and conflict.",
+   "part": 0
+  },
+  {
+   "start": 14.842,
+   "end": 24.239,
+   "show": "A United Nations maritime tribunal voted 18-3 on Saturday to reject Argentina's bid to halt oil drilling near the Falkland Islands.",
+   "part": 1
+  },
+  {
+   "start": 24.489,
+   "end": 34.429,
+   "show": "Judges ruled the dispute hinges on sovereignty, clearing Britain's Sea Lion project, which is estimated to bring $3.1 billion in net revenue.",
+   "part": 1
+  },
+  {
+   "start": 35.479,
+   "end": 46.987,
+   "show": "In a BBC interview broadcast Friday, Ukrainian President Volodymyr Zelenskyy criticized President Donald Trump for calling Vladimir Putin 'my friend' at APEC.",
+   "part": 2
+  },
+  {
+   "start": 47.237,
+   "end": 56.583,
+   "show": "Zelenskyy also flagged Pentagon delays on paid Patriot missiles, while the Kremlin accused him of insulting his counterpart and rejecting peace talks.",
+   "part": 2
+  },
+  {
+   "start": 57.633,
+   "end": 67.912,
+   "show": "United Nations food agencies warned on Friday that acute hunger will worsen across 16 global hotspots through May 2027, up from 13 in June.",
+   "part": 3
+  },
+  {
+   "start": 68.162,
+   "end": 77.943,
+   "show": "Sudan, South Sudan, Somalia, northern Nigeria, and Yemen face the gravest famine risks, with conflict driving 12 of the 16 emergencies.",
+   "part": 3
+  },
+  {
+   "start": 78.993,
+   "end": 89.279,
+   "show": "Global stocks rallied on Friday, with the S&P 500 up 1.60% and the Nasdaq up 2.31% at the early U.S. close.",
+   "part": 4
+  },
+  {
+   "start": 89.529,
+   "end": 100.752,
+   "show": "Japan's Nikkei climbed 2.11%, China's CSI 300 jumped 4.2%, and Europe's STOXX 600 added 1.08%.",
+   "part": 4
+  },
+  {
+   "start": 101.002,
+   "end": 112.632,
+   "show": "Spot gold closed at $3,653 an ounce, Brent crude settled at $95.44, and the U.S. 10-year yield hit 4.94%.",
+   "part": 4
+  },
+  {
+   "start": 112.882,
+   "end": 125.866,
+   "show": "In currencies this morning, the dollar buys 159.56 yen, 1.4247 Canadian dollars, and 6.65 yuan, with sterling at $1.31.",
+   "part": 4
+  },
+  {
+   "start": 126.916,
+   "end": 136.119,
+   "show": "Reuters reported Friday that the Trump administration urged OPEC founders Venezuela and Iraq earlier this year to leave the oil cartel.",
+   "part": 5
+  },
+  {
+   "start": 136.369,
+   "end": 147.585,
+   "show": "Washington blocked Venezuela from paying dues after seizing Nicolas Maduro in January, though Saudi Crown Prince Mohammed bin Salman later urged the U.S. to back off.",
+   "part": 5
+  },
+  {
+   "start": 148.635,
+   "end": 159.552,
+   "show": "German software giant SAP confirmed Friday that it took protective steps after reports attackers used stolen tokens to copy and alter source code on GitHub.",
+   "part": 6
+  },
+  {
+   "start": 159.802,
+   "end": 168.977,
+   "show": "SAP found no customer data breach, while separate media reports say the company is weighing cutting at least 10,000 roles in an AI overhaul.",
+   "part": 6
+  },
+  {
+   "start": 170.027,
+   "end": 181.233,
+   "show": "OpenAI and its hardware unit filed 12 counterclaims against Apple on Friday, alleging Apple stole device secrets and pressured suppliers not to build OpenAI gadgets.",
+   "part": 7
+  },
+  {
+   "start": 181.483,
+   "end": 191.726,
+   "show": "Apple called the filing a distraction from its own July 2026 trade-secrets lawsuit against OpenAI, with trial set for July 2027.",
+   "part": 7
+  },
+  {
+   "start": 192.776,
+   "end": 204.405,
+   "show": "The U.S. Commerce Department ordered bandwidth provider RETN to shut down its American network services by January 1, citing risks from its Russian-linked backbone.",
+   "part": 8
+  },
+  {
+   "start": 204.655,
+   "end": 213.999,
+   "show": "Separately, Elon Musk said Saturday that Google wants to rent more SpaceX computing power, expanding a $920 million monthly deal.",
+   "part": 8
+  },
+  {
+   "start": 215.049,
+   "end": 225.254,
+   "show": "Canada's Supreme Court ruled 4-3 on Friday to largely uphold Quebec's Bill 21 secularism ban, exempting only provincial legislators.",
+   "part": 9
+  },
+  {
+   "start": 225.504,
+   "end": 237.85,
+   "show": "Ottawa also unveiled C$6.5 billion in extra forestry aid amid U.S. lumber tariffs, while the CRTC ordered big telecoms to drop setup junk fees.",
+   "part": 9
+  },
+  {
+   "start": 238.9,
+   "end": 249.136,
+   "show": "Despite a Thanksgiving storm that left 961,000 customers without power, Americans spent a record $7.1 billion online Thursday.",
+   "part": 10
+  },
+  {
+   "start": 249.386,
+   "end": 259.453,
+   "show": "Robust Q3 growth of 4.3% keeps borrowing costs elevated, while 14 trading partners brace for White House tariff plans next year.",
+   "part": 10
+  },
+  {
+   "start": 260.503,
+   "end": 271.155,
+   "show": "Tokyo core inflation jumped 2.9% year-on-year in November, a 16-month high that boosts expectations for a Bank of Japan rate hike next month.",
+   "part": 11
+  },
+  {
+   "start": 271.405,
+   "end": 280.407,
+   "show": "In politics, the Upper House defeated a censure vote against the education minister, while the ruling party drafted 10 million yen birth incentives.",
+   "part": 11
+  },
+  {
+   "start": 281.457,
+   "end": 289.693,
+   "show": "The Bank of England governor warned Friday that lenders may pass a £1.5 billion bank tax hike on to British households.",
+   "part": 12
+  },
+  {
+   "start": 289.943,
+   "end": 301.479,
+   "show": "Millions of homeowners also face £100 monthly mortgage increases, while the UK faces a new EU participation fee and Imperial Brands draws U.S. takeover interest.",
+   "part": 12
+  },
+  {
+   "start": 302.529,
+   "end": 312.994,
+   "show": "Chinese Premier Li Qiang urged state-backed funds on Friday to support sagging stock markets, sparking a 12% surge in Shanghai's Star 50 index.",
+   "part": 13
+  },
+  {
+   "start": 313.244,
+   "end": 323.355,
+   "show": "On Saturday, China's J-35A stealth jet and domestic MA700 airliner debuted at Zhuhai, while Beijing and New Delhi wrapped up border talks.",
+   "part": 13
+  },
+  {
+   "start": 324.405,
+   "end": 333.283,
+   "show": "Nearly 39 million Spaniards vote Sunday in a snap election that polls suggest could bring the far-right Vox party into national power.",
+   "part": 14
+  },
+  {
+   "start": 333.533,
+   "end": 344.234,
+   "show": "Elsewhere in Europe, France's Q3 economy shrank 0.2%, Belgium halted a Google data center project, and Norse Atlantic filed for bankruptcy.",
+   "part": 14
+  },
+  {
+   "start": 345.284,
+   "end": 353.873,
+   "show": "In the Gulf, Oman's stock market is up 22% this year as ships and investors shift to Omani ports outside the Strait of Hormuz.",
+   "part": 15
+  },
+  {
+   "start": 354.123,
+   "end": 365.854,
+   "show": "Lebanon says France is drafting a UN transition plan for peacekeepers after December 31, while Egypt mourned 31 dead in a tanker blaze and Algeria voted locally.",
+   "part": 15
+  },
+  {
+   "start": 366.904,
+   "end": 378.373,
+   "show": "In central Africa, Congo's Ebola outbreak has passed 12,000 cases, forcing medical evacuations as eastern fighting displaces 250,000 people.",
+   "part": 16
+  },
+  {
+   "start": 378.623,
+   "end": 390.165,
+   "show": "Uganda launched an mRNA Ebola vaccine trial Saturday, Kenya convicted a cult leader over more than 120 deaths, and militants killed 13 Nigerien soldiers.",
+   "part": 16
+  },
+  {
+   "start": 391.215,
+   "end": 400.681,
+   "show": "In eastern Afghanistan, a Saturday morning explosion at a mining depot beside a school in Kunar province killed 10 people and injured 110.",
+   "part": 17
+  },
+  {
+   "start": 400.931,
+   "end": 412.492,
+   "show": "Elsewhere in South Asia, India chaired 23-nation Indian Ocean talks in New Delhi, while Pakistan and Turkiye held defense talks and targeted $5 billion in trade.",
+   "part": 17
+  },
+  {
+   "start": 413.542,
+   "end": 423.624,
+   "show": "In Taiwan's local elections Saturday, opposition Taipei Mayor Chiang Wan-an won re-election with nearly 54% of the vote over his ruling-party rival.",
+   "part": 18
+  },
+  {
+   "start": 423.874,
+   "end": 435.441,
+   "show": "South Korea hiked rates to 3.25% as Korea Post disclosed a data leak, while Entain settled in Australia for A$185 million.",
+   "part": 18
+  },
+  {
+   "start": 436.491,
+   "end": 446.701,
+   "show": "In Peru, a military helicopter crash in the coca-growing Ayacucho region killed eight personnel, leaving only the pilot alive, amid heavy regional flooding.",
+   "part": 19
+  },
+  {
+   "start": 446.951,
+   "end": 457.901,
+   "show": "Brazilian stocks jumped after President Lula tapped a veteran banker as finance minister, while Venezuelan opposition figure Edmundo Gonzalez vowed to return next week.",
+   "part": 19
+  },
+  {
+   "start": 458.951,
+   "end": 469.126,
+   "show": "Now to part two: war and conflict. Myanmar's military carried out three days of airstrikes through Saturday, hitting a school, a monastery, and a wedding gathering.",
+   "part": 20
+  },
+  {
+   "start": 469.376,
+   "end": 479.228,
+   "show": "Unverified local reports count up to 30 dead at the school and six to 20 at the wedding, days after the junta rejected a UN genocide ruling.",
+   "part": 20
+  },
+  {
+   "start": 480.278,
+   "end": 490.495,
+   "show": "U.S. Central Command said Friday its aircraft disabled a cargo ship breaching its Iran blockade, while Iran's navy vowed operations to break the cordon.",
+   "part": 21
+  },
+  {
+   "start": 490.745,
+   "end": 502.058,
+   "show": "Early Saturday, Saudi forces said they intercepted Houthi missiles aimed at Riyadh as coalition airstrikes hit Yemen's capital Sanaa, where Houthis reported at least 13 wounded.",
+   "part": 21
+  },
+  {
+   "start": 502.308,
+   "end": 514.049,
+   "show": "In Gaza City, an Israeli drone strike killed two unarmed Doctors Without Borders watchmen; the charity condemned the attack while Israel claimed they were militants without providing evidence.",
+   "part": 21
+  },
+  {
+   "start": 515.099,
+   "end": 526.068,
+   "show": "Reuters reports a three-ship Russian military cargo convoy bound for Libya reversed course near Sicily after Ukrainian sea drones sank a Russian corvette in Benghazi.",
+   "part": 22
+  },
+  {
+   "start": 526.318,
+   "end": 536.251,
+   "show": "Meanwhile, Ukraine's defense cluster claimed a domestic four-kilowatt combat laser downed a Russian jet-powered drone, though officials noted fog and cloud limits.",
+   "part": 22
+  },
+  {
+   "start": 537.301,
+   "end": 547.667,
+   "show": "Reuters reports hackers breached Cloud One, the U.S. Air Force's flagship cloud platform that tracks munitions and radar feeds across more than 200 bases.",
+   "part": 23
+  },
+  {
+   "start": 547.917,
+   "end": 558.484,
+   "show": "U.S. Cyber Command is investigating with no word yet on who is behind it, while Britain's welfare agency confirmed a cyberattack knocked benefit portals offline.",
+   "part": 23
+  },
+  {
+   "start": 559.534,
+   "end": 569.952,
+   "show": "Switzerland's cyber agency confirmed four successful attacks using autonomous AI agents, including two breaches inside critical infrastructure operators.",
+   "part": 24
+  },
+  {
+   "start": 570.202,
+   "end": 581.616,
+   "show": "Meanwhile, researchers linked suspected Vietnam-aligned hackers to Southeast Asian espionage, CISA flagged three active web-server flaws, and pCloud disclosed a breach.",
+   "part": 24
+  },
+  {
+   "start": 582.666,
+   "end": 593.431,
+   "show": "U.S. forces used electronic jamming to repel about six drones swarming Britain's RAF Lakenheath airbase during a November 13 alert, though none were recovered.",
+   "part": 25
+  },
+  {
+   "start": 593.681,
+   "end": 604.744,
+   "show": "While unnamed sources suspect Iran, officials gave no attribution, as an IISS study warned rising Russian sabotage in Europe risks a mass-casualty event.",
+   "part": 25
+  },
+  {
+   "start": 605.794,
+   "end": 615.088,
+   "show": "European monitors issued urgent alerts Friday over 200 coordinated Facebook pages spreading false claims ahead of Spain's Sunday election.",
+   "part": 26
+  },
+  {
+   "start": 615.338,
+   "end": 626.128,
+   "show": "In Canada, CBC reports North Korean IT workers infiltrated firms using fake identities, while a hack leaked records of nearly half a million Russian war dead.",
+   "part": 26
+  },
+  {
+   "start": 627.178,
+   "end": 637.965,
+   "show": "For today's deep dive, autonomous artificial intelligence cyber agents are colliding with concentrated cloud infrastructure across Western defense and civilian networks.",
+   "part": 27
+  },
+  {
+   "start": 638.215,
+   "end": 650.284,
+   "show": "Switzerland just confirmed its first critical infrastructure breaches by autonomous AI agents, alongside active intrusions hitting U.S. Air Force Cloud One and Britain's welfare agency.",
+   "part": 27
+  },
+  {
+   "start": 650.534,
+   "end": 662.422,
+   "show": "This matters because agentic tools automate target discovery and lateral movement at machine speed, shrinking the window between patch release and active exploitation to 24 hours.",
+   "part": 27
+  },
+  {
+   "start": 662.672,
+   "end": 670.456,
+   "show": "That pace outstrips traditional government patching cycles while lowering the technical barrier for state proxies and criminal crews alike.",
+   "part": 27
+  },
+  {
+   "start": 670.706,
+   "end": 681.501,
+   "show": "Meanwhile, routing military munitions tracking or national benefits through shared cloud hubs and common open-source tools magnifies the fallout from a single missed update.",
+   "part": 27
+  },
+  {
+   "start": 681.751,
+   "end": 692.072,
+   "show": "Watch whether investigators attribute these breaches to state actors and whether allies enforce Switzerland's 24-hour patching standard for internet-facing systems.",
+   "part": 27
+  },
+  {
+   "start": 693.122,
+   "end": 701.394,
+   "show": "For today's story worth reading in depth, look at Reuters on Washington pressing Venezuela and Iraq to consider leaving OPEC.",
+   "part": 28
+  },
+  {
+   "start": 701.644,
+   "end": 712.834,
+   "show": "Published just before Sunday's OPEC+ meeting, it shows how U.S. energy diplomacy and Saudi intervention directly shape global oil supply and inflation.",
+   "part": 28
+  },
+  {
+   "start": 713.084,
+   "end": 715.452,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.842
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.842,
+   "end": 35.479
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.479,
+   "end": 57.633
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 57.633,
+   "end": 78.993
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 78.993,
+   "end": 126.916
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 126.916,
+   "end": 148.635
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 148.635,
+   "end": 170.027
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 170.027,
+   "end": 192.776
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 192.776,
+   "end": 215.049
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 215.049,
+   "end": 238.9
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 238.9,
+   "end": 260.503
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 260.503,
+   "end": 281.457
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 281.457,
+   "end": 302.529
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 302.529,
+   "end": 324.405
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 324.405,
+   "end": 345.284
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 345.284,
+   "end": 366.904
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 366.904,
+   "end": 391.215
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 391.215,
+   "end": 413.542
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 413.542,
+   "end": 436.491
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 436.491,
+   "end": 458.951
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 458.951,
+   "end": 480.278
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 480.278,
+   "end": 515.099
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 515.099,
+   "end": 537.301
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 537.301,
+   "end": 559.534
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 559.534,
+   "end": 582.666
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 582.666,
+   "end": 605.794
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 605.794,
+   "end": 627.178
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 627.178,
+   "end": 693.122
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 693.122,
+   "end": 715.452
+  }
+ ],
+ "made_at": "2026-11-28T18:23:14"
+}
