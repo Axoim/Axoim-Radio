@@ -1,0 +1,1973 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Ukraine, Russia Back Holiday Truce; Blast Rocks Serbia",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It is Saturday, December twelfth.",
+   "show": "Good morning, this is Axoim Radio. It's Saturday, December 12."
+  },
+  {
+   "say": "In part one, we cover world, business, and technology news along with overnight markets and regional updates.",
+   "show": "In part one, we cover world, business, and technology news along with overnight markets and regional updates."
+  },
+  {
+   "say": "In part two, we turn to our daily intelligence brief on war and conflict.",
+   "show": "In part two, we turn to our daily intelligence brief on war and conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Ukraine, Russia Back Holiday Truce",
+   "points": [
+    "Putin and Zelensky signal support for holiday truces",
+    "Three thousand four hundred four prisoner swap discussed",
+    "Twenty-nine killed across Ukraine in Friday strikes"
+   ],
+   "details": [
+    "Following separate calls with U.S. President Donald Trump, Russia and Ukraine signaled openness to holiday ceasefires around New Year and Orthodox Christmas.",
+    "Trump said discussions included exchanging 3,404 prisoners, or 1,702 from each side, though Zelensky said teams must finalize terms.",
+    "Even as talks progressed, Russian bus strikes in Zaporizhzhia and a car bomb in Kyiv killed 29 people on Friday."
+   ],
+   "lines": [
+    {
+     "say": "Ukraine and Russia have both signaled support for holiday ceasefires backed by U S President Donald Trump.",
+     "show": "Ukraine and Russia have both signaled support for holiday ceasefires backed by U.S. President Donald Trump."
+    },
+    {
+     "say": "Trump said Russian President Vladimir Putin agreed to pauses around New Year and Orthodox Christmas, while talks cover a three thousand four hundred four prisoner swap.",
+     "show": "Trump said Russian President Vladimir Putin agreed to pauses around New Year and Orthodox Christmas, while talks cover a 3,404-prisoner swap."
+    },
+    {
+     "say": "Ukrainian President Volodymyr Zelensky welcomed the proposal but said teams must still finalize details, as Friday attacks across Ukraine killed twenty nine people.",
+     "show": "Ukrainian President Volodymyr Zelensky welcomed the proposal but said teams must still finalize details, as Friday attacks across Ukraine killed 29 people."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "site": "BBC News",
+    "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Blast at Serbian Explosives Plant",
+   "points": [
+    "Explosion rocks Prva Iskra plant near Belgrade",
+    "Over six hundred injured; fatalities confirmed",
+    "Town of Baric evacuated amid contamination fears"
+   ],
+   "details": [
+    "The overnight blast at around 3:30 a.m. local time registered as a magnitude 2.8 tremor southwest of Belgrade.",
+    "Authorities confirmed fatalities including a firefighter and said between 600 and 700 people were injured, among them 60 children.",
+    "Officials evacuated Baric and warned residents not to drink tap water while Defense Minister Bratislav Gasic declined to rule out sabotage."
+   ],
+   "lines": [
+    {
+     "say": "A massive explosion tore through the Prva Iskra defense explosives factory near Belgrade around three thirty A M local time Saturday.",
+     "show": "A massive explosion tore through the Prva Iskra defense explosives factory near Belgrade around 3:30 a.m. local time Saturday."
+    },
+    {
+     "say": "Serbian authorities confirmed fatalities, including one firefighter, and said six hundred to seven hundred people were injured, among them sixty children.",
+     "show": "Serbian authorities confirmed fatalities, including one firefighter, and said 600 to 700 people were injured, among them 60 children."
+    },
+    {
+     "say": "Officials evacuated the nearby town of Baric and warned residents against drinking tap water while investigators examine the cause.",
+     "show": "Officials evacuated the nearby town of Baric and warned residents against drinking tap water while investigators examine the cause."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+     "title": "Serbia live: Blasts tear through Serbia explosives factory, killing several",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "site": "NPR",
+    "description": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x3937+0+365/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Eisenkot Sworn In as Israeli PM",
+   "points": [
+    "Knesset ousts Netanyahu in 58-to-50 vote",
+    "New leader chairs first cabinet meeting Friday",
+    "Trump congratulates Eisenkot; envoy plans exit"
+   ],
+   "details": [
+    "Former military chief Gadi Eisenkot took office as Israel's 15th prime minister after his minority coalition won 58 votes with 11 abstentions.",
+    "At his first cabinet meeting on Friday, Eisenkot pledged to curb West Bank settler violence and pursue U.S.-backed Gaza ceasefire talks.",
+    "President Trump congratulated Eisenkot by phone, while Israeli ambassador to Washington Yechiel Leiter announced plans to step down."
+   ],
+   "lines": [
+    {
+     "say": "Former military chief Gadi Eisenkot has taken office as Israel's new prime minister, ending Benjamin Netanyahu's nineteen years in power.",
+     "show": "Former military chief Gadi Eisenkot has taken office as Israel's new prime minister, ending Benjamin Netanyahu's 19 years in power."
+    },
+    {
+     "say": "Eisenkot chaired his first cabinet meeting on Friday after winning a fifty eight to fifty Knesset confidence vote with Arab coalition abstentions.",
+     "show": "Eisenkot chaired his first cabinet meeting on Friday after winning a 58-to-50 Knesset confidence vote with Arab coalition abstentions."
+    },
+    {
+     "say": "He pledged to curb West Bank settler violence and pursue U S backed Gaza talks, as President Trump called to offer congratulations.",
+     "show": "He pledged to curb West Bank settler violence and pursue U.S.-backed Gaza talks, as President Trump called to offer congratulations."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+    "site": "NPR",
+    "description": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4115x2315+0+214/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Fa5%2F1636c2ba44b7a39e6f8f5f6fc8e4%2Fgettyimages-2308585772.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets Overnight: Tech Mixed, Oil Drops",
+   "points": [
+    "S&P 500 up 0.28% and Nasdaq up 1.09% Friday",
+    "Asian tech rout hits KOSPI and Nikkei 225",
+    "Brent falls 6% to $84.77; 10-year yield near 4.9%"
+   ],
+   "details": [
+    "At Friday's close in New York, the S&P 500 reached 7,066.17 and the Nasdaq hit 23,587.96, though the Dow slipped 0.31% to 48,993.88.",
+    "Earlier in Asia, South Korea's KOSPI fell 5.4% and Japan's Nikkei 225 dropped 3.8%, while Europe's STOXX 600 lost 0.6%.",
+    "Brent settled down 6% at $84.77, WTI fell 5.75% to $77.20, gold closed at $3,743.70, and U.S. 10-year yields ended near 4.9%."
+   ],
+   "lines": [
+    {
+     "say": "Wall Street closed mixed on Friday as the S and P five hundred gained zero point two eight percent and the Nasdaq rose one point zero nine percent.",
+     "show": "Wall Street closed mixed on Friday as the S&P 500 gained 0.28% and the Nasdaq rose 1.09%."
+    },
+    {
+     "say": "Still, the Dow fell zero point three one percent, Toronto's T S X dropped zero point three eight percent, and Europe's Stoxx six hundred lost zero point six percent.",
+     "show": "Still, the Dow fell 0.31%, Toronto's TSX dropped 0.38%, and Europe's STOXX 600 lost 0.6%."
+    },
+    {
+     "say": "Earlier in Asia, Seoul's Kospi sank five point four percent and Tokyo's Nikkei fell three point eight percent on tech and rate concerns.",
+     "show": "Earlier in Asia, Seoul's KOSPI sank 5.4% and Tokyo's Nikkei fell 3.8% on tech and rate concerns."
+    },
+    {
+     "say": "Brent crude fell six percent to eighty four dollars and seventy seven cents, gold settled at three thousand seven hundred forty three dollars seventy cents, and U S ten year yields hovered near four point nine percent.",
+     "show": "Brent crude fell 6% to $84.77, gold settled at $3,743.70, and U.S. 10-year yields hovered near 4.9%."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+   "sources": [
+    {
+     "url": "https://www.thejakartapost.com/business/2026/12/11/tech-leads-fresh-rout-across-asian-markets-as-ai-fears-grow",
+     "title": "Tech leads fresh rout across Asian markets as AI fears grow",
+     "site": "The Jakarta Post"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+    "title": "Oil price falls to lowest since August on Iran war peace hopes",
+    "site": "BBC News",
+    "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Oil Drops on Iran Peace Hopes",
+   "points": [
+    "Crude settles at lowest level since August",
+    "U.S. House votes to curb Iran military action",
+    "Sticky inflation keeps central banks hawkish"
+   ],
+   "details": [
+    "Brent crude settled at $84.77 a barrel and WTI at $77.20 on Friday as traders unwound geopolitical risk premiums.",
+    "The sell-off followed Israel's government change and a narrow 213-to-208 U.S. House vote backing limits on unauthorized action against Iran.",
+    "Meanwhile, 3.7% November U.S. inflation kept Fed tightening in focus after recent hikes in Washington and Ottawa."
+   ],
+   "lines": [
+    {
+     "say": "Crude oil dropped to its lowest settlement since August on Friday after political shifts raised hopes of deescalation with Iran.",
+     "show": "Crude oil dropped to its lowest settlement since August on Friday after political shifts raised hopes of de-escalation with Iran."
+    },
+    {
+     "say": "The sell off followed Benjamin Netanyahu's ouster in Israel and a narrow U S House vote supporting limits on unauthorized military action against Iran.",
+     "show": "The sell-off followed Benjamin Netanyahu's ouster in Israel and a narrow U.S. House vote supporting limits on unauthorized military action against Iran."
+    },
+    {
+     "say": "At the same time, sticky U S inflation of three point seven percent in November kept traders focused on tighter global monetary policy.",
+     "show": "At the same time, sticky U.S. inflation of 3.7% in November kept traders focused on tighter global monetary policy."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+    "title": "Oil price falls to lowest since August on Iran war peace hopes",
+    "site": "BBC News",
+    "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Stellantis Brampton Deal & AI Costs",
+   "points": [
+    "Stellantis keeps Brampton plant in C$477M deal",
+    "NHS Palantir software contract triples to £570M",
+    "Broadcom jumps 8.7% while Nscale weighs asset sale"
+   ],
+   "details": [
+    "Ottawa, Ontario, Stellantis, and Unifor agreed Friday to cancel the sale of the Brampton assembly plant via C$477 million in three-year funding.",
+    "In Britain, BBC reporting showed the National Health Service's software contract with Palantir has grown from £163 million to £570 million.",
+    "In AI infrastructure, Broadcom surged 8.72% on chip demand while Nscale reportedly weighed selling a West Virginia data center project."
+   ],
+   "lines": [
+    {
+     "say": "In corporate news, Britain's National Health Service software deal with Palantir has tripled in value from one hundred sixty three million pounds to five hundred seventy million pounds.",
+     "show": "In corporate news, Britain's National Health Service software deal with Palantir has tripled in value from £163 million to £570 million."
+    },
+    {
+     "say": "In Canada, Stellantis canceled plans to sell its Brampton assembly plant under a four hundred seventy seven million Canadian dollar three year government funding deal.",
+     "show": "In Canada, Stellantis canceled plans to sell its Brampton assembly plant under a C$477 million three-year government funding deal."
+    },
+    {
+     "say": "Meanwhile, chipmaker Broadcom jumped eight point seven percent on Friday, even as Nvidia backed Nscale reportedly weighed selling a major West Virginia data center site.",
+     "show": "Meanwhile, chipmaker Broadcom jumped 8.7% on Friday, even as Nvidia-backed Nscale reportedly weighed selling a major West Virginia data center site."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDOuqpR6WKXKWjdqcBWOcUF9fA6CsbnJ8lLlsh_fUtUQ0JjVZokZLrV2sj0p8lRECl64eHtOxq98807rlHGpyEhnLs-k8r6vGFqnXnE7Ol34DEfK3s8jgKuEJOc0Hk841EbFkZl3P0pBK9M-TF7-R_EhLZaWxFQUPquDDqS9jOvzNy",
+     "title": "Stellantis reverses Brampton plant sale under C$477M deal",
+     "site": "CBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
+    "title": "NHS contract with Palantir to cost three times original estimate",
+    "site": "BBC News",
+    "description": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Nvidia CEO Testimony Angers Lawmakers",
+   "points": [
+    "Huang apologizes over China security judgment",
+    "Lawmakers slam Nvidia over leaky supply chains",
+    "Report says Trump ties slowed Megaspeed probe"
+   ],
+   "details": [
+    "In classified Capitol Hill interviews, Nvidia CEO Jensen Huang apologized for poor judgment regarding ties to a former Megaspeed executive and device security in China.",
+    "Despite pledging tighter controls on upcoming Vera Rubin chips, Representatives Josh Gottheimer and Jim Himes criticized his testimony as inadequate.",
+    "CBS News reported Friday night that Commerce staff said Huang's ties to President Trump slowed probes into Singapore firm Megaspeed before its November blacklisting."
+   ],
+   "lines": [
+    {
+     "say": "Nvidia chief executive Jensen Huang faces sharp backlash in Washington after classified Capitol Hill testimony over restricted A I chips reaching China.",
+     "show": "Nvidia CEO Jensen Huang faces sharp backlash in Washington after classified Capitol Hill testimony over restricted AI chips reaching China."
+    },
+    {
+     "say": "Huang apologized for poor security judgment involving a former executive at Singapore firm Megaspeed and promised tighter controls on upcoming Vera Rubin chips.",
+     "show": "Huang apologized for poor security judgment involving a former executive at Singapore firm Megaspeed and promised tighter controls on upcoming Vera Rubin chips."
+    },
+    {
+     "say": "Lawmakers slammed his answers as inadequate, while C B S News reported Huang's White House clout slowed Commerce Department action before Megaspeed's blacklisting.",
+     "show": "Lawmakers slammed his answers as inadequate, while CBS News reported Huang's White House clout slowed Commerce Department action before Megaspeed's blacklisting."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+     "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+     "site": "BBC Tech"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "site": "BBC News",
+    "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Airline & GitHub Breaches, Amodei Honor",
+   "points": [
+    "Apexx breach hits 575,000 Ryanair and Jet2 flyers",
+    "Six-country immigration flaw leaks VIP passports",
+    "GitHub widens breach scope; Time honors Amodei"
+   ],
+   "details": [
+    "A breach at London payment processor Apexx compromised names, contact details, and bookings for roughly 500,000 Ryanair and 75,000 Jet2 passengers.",
+    "An ethical hacker uncovered flaws across six nations' immigration systems that exposed passport data for figures including Prince Harry and Sam Altman.",
+    "Separately, GitHub confirmed its May supply-chain breach exposed 4,300 internal repositories, while Time named Anthropic CEO Dario Amodei Person of the Year."
+   ],
+   "lines": [
+    {
+     "say": "A breach at London payment processor Apexx has exposed personal and booking records for five hundred seventy five thousand Ryanair and Jet Two passengers.",
+     "show": "A breach at London payment processor Apexx has exposed personal and booking records for 575,000 Ryanair and Jet2 passengers."
+    },
+    {
+     "say": "Separately, an ethical hacker revealed immigration system flaws across six nations that exposed passport data for public figures including Prince Harry and Sam Altman.",
+     "show": "Separately, an ethical hacker revealed immigration system flaws across six nations that exposed passport data for public figures including Prince Harry and Sam Altman."
+    },
+    {
+     "say": "GitHub also expanded its May supply chain breach estimate to four thousand three hundred internal repositories, while Time named Anthropic leader Dario Amodei Person of the Year.",
+     "show": "GitHub also expanded its May supply-chain breach estimate to 4,300 internal repositories, while Time named Anthropic leader Dario Amodei Person of the Year."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+     "site": "BBC Tech"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+     "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+     "title": "Who is Time Person of The Year Dario Amodei?",
+     "site": "BBC Tech"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "site": "BBC News",
+    "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Modi Visit & Brampton Deal",
+   "points": [
+    "Modi arrives in Toronto ahead of Ottawa talks",
+    "Carney cites stalled U.S. trade negotiations",
+    "Bank of Canada adopts FAPI 2.0 banking standard"
+   ],
+   "details": [
+    "Indian Prime Minister Narendra Modi addressed over 15,000 supporters in Toronto on Friday before Saturday trade talks with Prime Minister Mark Carney, amid Sikh protests.",
+    "Carney noted there has been no progress in U.S.-Canada trade talks since last month while Ottawa moved to expand foreign intelligence capabilities.",
+    "Meanwhile, the Bank of Canada adopted the FAPI 2.0 security framework for consumer-driven banking as the Canadian dollar traded near 69.55 U.S. cents."
+   ],
+   "lines": [
+    {
+     "say": "Canada: Indian Prime Minister Narendra Modi arrived in Toronto on Friday ahead of Ottawa talks with Mark Carney targeting seventy billion Canadian dollars in trade by two thousand thirty.",
+     "show": "Canada: Indian Prime Minister Narendra Modi arrived in Toronto on Friday ahead of Ottawa talks with Mark Carney targeting C$70 billion in trade by 2030."
+    },
+    {
+     "say": "Carney skipped Modi's Toronto rally as Sikh demonstrators protested over the two thousand twenty three killing of activist Hardeep Singh Nijjar.",
+     "show": "Carney skipped Modi's Toronto rally as Sikh demonstrators protested over the 2023 killing of activist Hardeep Singh Nijjar."
+    },
+    {
+     "say": "Carney also reported no progress in U S trade talks since last month, while the Bank of Canada adopted a new open banking security standard.",
+     "show": "Carney also reported no progress in U.S. trade talks since last month, while the Bank of Canada adopted a new open-banking security standard."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEreHti5GCfCFBq29YI9gVrsa2cO_X42xFlCaqnSrnGD1-uRkH4zAZA4tek0M4bI2dFASqzCeycOUVStccf1UD9kkPLQhdiMkH62I8JsNeG6S2sdjJDRlewvn-toVU5bhOUYz9JYfZ508Bo6vTkxwnVhVVTiQ0Udt5-lLpqeZCt-f7xBnE2JR0mtdXI580Vr5wD_5-yYatoZpmhHZaa8v8OJkU=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGST9_bm-QzrP2B6A7j-eokC6aqpV_Gm6JDcPRXiPvkDB7TLyqFGcz25NFMGZF2gI8Bct1HwNT4aKKfZyVDSWxPMioHurjsDaDfGX1P6xl0Xgbx",
+     "title": "Bank of Canada adopts FAPI 2.0 security profile for consumer-driven banking",
+     "site": "Bank of Canada"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEreHti5GCfCFBq29YI9gVrsa2cO_X42xFlCaqnSrnGD1-uRkH4zAZA4tek0M4bI2dFASqzCeycOUVStccf1UD9kkPLQhdiMkH62I8JsNeG6S2sdjJDRlewvn-toVU5bhOUYz9JYfZ508Bo6vTkxwnVhVVTiQ0Udt5-lLpqeZCt-f7xBnE2JR0mtdXI580Vr5wD_5-yYatoZpmhHZaa8v8OJkU=",
+    "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+    "site": "Al Jazeera",
+    "description": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_1106-1797021416.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Shutdown Averted, Mosque Attack",
+   "points": [
+    "Senate passes stopgap bill through March 19",
+    "Targeted shooting kills one at Milwaukee mosque",
+    "House backs nonbinding measure on Iran war powers"
+   ],
+   "details": [
+    "The U.S. Senate passed a funding bill before Friday's midnight deadline, sending it to President Trump to keep federal agencies open until March 19, 2027.",
+    "In Milwaukee, a 19-year-old wearing ballistic armor with a swastika killed volunteer David Alston and wounded another person outside a mosque before being shot dead by a guard.",
+    "On Capitol Hill, the House voted 213 to 208 for a nonbinding resolution seeking to restrict unauthorized U.S. military action against Iran."
+   ],
+   "lines": [
+    {
+     "say": "U S A: The Senate passed a stopgap funding bill ahead of Friday's midnight deadline, sending it to President Trump to keep federal agencies open through March nineteenth.",
+     "show": "USA: The Senate passed a stopgap funding bill ahead of Friday's midnight deadline, sending it to President Trump to keep federal agencies open through March 19."
+    },
+    {
+     "say": "In Wisconsin, police say a nineteen year old gunman carried out a targeted attack outside a Milwaukee mosque during Friday prayers, killing one volunteer before an armed guard shot him.",
+     "show": "In Wisconsin, police say a 19-year-old gunman carried out a targeted attack outside a Milwaukee mosque during Friday prayers, killing one volunteer before an armed guard shot him."
+    },
+    {
+     "say": "Separately, the U S House narrowly passed a nonbinding two hundred thirteen to two hundred eight resolution urging limits on unauthorized military action against Iran.",
+     "show": "Separately, the U.S. House narrowly passed a nonbinding 213-to-208 resolution urging limits on unauthorized military action against Iran."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+     "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "title": "Senate passes funding bill to avert US government shutdown",
+    "site": "BBC News",
+    "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Nikkei Drops, BoJ Hike Looms",
+   "points": [
+    "Nikkei 225 plunges 3.8% on global AI sell-off",
+    "Economists expect BoJ hike to 1.5% next week",
+    "Nissan plans $1.4B U.S. hybrid vehicle investment"
+   ],
+   "details": [
+    "The Nikkei 225 closed down 3.8% at 57,564.61 on Friday as memory maker Kioxia fell more than 7%.",
+    "A Reuters poll of 70 economists and Japanese media reports indicate the Bank of Japan will raise rates to 1.5% next week, a 31-year high.",
+    "Separately, Nissan announced a $1.4 billion investment across U.S. plants in Mississippi and Tennessee to build hybrid SUVs and pickups."
+   ],
+   "lines": [
+    {
+     "say": "Japan: Tokyo's Nikkei two two five fell three point eight percent on Friday to fifty seven thousand five hundred sixty four, led by sharp declines in chip stocks.",
+     "show": "Japan: Tokyo's Nikkei 225 fell 3.8% on Friday to 57,564, led by sharp declines in chip stocks."
+    },
+    {
+     "say": "Reports from Yomiuri and a Reuters poll of seventy economists say the Bank of Japan is poised to raise rates to one point five percent next week, a thirty one year high.",
+     "show": "Reports from Yomiuri and a Reuters poll of 70 economists say the Bank of Japan is poised to raise rates to 1.5% next week, a 31-year high."
+    },
+    {
+     "say": "With the yen trading near one hundred sixty one point six to the dollar, Nissan also unveiled a one point four billion dollar U S hybrid vehicle investment.",
+     "show": "With the yen trading near 161.6 to the dollar, Nissan also unveiled a $1.4 billion U.S. hybrid vehicle investment."
+    }
+   ],
+   "url": "https://www.thejakartapost.com/business/2026/12/11/tech-leads-fresh-rout-across-asian-markets-as-ai-fears-grow",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDfIM5fISmb9zxfm83AD_v6Yi8iWajGHMjqbgjoJdKhmf6RiHyMdLOOn3pPYNNkvDt7uzP015ptUufJ_SxR1tno3N7ElXCBPz3p-sp0VaveDghkdVZDwt0wKhVmxnJBaKSLbHQ5BW3xQZXjtyeiDskWgPLu7jNYQ==",
+     "title": "BOJ poised to raise policy rate to 1.5% next week",
+     "site": "Yomiuri Shimbun"
+    }
+   ],
+   "link": {
+    "url": "https://www.thejakartapost.com/business/2026/12/11/tech-leads-fresh-rout-across-asian-markets-as-ai-fears-grow",
+    "title": "Tech leads fresh rout across Asian markets as AI fears grow - Markets - The Jakarta Post",
+    "site": "The Jakarta Post",
+    "description": "Technology led sharp losses across Asian markets Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.",
+    "image": "https://img.jakpost.net/c/2026/12/11/2026_12_11_182507_1796957977._large.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: October GDP Stalls, NHS AI Costs",
+   "points": [
+    "UK economy posts 0.0% growth in October",
+    "RAF unveils £3.85B Typhoon maintenance deal",
+    "Acorn Computers co-founder Chris Curry dies"
+   ],
+   "details": [
+    "Office for National Statistics data showed October GDP was flat after services slipped 0.1%, though three-month growth held at 0.6%.",
+    "The Royal Air Force announced a £3.85 billion Typhoon maintenance contract integrating AI and lasers, alongside news of Palantir's £570 million NHS deal.",
+    "British computing pioneer Chris Curry, co-founder of Acorn Computers, died at age 80 as Ofcom also proposed social-media age checks."
+   ],
+   "lines": [
+    {
+     "say": "U K: Official figures released Friday showed the British economy stalled with zero point zero percent growth in October as services dipped zero point one percent.",
+     "show": "UK: Official figures released Friday showed the British economy stalled with 0.0% growth in October as services dipped 0.1%."
+    },
+    {
+     "say": "Still, three month growth held at zero point six percent, aided by A I linked services, while the Royal Air Force unveiled a three point eight five billion pound Typhoon deal.",
+     "show": "Still, three-month growth held at 0.6%, aided by AI-linked services, while the Royal Air Force unveiled a £3.85 billion Typhoon deal."
+    },
+    {
+     "say": "Separately, Acorn Computers co founder Chris Curry died at eighty, and regulator Ofcom proposed new social media age checks.",
+     "show": "Separately, Acorn Computers co-founder Chris Curry died at 80, and regulator Ofcom proposed new social-media age checks."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+     "title": "GDP monthly estimate, UK: October 2026",
+     "site": "ONS"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+     "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+     "site": "BBC Tech"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+    "title": "UK economy stalls in October but overall growth robust",
+    "site": "BBC News",
+    "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Domestic Demand Tops 2027 Plan",
+   "points": [
+    "Work conference prioritizes household consumption",
+    "China marks 25 years in WTO with $1.16T surplus",
+    "Beijing cancels 262M yuan in Ethiopian loans"
+   ],
+   "details": [
+    "Readouts from China's Central Economic Work Conference placed raising household incomes, boosting consumption, and cutting interest rates first for 2027.",
+    "As Beijing marked 25 years since WTO accession on December 11, official data showed its trade surplus has reached a record $1.16 trillion ahead of a January 10 U.S. truce deadline.",
+    "In Africa, China signed an agreement in Addis Ababa canceling 262 million yuan across four interest-free loans to Ethiopia."
+   ],
+   "lines": [
+    {
+     "say": "China: Readouts from Beijing's annual economic work conference put expanding domestic demand, raising household incomes, and cutting interest rates at the top of next year's agenda.",
+     "show": "China: Readouts from Beijing's annual economic work conference put expanding domestic demand, raising household incomes, and cutting interest rates at the top of next year's agenda."
+    },
+    {
+     "say": "Marking twenty five years in the World Trade Organization, Beijing posted a record one point one six trillion dollar trade surplus ahead of a January tenth U S truce deadline.",
+     "show": "Marking 25 years in the World Trade Organization, Beijing posted a record $1.16 trillion trade surplus ahead of a January 10 U.S. truce deadline."
+    },
+    {
+     "say": "Overseas, China also signed an agreement in Addis Ababa canceling two hundred sixty two million yuan in interest free loans to Ethiopia.",
+     "show": "Overseas, China also signed an agreement in Addis Ababa canceling 262 million yuan in interest-free loans to Ethiopia."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg8kHPLujdUjxAbAzXZo3dLp5Q-NIaxKiP3pAzOEJLLMeT9NOIby9JoyUjJXOIsWhITw_x-a08YwuIHXEWBz2OtSgUT_VsmAoUmCVikjAvUD865DT7QdCgmrJ0f2HY80fXE3iERVuRQ0hP_QAhboByl-VvRRkI8BGFt_ZkJ9a5Mi7qC732ArDlj6REJYoGYlcZBmI_efGrAJeVG0U=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7Cx3RGyDIzCTEzeDTyoUf2PBF2j_ec2FeKCzNeaEzTDF-XV028OU6c1X44bfo3hBW3ygYWJX2Orq_Z5aYs7vp_CSjd6L6Aw8LbL7oYB1rHik7NALKO3PXST6D2r7StD4_Tdu66YIbtqWpl7KI0wMhxmn18DPDedj4nRdFFtps9vjtishQ5Ir7WPPToVndEl8nnWgiW5XdspBEJ64M3vYNzD5ySYO-sWS5FOPHV8hT",
+     "title": "China marks 25 years in WTO with record surplus",
+     "site": "The Daily Star"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg8kHPLujdUjxAbAzXZo3dLp5Q-NIaxKiP3pAzOEJLLMeT9NOIby9JoyUjJXOIsWhITw_x-a08YwuIHXEWBz2OtSgUT_VsmAoUmCVikjAvUD865DT7QdCgmrJ0f2HY80fXE3iERVuRQ0hP_QAhboByl-VvRRkI8BGFt_ZkJ9a5Mi7qC732ArDlj6REJYoGYlcZBmI_efGrAJeVG0U=",
+    "title": "Daily Buzz: 11 December 2026",
+    "site": "City News Service",
+    "description": "A quick look at the market, economic and business news making headlines in China.",
+    "image": "https://obj.shine.cn/files/2026/12/11/ac3b76f7-54bb-4642-8954-447962381898_0.jpeg",
+    "icon": "https://www.citynewsservice.cn/favicon.ico"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Serbia Blast & France Budget",
+   "points": [
+    "Balkans: Belgrade plant blast forces evacuations",
+    "France: PM Lecornu survives confidence votes",
+    "Netherlands: Rotterdam hydrogen fire probed"
+   ],
+   "details": [
+    "In the Balkans, Serbia declared an emergency in Obrenovac and evacuated Baric after Saturday's deadly blasts at the Prva Iskra explosives plant.",
+    "In France, Prime Minister Sebastien Lecornu survived two no-confidence votes on Friday to advance the 2027 budget as November inflation hit 3.1%.",
+    "In the Netherlands, police are investigating possible deliberate arson in a high-pressure hydrogen pipeline fire at Rotterdam's Maasvlakte port."
+   ],
+   "lines": [
+    {
+     "say": "Europe: Beyond the deadly Serbia factory blast, French Prime Minister Sebastien Lecornu survived two no confidence votes on Friday to advance next year's budget.",
+     "show": "Europe: Beyond the deadly Serbia factory blast, French Prime Minister Sebastien Lecornu survived two no-confidence votes on Friday to advance next year's budget."
+    },
+    {
+     "say": "Meanwhile, Eurozone third quarter growth was confirmed at zero point four percent as November inflation in France hit three point one percent.",
+     "show": "Meanwhile, Eurozone third-quarter growth was confirmed at 0.4% as November inflation in France hit 3.1%."
+    },
+    {
+     "say": "In the Netherlands, police are investigating whether a major hydrogen pipeline fire at Rotterdam's Maasvlakte port was set deliberately.",
+     "show": "In the Netherlands, police are investigating whether a major hydrogen pipeline fire at Rotterdam's Maasvlakte port was set deliberately."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVR07QF6K63hAAkP7CDuIQ9lrKN-XaC1bJF3oNVfyT9iDlv94jZc2GcbiJXrEUgAuR1ezPSvOrfMF2CD1G3gDszAobstj3aUkD_zkYecSxf2phfZN6nIjdbsWduLWLrvXTDwNefM4Wj2mDgVA8m5ZafWDyFIJr8GWJdrABsQ1Sk3EHEYvwVg==",
+     "title": "French PM survives no-confidence votes on 2027 budget",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+    "title": "Several killed, hundreds injured as blasts rock Serbia explosives factory",
+    "site": "Al Jazeera",
+    "description": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1d0aea-1797065450.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Gaza, Taiz",
+   "points": [
+    "Gaza: Strikes kill five including pregnant woman",
+    "Yemen: Houthis cut Taiz telecoms and tighten siege",
+    "Lebanon: Hezbollah supporters close Beirut roads"
+   ],
+   "details": [
+    "In Gaza, Israeli strikes reported Saturday killed five Palestinians including a pregnant woman and her husband, while Israel said it killed a militant commander.",
+    "In Yemen, Houthi forces sealed the last access checkpoint to Taiz and cut internet and telecom links, isolating roughly 1.6 million residents.",
+    "In Lebanon, Hezbollah supporters blocked streets in Beirut overnight ahead of a planned Saturday demonstration."
+   ],
+   "lines": [
+    {
+     "say": "Middle East and North Africa: Israeli attacks in Gaza reported Saturday killed five Palestinians, including a pregnant woman and her husband, while Israel said it targeted a militant commander.",
+     "show": "Middle East & North Africa: Israeli attacks in Gaza reported Saturday killed five Palestinians, including a pregnant woman and her husband, while Israel said it targeted a militant commander."
+    },
+    {
+     "say": "In Yemen, Houthi forces tightened their seventy day siege of Taiz by sealing the last road checkpoint and cutting telecommunications.",
+     "show": "In Yemen, Houthi forces tightened their 70-day siege of Taiz by sealing the last road checkpoint and cutting telecommunications."
+    },
+    {
+     "say": "In the Gulf, the Saudi led coalition said it intercepted two Houthi drones on Friday, while Hezbollah supporters closed roads in Beirut overnight.",
+     "show": "In the Gulf, the Saudi-led coalition said it intercepted two Houthi drones on Friday, while Hezbollah supporters closed roads in Beirut overnight."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+     "title": "Houthis cut Taiz communications: What's happening in Yemen's besieged city?",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+    "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+    "site": "Al Jazeera",
+    "description": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Eritrea, DRC Ebola",
+   "points": [
+    "Horn: Eritrea threatens UK visa retaliation",
+    "Central Africa: DRC Ebola passes 13,037 cases",
+    "West & South: Nigerian abductions, South Sudan hunger"
+   ],
+   "details": [
+    "Eritrea warned of reciprocal steps after Britain suspended Eritrean visitor visas, while a Somali military helicopter crash killed 13 amid Baidoa clashes.",
+    "In DR Congo, confirmed Ebola cases reached 13,037 with 6,495 deaths as fighting near displacement camps hampered response teams.",
+    "Gunmen abducted 25 students and killed a teacher in north-central Nigeria, while the UN warned 8.7 million in South Sudan face acute hunger in 2027."
+   ],
+   "lines": [
+    {
+     "say": "Sub Saharan Africa: Eritrea threatened reciprocal measures against Britain over a visitor visa ban, while a Somali military helicopter crash killed all thirteen aboard.",
+     "show": "Sub-Saharan Africa: Eritrea threatened reciprocal measures against Britain over a visitor visa ban, while a Somali military helicopter crash killed all 13 aboard."
+    },
+    {
+     "say": "In Central Africa, confirmed Ebola cases in the Democratic Republic of the Congo topped thirteen thousand thirty seven with nearly six thousand five hundred deaths.",
+     "show": "In Central Africa, confirmed Ebola cases in the Democratic Republic of the Congo topped 13,037 with nearly 6,500 deaths."
+    },
+    {
+     "say": "Elsewhere, gunmen abducted twenty five students in Nigeria, the U N warned of severe hunger in South Sudan, and Al Jazeera profiled a lawyer fleeing Madagascar.",
+     "show": "Elsewhere, gunmen abducted 25 students in Nigeria, the UN warned of severe hunger in South Sudan, and Al Jazeera profiled a lawyer fleeing Madagascar."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
+     "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "site": "BBC News",
+    "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Maldives Cyclone",
+   "points": [
+    "Indian Ocean: Cyclone Kaani hits Maldives",
+    "South Asia: Pakistan keeps Afghan border closed",
+    "Central Asia: Over 23,500 tied to Ukraine war dead"
+   ],
+   "details": [
+    "Cyclone Kaani became the first cyclone to strike the Maldives since 1878, forcing evacuations of roughly 5,000 people after triggering floods in Sri Lanka.",
+    "Following a militant attack on Reko Diq and cross-border airstrikes, Pakistan kept its Afghan border shut as India criticized Islamabad at the UN.",
+    "BBC Russia data cited Friday identified 23,592 people born in Central Asia among confirmed Russian military deaths in Ukraine."
+   ],
+   "lines": [
+    {
+     "say": "South and Central Asia: Cyclone Kaani struck the Maldives on Friday with winds up to one hundred thirty kilometers per hour, forcing five thousand evacuations.",
+     "show": "South & Central Asia: Cyclone Kaani struck the Maldives on Friday with winds up to 130 km/h, forcing 5,000 evacuations."
+    },
+    {
+     "say": "It was the first cyclone to hit the archipelago since eighteen seventy eight, coming after heavy floods in Sri Lanka.",
+     "show": "It was the first cyclone to hit the archipelago since 1878, coming after heavy floods in Sri Lanka."
+    },
+    {
+     "say": "Meanwhile, Pakistan kept its Afghan border closed after cross border strikes, and B B C Russia data tallied over twenty three thousand Central Asian born war dead in Ukraine.",
+     "show": "Meanwhile, Pakistan kept its Afghan border closed after cross-border strikes, and BBC Russia data tallied over 23,000 Central Asian-born war dead in Ukraine."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "title": "Cyclone Kaani: Storm lashes Maldives after triggering floods in Sri Lanka",
+    "site": "BBC News",
+    "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Indonesia VP, Cyber Hits",
+   "points": [
+    "Southeast Asia: Indonesia elects new vice president",
+    "Thailand: Prime minister survives confidence vote",
+    "Pacific: Woolworths, Australia Post, Changi breached"
+   ],
+   "details": [
+    "Indonesia's parliament elected Agriculture Minister Andi Amran Sulaiman as vice president with 715 of 727 votes amid an alleged wiretap plot probe.",
+    "In Thailand, the prime minister survived a parliamentary no-confidence vote on Friday.",
+    "Major data breaches hit Australia's Woolworths and Australia Post alongside Singapore's Changi Airport, where data on 1.7 million passengers was stolen."
+   ],
+   "lines": [
+    {
+     "say": "Asia Pacific: Indonesia's parliament elected Agriculture Minister Andi Amran Sulaiman as vice president on Friday, replacing Gibran Rakabuming Raka amid an alleged wiretap probe.",
+     "show": "Asia-Pacific: Indonesia's parliament elected Agriculture Minister Andi Amran Sulaiman as vice president on Friday, replacing Gibran Rakabuming Raka amid an alleged wiretap probe."
+    },
+    {
+     "say": "Elsewhere in Southeast Asia, Thailand's prime minister survived a parliamentary no confidence vote.",
+     "show": "Elsewhere in Southeast Asia, Thailand's prime minister survived a parliamentary no-confidence vote."
+    },
+    {
+     "say": "Meanwhile, major data breaches rattled Australia's Woolworths and Australia Post as well as Singapore's Changi Airport, where records on one point seven million passengers were stolen.",
+     "show": "Meanwhile, major data breaches rattled Australia's Woolworths and Australia Post as well as Singapore's Changi Airport, where records on 1.7 million passengers were stolen."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+   "sources": [
+    {
+     "url": "https://news.az/news/indonesia-elects-new-vice-president-amid-probe-into-alleged-plot",
+     "title": "Indonesia elects new vice president amid probe into alleged plot",
+     "site": "News.az"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+    "title": "Indonesia elects new vice president as authorities probe alleged plot",
+    "site": "NPR",
+    "description": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x4280+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Haiti, Andes",
+   "points": [
+    "Caribbean: Thousands flee Haiti's Carrefour",
+    "Andes: Colombia arrests four over drone plot",
+    "Southern Cone: Brazil stocks slip, Chile reshuffles"
+   ],
+   "details": [
+    "Thousands of civilians fled Port-au-Prince's Carrefour suburb as Haitian police and Salvadoran forces battled gangs charging families to leave.",
+    "Colombia arrested four suspects over Wednesday's drone attack on President Abelardo de la Espriella's helicopter and claimed an airstrike killed 20 dissidents.",
+    "Brazil's Bovespa dropped 1.5% on oil losses while Chilean President Jose Antonio Kast carried out a cabinet reshuffle."
+   ],
+   "lines": [
+    {
+     "say": "Latin America and the Caribbean: Thousands of residents are fleeing Port au Prince's Carrefour district as Haitian police and Salvadoran troops press an anti gang offensive.",
+     "show": "Latin America & Caribbean: Thousands of residents are fleeing Port-au-Prince's Carrefour district as Haitian police and Salvadoran troops press an anti-gang offensive."
+    },
+    {
+     "say": "In the Andes, Colombia arrested four suspects over a drone attack on President Abelardo de la Espriella's helicopter and announced retaliatory airstrikes in Antioquia.",
+     "show": "In the Andes, Colombia arrested four suspects over a drone attack on President Abelardo de la Espriella's helicopter and announced retaliatory airstrikes in Antioquia."
+    },
+    {
+     "say": "Further south, Brazil's Bovespa fell one point five percent on energy losses while Chilean President Jose Antonio Kast reshuffled his cabinet.",
+     "show": "Further south, Brazil's Bovespa fell 1.5% on energy losses while Chilean President Jose Antonio Kast reshuffled his cabinet."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+    "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+    "site": "Al Jazeera",
+    "description": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Haiti-horizontal-thumb-1797067382.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine Strikes & Truce Talks",
+   "points": [
+    "Bus strikes in Zaporizhzhia kill 25 civilians",
+    "Ukraine reports 16 ballistic missiles fired Friday",
+    "Russia claims 892 drones downed overnight"
+   ],
+   "details": [
+    "Local Ukrainian officials said Russian strikes on two passenger buses in Zaporizhzhia killed 25 people and wounded 18 on Friday.",
+    "Ukraine's Air Force reported Russia launched 16 ballistic missiles alongside drones overnight into Friday, knocking out Kherson's thermal power plant.",
+    "Russia's Defense Ministry claimed it intercepted 892 Ukrainian drones overnight into Saturday, an unverified figure, as Ukraine kept hitting Russian refineries."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Alongside holiday ceasefire talks, Russian strikes on two passenger buses in Zaporizhzhia killed twenty five people on Friday.",
+     "show": "Now to part two: war and conflict. Alongside holiday ceasefire talks, Russian strikes on two passenger buses in Zaporizhzhia killed 25 people on Friday."
+    },
+    {
+     "say": "Ukraine's air force said Russia also fired sixteen ballistic missiles overnight into Friday, severely damaging Kherson's thermal power plant.",
+     "show": "Ukraine's air force said Russia also fired 16 ballistic missiles overnight into Friday, severely damaging Kherson's thermal power plant."
+    },
+    {
+     "say": "Overnight into Saturday, Russia's defense ministry claimed it downed eight hundred ninety two Ukrainian drones, an unverified count, as Kyiv continued targeting Russian refineries.",
+     "show": "Overnight into Saturday, Russia's defense ministry claimed it downed 892 Ukrainian drones, an unverified count, as Kyiv continued targeting Russian refineries."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "site": "BBC News",
+    "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Gaza, Yemen & Somalia Clashes",
+   "points": [
+    "Five killed in Gaza strikes reported Saturday",
+    "Yemen army and Houthis trade claims around Taiz",
+    "Somalia fighting kills scores; VTOL crashes"
+   ],
+   "details": [
+    "Palestinian officials reported five killed in Al-Saftawi, Gaza, while the Israeli military claimed it killed a Palestinian Islamic Jihad commander.",
+    "Yemeni government spokespeople claimed 185 to 215 Houthi fighters killed in unverified defensive battles as Houthis targeted Saudi Arabia with two intercepted drones.",
+    "In Somalia, clashes in Baidoa between federal troops and regional fighters left 40 to 100 dead this week before a military aircraft crash killed 13."
+   ],
+   "lines": [
+    {
+     "say": "In Gaza, Israeli strikes reported Saturday killed five Palestinians, including a pregnant woman and her husband, while Israel said it eliminated a militant commander.",
+     "show": "In Gaza, Israeli strikes reported Saturday killed five Palestinians, including a pregnant woman and her husband, while Israel said it eliminated a militant commander."
+    },
+    {
+     "say": "In Yemen, Houthi fighters pressed multi front assaults around besieged Taiz as government forces claimed heavy unverified Houthi casualties and Saudi defenses downed two drones.",
+     "show": "In Yemen, Houthi fighters pressed multi-front assaults around besieged Taiz as government forces claimed heavy unverified Houthi casualties and Saudi defenses downed two drones."
+    },
+    {
+     "say": "Meanwhile in Somalia, weeklong clashes in Baidoa left forty to one hundred people dead before a military helicopter crash killed thirteen aboard.",
+     "show": "Meanwhile in Somalia, weeklong clashes in Baidoa left 40 to 100 people dead before a military helicopter crash killed 13 aboard."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+     "title": "Houthis cut Taiz communications: What's happening in Yemen's besieged city?",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+    "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+    "site": "Al Jazeera",
+    "description": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Serbia Blast & Haiti Offensive",
+   "points": [
+    "Defense factory blasts injure hundreds near Belgrade",
+    "Haitian and Salvadoran forces battle Carrefour gangs",
+    "Colombia claims 20 dissidents killed in airstrike"
+   ],
+   "details": [
+    "Repeated blasts at Serbia's Prva Iskra defense explosives plant triggered emergency evacuations and damaged surrounding buildings early Saturday.",
+    "In Haiti, joint police and Salvadoran troops escalated operations launched December 2 against gang strongholds in Carrefour, displacing over 2,800 residents.",
+    "In Colombia, the government claimed an airstrike in Antioquia killed 20 FARC dissidents in retaliation for an assassination attempt, though the toll is unverified."
+   ],
+   "lines": [
+    {
+     "say": "Early Saturday blasts at Serbia's Prva Iskra defense explosives plant caused fatalities and injured hundreds while shaking the area like an earthquake.",
+     "show": "Early Saturday blasts at Serbia's Prva Iskra defense explosives plant caused fatalities and injured hundreds while shaking the area like an earthquake."
+    },
+    {
+     "say": "In Haiti, joint police and Salvadoran military forces stepped up an offensive against gangs in Carrefour, pushing over two thousand eight hundred civilians from their homes.",
+     "show": "In Haiti, joint police and Salvadoran military forces stepped up an offensive against gangs in Carrefour, pushing over 2,800 civilians from their homes."
+    },
+    {
+     "say": "And in Colombia, officials claimed a retaliatory airstrike in Antioquia killed twenty dissident fighters, a figure not independently verified.",
+     "show": "And in Colombia, officials claimed a retaliatory airstrike in Antioquia killed 20 dissident fighters, a figure not independently verified."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+     "title": "Haitians flee Carrefour, criticise gov't anti-gang efforts",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "site": "NPR",
+    "description": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x3937+0+365/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: NemesIIS AI & FSB ShadowWraith",
+   "points": [
+    "NemesIIS hits 3,200 servers using ARTEX AI agents",
+    "Hackers begin probing second IIS2Bleed flaw",
+    "Russia's Secret Blizzard deploys ShadowWraith"
+   ],
+   "details": [
+    "Microsoft said attackers exploiting a critical ASP.NET flaw used the ARTEX offensive AI framework within one second of compromise to steal machine keys.",
+    "Threat trackers also observed scanning for a related IIS2Bleed flaw as NemesIIS compromises surpassed 3,200 servers.",
+    "Separately, Microsoft attributed the ShadowWraith in-memory C-sharp backdoor to a sub-cluster of Russia's FSB Secret Blizzard targeting Ukraine, Asia, and the Middle East."
+   ],
+   "lines": [
+    {
+     "say": "Microsoft warned that attackers exploiting a critical A S P dot net flaw called Nemes I I S have compromised over three thousand two hundred servers using offensive A I agents.",
+     "show": "Microsoft warned that attackers exploiting a critical ASP.NET flaw called NemesIIS have compromised over 3,200 servers using offensive AI agents."
+    },
+    {
+     "say": "Within one second of breach, the Artex A I framework hunts cryptographic machine keys so hackers keep access even after patching, while probing begins on a second flaw.",
+     "show": "Within one second of breach, the ARTEX AI framework hunts cryptographic machine keys so hackers keep access even after patching, while probing begins on a second flaw."
+    },
+    {
+     "say": "Microsoft also linked a new Windows backdoor called ShadowWraith to Russia's F S B Secret Blizzard unit targeting Ukraine, Asia, and the Middle East.",
+     "show": "Microsoft also linked a new Windows backdoor called ShadowWraith to Russia's FSB Secret Blizzard unit targeting Ukraine, Asia, and the Middle East."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "site": "The Hacker News",
+    "description": "Microsoft observed attackers using ARTEX AI agents to search for machine keys and database credentials on IIS servers compromised via NemesIIS.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: GitHub Breach & SharePoint Flaw",
+   "points": [
+    "GitHub confirms 4,300 internal repos exposed",
+    "SharePoint 0-day exploited two months pre-patch",
+    "NetScaler hit with firmware-resistant bootkit"
+   ],
+   "details": [
+    "GitHub revealed its May TeamPCP supply-chain intrusion affected roughly 4,300 internal repositories, 500 more than previously stated.",
+    "New threat findings showed a SharePoint zero-day was abused two months before patching alongside Citrix NetScaler infections using firmware-resistant bootkits.",
+    "Researchers also warned of active exploitation of a critical Vite development flaw to deploy the Havoc post-exploitation framework."
+   ],
+   "lines": [
+    {
+     "say": "GitHub confirmed its May supply chain intrusion exposed enterprise customer data across roughly four thousand three hundred internal repositories, five hundred more than first reported.",
+     "show": "GitHub confirmed its May supply-chain intrusion exposed enterprise customer data across roughly 4,300 internal repositories, 500 more than first reported."
+    },
+    {
+     "say": "Meanwhile, researchers revealed a SharePoint zero day was exploited two months before patching alongside firmware resistant bootkits planted on Citrix NetScaler appliances.",
+     "show": "Meanwhile, researchers revealed a SharePoint zero-day was exploited two months before patching alongside firmware-resistant bootkits planted on Citrix NetScaler appliances."
+    },
+    {
+     "say": "Security firms also tracked active attacks exploiting a critical Vite flaw to deploy the Havoc framework.",
+     "show": "Security firms also tracked active attacks exploiting a critical Vite flaw to deploy the Havoc framework."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "site": "The Hacker News",
+    "description": "GitHub confirms its May supply chain attack exposed enterprise customer data and resulted in the theft of about 4,300 internal repositories.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Kyiv Bomb & Taiz Blackout",
+   "points": [
+    "Kyiv car bomb kills Ukrainian brigadier general",
+    "Houthis cut telecoms in besieged Yemeni city",
+    "Sabotage not ruled out in Serbia and Rotterdam"
+   ],
+   "details": [
+    "Ukraine's security service opened a terrorism probe after a Friday car bombing in central Kyiv killed Brigadier General Serhii Sirchenko and three others.",
+    "In Yemen, Houthi forces severed internet and phone networks in Taiz alongside closing road access, cutting off roughly 1.6 million civilians.",
+    "Serbia's defense minister declined to rule out sabotage at Prva Iskra, while Dutch police examine possible arson in a Rotterdam hydrogen fire."
+   ],
+   "lines": [
+    {
+     "say": "Ukraine's security service opened a terrorism probe after a Friday car bomb in central Kyiv killed Brigadier General Serhii Sirchenko, the first active general assassinated in the war.",
+     "show": "Ukraine's security service opened a terrorism probe after a Friday car bomb in central Kyiv killed Brigadier General Serhii Sirchenko, the first active general assassinated in the war."
+    },
+    {
+     "say": "In Yemen, Houthi forces cut telecommunications and internet links inside Taiz while blocking road access, isolating over one point six million civilians.",
+     "show": "In Yemen, Houthi forces cut telecommunications and internet links inside Taiz while blocking road access, isolating over 1.6 million civilians."
+    },
+    {
+     "say": "In Europe, Serbia's defense minister did not rule out sabotage in Saturday's explosives blast, and Dutch police are probing possible arson in Rotterdam's hydrogen pipeline fire.",
+     "show": "In Europe, Serbia's defense minister did not rule out sabotage in Saturday's explosives blast, and Dutch police are probing possible arson in Rotterdam's hydrogen pipeline fire."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+     "site": "NPR World"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+    "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
+    "site": "Al Jazeera",
+    "description": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b058574b0bc-1795523956.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Indonesia Plot & Extremism",
+   "points": [
+    "Indonesia probes alleged Prabowo wiretap plot",
+    "Milwaukee gunman wore swastika on body armor",
+    "Mosque security patrols increased after attack"
+   ],
+   "details": [
+    "Indonesian authorities are investigating allies of ex-President Joko Widodo over alleged phone wiretapping of President Prabowo Subianto tied to an alleged destabilization plot.",
+    "Milwaukee police said the 19-year-old shooter outside the Islamic Dawah Center wore a swastika emblem on his ballistic armor in a targeted attack.",
+    "Following the livestreamed shooting, Jewish and Muslim community leaders condemned the violence as police stepped up mosque patrols in North America."
+   ],
+   "lines": [
+    {
+     "say": "In Indonesia, authorities are investigating allies of former President Joko Widodo over alleged phone wiretapping targeting President Prabowo Subianto in an alleged political plot.",
+     "show": "In Indonesia, authorities are investigating allies of former President Joko Widodo over alleged phone wiretapping targeting President Prabowo Subianto in an alleged political plot."
+    },
+    {
+     "say": "In the United States, Milwaukee police said the nineteen year old mosque shooter wore a swastika emblem on ballistic armor during a targeted attack.",
+     "show": "In the United States, Milwaukee police said the 19-year-old mosque shooter wore a swastika emblem on ballistic armor during a targeted attack."
+    },
+    {
+     "say": "Police agencies across several North American cities increased patrols around mosques following reports the attack was livestreamed online.",
+     "show": "Police agencies across several North American cities increased patrols around mosques following reports the attack was livestreamed online."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "site": "BBC World"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+    "title": "Indonesia elects new vice president as authorities probe alleged plot",
+    "site": "NPR",
+    "description": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x4280+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: AI-Speed Cyber Persistence",
+   "points": [
+    "Patch-to-exploit window shrinks to 13 hours",
+    "ARTEX AI agents steal keys for post-patch access",
+    "ShadowWraith and NetScaler shift to stealth",
+    "Key rotation and rebuilds become essential"
+   ],
+   "details": [
+    "NemesIIS was discovered with AI models and exploited at scale within roughly half a day of Microsoft's December 8 patch.",
+    "Within one second of breaching a server, ARTEX autonomous agents extract ASP.NET machine keys so attackers can forge tokens after patches are installed.",
+    "Combined with FSB ShadowWraith in-memory malware, NetScaler bootkits, and GitHub supply-chain compromises, adversaries are prioritizing durable, undetectable persistence.",
+    "Defenders must watch whether emergency directives mandate cryptographic key rotations and full server rebuilds alongside faster automated defense."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, we examine how artificial intelligence is collapsing cyber defense timelines and turning routine software patching into an obsolete remedy.",
+     "show": "For today's deep dive, we examine how artificial intelligence is collapsing cyber defense timelines and turning routine software patching into an obsolete remedy."
+    },
+    {
+     "say": "After Microsoft patched the Nemes I I S flaw on December eighth, attackers began mass exploitation within thirteen hours, hitting more than three thousand two hundred servers.",
+     "show": "After Microsoft patched the NemesIIS flaw on December 8, attackers began mass exploitation within 13 hours, hitting more than 3,200 servers."
+    },
+    {
+     "say": "Crucially, Microsoft observed hackers deploying the Artex offensive A I agent, which begins hunting cryptographic machine keys within one second of compromise.",
+     "show": "Crucially, Microsoft observed hackers deploying the ARTEX offensive AI agent, which begins hunting cryptographic machine keys within one second of compromise."
+    },
+    {
+     "say": "By stealing those machine keys before administrators respond, attackers can forge access tokens and remain inside networks even after the patch is applied.",
+     "show": "By stealing those machine keys before administrators respond, attackers can forge access tokens and remain inside networks even after the patch is applied."
+    },
+    {
+     "say": "Alongside Russia's in memory ShadowWraith backdoor and firmware resistant NetScaler bootkits, adversaries are shifting from noisy disruption to durable, patch surviving footholds.",
+     "show": "Alongside Russia's in-memory ShadowWraith backdoor and firmware-resistant NetScaler bootkits, adversaries are shifting from noisy disruption to durable, patch-surviving footholds."
+    },
+    {
+     "say": "Looking ahead, watch whether cyber agencies mandate emergency cryptographic key rotations and full rebuilds, and whether automated defense can match A I attack speed.",
+     "show": "Looking ahead, watch whether cyber agencies mandate emergency cryptographic key rotations and full rebuilds, and whether automated defense can match AI attack speed."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "site": "The Hacker News",
+    "description": "Microsoft observed attackers using ARTEX AI agents to search for machine keys and database credentials on IIS servers compromised via NemesIIS.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our story worth reading in depth today is the B B C's reporting on Nvidia chief executive Jensen Huang's tense Capitol Hill testimony.",
+   "show": "Our story worth reading in depth today is the BBC's reporting on Nvidia CEO Jensen Huang's tense Capitol Hill testimony."
+  },
+  {
+   "say": "It is worth your time because it links U S China export control enforcement, corporate security governance, White House influence, and this week's global semiconductor volatility.",
+   "show": "It is worth your time because it links U.S.-China export-control enforcement, corporate security governance, White House influence, and this week's global semiconductor volatility."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 6,
+ "date": "2026-12-12",
+ "lang": "en",
+ "seconds": 943.4,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.824,
+   "show": "Good morning, this is Axoim Radio. It's Saturday, December 12.",
+   "part": 0
+  },
+  {
+   "start": 5.074,
+   "end": 11.89,
+   "show": "In part one, we cover world, business, and technology news along with overnight markets and regional updates.",
+   "part": 0
+  },
+  {
+   "start": 12.14,
+   "end": 16.538,
+   "show": "In part two, we turn to our daily intelligence brief on war and conflict.",
+   "part": 0
+  },
+  {
+   "start": 17.588,
+   "end": 24.299,
+   "show": "Ukraine and Russia have both signaled support for holiday ceasefires backed by U.S. President Donald Trump.",
+   "part": 1
+  },
+  {
+   "start": 24.549,
+   "end": 34.46,
+   "show": "Trump said Russian President Vladimir Putin agreed to pauses around New Year and Orthodox Christmas, while talks cover a 3,404-prisoner swap.",
+   "part": 1
+  },
+  {
+   "start": 34.71,
+   "end": 45.82,
+   "show": "Ukrainian President Volodymyr Zelensky welcomed the proposal but said teams must still finalize details, as Friday attacks across Ukraine killed 29 people.",
+   "part": 1
+  },
+  {
+   "start": 46.87,
+   "end": 55.794,
+   "show": "A massive explosion tore through the Prva Iskra defense explosives factory near Belgrade around 3:30 a.m. local time Saturday.",
+   "part": 2
+  },
+  {
+   "start": 56.044,
+   "end": 65.402,
+   "show": "Serbian authorities confirmed fatalities, including one firefighter, and said 600 to 700 people were injured, among them 60 children.",
+   "part": 2
+  },
+  {
+   "start": 65.652,
+   "end": 73.576,
+   "show": "Officials evacuated the nearby town of Baric and warned residents against drinking tap water while investigators examine the cause.",
+   "part": 2
+  },
+  {
+   "start": 74.626,
+   "end": 84.015,
+   "show": "Former military chief Gadi Eisenkot has taken office as Israel's new prime minister, ending Benjamin Netanyahu's 19 years in power.",
+   "part": 3
+  },
+  {
+   "start": 84.265,
+   "end": 93.327,
+   "show": "Eisenkot chaired his first cabinet meeting on Friday after winning a 58-to-50 Knesset confidence vote with Arab coalition abstentions.",
+   "part": 3
+  },
+  {
+   "start": 93.577,
+   "end": 102.001,
+   "show": "He pledged to curb West Bank settler violence and pursue U.S.-backed Gaza talks, as President Trump called to offer congratulations.",
+   "part": 3
+  },
+  {
+   "start": 103.051,
+   "end": 112.868,
+   "show": "Wall Street closed mixed on Friday as the S&P 500 gained 0.28% and the Nasdaq rose 1.09%.",
+   "part": 4
+  },
+  {
+   "start": 113.118,
+   "end": 123.846,
+   "show": "Still, the Dow fell 0.31%, Toronto's TSX dropped 0.38%, and Europe's STOXX 600 lost 0.6%.",
+   "part": 4
+  },
+  {
+   "start": 124.096,
+   "end": 132.501,
+   "show": "Earlier in Asia, Seoul's KOSPI sank 5.4% and Tokyo's Nikkei fell 3.8% on tech and rate concerns.",
+   "part": 4
+  },
+  {
+   "start": 132.751,
+   "end": 145.762,
+   "show": "Brent crude fell 6% to $84.77, gold settled at $3,743.70, and U.S. 10-year yields hovered near 4.9%.",
+   "part": 4
+  },
+  {
+   "start": 146.812,
+   "end": 154.786,
+   "show": "Crude oil dropped to its lowest settlement since August on Friday after political shifts raised hopes of de-escalation with Iran.",
+   "part": 5
+  },
+  {
+   "start": 155.036,
+   "end": 165.051,
+   "show": "The sell-off followed Benjamin Netanyahu's ouster in Israel and a narrow U.S. House vote supporting limits on unauthorized military action against Iran.",
+   "part": 5
+  },
+  {
+   "start": 165.301,
+   "end": 174.215,
+   "show": "At the same time, sticky U.S. inflation of 3.7% in November kept traders focused on tighter global monetary policy.",
+   "part": 5
+  },
+  {
+   "start": 175.265,
+   "end": 185.945,
+   "show": "In corporate news, Britain's National Health Service software deal with Palantir has tripled in value from £163 million to £570 million.",
+   "part": 6
+  },
+  {
+   "start": 186.195,
+   "end": 196.123,
+   "show": "In Canada, Stellantis canceled plans to sell its Brampton assembly plant under a C$477 million three-year government funding deal.",
+   "part": 6
+  },
+  {
+   "start": 196.373,
+   "end": 207.399,
+   "show": "Meanwhile, chipmaker Broadcom jumped 8.7% on Friday, even as Nvidia-backed Nscale reportedly weighed selling a major West Virginia data center site.",
+   "part": 6
+  },
+  {
+   "start": 208.449,
+   "end": 218.982,
+   "show": "Nvidia CEO Jensen Huang faces sharp backlash in Washington after classified Capitol Hill testimony over restricted AI chips reaching China.",
+   "part": 7
+  },
+  {
+   "start": 219.232,
+   "end": 229.776,
+   "show": "Huang apologized for poor security judgment involving a former executive at Singapore firm Megaspeed and promised tighter controls on upcoming Vera Rubin chips.",
+   "part": 7
+  },
+  {
+   "start": 230.026,
+   "end": 240.433,
+   "show": "Lawmakers slammed his answers as inadequate, while CBS News reported Huang's White House clout slowed Commerce Department action before Megaspeed's blacklisting.",
+   "part": 7
+  },
+  {
+   "start": 241.483,
+   "end": 251.435,
+   "show": "A breach at London payment processor Apexx has exposed personal and booking records for 575,000 Ryanair and Jet2 passengers.",
+   "part": 8
+  },
+  {
+   "start": 251.685,
+   "end": 262.132,
+   "show": "Separately, an ethical hacker revealed immigration system flaws across six nations that exposed passport data for public figures including Prince Harry and Sam Altman.",
+   "part": 8
+  },
+  {
+   "start": 262.382,
+   "end": 274.046,
+   "show": "GitHub also expanded its May supply-chain breach estimate to 4,300 internal repositories, while Time named Anthropic leader Dario Amodei Person of the Year.",
+   "part": 8
+  },
+  {
+   "start": 275.096,
+   "end": 287.747,
+   "show": "Canada: Indian Prime Minister Narendra Modi arrived in Toronto on Friday ahead of Ottawa talks with Mark Carney targeting C$70 billion in trade by 2030.",
+   "part": 9
+  },
+  {
+   "start": 287.997,
+   "end": 296.937,
+   "show": "Carney skipped Modi's Toronto rally as Sikh demonstrators protested over the 2023 killing of activist Hardeep Singh Nijjar.",
+   "part": 9
+  },
+  {
+   "start": 297.187,
+   "end": 306.076,
+   "show": "Carney also reported no progress in U.S. trade talks since last month, while the Bank of Canada adopted a new open-banking security standard.",
+   "part": 9
+  },
+  {
+   "start": 307.126,
+   "end": 317.622,
+   "show": "USA: The Senate passed a stopgap funding bill ahead of Friday's midnight deadline, sending it to President Trump to keep federal agencies open through March 19.",
+   "part": 10
+  },
+  {
+   "start": 317.872,
+   "end": 329.056,
+   "show": "In Wisconsin, police say a 19-year-old gunman carried out a targeted attack outside a Milwaukee mosque during Friday prayers, killing one volunteer before an armed guard shot him.",
+   "part": 10
+  },
+  {
+   "start": 329.306,
+   "end": 340.453,
+   "show": "Separately, the U.S. House narrowly passed a nonbinding 213-to-208 resolution urging limits on unauthorized military action against Iran.",
+   "part": 10
+  },
+  {
+   "start": 341.503,
+   "end": 352.006,
+   "show": "Japan: Tokyo's Nikkei 225 fell 3.8% on Friday to 57,564, led by sharp declines in chip stocks.",
+   "part": 11
+  },
+  {
+   "start": 352.256,
+   "end": 362.982,
+   "show": "Reports from Yomiuri and a Reuters poll of 70 economists say the Bank of Japan is poised to raise rates to 1.5% next week, a 31-year high.",
+   "part": 11
+  },
+  {
+   "start": 363.232,
+   "end": 372.957,
+   "show": "With the yen trading near 161.6 to the dollar, Nissan also unveiled a $1.4 billion U.S. hybrid vehicle investment.",
+   "part": 11
+  },
+  {
+   "start": 374.007,
+   "end": 384.418,
+   "show": "UK: Official figures released Friday showed the British economy stalled with 0.0% growth in October as services dipped 0.1%.",
+   "part": 12
+  },
+  {
+   "start": 384.668,
+   "end": 395.651,
+   "show": "Still, three-month growth held at 0.6%, aided by AI-linked services, while the Royal Air Force unveiled a £3.85 billion Typhoon deal.",
+   "part": 12
+  },
+  {
+   "start": 395.901,
+   "end": 404.139,
+   "show": "Separately, Acorn Computers co-founder Chris Curry died at 80, and regulator Ofcom proposed new social-media age checks.",
+   "part": 12
+  },
+  {
+   "start": 405.189,
+   "end": 416.86,
+   "show": "China: Readouts from Beijing's annual economic work conference put expanding domestic demand, raising household incomes, and cutting interest rates at the top of next year's agenda.",
+   "part": 13
+  },
+  {
+   "start": 417.11,
+   "end": 428.216,
+   "show": "Marking 25 years in the World Trade Organization, Beijing posted a record $1.16 trillion trade surplus ahead of a January 10 U.S. truce deadline.",
+   "part": 13
+  },
+  {
+   "start": 428.466,
+   "end": 437.684,
+   "show": "Overseas, China also signed an agreement in Addis Ababa canceling 262 million yuan in interest-free loans to Ethiopia.",
+   "part": 13
+  },
+  {
+   "start": 438.734,
+   "end": 448.88,
+   "show": "Europe: Beyond the deadly Serbia factory blast, French Prime Minister Sebastien Lecornu survived two no-confidence votes on Friday to advance next year's budget.",
+   "part": 14
+  },
+  {
+   "start": 449.13,
+   "end": 458.591,
+   "show": "Meanwhile, Eurozone third-quarter growth was confirmed at 0.4% as November inflation in France hit 3.1%.",
+   "part": 14
+  },
+  {
+   "start": 458.841,
+   "end": 467.35,
+   "show": "In the Netherlands, police are investigating whether a major hydrogen pipeline fire at Rotterdam's Maasvlakte port was set deliberately.",
+   "part": 14
+  },
+  {
+   "start": 468.4,
+   "end": 480.71,
+   "show": "Middle East & North Africa: Israeli attacks in Gaza reported Saturday killed five Palestinians, including a pregnant woman and her husband, while Israel said it targeted a militant commander.",
+   "part": 15
+  },
+  {
+   "start": 480.96,
+   "end": 489.271,
+   "show": "In Yemen, Houthi forces tightened their 70-day siege of Taiz by sealing the last road checkpoint and cutting telecommunications.",
+   "part": 15
+  },
+  {
+   "start": 489.521,
+   "end": 498.487,
+   "show": "In the Gulf, the Saudi-led coalition said it intercepted two Houthi drones on Friday, while Hezbollah supporters closed roads in Beirut overnight.",
+   "part": 15
+  },
+  {
+   "start": 499.537,
+   "end": 510.56,
+   "show": "Sub-Saharan Africa: Eritrea threatened reciprocal measures against Britain over a visitor visa ban, while a Somali military helicopter crash killed all 13 aboard.",
+   "part": 16
+  },
+  {
+   "start": 510.81,
+   "end": 521.119,
+   "show": "In Central Africa, confirmed Ebola cases in the Democratic Republic of the Congo topped 13,037 with nearly 6,500 deaths.",
+   "part": 16
+  },
+  {
+   "start": 521.369,
+   "end": 531.888,
+   "show": "Elsewhere, gunmen abducted 25 students in Nigeria, the UN warned of severe hunger in South Sudan, and Al Jazeera profiled a lawyer fleeing Madagascar.",
+   "part": 16
+  },
+  {
+   "start": 532.938,
+   "end": 543.205,
+   "show": "South & Central Asia: Cyclone Kaani struck the Maldives on Friday with winds up to 130 km/h, forcing 5,000 evacuations.",
+   "part": 17
+  },
+  {
+   "start": 543.455,
+   "end": 550.042,
+   "show": "It was the first cyclone to hit the archipelago since 1878, coming after heavy floods in Sri Lanka.",
+   "part": 17
+  },
+  {
+   "start": 550.292,
+   "end": 561.374,
+   "show": "Meanwhile, Pakistan kept its Afghan border closed after cross-border strikes, and BBC Russia data tallied over 23,000 Central Asian-born war dead in Ukraine.",
+   "part": 17
+  },
+  {
+   "start": 562.424,
+   "end": 575.155,
+   "show": "Asia-Pacific: Indonesia's parliament elected Agriculture Minister Andi Amran Sulaiman as vice president on Friday, replacing Gibran Rakabuming Raka amid an alleged wiretap probe.",
+   "part": 18
+  },
+  {
+   "start": 575.405,
+   "end": 581.492,
+   "show": "Elsewhere in Southeast Asia, Thailand's prime minister survived a parliamentary no-confidence vote.",
+   "part": 18
+  },
+  {
+   "start": 581.742,
+   "end": 593.649,
+   "show": "Meanwhile, major data breaches rattled Australia's Woolworths and Australia Post as well as Singapore's Changi Airport, where records on 1.7 million passengers were stolen.",
+   "part": 18
+  },
+  {
+   "start": 594.699,
+   "end": 605.588,
+   "show": "Latin America & Caribbean: Thousands of residents are fleeing Port-au-Prince's Carrefour district as Haitian police and Salvadoran troops press an anti-gang offensive.",
+   "part": 19
+  },
+  {
+   "start": 605.838,
+   "end": 616.428,
+   "show": "In the Andes, Colombia arrested four suspects over a drone attack on President Abelardo de la Espriella's helicopter and announced retaliatory airstrikes in Antioquia.",
+   "part": 19
+  },
+  {
+   "start": 616.678,
+   "end": 625.757,
+   "show": "Further south, Brazil's Bovespa fell 1.5% on energy losses while Chilean President Jose Antonio Kast reshuffled his cabinet.",
+   "part": 19
+  },
+  {
+   "start": 626.807,
+   "end": 637.909,
+   "show": "Now to part two: war and conflict. Alongside holiday ceasefire talks, Russian strikes on two passenger buses in Zaporizhzhia killed 25 people on Friday.",
+   "part": 20
+  },
+  {
+   "start": 638.159,
+   "end": 646.952,
+   "show": "Ukraine's air force said Russia also fired 16 ballistic missiles overnight into Friday, severely damaging Kherson's thermal power plant.",
+   "part": 20
+  },
+  {
+   "start": 647.202,
+   "end": 658.811,
+   "show": "Overnight into Saturday, Russia's defense ministry claimed it downed 892 Ukrainian drones, an unverified count, as Kyiv continued targeting Russian refineries.",
+   "part": 20
+  },
+  {
+   "start": 659.861,
+   "end": 670.252,
+   "show": "In Gaza, Israeli strikes reported Saturday killed five Palestinians, including a pregnant woman and her husband, while Israel said it eliminated a militant commander.",
+   "part": 21
+  },
+  {
+   "start": 670.502,
+   "end": 681.939,
+   "show": "In Yemen, Houthi fighters pressed multi-front assaults around besieged Taiz as government forces claimed heavy unverified Houthi casualties and Saudi defenses downed two drones.",
+   "part": 21
+  },
+  {
+   "start": 682.189,
+   "end": 691.487,
+   "show": "Meanwhile in Somalia, weeklong clashes in Baidoa left 40 to 100 people dead before a military helicopter crash killed 13 aboard.",
+   "part": 21
+  },
+  {
+   "start": 692.537,
+   "end": 702.323,
+   "show": "Early Saturday blasts at Serbia's Prva Iskra defense explosives plant caused fatalities and injured hundreds while shaking the area like an earthquake.",
+   "part": 22
+  },
+  {
+   "start": 702.573,
+   "end": 712.645,
+   "show": "In Haiti, joint police and Salvadoran military forces stepped up an offensive against gangs in Carrefour, pushing over 2,800 civilians from their homes.",
+   "part": 22
+  },
+  {
+   "start": 712.895,
+   "end": 722.112,
+   "show": "And in Colombia, officials claimed a retaliatory airstrike in Antioquia killed 20 dissident fighters, a figure not independently verified.",
+   "part": 22
+  },
+  {
+   "start": 723.162,
+   "end": 735.546,
+   "show": "Microsoft warned that attackers exploiting a critical ASP.NET flaw called NemesIIS have compromised over 3,200 servers using offensive AI agents.",
+   "part": 23
+  },
+  {
+   "start": 735.796,
+   "end": 746.206,
+   "show": "Within one second of breach, the ARTEX AI framework hunts cryptographic machine keys so hackers keep access even after patching, while probing begins on a second flaw.",
+   "part": 23
+  },
+  {
+   "start": 746.456,
+   "end": 756.328,
+   "show": "Microsoft also linked a new Windows backdoor called ShadowWraith to Russia's FSB Secret Blizzard unit targeting Ukraine, Asia, and the Middle East.",
+   "part": 23
+  },
+  {
+   "start": 757.378,
+   "end": 768.911,
+   "show": "GitHub confirmed its May supply-chain intrusion exposed enterprise customer data across roughly 4,300 internal repositories, 500 more than first reported.",
+   "part": 24
+  },
+  {
+   "start": 769.161,
+   "end": 780.44,
+   "show": "Meanwhile, researchers revealed a SharePoint zero-day was exploited two months before patching alongside firmware-resistant bootkits planted on Citrix NetScaler appliances.",
+   "part": 24
+  },
+  {
+   "start": 780.69,
+   "end": 787.134,
+   "show": "Security firms also tracked active attacks exploiting a critical Vite flaw to deploy the Havoc framework.",
+   "part": 24
+  },
+  {
+   "start": 788.184,
+   "end": 800.43,
+   "show": "Ukraine's security service opened a terrorism probe after a Friday car bomb in central Kyiv killed Brigadier General Serhii Sirchenko, the first active general assassinated in the war.",
+   "part": 25
+  },
+  {
+   "start": 800.68,
+   "end": 811.193,
+   "show": "In Yemen, Houthi forces cut telecommunications and internet links inside Taiz while blocking road access, isolating over 1.6 million civilians.",
+   "part": 25
+  },
+  {
+   "start": 811.443,
+   "end": 823.174,
+   "show": "In Europe, Serbia's defense minister did not rule out sabotage in Saturday's explosives blast, and Dutch police are probing possible arson in Rotterdam's hydrogen pipeline fire.",
+   "part": 25
+  },
+  {
+   "start": 824.224,
+   "end": 836.132,
+   "show": "In Indonesia, authorities are investigating allies of former President Joko Widodo over alleged phone wiretapping targeting President Prabowo Subianto in an alleged political plot.",
+   "part": 26
+  },
+  {
+   "start": 836.382,
+   "end": 844.907,
+   "show": "In the United States, Milwaukee police said the 19-year-old mosque shooter wore a swastika emblem on ballistic armor during a targeted attack.",
+   "part": 26
+  },
+  {
+   "start": 845.157,
+   "end": 853.936,
+   "show": "Police agencies across several North American cities increased patrols around mosques following reports the attack was livestreamed online.",
+   "part": 26
+  },
+  {
+   "start": 854.986,
+   "end": 865.436,
+   "show": "For today's deep dive, we examine how artificial intelligence is collapsing cyber defense timelines and turning routine software patching into an obsolete remedy.",
+   "part": 27
+  },
+  {
+   "start": 865.686,
+   "end": 876.424,
+   "show": "After Microsoft patched the NemesIIS flaw on December 8, attackers began mass exploitation within 13 hours, hitting more than 3,200 servers.",
+   "part": 27
+  },
+  {
+   "start": 876.674,
+   "end": 887.123,
+   "show": "Crucially, Microsoft observed hackers deploying the ARTEX offensive AI agent, which begins hunting cryptographic machine keys within one second of compromise.",
+   "part": 27
+  },
+  {
+   "start": 887.373,
+   "end": 897.007,
+   "show": "By stealing those machine keys before administrators respond, attackers can forge access tokens and remain inside networks even after the patch is applied.",
+   "part": 27
+  },
+  {
+   "start": 897.257,
+   "end": 908.838,
+   "show": "Alongside Russia's in-memory ShadowWraith backdoor and firmware-resistant NetScaler bootkits, adversaries are shifting from noisy disruption to durable, patch-surviving footholds.",
+   "part": 27
+  },
+  {
+   "start": 909.088,
+   "end": 919.653,
+   "show": "Looking ahead, watch whether cyber agencies mandate emergency cryptographic key rotations and full rebuilds, and whether automated defense can match AI attack speed.",
+   "part": 27
+  },
+  {
+   "start": 920.703,
+   "end": 929.576,
+   "show": "Our story worth reading in depth today is the BBC's reporting on Nvidia CEO Jensen Huang's tense Capitol Hill testimony.",
+   "part": 28
+  },
+  {
+   "start": 929.826,
+   "end": 940.785,
+   "show": "It is worth your time because it links U.S.-China export-control enforcement, corporate security governance, White House influence, and this week's global semiconductor volatility.",
+   "part": 28
+  },
+  {
+   "start": 941.035,
+   "end": 943.404,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 17.588
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 17.588,
+   "end": 46.87
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 46.87,
+   "end": 74.626
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 74.626,
+   "end": 103.051
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 103.051,
+   "end": 146.812
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 146.812,
+   "end": 175.265
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 175.265,
+   "end": 208.449
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 208.449,
+   "end": 241.483
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 241.483,
+   "end": 275.096
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 275.096,
+   "end": 307.126
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 307.126,
+   "end": 341.503
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 341.503,
+   "end": 374.007
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 374.007,
+   "end": 405.189
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 405.189,
+   "end": 438.734
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 438.734,
+   "end": 468.4
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 468.4,
+   "end": 499.537
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 499.537,
+   "end": 532.938
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 532.938,
+   "end": 562.424
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 562.424,
+   "end": 594.699
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 594.699,
+   "end": 626.807
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 626.807,
+   "end": 659.861
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 659.861,
+   "end": 692.537
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 692.537,
+   "end": 723.162
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 723.162,
+   "end": 757.378
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 757.378,
+   "end": 788.184
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 788.184,
+   "end": 824.224
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 824.224,
+   "end": 854.986
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 854.986,
+   "end": 920.703
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 920.703,
+   "end": 943.404
+  }
+ ],
+ "made_at": "2026-12-12T11:11:32"
+}
