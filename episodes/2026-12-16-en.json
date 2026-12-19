@@ -1,0 +1,1758 @@
+{
+ "format": "monoradio/news-1",
+ "title": "G20 Ends in Ukraine Rift as AI Warnings Rattle Global Markets",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Wednesday, December sixteenth, two thousand twenty-six.",
+   "show": "Good morning, this is Axoim Radio. It's Wednesday, December 16, 2026."
+  },
+  {
+   "say": "In part one, we cover world, business, tech, overnight markets, and regional updates. In part two, our daily intelligence brief on war, cyber, and irregular conflict.",
+   "show": "In part one: world, business, tech, overnight markets, and regional updates. In part two: war, cyber, and irregular conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "G20 Closes Amid Ukraine Rift & Xi Talks",
+   "points": [
+    "Trump says Putin wants deal, Zelenskyy does not",
+    "European allies rebuke Moscow; Brazil skips declaration",
+    "Trump and Xi discuss semiconductors at Miami dinner"
+   ],
+   "details": [
+    "President Trump closed the two-day Miami G20 summit claiming Putin seeks peace while renewing calls for wartime Ukrainian elections.",
+    "German and British leaders pushed back against Putin's video address, while excluded South Africa and Brazil withheld support.",
+    "Chinese state media reported Trump and Xi Jinping agreed to mutually beneficial semiconductor cooperation during Monday night talks."
+   ],
+   "lines": [
+    {
+     "say": "President Donald Trump closed the G twenty summit in Miami saying he believes Vladimir Putin wants a Ukraine deal while Volodymyr Zelenskyy does not.",
+     "show": "President Donald Trump closed the G20 summit in Miami saying Vladimir Putin wants a Ukraine deal while Volodymyr Zelenskyy does not."
+    },
+    {
+     "say": "European allies pushed back as Brazil declined to back the final declaration, while Trump and Chinese President Xi Jinping discussed semiconductors and A I guardrails.",
+     "show": "European allies pushed back as Brazil declined to back the final declaration, while Trump and Xi Jinping discussed semiconductors and AI guardrails."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+     "title": "Takeaways from the Trump-hosted G20 summit",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "site": "BBC News",
+    "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Anthropic Says AI Singularity Has Begun",
+   "points": [
+    "Anthropic co-founder says singularity started this summer",
+    "METR benchmarks hit 20% annual intelligence growth",
+    "UK PM warns dangerous AI cyber incident weeks away"
+   ],
+   "details": [
+    "Jack Clark told a London conference on December 15 that artificial intelligence has already passed the point where humans can keep pace.",
+    "Bruegel economists noted benchmark progress accelerated to 20 percent annually through October, driven largely by heavier compute and labor.",
+    "British Prime Minister Andy Burnham warned a severe AI-enabled cyberattack disrupting public bank access could occur within weeks."
+   ],
+   "lines": [
+    {
+     "say": "Anthropic co-founder Jack Clark told a London conference Tuesday that the A I singularity has already begun, citing recent automated math breakthroughs.",
+     "show": "Anthropic co-founder Jack Clark told a London conference Tuesday that the AI singularity has already begun, citing automated math breakthroughs."
+    },
+    {
+     "say": "The warning came as British Prime Minister Andy Burnham cautioned that a dangerous A I cyber incident threatening bank access could be just weeks away.",
+     "show": "The warning came as UK PM Andy Burnham cautioned that a dangerous AI cyber incident threatening bank access could be weeks away."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+     "title": "Dangerous AI incident could be weeks away, warns PM",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "site": "BBC News",
+    "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "US Strikes Trade Pacts With India, Vietnam",
+   "points": [
+    "US and India conclude interim trade deal talks",
+    "Farm staples protected while spices, marine goods gain",
+    "Trump signs bilateral trade pact with Vietnam"
+   ],
+   "details": [
+    "Indian and US trade chiefs issued a joint statement on December 15 substantially concluding talks on an Interim Bilateral Trade Agreement.",
+    "New Delhi shielded wheat, rice, dairy, and soybeans while securing wider US market access for spices, tea, coffee, and seafood.",
+    "President Trump also signed a trade agreement with Vietnamese President To Lam and cited 625 billion dollars in G20 investment pledges."
+   ],
+   "lines": [
+    {
+     "say": "On the G twenty sidelines, the United States and India announced they have substantially concluded talks on an interim bilateral trade agreement.",
+     "show": "On the G20 sidelines, the US and India announced they have substantially concluded talks on an interim bilateral trade agreement."
+    },
+    {
+     "say": "India protected staple crops and dairy while widening access for spices and seafood, as President Trump also signed a trade deal with Vietnam.",
+     "show": "India protected staple crops and dairy while widening access for spices and seafood, as Trump also signed a trade deal with Vietnam."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhQXb0cd_2E8AjnUeBoj5PIgSHA6ysnWIlhWni-K-j-SS0jYIaNZMcB1vN3vDspNZqDHxwwfG294rq4PxFTv1m-9TmluLErf2iEDaZWdFciaHtWE1Aq1jAWVFImOSTJ8MB7M71bA5U8cPcSaPOjjHGIKQlVpQ09KuFKvg8MeXiTGb0ine-DfhcKoYb39IVUFAAhLDDRll3PSBTHp_nlfTVbVSXXxYT44okVi4gDqm_q1PaEWS2hIZlVgL8cPOgEBlD4C3nljH3vW-QCORYyMTpohUK9jI3wWLiNk_p5UAFbwNuxEgB3mCbYae5t-QNurPAB09-iVjen6_qGxbGQqZkCr0HLdL4",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMXMPl7jgEU9jKqfLQ7-WyruNHDqqUTz5Gu9iqgWHutK9nWHN7kz1t0GlBVe_S42UoDNOjib9sc0fzj9tzmtB9x6Dn9MGqGb2V7txy8d-4IeOP5Qo9GnkaM9LevKHhFaZsTmR7Ae8UO5sgbsqXWaqumYxyPVoLki4Esx72Pagl1YxSM6WUkUuFFl9kddpRSgXwdbNESIQgs-TL4QOEnC-jHqQBqk_pzCY=",
+     "title": "G20 Miami summit updates and US-Vietnam trade pact",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhQXb0cd_2E8AjnUeBoj5PIgSHA6ysnWIlhWni-K-j-SS0jYIaNZMcB1vN3vDspNZqDHxwwfG294rq4PxFTv1m-9TmluLErf2iEDaZWdFciaHtWE1Aq1jAWVFImOSTJ8MB7M71bA5U8cPcSaPOjjHGIKQlVpQ09KuFKvg8MeXiTGb0ine-DfhcKoYb39IVUFAAhLDDRll3PSBTHp_nlfTVbVSXXxYT44okVi4gDqm_q1PaEWS2hIZlVgL8cPOgEBlD4C3nljH3vW-QCORYyMTpohUK9jI3wWLiNk_p5UAFbwNuxEgB3mCbYae5t-QNurPAB09-iVjen6_qGxbGQqZkCr0HLdL4",
+    "title": "Top news of the day: Protesters storm Chhattisgarh Assembly premises, vandalise building; India, U.S. sign joint statement on interim bilateral trade deal, and more",
+    "site": "The Hindu",
+    "description": "A snapshot of today’s top headlines: protests at Chhattisgarh Assembly, India-US trade pact, Supreme Court rulings, and ongoing political and aviation updates.",
+    "image": "https://th-i.thgim.com/public/incoming/4r66hq/article71818295.ece/alternates/LANDSCAPE_1200/20261215480L.jpg",
+    "icon": "https://www.thehindu.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets Overnight: Dow Drops, Yen Hits 162",
+   "points": [
+    "US, Europe slide; Dow erases 2026 gains",
+    "Asia stabilizes Wednesday; Hang Seng falls 1.6%",
+    "Dollar near 161.74 yen, 1.4444 CAD; Brent near $83.66"
+   ],
+   "details": [
+    "On Tuesday, the S&P 500 fell 1.30% to 6,893.46, the Dow dropped 1.62% to 47,713.51, the Nasdaq lost 0.87%, and the FTSE 100 fell 1.42%.",
+    "Wednesday in Asia, the Nikkei recovered to flat, Kospi rose 0.8%, Hang Seng closed down 1.6%, and Shanghai fell 0.5%.",
+    "USD/JPY topped 162 Tuesday before trading at 161.74 Wednesday, GBP/USD sat at 1.2826, USD/CNY touched 6.7110, gold near $3,706.55, and US 10-year yields near 4.84%."
+   ],
+   "lines": [
+    {
+     "say": "Wall Street tumbled Tuesday on hawkish Federal Reserve remarks and Nvidia weakness, with the S and P five hundred down one point three percent and the Dow erasing its yearly gains.",
+     "show": "Wall Street tumbled Tuesday on hawkish Fed remarks and Nvidia weakness, with the S&P 500 down 1.30% and the Dow erasing 2026 gains."
+    },
+    {
+     "say": "European stocks closed lower while Asian markets stabilized Wednesday morning, though Hong Kong's Hang Seng still closed down one point six percent.",
+     "show": "European stocks closed lower while Asian markets stabilized Wednesday morning, though Hong Kong's Hang Seng closed down 1.6%."
+    },
+    {
+     "say": "In currencies and commodities, the dollar topped one hundred sixty-two yen Tuesday, Brent crude rebounded toward eighty-three dollars sixty-six, gold topped three thousand seven hundred six dollars, and ten-year Treasury yields held near four point eight four percent.",
+     "show": "The dollar topped ¥162 Tuesday, Brent bounced toward $83.66, gold topped $3,706, and US 10-year yields held near 4.84%."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXrHxtdaBwRdWQqonTG64ZPh2D7QbsuwdaGEbz7AH_pRBa82zj_Vxo1zQYUAo4KOU9cshu4K-RmCQcC_wNhCVWBqO44tbKuQjWw7F7yOEdX5O6pcQBAQxq7z-nrsQ-o8SbU4OC08sMdU=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDtZ6LO5W_tReIsgf92WMuesgQuYuZE6HOBDq4Po_y5u4boUGS4gDCgTOpfv1n0Odbxfq13MEFirs6IteO1SpKQ5VFxiOZo-_QQfcDJ3mpXRLSWGzaW-ePrWuM77U=",
+     "title": "Asian stocks trade mixed, oil edges up",
+     "site": "AFP"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNtHeSpyYGku6VuP9QwalHjrMHkynXYvZldqIXqDprCLLMdsRfc8KwgYhQ06eKp-Q_KbhivsxZfBMM66k-PPxa-2PG3xCc7ddz8gI3svpLZulapPwOAwC-tUAVDPBDfqx13KIBCtvWPyOU0PcieXtD-o31dcJ75NmEhS-Esj0qiFhB0-cYpYWpfpTqqOcnNVOhywBLNlzUchZhi5vicFSvcZ08Z-36UDPEan04tXEiSnsqnAgF2Zw3MDs=",
+     "title": "Market Quick Take - December 16, 2026",
+     "site": "Saxo Bank"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXrHxtdaBwRdWQqonTG64ZPh2D7QbsuwdaGEbz7AH_pRBa82zj_Vxo1zQYUAo4KOU9cshu4K-RmCQcC_wNhCVWBqO44tbKuQjWw7F7yOEdX5O6pcQBAQxq7z-nrsQ-o8SbU4OC08sMdU=",
+    "title": "Japan Leads Asian Stock Losses as Wall Street Selloff Deepens - KAOHOON INTERNATIONAL",
+    "site": "KAOHOON INTERNATIONAL",
+    "description": "Asian stocks fall as Japan leads regional losses after renewed concerns over AI profitability weighed on Wall Street.",
+    "image": "https://www.kaohooninternational.com/wp-content/uploads/2023/09/2023-09-26_asia-pacific-stockmarket.jpg",
+    "icon": "https://www.kaohooninternational.com/wp-content/uploads/2021/12/cropped-K-inter-favicon-02-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK Inflation Holds at 3.6% Ahead of BoE",
+   "points": [
+    "November UK CPI holds steady at 3.6% annually",
+    "December flash PMI slows sharply to 50.5",
+    "US core producer prices rise 0.4% in November"
+   ],
+   "details": [
+    "Lower petrol prices offset rising food and clothing costs in November, keeping British inflation below the 3.7 percent consensus.",
+    "S&P Global's flash UK composite PMI dropped from 53.4 in November to 50.5 on Wednesday, one day before the Bank of England's rate call.",
+    "In the United States, core producer prices rose 0.4 percent month-on-month and 4.9 percent annually, reinforcing expectations of January Fed tightening."
+   ],
+   "lines": [
+    {
+     "say": "Official figures Wednesday showed British annual inflation held steady at three point six percent in November, slightly below forecasts as fuel prices fell.",
+     "show": "Official figures Wednesday showed UK annual inflation held steady at 3.6% in November, slightly below forecasts as fuel prices fell."
+    },
+    {
+     "say": "However, a flash business activity index dropped sharply ahead of Thursday's Bank of England decision, while U S core producer prices jumped zero point four percent.",
+     "show": "A flash UK PMI dropped sharply ahead of Thursday's Bank of England decision, while US core producer prices rose 0.4%."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG83FOtUCbuyPe7-PPJTLrI7hp3maEj350Ls5CaoDMMy008-Vjq0pWrl-Z3LI0gzE_DlnOVv7T02uzDpGkvzWa3Jgb3Oi7tcl7TL-a9w5NDFAGogIW1se_Em2MVidytr-gfMystJgiX1cmTKGbDLNMQ2Y0myGOqwGKhJcop-jCjsJ3AQg5G5Dj77E4Pnhyt6LsA",
+     "title": "UK inflation unexpectedly holds steady at 3.6% ahead of BoE decision",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+    "title": "UK inflation rate remains at 3.6%",
+    "site": "BBC News",
+    "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "TSMC Picks Texas for $22.6B Chip Campus",
+   "points": [
+    "TSMC plans 2nm-class Texas campus by 2031",
+    "Accenture buys Japan's Global Security Experts",
+    "Kardashian's Lemme brand sold in $1B deal"
+   ],
+   "details": [
+    "Texas Governor Greg Abbott announced TSMC selected Brazos County for a 22.6 billion dollar plant creating over 2,000 phase-one jobs.",
+    "Accenture agreed to acquire Japanese cybersecurity firm Global Security Experts for 108.1 billion yen, or 667 million dollars.",
+    "Separately, Kourtney Kardashian Barker's supplement brand Lemme was sold in a reported one billion dollar transaction."
+   ],
+   "lines": [
+    {
+     "say": "Chipmaker T S M C selected Brazos County, Texas, for a twenty-two point six billion dollar semiconductor campus targeting two-nanometer-class chips by two thousand thirty-one.",
+     "show": "TSMC selected Brazos County, Texas, for a $22.6B semiconductor campus targeting 2nm-class chips by 2031."
+    },
+    {
+     "say": "In corporate deals, Accenture is buying a Japanese cybersecurity firm for six hundred sixty-seven million dollars, and the Lemme supplement brand sold for a reported one billion.",
+     "show": "Accenture is buying a Japanese cybersecurity firm for $667M, and the Lemme supplement brand sold in a reported $1B deal."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIfhJtxwjcT8BT7xtSr4v-J9c6evzCquy4UF8qjCzNJ-sZwL_UMtPzVkFWbJBR878NdTcwm1dVp_yqM-3d3hebA39dChH0FqX-KsSCq1Gyspl0bJ5bHE8DXP47Cmw9bpcXcm2K27ga5RcJYENicpdMis4crWqxIKXA4_gWudVHwUJOyxsbQftnDFVDgY5wiCZq_mGnpS2RMxMYd00GCx7DfCPb6AwsoIEYf7PPdJ1DhwqQZQB6aJVuHf5bUAc_ODiNdLnS-i9XbkPq",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+     "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIfhJtxwjcT8BT7xtSr4v-J9c6evzCquy4UF8qjCzNJ-sZwL_UMtPzVkFWbJBR878NdTcwm1dVp_yqM-3d3hebA39dChH0FqX-KsSCq1Gyspl0bJ5bHE8DXP47Cmw9bpcXcm2K27ga5RcJYENicpdMis4crWqxIKXA4_gWudVHwUJOyxsbQftnDFVDgY5wiCZq_mGnpS2RMxMYd00GCx7DfCPb6AwsoIEYf7PPdJ1DhwqQZQB6aJVuHf5bUAc_ODiNdLnS-i9XbkPq",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Lutnick Faces Grilling Over Nvidia Chips",
+   "points": [
+    "Senate panel to question Commerce chief Dec 17",
+    "Probe examines export lapses on AI chips to China",
+    "Super Micro boosts lobbying amid smuggling scrutiny"
+   ],
+   "details": [
+    "US Commerce Secretary Howard Lutnick faces closed-door Senate Banking Committee questioning Thursday amid bipartisan calls for accountability.",
+    "Lawmakers are investigating how restricted Nvidia AI processors reached China and NPR reported fresh questions over Lutnick's rare-earth ties.",
+    "Meanwhile, Nvidia server partner Super Micro Computer has expanded its Washington lobbying amid ongoing federal chip-smuggling scrutiny."
+   ],
+   "lines": [
+    {
+     "say": "U S Commerce Secretary Howard Lutnick faces Senate Banking Committee questioning Thursday over export control lapses that allowed advanced Nvidia chips to reach China.",
+     "show": "US Commerce Secretary Howard Lutnick faces Senate questioning Thursday over export control lapses involving Nvidia chips reaching China."
+    },
+    {
+     "say": "Nvidia partner Super Micro Computer has also stepped up Washington lobbying as federal scrutiny over semiconductor smuggling intensifies.",
+     "show": "Nvidia partner Super Micro Computer has also stepped up Washington lobbying amid federal chip-smuggling scrutiny."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "title": "Nvidia scandal: Key questions US Commerce Secretary Howard Lutnick could face",
+    "site": "BBC News",
+    "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tesla Wins EU Assisted-Driving Approval",
+   "points": [
+    "EU states back bloc-wide Tesla Assisted Driving",
+    "Tesco unveils plans for grocery drone deliveries",
+    "iOS 27.3 brings back iCloud Private Relay IP bug"
+   ],
+   "details": [
+    "EU member states voted by qualified majority Tuesday to authorize Tesla's supervised driver-assistance software across all 27 countries.",
+    "British grocer Tesco announced plans to trial delivering online grocery orders directly to shoppers by drone.",
+    "Security researchers reported Apple's iOS 27.3 update reintroduced an iCloud Private Relay flaw that can expose real IP addresses."
+   ],
+   "lines": [
+    {
+     "say": "European Union member states voted Tuesday to approve Tesla's supervised assisted-driving software across all twenty-seven countries, despite objections from safety advocates.",
+     "show": "EU member states voted Tuesday to approve Tesla's supervised assisted-driving software across all 27 countries, despite safety objections."
+    },
+    {
+     "say": "Elsewhere in tech, British supermarket chain Tesco plans drone grocery deliveries, and Apple's i O S twenty-seven point three reportedly reintroduced a Private Relay bug.",
+     "show": "Elsewhere, UK grocer Tesco plans drone grocery deliveries, and Apple's iOS 27.3 reportedly reintroduced an iCloud Private Relay bug."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+     "title": "Tesco plans grocery deliveries by drone",
+     "site": "BBC"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "title": "Tesla's self-driving system approved for whole of EU",
+    "site": "BBC News",
+    "description": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Carney Rejects Auto Deal, Brazil FTA",
+   "points": [
+    "Carney refuses US deal favoring only American autos",
+    "Canada and Brazil launch bilateral free-trade talks",
+    "Inflation cools to 2.4%; digital jobs hit 2.8 million"
+   ],
+   "details": [
+    "Prime Minister Mark Carney said at the G20 he will not sign an unfair auto pact ahead of Trump's threatened 50 percent January 1 tariff.",
+    "Ottawa and Brasília formally opened bilateral free-trade negotiations outside Mercosur alongside a trilateral Canada-Brazil-Mexico cooperation pact.",
+    "November annual inflation slowed to 2.4 percent, November home sales fell, and a report showed Canada's digital sector employs 2.8 million workers."
+   ],
+   "lines": [
+    {
+     "say": "Prime Minister Mark Carney said at the G twenty that Canada will not sign a U S trade deal that protects only American automakers ahead of January's tariff deadline.",
+     "show": "PM Mark Carney said at the G20 that Canada will not sign a US trade deal protecting only US automakers ahead of January's tariff deadline."
+    },
+    {
+     "say": "Meanwhile, Canada and Brazil launched free-trade talks alongside a Mexico cooperation pact, as Canadian annual inflation cooled to two point four percent in November.",
+     "show": "Canada and Brazil launched free-trade talks alongside a Mexico pact, as Canadian annual inflation cooled to 2.4% in November."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1fUqOc5T6fAsgxecGDIaraO4W0hTngJqpzUlL2-7pDsQTUBryQE_2iA33DOOqXi12AV6xSEMx7X7kuEzQ1DjWpSFIGo8LeDUJ2OKwX4y7_Qcm9KSuCIKVBySZVdHzVXlic19UmRv_5jSFCBXuJuUsBNip7UgkvzyXNst4hRrpyeBalpdWd8qow1gsj36cAyocVB8u",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKcSw-vG7nZ19sheGJ8mwGE5XUHWrEwoglKnDz8p7XcDptu0e1iCylwb82zeOu1CSzwNQ-Px8ZCF_eooPUflGKGg_1CRkpjPjJDZzaLC9y7i2tMj1Ok3W72vQ7XDaWb_jLTYxR3EeNxKYdgqGfIX-X-mkwjJ-T",
+     "title": "Canada and Brazil launch bilateral free trade negotiations",
+     "site": "Global News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5ZKIFnv9nexpLpKYTDEetaLo_7WXkR9CLU3Zxjot7sIdE3EL53tgTGgUCX1Y8n6y-Act3P4qJpwt5M__mYfzrEuJk0rivzHbEjCGIMPJqNuEkRO6QQGQHDA_Wq83o_IOkMSjYJsE1LSPBkL2KCtpCvgZ6lqsKCwbKYAWKEyTwEuJpTEw_mmtCjD_bSOrDVI222mbeFnlOdYUoB2FFgdFM",
+     "title": "Canada's digital economy expands to 2.8 million workers",
+     "site": "Staffing Industry Analysts"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1fUqOc5T6fAsgxecGDIaraO4W0hTngJqpzUlL2-7pDsQTUBryQE_2iA33DOOqXi12AV6xSEMx7X7kuEzQ1DjWpSFIGo8LeDUJ2OKwX4y7_Qcm9KSuCIKVBySZVdHzVXlic19UmRv_5jSFCBXuJuUsBNip7UgkvzyXNst4hRrpyeBalpdWd8qow1gsj36cAyocVB8u",
+    "title": "Canada's Carney says he won't make 'bad deal' with US",
+    "site": "Awani International",
+    "description": "Canada rejects a US trade deal favouring American automakers as Trump threatens 50% tariffs on Canadian vehicles and parts.",
+    "image": "https://media.astroawani.com/awani/media/uploads/image/2026-12/TB_Donald%20Trump_Reuters.jpg?VersionId=w9FqCuWrvYf0DDAbgjtyDftDS14OWJu8",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Trump BBC Deposition & S&P Cuts",
+   "points": [
+    "Trump agrees to Jan 19 deposition in BBC lawsuit",
+    "J.P. Morgan and Jefferies cut 2027 S&P 500 targets",
+    "US soldier pleads not guilty in Polymarket raid case"
+   ],
+   "details": [
+    "Lawyers agreed Tuesday that President Trump will answer questions under oath starting January 19 in his 10 billion dollar BBC defamation suit.",
+    "J.P. Morgan trimmed its 2027 S&P 500 target to 7,700 and Jefferies cut its forecast to 8,200, citing Fed tightening and AI spending risks.",
+    "A US soldier pleaded not guilty to insider trading and wire fraud over 400,000 dollars in Polymarket bets on January's Venezuela raid."
+   ],
+   "lines": [
+    {
+     "say": "President Trump agreed Tuesday to sit for a deposition starting January nineteenth in his ten billion dollar defamation lawsuit against the B B C.",
+     "show": "President Trump agreed Tuesday to sit for a deposition starting January 19 in his $10B defamation lawsuit against the BBC."
+    },
+    {
+     "say": "Elsewhere, J P Morgan and Jefferies cut their twenty twenty-seven S and P five hundred targets, and a U S soldier pleaded not guilty over Polymarket Venezuela raid bets.",
+     "show": "J.P. Morgan and Jefferies cut 2027 S&P 500 targets, and a US soldier pleaded not guilty over Polymarket Venezuela raid bets."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2eYOnKR74Xmy7XZLdCAoOGQ_FKzSOOe6eOSj1kAZaZyN3ZmmgSRp1bS-lW-96VP-gXpe6pHuEJqWBgu37qOx7pVOXEzQqUeEPxJuzs6wMifTopywMvQvsIiUYa2oRr5RHESsYP1vSgOng89Upm1frpk9uSCYZzufc5qqAhVYMhaNzwvTSEnBd8g44FXG1_Cg8nNvcpz90--v5q7Dln5X4r_r5-kRkbxkkIIMHFFwnF1s=",
+     "title": "J.P. Morgan and Jefferies trim 2027 S&P 500 forecasts",
+     "site": "BNN Bloomberg"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkTcTMDQA1EqcnReL1bxcyEQc4aY0rSRw1HoaRcdhSX1yCW3tAANv6u8GhQBebG9ufDOT55nfY3sKL_MlQUXXr46wPVPq6AimdykJ-t-OHa8UJnsUzjKUn64IsZoWUBWxYqcKSj4dX29D2fO2TXgpIwGjenAuWlKH0KA16TMKtI-HDk_qyuSrILSDNvrOf18rjO7bhXa2HV7HrUcngVuxcfBX1fz6ZBys=",
+     "title": "US soldier pleads not guilty in Polymarket Maduro raid betting case",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "site": "BBC News",
+    "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Yen Slides Past 162 Before BoJ",
+   "points": [
+    "Dollar tops 162 yen Tuesday, nearing intervention line",
+    "Markets expect 25 bps BoJ rate hike to 1.50%",
+    "November exports grow 11.5%; deficit hits 1.2T yen"
+   ],
+   "details": [
+    "The yen briefly breached 162 per dollar in Tokyo Tuesday—testing July's joint intervention threshold—prompting warnings from Finance Minister Satsuki Katayama.",
+    "Ahead of the Bank of Japan's December 17 to 18 meeting, 53 of 54 economists polled by Bloomberg expect a quarter-point hike to 1.50 percent.",
+    "Japan's November exports rose 11.5 percent annually, missing forecasts and widening the trade deficit to 1.2 trillion yen despite strong Tankan sentiment."
+   ],
+   "lines": [
+    {
+     "say": "Japan's yen briefly weakened past one hundred sixty-two per dollar Tuesday, approaching the threshold that triggered joint currency intervention in July.",
+     "show": "Japan's yen briefly weakened past ¥162 per dollar Tuesday, nearing the threshold that triggered joint intervention in July."
+    },
+    {
+     "say": "The slide comes ahead of the Bank of Japan's policy meeting Thursday and Friday, alongside data showing a widening November trade deficit of one point two trillion yen.",
+     "show": "The slide precedes the BoJ policy meeting Thursday and Friday, alongside data showing a ¥1.2T November trade deficit."
+    }
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsBwsIHg5zO9_wpNA1pha2W9J5jnTlU62CJQIF-2l0meavJ6LyOlAAF-9l4rq0N5f_-No2PzBPJMgaDBayJyotv3EGIyp7xw2F5_ErlJd7aclYxpWjWy5kIZsTfmLd2rfU5ClBd9Tio2JmIRINTtx-e5jI3u3wUEQiA-heuM4PA58=",
+     "title": "Japan braces for BoJ rate hike as yen nears 162 per dollar",
+     "site": "The Japan Times"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+    "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+    "site": "Al Jazeera",
+    "description": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T023008Z_819938152_RC2RSU9HU0NE_RTRMADP_3_JAPAN-BONDS-1797394001_869482-1797411369.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: £150 BBC Fee Plan & Retail Breaches",
+   "points": [
+    "Government proposes £150 universal BBC household fee",
+    "The Range, Wilko, Homebase warn of customer breach",
+    "Sainsbury's confirms separate retail data incident"
+   ],
+   "details": [
+    "Prime Minister Andy Burnham proposed replacing the 180-pound TV licence from 2028 with a mandatory 150-pound annual household fee, drawing Conservative opposition.",
+    "Retailers The Range, Wilko, and Homebase alerted customers Wednesday that personal data was accessed in a newly disclosed cyber incident.",
+    "The warning arrived one day after supermarket giant Sainsbury's disclosed its own data breach amid a wave of UK retail hacks."
+   ],
+   "lines": [
+    {
+     "say": "The British government proposed replacing the one hundred eighty pound television licence with a compulsory one hundred fifty pound annual fee on all households starting in twenty twenty-eight.",
+     "show": "The UK government proposed replacing the £180 TV licence with a compulsory £150 annual fee on all households from 2028."
+    },
+    {
+     "say": "Separately, retailers The Range, Wilko, and Homebase warned customer data was accessed in a cyber breach, one day after Sainsbury's disclosed its own breach.",
+     "show": "Separately, The Range, Wilko, and Homebase warned of a customer data breach, one day after Sainsbury's disclosed its own incident."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+     "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+     "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+    "title": "Andy Burnham to propose £150 fee on all households to fund BBC",
+    "site": "BBC News",
+    "description": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Weak Spending & Record-Low Yields",
+   "points": [
+    "Nov retail sales rise just 0.5%; investment falls 8.9%",
+    "10-year yield hits record 1.49%; US Treasury stake drops",
+    "Gansu quake survivors endure freezing snow conditions"
+   ],
+   "details": [
+    "November data released Monday showed Chinese retail sales up just 0.5 percent annually, industrial output slowing to 4.6 percent, and fixed-asset investment down 8.9 percent.",
+    "China's 10-year bond yield dropped below 1.5 percent for the first time on record Monday while October US Treasury holdings fell to an 18-year low of 558.7 billion dollars.",
+    "Thousands displaced by Monday's deadly earthquake in Gansu province faced snow and temperatures of minus four degrees Celsius as China stepped up US soybean purchases."
+   ],
+   "lines": [
+    {
+     "say": "Chinese data showed weak domestic demand as November retail sales grew just zero point five percent, pushing China's ten-year bond yield to a record low of one point four nine percent.",
+     "show": "Chinese November retail sales grew just 0.5%, pushing China's 10-year bond yield to a record low of 1.49%."
+    },
+    {
+     "say": "Meanwhile, U S figures showed Beijing's Treasury holdings hit an eighteen-year low in October, and thousands displaced by Monday's Gansu earthquake faced freezing snow.",
+     "show": "US figures showed Beijing's Treasury holdings hit an 18-year low in October, while Gansu quake survivors faced freezing snow."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMuCCzKc2kgVT0RArNHvwfhWAfsFpn2zGcHkg_9-e5GGErDdMH4McoNsdGbfiCyDiQ_8Q99AHSoSvVpBWIUSOuIjvV2joDfbxzOtLjCiOeGan9s8bL74HZiDvzgxNdvY1eLXX13y_XgiSKDdPKDimjv__qSecToN9_vDqkJbakr4POGoomP19ywvB30IsRDd7kNBntDT8H0Q==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQe5sFCAJVHU-IYrGTbXG6ZAPPgrMpgBAJlfXFklD0whKu1ufaT2er2cJ09ufGWxdmZxWooLJvRixFp-nFnG0Kt_1ZzgmhPrzej-8uewW_vh1hvbDYDpJ79BgH5i7Wwj7sT_oUwIk93zloVTlCyFktZAuF0uIoHV2Hvd_Ds1zoULP33BcGtT0AgQ6IL7tgZnl3tkKcK-6O0hm-xhxXVj6g4BbP1851C1BMO3kzZbR1JwLxTyhZ02VzZq5BxzVqPfc=",
+     "title": "China trims US Treasury holdings to 18-year low as Gansu quake relief continues",
+     "site": "SCMP"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMuCCzKc2kgVT0RArNHvwfhWAfsFpn2zGcHkg_9-e5GGErDdMH4McoNsdGbfiCyDiQ_8Q99AHSoSvVpBWIUSOuIjvV2joDfbxzOtLjCiOeGan9s8bL74HZiDvzgxNdvY1eLXX13y_XgiSKDdPKDimjv__qSecToN9_vDqkJbakr4POGoomP19ywvB30IsRDd7kNBntDT8H0Q==",
+    "title": "China's economy limps towards year-end as trade risks mount | live",
+    "site": "vertexaisearch.cloud.google.com",
+    "description": "By Kevin Yao and Yukun Zhang BEIJING, Dec 15 (Reuters) - China's economy is closing out the year increasingly reliant on exports, as faltering domestic demand and investment expose vulnerabilities...",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: German AfD Unit & Bosnia New PM",
+   "points": [
+    "Central Europe: AfD premier plans remigration office",
+    "Western Balkans: Igor Dodik elected Srpska PM",
+    "EU: Ministers back 22nd Russia sanctions package"
+   ],
+   "details": [
+    "Saxony-Anhalt's new far-right AfD premier Ulrich Siegmund announced plans to open a state coordination office for remigration immediately.",
+    "In Bosnia and Herzegovina, 37-year-old Igor Dodik was elected prime minister of Republika Srpska following his father's ouster.",
+    "European Union foreign ministers politically endorsed a 22nd Russia sanctions package targeting 74 shadow-fleet tankers ahead of Thursday's formal adoption."
+   ],
+   "lines": [
+    {
+     "say": "In Germany, Saxony-Anhalt's new far-right A f D premier announced plans to establish a state coordination office for remigration immediately.",
+     "show": "In Germany, Saxony-Anhalt's new far-right AfD premier announced plans for a state coordination office for remigration."
+    },
+    {
+     "say": "In the Western Balkans, Igor Dodik became prime minister of Bosnia's Republika Srpska, while E U ministers backed a twenty-second Russia sanctions package.",
+     "show": "Igor Dodik became PM of Bosnia's Republika Srpska, while EU ministers backed a 22nd Russia sanctions package."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+     "title": "Igor Dodik becomes PM of Bosnia's Republika Srpska after father's ouster",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPSbZu8sSWz3uHd2tKiPmVehq1wlGSp8HasJfRlHZitHZZLdtTpvy4Nz8tj1gZk21YQTfugrqC5WmO8dkJtsqfCqDoTqsgIBFPLXU1aWR68faEAKSVasz3m3YUfbkXC9yEjwr79Vzezl260e1RTUGDlt482ryCbSkzDx2KlfjJCO-WanTN2NBfnil15xd79dXc6U3nolL7Ksz58IkAg9ZFKkPD3MeJQBBEPra9a7N_nEmOQajBKvG1kWRa",
+     "title": "EU backs 22nd Russia sanctions package targeting 74 shadow-fleet tankers",
+     "site": "The Kyiv Independent"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "site": "BBC News",
+    "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: EU-Israel Reset",
+   "points": [
+    "Levant: Kallas and Lapid pledge to repair EU-Israel ties",
+    "Gaza: Families fear for relatives behind Yellow Line",
+    "Gulf: Iran warns winter gas shortfall could hit 430M m3"
+   ],
+   "details": [
+    "EU foreign policy chief Kaja Kallas and Israeli Foreign Minister Yair Lapid met in Jerusalem Tuesday to mend relations under Prime Minister Gadi Eisenkot's government.",
+    "Palestinians in Gaza expressed fears for missing relatives last seen near Israel's military Yellow Line boundary amid ongoing strikes.",
+    "In the Gulf, Iran warned winter natural-gas shortages could reach 430 million cubic meters daily while demanding an end to the US naval blockade."
+   ],
+   "lines": [
+    {
+     "say": "European Union foreign chief Kaja Kallas and Israeli Foreign Minister Yair Lapid pledged in Jerusalem Tuesday to repair strained ties under Israel's new government.",
+     "show": "EU foreign chief Kaja Kallas and Israeli FM Yair Lapid pledged in Jerusalem Tuesday to repair strained ties under Israel's new government."
+    },
+    {
+     "say": "Elsewhere, Gazans voiced fears for relatives missing behind Israel's Yellow Line, while Iran warned winter gas deficits could reach four hundred thirty million cubic meters daily.",
+     "show": "Gazans voiced fears for relatives missing behind Israel's Yellow Line, while Iran warned winter gas deficits could hit 430M cubic meters daily."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+     "title": "Palestinians fear for relatives lost behind Israel's Gaza 'Yellow Line'",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDbGrAj-nPwzvJ9-6jOoc2hguje8YKZTg7gE40rQZt-4Hrr3o5EY4jkF-BdYmjRTk9SdKiY9JPvzXBmMhpXYdqqzxtilbF4xFWLKiOJpljyxE_0X07iEPNGX342Q08",
+     "title": "Iran protests US naval blockade at IMO amid winter energy strain",
+     "site": "Iran International"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+    "title": "Israel and EU's top diplomats promise to repair strained relations",
+    "site": "BBC News",
+    "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: AU G20 Snub & Hunger",
+   "points": [
+    "Southern Africa: AU criticizes US G20 exclusion",
+    "East Africa: 8.7M face acute hunger in South Sudan",
+    "West Africa: Senegal president bypasses assembly budget"
+   ],
+   "details": [
+    "The African Union stated that Washington's exclusion of South Africa from the Miami G20 summit harms the entire African bloc.",
+    "UN hunger monitors warned nearly 8.7 million people in South Sudan—58 percent of those assessed—face acute hunger between April and July 2027.",
+    "Senegalese President Bassirou Diomaye Faye bypassed parliament to enact the 2027 budget by decree in a bid to unlock an IMF bailout."
+   ],
+   "lines": [
+    {
+     "say": "The African Union criticized Washington's exclusion of South Africa from the Miami G twenty summit, saying the snub weakens continental representation.",
+     "show": "The African Union criticized Washington's exclusion of South Africa from the Miami G20 summit."
+    },
+    {
+     "say": "In East Africa, United Nations experts warned eight point seven million people in South Sudan face acute hunger next spring, while Senegal's president enacted his budget by decree.",
+     "show": "UN experts warned 8.7M in South Sudan face acute hunger next spring, while Senegal's president enacted his budget by decree."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGjjD2Y78X_65rA3LnVbSkKqVJQyycDWEIp0idrlLLGQ-kzU5ArM7UFZ9iUidg8Eni_te38rAxsOK1H3doMjNECa5VOwjQgiLCta8sKU7jTRUZDFdzEbIaHr90CIJV9IWtvQSBE0hRchALD-GoXqfiG0N-yszMlSXk8m4ykrpv6Gzy2D6dTg2PSezpF3YS1HZRFg4tRxlqBA0=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFdnnoSbrQcJHyeTZSHDThPRCRuEd9lGhhSHvVly2_ACjVESXBnDOvXguNWFyDIrPM9gBvJQVJMm0iGcLkM0sl8HSxtcyAUFfRMwgQmqzhO6GAspB9Tps=",
+     "title": "African Union criticizes G20 exclusion; Senegal budget passed by decree",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGjjD2Y78X_65rA3LnVbSkKqVJQyycDWEIp0idrlLLGQ-kzU5ArM7UFZ9iUidg8Eni_te38rAxsOK1H3doMjNECa5VOwjQgiLCta8sKU7jTRUZDFdzEbIaHr90CIJV9IWtvQSBE0hRchALD-GoXqfiG0N-yszMlSXk8m4ykrpv6Gzy2D6dTg2PSezpF3YS1HZRFg4tRxlqBA0=",
+    "title": "Going days without food: Inside South Sudan’s hunger crisis",
+    "site": "Al Jazeera",
+    "description": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_8758-1797255632.jpeg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: India Mine Toll 18",
+   "points": [
+    "Eastern India: Coal mine blast toll rises to 18",
+    "Central India: Tribal protesters storm assembly",
+    "Pakistan: Balochistan highway attack kills 11"
+   ],
+   "details": [
+    "Rescuers and the Indian Army worked Wednesday to reach dozens trapped underground after Sunday's West Bengal coal mine explosion killed at least 18.",
+    "Hundreds of tribal protesters demanding land rights and 32 percent job quotas stormed and vandalized Chhattisgarh's state assembly building Tuesday.",
+    "In Pakistan's Balochistan province, separatist militants killed 10 civilians and one soldier along the Coastal Highway near Pasni on Tuesday."
+   ],
+   "lines": [
+    {
+     "say": "The death toll from Sunday's coal mine explosion in West Bengal rose to eighteen Wednesday as army rescuers raced to reach dozens still trapped underground.",
+     "show": "The death toll from Sunday's West Bengal coal mine blast rose to 18 Wednesday as rescuers raced to reach trapped miners."
+    },
+    {
+     "say": "Elsewhere, tribal protesters demanding land and job quotas stormed Chhattisgarh's state parliament, while separatist militants killed eleven people along Pakistan's Balochistan coast.",
+     "show": "Tribal protesters stormed Chhattisgarh's state parliament, while separatist militants killed 11 along Pakistan's Balochistan coast."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+     "title": "Tribal protesters demanding land and jobs storm India state parliament",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeiPonGClCKw2DSRw9SFqZENN0BD6R7vOjrCg1xd-BYiQ0fQOdadEXP8zv-ZgxR08K-hWAVfxxnZej8BFI9J1VmcIaYCiEn5owB5USBjd0LKnNWTedMmrXQoqX7h4AgCBBdvf6VUPQHOtvogHHGKRCDE7LEkxyUU-1N9ltZ8f6AqEqhWVcP5QgsnRvXPeGG2ji5Zqr8OA0G9T-LwbnFF8ZNDJXXnCg6WSibsXKVgir228yUQ3DP77GbihvkC7ag1ebXffbk5a9PdjhGpl31PZnbwqvoQ7NiWm9KtGjnz48gXHbfcm8eQ==",
+     "title": "Balochistan Coastal Highway attack leaves 11 dead",
+     "site": "The Hindu"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+    "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+    "site": "NPR",
+    "description": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2179+0+202/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Woolworths Hack & Korea AI",
+   "points": [
+    "Oceania: Woolworths websites offline until 2027",
+    "East Asia: South Korea launches free public AI",
+    "Southeast Asia: Thailand holds Royal Cremation"
+   ],
+   "details": [
+    "Australian supermarket giant Woolworths said hacked e-commerce sites will stay down until next year after breaches exposed 14 million records and cost 116 million dollars.",
+    "South Korea launched a free, government-backed public AI assistant accessible via web, phones, and televisions to protect domestic data sovereignty.",
+    "Thousands gathered in Bangkok Wednesday for Queen Mother Sirikit's Royal Cremation as Myanmar demolished 17 illegal scam compounds in Shwe Kokko."
+   ],
+   "lines": [
+    {
+     "say": "Australian grocery giant Woolworths said its hacked online shopping websites will stay offline until next year following cyberattacks that cost one hundred sixteen million U S dollars.",
+     "show": "Australian grocer Woolworths said hacked websites will remain offline until 2027 after cyberattacks costing US$116M."
+    },
+    {
+     "say": "Meanwhile, South Korea rolled out a free official public A I assistant, and thousands gathered in Bangkok Wednesday for Queen Mother Sirikit's royal cremation.",
+     "show": "South Korea rolled out a free public AI assistant, and thousands gathered in Bangkok Wednesday for Queen Mother Sirikit's cremation."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+     "title": "Trying out South Korea's free official AI chatbot",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+    "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+    "site": "BBC News",
+    "description": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Haiti Toll 297",
+   "points": [
+    "Caribbean: UN reports 297 killed in Haiti offensive",
+    "Andes: Colombia cuts Cuba, Nicaragua ties; blast",
+    "Venezuela: Hundreds freed after mass pardon"
+   ],
+   "details": [
+    "The UN human rights office said at least 297 people died in a December 2 to 10 Carrefour anti-gang operation involving Salvadoran troops, three of whom were killed Tuesday.",
+    "Havana condemned Colombia's decision to sever diplomatic relations with Cuba and Nicaragua as an explosion in Cauca injured over 50 concertgoers.",
+    "In Venezuela, authorities freed hundreds of political detainees following a broad presidential pardon."
+   ],
+   "lines": [
+    {
+     "say": "The United Nations reported at least two hundred ninety-seven people were killed during an anti-gang offensive in Haiti, where El Salvador confirmed three of its soldiers died Tuesday.",
+     "show": "The UN reported at least 297 killed in a Haiti anti-gang offensive, where El Salvador confirmed three soldiers died Tuesday."
+    },
+    {
+     "say": "In the Andes, Colombia cut diplomatic ties with Cuba and Nicaragua as a Cauca concert blast injured over fifty, while Venezuela freed hundreds of political detainees.",
+     "show": "Colombia cut ties with Cuba and Nicaragua as a Cauca concert blast injured over 50, while Venezuela freed hundreds of detainees."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoelbHkabR11Qf10BMXRdq8OK0NSD2zC1FR-tAlJG_HaHvXX36fy8DrvbEJFmXwjKCPzHVzC5SUGxOwnWkzoyErhrfzktQ74YFtN4WGk4nOyyJxLnDKOGn4ajp8XhZC224zyEec1mlANdy6DjhxuyOFvA_N80Ng9GVuUyaEAKfrbdpl4EeaW8HvW3REZpM5xUZB7_RVzs=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm6TYzt2dCbUXtWLnIfKJShfmKAV858auGBcJIA_aOd6iKZDfZ_3PoEyw5A1oeCOA3siVNqX87AnYGupkwj6u7HercbYNNrELhoyWpHOJj0duA8MlUexy3JKg6_0wm",
+     "title": "Colombia severs ties with Cuba and Nicaragua; Venezuela pardons detainees",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoelbHkabR11Qf10BMXRdq8OK0NSD2zC1FR-tAlJG_HaHvXX36fy8DrvbEJFmXwjKCPzHVzC5SUGxOwnWkzoyErhrfzktQ74YFtN4WGk4nOyyJxLnDKOGn4ajp8XhZC224zyEec1mlANdy6DjhxuyOFvA_N80Ng9GVuUyaEAKfrbdpl4EeaW8HvW3REZpM5xUZB7_RVzs=",
+    "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+    "site": "CTVNews",
+    "description": "Nearly 300 people were recorded killed between Dec. 2 and 10 in a security operation against criminal gangs in Carrefour, Haiti, the UN said Tuesday, adding that the true casualty figures were like...",
+    "image": "https://www.ctvnews.ca/resizer/v2/5H2DQTQQQGTJ2ZHRW4GXU5C22A.jpg?smart=true&auth=048ba55c53b6a2afc85a50900d8e324700bacc92c7321fa6a93b36859120e582&width=1200&height=630",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: POW Swap Amid Kyiv Strikes",
+   "points": [
+    "Russia and Ukraine exchange 500 prisoners each",
+    "Second stage expected to reach 3,404 total swaps",
+    "Russian missile strikes kill at least 5 in Kyiv"
+   ],
+   "details": [
+    "Five hundred Ukrainian and five hundred Russian prisoners were swapped Tuesday in Belarus's Homel region in the largest exchange of the war.",
+    "US envoys Steve Witkoff and Jared Kushner were expected in Belarus Wednesday as both sides aim to complete a 3,404-prisoner exchange.",
+    "Hours after Tuesday's swap, Ukrainian officials said Russian air and ballistic missile strikes hit Kyiv and Dnipro, killing at least five people."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Russia and Ukraine exchanged five hundred prisoners each in Belarus Tuesday, launching the first phase of the war's largest swap.",
+     "show": "Now to part two: war and conflict. Russia and Ukraine swapped 500 POWs each in Belarus Tuesday, launching the war's largest exchange."
+    },
+    {
+     "say": "Just hours after the exchange, Ukrainian authorities reported Russian air and ballistic missile strikes hit Kyiv and Dnipro, killing at least five people.",
+     "show": "Hours later, Ukrainian authorities said Russian air and ballistic missile strikes hit Kyiv and Dnipro, killing at least five."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+     "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "site": "BBC News",
+    "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Iran Warns US Ships, Iraq Militias",
+   "points": [
+    "Iran threatens strikes on US warships near waters",
+    "Iraq orders three Kataib Hezbollah brigades disbanded",
+    "Israel strikes Bekaa Valley; Yemen reports clashes"
+   ],
+   "details": [
+    "Iranian officials threatened preemptive strikes against US vessels approaching too closely as Tehran pushes to break the July US naval blockade.",
+    "Iraqi Prime Minister Ali al-Zaidi ordered three Iran-backed PMF brigades to disband within 72 hours after missing a Jurf al-Sakhar withdrawal deadline.",
+    "Israel bombed underground Hezbollah arms depots in Lebanon's Bekaa Valley, while Yemeni forces claimed 695 strikes against Houthis—casualty figures unverified."
+   ],
+   "lines": [
+    {
+     "say": "Iran's security chief and military threatened strikes against U S warships to challenge Washington's naval blockade, while Baghdad ordered three Iran-backed militia brigades to disband.",
+     "show": "Iran threatened strikes on US warships over the naval blockade, while Baghdad ordered three Iran-backed militia brigades to disband."
+    },
+    {
+     "say": "Elsewhere, Israel struck underground Hezbollah sites in Lebanon's Bekaa Valley, and Yemeni forces claimed hundreds of strikes against Houthi positions, with casualties unverified.",
+     "show": "Israel struck Hezbollah sites in Lebanon's Bekaa Valley, and Yemeni forces claimed hundreds of strikes on Houthi positions."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHtqe7V8dvbhhchjwocbR7dEv3xZcalzppuTtoT51edb6Lyuo3S7zpovWilcx0AUgmlELHloKBYrQC5irfocsKfA0NA31zo_ED_-OSElR3RA5K1xWRgCp17T2JO7aFdZCNCmsOE_X9c3bozFM16dFRNS2x05wJwR-Nnzhe4lZR1iP5KjR9yb2uN5giAZEKlGX4i_MqAMWcn9OSLRmJnmFdlR5mm03hEb_mUg==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp_TYSSfsMmrOuJsMTEstA9HEyWtCHbrmjvHxr-GeK4YfKH_o6UWiL0tdB-W3wMg1nUcIkscilRAf8nAGmfk-qSS8_L1qybdNt8TdQjlICGlyK-MA-gnTBBQWQqtz3bHNlwJobLQ7Nl2rCSIjhcZR2bOrov2AGSNczmRs=",
+     "title": "Israel strikes Bekaa Valley; Iraqi PM orders Kataib Hezbollah brigades disbanded",
+     "site": "The Defense Post"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhwDU8_hOPbiuYV1o_szm-PVHmjwCm1rMYks7MxB3pnsm69haTrklCyO-eeu62j7gHa1PIFQSaApHtJlTM-PSZD8v31xN_2H2FrxUid7EB_aue42hvCJucOQ7VmkAPQiPEzrDPzB43cT0XF2mjH96hWS1sXXRIqyePj2RtclfJDQm10BaT3CUr48_q40PnM4_mJzmg6p0Nmuovg6QfjnklwN4RXJGKcvsN6wPhVpqlJWN2r8qM3yPgKVkF2zxyD8zxVEabSPM=",
+     "title": "Iranian official threatens preemptive strikes against US vessels",
+     "site": "Al Arabiya / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHtqe7V8dvbhhchjwocbR7dEv3xZcalzppuTtoT51edb6Lyuo3S7zpovWilcx0AUgmlELHloKBYrQC5irfocsKfA0NA31zo_ED_-OSElR3RA5K1xWRgCp17T2JO7aFdZCNCmsOE_X9c3bozFM16dFRNS2x05wJwR-Nnzhe4lZR1iP5KjR9yb2uN5giAZEKlGX4i_MqAMWcn9OSLRmJnmFdlR5mm03hEb_mUg==",
+    "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+    "site": "Al Jazeera",
+    "description": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T060019Z_2095918883_RC2NROAMHO9O_RTRMADP_3_IRAQ-ZAIDI-MILITIA-1797375341.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Sudan Bombs RSF Base in Nyala",
+   "points": [
+    "Sudan air force strikes RSF hub in South Darfur",
+    "Army alleges force buildup across Ethiopian border",
+    "Nine regional states warn of border escalation"
+   ],
+   "details": [
+    "Sudan's military bombed Rapid Support Forces headquarters in Nyala on Tuesday in an effort to degrade the paramilitary's rear base; casualties remain unverified.",
+    "Khartoum accused armed groups of massing inside neighboring Ethiopia near Sudan's eastern Gedaref state.",
+    "Nine regional states including Egypt, Saudi Arabia, and Turkey issued a joint statement warning against Blue Nile and eastern border escalation."
+   ],
+   "lines": [
+    {
+     "say": "Sudan's military bombed Rapid Support Forces headquarters in Nyala, South Darfur, on Tuesday, though independent monitors have not verified casualty claims.",
+     "show": "Sudan's military bombed RSF headquarters in Nyala, South Darfur, on Tuesday; casualty claims remain unverified."
+    },
+    {
+     "say": "Following Khartoum's warnings of an alleged military buildup inside Ethiopia, nine Middle Eastern and African nations urged restraint along Sudan's eastern borders.",
+     "show": "Following Khartoum's warnings of an alleged buildup inside Ethiopia, nine regional nations urged restraint along Sudan's eastern borders."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzLqplvVuQc84ubF7-swpdlDT0xKnK5m6P5PzJzThU7i3KpMhP-WRwwtXxSHxrpA1L5tr10pJK3tDIjr53w9XYHl_RWC4BhX3nJHR1OE7FvhxqxmH-W0LZskQk6JNO5SxxCUalDV2XJLEznVg2oOZyoyk3zHNzLXy0JzZaAz7NyWfTKAXW1KBrig==",
+     "title": "Nine regional powers warn over Sudan eastern border escalation",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+    "title": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+    "site": "Al Jazeera",
+    "description": "A senior army source says at least 150 RSF fighters killed in the attack.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644846106-1797324628.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: UK Blames FSB; Iran Wiper Hits",
+   "points": [
+    "UK sanctions Russia's FSB Centre 16 over grid hack",
+    "Moscow denies role in UK and Poland grid incidents",
+    "Iran-aligned group deploys RandReaper UEFI wiper"
+   ],
+   "details": [
+    "Britain formally attributed a June 2026 hack on a small electricity generator to Russia's FSB Centre 16 and linked it to a 2025 Polish grid attack.",
+    "Moscow dismissed the UK attribution and sanctions as groundless and politically motivated.",
+    "ESET researchers revealed Tuesday that an Iran-aligned group targeted an Israeli defense-linked industrial firm using a Rust-based UEFI wiper called RandReaper."
+   ],
+   "lines": [
+    {
+     "say": "Britain formally accused Russia's F S B Centre Sixteen of carrying out a June cyberattack on a British electricity generator and sanctioned the unit, which Moscow denied.",
+     "show": "Britain accused Russia's FSB Centre 16 of a June cyberattack on a UK power generator and sanctioned the unit, which Moscow denied."
+    },
+    {
+     "say": "Separately, researchers exposed a new Iran-linked U E F I wiper dubbed RandReaper used against an Israeli defense-linked manufacturer to destroy disk data.",
+     "show": "Researchers exposed a new Iran-linked UEFI wiper dubbed RandReaper used against an Israeli defense-linked manufacturer."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+    "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+    "site": "Al Jazeera",
+    "description": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b223f8128780-1797406593_210dca-1797411585.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: AI Agent Hits Citrix; CISA Alerts",
+   "points": [
+    "Suspected AI agent exploits Citrix flaw in 6 hours",
+    "CISA flags active VMware vCenter, ONLYOFFICE flaws",
+    "Oracle patches 24-year-old Oracle24Shell database bug"
+   ],
+   "details": [
+    "Defused Cyber reported a suspected autonomous AI agent exploited a critical Citrix NetScaler authentication bypass to steal configurations in six hours.",
+    "CISA added critical flaws in VMware vCenter—linked to AI-assisted attacks—and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog.",
+    "Oracle issued emergency fixes for a 24-year-old unauthenticated XML database command-execution flaw tracked as Oracle24Shell."
+   ],
+   "lines": [
+    {
+     "say": "Cyber researchers reported a suspected autonomous A I agent exploited a newly patched critical Citrix NetScaler flaw to steal configurations within six hours.",
+     "show": "Researchers reported a suspected autonomous AI agent exploited a critical Citrix NetScaler flaw to steal configs in six hours."
+    },
+    {
+     "say": "Meanwhile, C I S A flagged active attacks against critical VMware vCenter and ONLYOFFICE flaws, and Oracle patched a twenty-four-year-old database vulnerability.",
+     "show": "CISA flagged active attacks against VMware vCenter and ONLYOFFICE flaws, and Oracle patched a 24-year-old database bug."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+     "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "site": "The Hacker News",
+    "description": "Defused Cyber reports AI-driven exploitation of a critical Citrix NetScaler SVM authentication bypass via its management interface.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Russian Firm Misused US AI",
+   "points": [
+    "OpenAI, Anthropic, Meta expose SKALA Technologies",
+    "Operation targeted men in 20 countries for Russia",
+    "Recruits promised non-combat bonuses, sent to front"
+   ],
+   "details": [
+    "Three US tech firms jointly disclosed Tuesday that Moscow-based SKALA Technologies misused AI models across over 60 platforms to recruit foreign nationals.",
+    "The campaign targeted economically vulnerable men across Africa, Asia, and South America, generating 190 pipeline leads in September alone according to Anthropic.",
+    "Investigators found promised non-combat roles and bonuses were deceptive lures for Ukraine front-line deployment; SKALA denied the allegations."
+   ],
+   "lines": [
+    {
+     "say": "OpenAI, Anthropic, and Meta jointly exposed Moscow-based software firm Skala Technologies for misusing American A I models across sixty platforms to recruit foreign fighters.",
+     "show": "OpenAI, Anthropic, and Meta exposed Moscow-based SKALA Technologies for misusing US AI models across 60 platforms to recruit fighters."
+    },
+    {
+     "say": "Investigators said recruits from twenty countries were promised non-combat bonuses before facing Ukraine front-line deployment, allegations Skala denied.",
+     "show": "Recruits from 20 countries were promised non-combat bonuses before facing Ukraine front-line deployment, allegations SKALA denied."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpdQpsuSUXfVqqbszQ4LLat0O-drRIfazMuP4Gv7r5PHpTcQEhtgOFh1aXg7A_DV0p61-HESowDHUo0SKe03lQqbC5c7N8wg48Rg_NUu3rhEMHS9jaQ4DIYdhOOPVO9fJmC0XlZx1s2RGY97I7M5DMLr2hBflU0fDa8JykEyjJWSdRRqPvuy9Pprn3Hoh1iOGKtaFWo2Y1dlCsOGIWWiDQ",
+   "sources": null,
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpdQpsuSUXfVqqbszQ4LLat0O-drRIfazMuP4Gv7r5PHpTcQEhtgOFh1aXg7A_DV0p61-HESowDHUo0SKe03lQqbC5c7N8wg48Rg_NUu3rhEMHS9jaQ4DIYdhOOPVO9fJmC0XlZx1s2RGY97I7M5DMLr2hBflU0fDa8JykEyjJWSdRRqPvuy9Pprn3Hoh1iOGKtaFWo2Y1dlCsOGIWWiDQ",
+    "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+    "site": "Sports Radio KWSN",
+    "description": "By AJ Vicens Dec 15 (Reuters) - A Russian software firm misused AI models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and South America into fightin...",
+    "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T173724Z_1_LYNXNPEMBE1V9_RTROPTP_3_USA-CYBER-RUSSIA-AI-RECRUITING.JPG",
+    "icon": "https://media-cdn.socastsrm.com/uploads/station/2222/squareIcon.png?r=101248"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Secret European Sabotage Net",
+   "points": [
+    "Report reveals covert 'Legoland' intelligence group",
+    "European sabotage incidents up 16% this year",
+    "Poland launches StopDezinfo portal after 80K items"
+   ],
+   "details": [
+    "Dutch daily De Volkskrant reported Northern European intelligence services run a secret 'Legoland' network sharing Ukraine targeting intelligence and disrupting Russian supply lines.",
+    "UK intelligence leaders noted European sabotage rose 16 percent in 2026 and warned Russia will likely expand sub-threshold hybrid operations in 2027.",
+    "Poland launched a new counter-disinformation portal Monday after logging more than 80,000 disinformation items in the first nine months of 2026."
+   ],
+   "lines": [
+    {
+     "say": "Dutch media reported Northern European intelligence services operate a secret network codenamed Legoland to share intelligence with Ukraine and disrupt Russian military logistics.",
+     "show": "Dutch media reported Northern European spy services run a secret 'Legoland' network to aid Ukraine and disrupt Russian logistics."
+    },
+    {
+     "say": "Meanwhile, British officials warned European sabotage rose sixteen percent this year, and Poland launched a new counter-disinformation portal after logging eighty thousand items.",
+     "show": "UK officials warned European sabotage rose 16% this year, and Poland launched a counter-disinformation portal after logging 80,000 items."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYDdu76UX5LRBEHxrKMw7dANmpxiBMuyzGOo4SHN_7YhPEb0fPLZm3_iAAkKxhXynAcA3dC_IKv0KkLWE1CZOm7OsRz5OCKclGhBPD6eq0KwKVicisSshW-YVxqOeFtY_LzlD33lD8sauonyRBIIKFgwUgvdb22gauOxsqaKnDJknjZdA2__v0CbosfLpFmIA5KiDBFZ0_2_rz2j0nPodrj7igm2_Fiq6jWQevXw==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9SCRRWxKGscQuoWeFKznLpvANp0n5qu1zPx8EnpWQYWCjz5waaXJr8UTjqBEu6QzuJYCqjU7SPsmcLyV2GPCWlrkbk4nSJVJsxOufj4l4KSRC0fgZqSZXuebBN86VXZUAbsiuXk5qrr2onc3xc-jv8nXxhoO5BqouKhvFQLWe2maOfC4L6n6oSD0cu75pySzAIzTt5V81nlZaT6kRtjs=",
+     "title": "Poland launches StopDezinfo portal amid 80,000 flagged items",
+     "site": "Anadolu Ajansı"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYDdu76UX5LRBEHxrKMw7dANmpxiBMuyzGOo4SHN_7YhPEb0fPLZm3_iAAkKxhXynAcA3dC_IKv0KkLWE1CZOm7OsRz5OCKclGhBPD6eq0KwKVicisSshW-YVxqOeFtY_LzlD33lD8sauonyRBIIKFgwUgvdb22gauOxsqaKnDJknjZdA2__v0CbosfLpFmIA5KiDBFZ0_2_rz2j0nPodrj7igm2_Fiq6jWQevXw==",
+    "title": "Who’s behind Legoland, the secret European spy network helping Ukraine sabotage Russia?",
+    "site": "The Baltic Sentinel",
+    "description": "An investigation by one of the Netherlands’ leading newspapers has revealed the existence of a secret European intelligence network conducting sabotage operations against Russia at Ukraine’s reques...",
+    "image": "https://f7.pmo.ee/eRyq26GXquiZnMb1gD4BOVy3OlA=/1200x630/filters:format(webp)/nginx/o/2025/05/27/16873107t1ha770.jpg",
+    "icon": "https://f.pmo.ee//logos/6258/432d15eb404db3e5029393bf7c3d1dfd.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: AI Speed Meets Shadow War",
+   "points": [
+    "Autonomous AI agents compress exploit timelines to hours",
+    "State cyber probes and counter-sabotage blur thresholds",
+    "Commercial AI scales multilingual influence recruitment",
+    "Watch allied cyber agencies and critical grid rules"
+   ],
+   "details": [
+    "Confirmed six-hour exploitation on Citrix NetScaler and AI-assisted vCenter attacks demonstrate machine-speed offense outrunning traditional patch cycles.",
+    "Britain's FSB Centre 16 attribution, Iran-linked RandReaper wipers, and Europe's Legoland network show rival states pressing critical infrastructure below wartime thresholds.",
+    "SKALA's misuse of frontier AI models across 60 platforms illustrates how commercial tools multiply deceptive global recruitment at low cost.",
+    "Key indicators for 2027 include Sweden's new civilian intelligence agency, mandatory KEV patching, and whether US-China talks yield AI safeguards."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, we examine how artificial intelligence is accelerating sub-threshold shadow conflict across cyber, infrastructure, and cognitive operations.",
+     "show": "For today's deep dive: how AI is accelerating sub-threshold shadow conflict across cyber, infrastructure, and cognitive operations."
+    },
+    {
+     "say": "Suspected autonomous agents exploiting Citrix in six hours and A I-assisted VMware attacks show offensive automation compressing response windows faster than teams can patch.",
+     "show": "Suspected AI agents exploiting Citrix in six hours and AI-assisted VMware attacks show automation outpacing defense patch windows."
+    },
+    {
+     "say": "At the state level, Britain's F S B energy attribution, the RandReaper wiper, and Europe's covert Legoland network reveal persistent probing below formal war thresholds.",
+     "show": "Britain's FSB energy attribution, the RandReaper wiper, and Europe's Legoland network reveal persistent probing below formal war thresholds."
+    },
+    {
+     "say": "Simultaneously, Skala Technologies' misuse of American A I models across sixty platforms shows commercial tools multiplying multilingual recruitment scams at minimal cost.",
+     "show": "SKALA's misuse of US AI models across 60 platforms shows commercial tools multiplying multilingual recruitment scams at low cost."
+    },
+    {
+     "say": "Heading into twenty twenty-seven, watch whether expanded European intelligence powers and mandatory patching can defend civilian grids without sparking miscalculation.",
+     "show": "Heading into 2027, watch whether expanded European intelligence powers and mandatory patching can defend civilian grids without miscalculation."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+     "title": "Dangerous AI incident could be weeks away, warns PM",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+    "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+    "site": "Al Jazeera",
+    "description": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b223f8128780-1797406593_210dca-1797411585.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, our story worth reading in depth is the B B C report on Anthropic co-founder Jack Clark's declaration that the A I singularity has begun.",
+   "show": "Before we go, our story worth reading in depth is the BBC report on Anthropic co-founder Jack Clark's declaration that the AI singularity has begun."
+  },
+  {
+   "say": "Paired with Prime Minister Burnham's banking cyber warning, it connects Tuesday's tech market jitters directly to the automated cyber threats reshaping national security.",
+   "show": "Paired with PM Burnham's banking cyber warning, it connects Tuesday's market jitters directly to automated cyber threats reshaping national security."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 1,
+ "date": "2026-12-16",
+ "lang": "en",
+ "seconds": 699.68,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.561,
+   "show": "Good morning, this is Axoim Radio. It's Wednesday, December 16, 2026.",
+   "part": 0
+  },
+  {
+   "start": 6.811,
+   "end": 17.712,
+   "show": "In part one: world, business, tech, overnight markets, and regional updates. In part two: war, cyber, and irregular conflict.",
+   "part": 0
+  },
+  {
+   "start": 18.762,
+   "end": 28.24,
+   "show": "President Donald Trump closed the G20 summit in Miami saying Vladimir Putin wants a Ukraine deal while Volodymyr Zelenskyy does not.",
+   "part": 1
+  },
+  {
+   "start": 28.49,
+   "end": 39.205,
+   "show": "European allies pushed back as Brazil declined to back the final declaration, while Trump and Xi Jinping discussed semiconductors and AI guardrails.",
+   "part": 1
+  },
+  {
+   "start": 40.255,
+   "end": 49.976,
+   "show": "Anthropic co-founder Jack Clark told a London conference Tuesday that the AI singularity has already begun, citing automated math breakthroughs.",
+   "part": 2
+  },
+  {
+   "start": 50.226,
+   "end": 59.105,
+   "show": "The warning came as UK PM Andy Burnham cautioned that a dangerous AI cyber incident threatening bank access could be weeks away.",
+   "part": 2
+  },
+  {
+   "start": 60.155,
+   "end": 68.805,
+   "show": "On the G20 sidelines, the US and India announced they have substantially concluded talks on an interim bilateral trade agreement.",
+   "part": 3
+  },
+  {
+   "start": 69.055,
+   "end": 78.142,
+   "show": "India protected staple crops and dairy while widening access for spices and seafood, as Trump also signed a trade deal with Vietnam.",
+   "part": 3
+  },
+  {
+   "start": 79.192,
+   "end": 90.801,
+   "show": "Wall Street tumbled Tuesday on hawkish Fed remarks and Nvidia weakness, with the S&P 500 down 1.30% and the Dow erasing 2026 gains.",
+   "part": 4
+  },
+  {
+   "start": 91.051,
+   "end": 100.195,
+   "show": "European stocks closed lower while Asian markets stabilized Wednesday morning, though Hong Kong's Hang Seng closed down 1.6%.",
+   "part": 4
+  },
+  {
+   "start": 100.445,
+   "end": 116.439,
+   "show": "The dollar topped ¥162 Tuesday, Brent bounced toward $83.66, gold topped $3,706, and US 10-year yields held near 4.84%.",
+   "part": 4
+  },
+  {
+   "start": 117.489,
+   "end": 127.277,
+   "show": "Official figures Wednesday showed UK annual inflation held steady at 3.6% in November, slightly below forecasts as fuel prices fell.",
+   "part": 5
+  },
+  {
+   "start": 127.527,
+   "end": 137.93,
+   "show": "A flash UK PMI dropped sharply ahead of Thursday's Bank of England decision, while US core producer prices rose 0.4%.",
+   "part": 5
+  },
+  {
+   "start": 138.98,
+   "end": 151.438,
+   "show": "TSMC selected Brazos County, Texas, for a $22.6B semiconductor campus targeting 2nm-class chips by 2031.",
+   "part": 6
+  },
+  {
+   "start": 151.688,
+   "end": 162.826,
+   "show": "Accenture is buying a Japanese cybersecurity firm for $667M, and the Lemme supplement brand sold in a reported $1B deal.",
+   "part": 6
+  },
+  {
+   "start": 163.876,
+   "end": 174.884,
+   "show": "US Commerce Secretary Howard Lutnick faces Senate questioning Thursday over export control lapses involving Nvidia chips reaching China.",
+   "part": 7
+  },
+  {
+   "start": 175.134,
+   "end": 184.154,
+   "show": "Nvidia partner Super Micro Computer has also stepped up Washington lobbying amid federal chip-smuggling scrutiny.",
+   "part": 7
+  },
+  {
+   "start": 185.204,
+   "end": 196.501,
+   "show": "EU member states voted Tuesday to approve Tesla's supervised assisted-driving software across all 27 countries, despite safety objections.",
+   "part": 8
+  },
+  {
+   "start": 196.751,
+   "end": 208.215,
+   "show": "Elsewhere, UK grocer Tesco plans drone grocery deliveries, and Apple's iOS 27.3 reportedly reintroduced an iCloud Private Relay bug.",
+   "part": 8
+  },
+  {
+   "start": 209.265,
+   "end": 219.827,
+   "show": "PM Mark Carney said at the G20 that Canada will not sign a US trade deal protecting only US automakers ahead of January's tariff deadline.",
+   "part": 9
+  },
+  {
+   "start": 220.077,
+   "end": 230.945,
+   "show": "Canada and Brazil launched free-trade talks alongside a Mexico pact, as Canadian annual inflation cooled to 2.4% in November.",
+   "part": 9
+  },
+  {
+   "start": 231.995,
+   "end": 241.379,
+   "show": "President Trump agreed Tuesday to sit for a deposition starting January 19 in his $10B defamation lawsuit against the BBC.",
+   "part": 10
+  },
+  {
+   "start": 241.629,
+   "end": 253.148,
+   "show": "J.P. Morgan and Jefferies cut 2027 S&P 500 targets, and a US soldier pleaded not guilty over Polymarket Venezuela raid bets.",
+   "part": 10
+  },
+  {
+   "start": 254.198,
+   "end": 263.229,
+   "show": "Japan's yen briefly weakened past ¥162 per dollar Tuesday, nearing the threshold that triggered joint intervention in July.",
+   "part": 11
+  },
+  {
+   "start": 263.479,
+   "end": 274.268,
+   "show": "The slide precedes the BoJ policy meeting Thursday and Friday, alongside data showing a ¥1.2T November trade deficit.",
+   "part": 11
+  },
+  {
+   "start": 275.318,
+   "end": 286.421,
+   "show": "The UK government proposed replacing the £180 TV licence with a compulsory £150 annual fee on all households from 2028.",
+   "part": 12
+  },
+  {
+   "start": 286.671,
+   "end": 297.03,
+   "show": "Separately, The Range, Wilko, and Homebase warned of a customer data breach, one day after Sainsbury's disclosed its own incident.",
+   "part": 12
+  },
+  {
+   "start": 298.08,
+   "end": 310.471,
+   "show": "Chinese November retail sales grew just 0.5%, pushing China's 10-year bond yield to a record low of 1.49%.",
+   "part": 13
+  },
+  {
+   "start": 310.721,
+   "end": 321.574,
+   "show": "US figures showed Beijing's Treasury holdings hit an 18-year low in October, while Gansu quake survivors faced freezing snow.",
+   "part": 13
+  },
+  {
+   "start": 322.624,
+   "end": 331.546,
+   "show": "In Germany, Saxony-Anhalt's new far-right AfD premier announced plans for a state coordination office for remigration.",
+   "part": 14
+  },
+  {
+   "start": 331.796,
+   "end": 341.827,
+   "show": "Igor Dodik became PM of Bosnia's Republika Srpska, while EU ministers backed a 22nd Russia sanctions package.",
+   "part": 14
+  },
+  {
+   "start": 342.877,
+   "end": 353.749,
+   "show": "EU foreign chief Kaja Kallas and Israeli FM Yair Lapid pledged in Jerusalem Tuesday to repair strained ties under Israel's new government.",
+   "part": 15
+  },
+  {
+   "start": 353.999,
+   "end": 364.873,
+   "show": "Gazans voiced fears for relatives missing behind Israel's Yellow Line, while Iran warned winter gas deficits could hit 430M cubic meters daily.",
+   "part": 15
+  },
+  {
+   "start": 365.923,
+   "end": 375.904,
+   "show": "The African Union criticized Washington's exclusion of South Africa from the Miami G20 summit.",
+   "part": 16
+  },
+  {
+   "start": 376.154,
+   "end": 387.834,
+   "show": "UN experts warned 8.7M in South Sudan face acute hunger next spring, while Senegal's president enacted his budget by decree.",
+   "part": 16
+  },
+  {
+   "start": 388.884,
+   "end": 398.503,
+   "show": "The death toll from Sunday's West Bengal coal mine blast rose to 18 Wednesday as rescuers raced to reach trapped miners.",
+   "part": 17
+  },
+  {
+   "start": 398.753,
+   "end": 410.569,
+   "show": "Tribal protesters stormed Chhattisgarh's state parliament, while separatist militants killed 11 along Pakistan's Balochistan coast.",
+   "part": 17
+  },
+  {
+   "start": 411.619,
+   "end": 423.549,
+   "show": "Australian grocer Woolworths said hacked websites will remain offline until 2027 after cyberattacks costing US$116M.",
+   "part": 18
+  },
+  {
+   "start": 423.799,
+   "end": 433.614,
+   "show": "South Korea rolled out a free public AI assistant, and thousands gathered in Bangkok Wednesday for Queen Mother Sirikit's cremation.",
+   "part": 18
+  },
+  {
+   "start": 434.664,
+   "end": 445.71,
+   "show": "The UN reported at least 297 killed in a Haiti anti-gang offensive, where El Salvador confirmed three soldiers died Tuesday.",
+   "part": 19
+  },
+  {
+   "start": 445.96,
+   "end": 456.768,
+   "show": "Colombia cut ties with Cuba and Nicaragua as a Cauca concert blast injured over 50, while Venezuela freed hundreds of detainees.",
+   "part": 19
+  },
+  {
+   "start": 457.818,
+   "end": 468.608,
+   "show": "Now to part two: war and conflict. Russia and Ukraine swapped 500 POWs each in Belarus Tuesday, launching the war's largest exchange.",
+   "part": 20
+  },
+  {
+   "start": 468.858,
+   "end": 478.424,
+   "show": "Hours later, Ukrainian authorities said Russian air and ballistic missile strikes hit Kyiv and Dnipro, killing at least five.",
+   "part": 20
+  },
+  {
+   "start": 479.474,
+   "end": 490.869,
+   "show": "Iran threatened strikes on US warships over the naval blockade, while Baghdad ordered three Iran-backed militia brigades to disband.",
+   "part": 21
+  },
+  {
+   "start": 491.119,
+   "end": 502.293,
+   "show": "Israel struck Hezbollah sites in Lebanon's Bekaa Valley, and Yemeni forces claimed hundreds of strikes on Houthi positions.",
+   "part": 21
+  },
+  {
+   "start": 503.343,
+   "end": 513.736,
+   "show": "Sudan's military bombed RSF headquarters in Nyala, South Darfur, on Tuesday; casualty claims remain unverified.",
+   "part": 22
+  },
+  {
+   "start": 513.986,
+   "end": 524.949,
+   "show": "Following Khartoum's warnings of an alleged buildup inside Ethiopia, nine regional nations urged restraint along Sudan's eastern borders.",
+   "part": 22
+  },
+  {
+   "start": 525.999,
+   "end": 536.481,
+   "show": "Britain accused Russia's FSB Centre 16 of a June cyberattack on a UK power generator and sanctioned the unit, which Moscow denied.",
+   "part": 23
+  },
+  {
+   "start": 536.731,
+   "end": 547.373,
+   "show": "Researchers exposed a new Iran-linked UEFI wiper dubbed RandReaper used against an Israeli defense-linked manufacturer.",
+   "part": 23
+  },
+  {
+   "start": 548.423,
+   "end": 559.089,
+   "show": "Researchers reported a suspected autonomous AI agent exploited a critical Citrix NetScaler flaw to steal configs in six hours.",
+   "part": 24
+  },
+  {
+   "start": 559.339,
+   "end": 570.035,
+   "show": "CISA flagged active attacks against VMware vCenter and ONLYOFFICE flaws, and Oracle patched a 24-year-old database bug.",
+   "part": 24
+  },
+  {
+   "start": 571.085,
+   "end": 583.441,
+   "show": "OpenAI, Anthropic, and Meta exposed Moscow-based SKALA Technologies for misusing US AI models across 60 platforms to recruit fighters.",
+   "part": 25
+  },
+  {
+   "start": 583.691,
+   "end": 593.613,
+   "show": "Recruits from 20 countries were promised non-combat bonuses before facing Ukraine front-line deployment, allegations SKALA denied.",
+   "part": 25
+  },
+  {
+   "start": 594.663,
+   "end": 606.21,
+   "show": "Dutch media reported Northern European spy services run a secret 'Legoland' network to aid Ukraine and disrupt Russian logistics.",
+   "part": 26
+  },
+  {
+   "start": 606.46,
+   "end": 617.418,
+   "show": "UK officials warned European sabotage rose 16% this year, and Poland launched a counter-disinformation portal after logging 80,000 items.",
+   "part": 26
+  },
+  {
+   "start": 618.468,
+   "end": 629.053,
+   "show": "For today's deep dive: how AI is accelerating sub-threshold shadow conflict across cyber, infrastructure, and cognitive operations.",
+   "part": 27
+  },
+  {
+   "start": 629.303,
+   "end": 641.348,
+   "show": "Suspected AI agents exploiting Citrix in six hours and AI-assisted VMware attacks show automation outpacing defense patch windows.",
+   "part": 27
+  },
+  {
+   "start": 641.598,
+   "end": 652.55,
+   "show": "Britain's FSB energy attribution, the RandReaper wiper, and Europe's Legoland network reveal persistent probing below formal war thresholds.",
+   "part": 27
+  },
+  {
+   "start": 652.8,
+   "end": 664.824,
+   "show": "SKALA's misuse of US AI models across 60 platforms shows commercial tools multiplying multilingual recruitment scams at low cost.",
+   "part": 27
+  },
+  {
+   "start": 665.074,
+   "end": 675.798,
+   "show": "Heading into 2027, watch whether expanded European intelligence powers and mandatory patching can defend civilian grids without miscalculation.",
+   "part": 27
+  },
+  {
+   "start": 676.848,
+   "end": 686.733,
+   "show": "Before we go, our story worth reading in depth is the BBC report on Anthropic co-founder Jack Clark's declaration that the AI singularity has begun.",
+   "part": 28
+  },
+  {
+   "start": 686.983,
+   "end": 697.058,
+   "show": "Paired with PM Burnham's banking cyber warning, it connects Tuesday's market jitters directly to automated cyber threats reshaping national security.",
+   "part": 28
+  },
+  {
+   "start": 697.308,
+   "end": 699.677,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 18.762
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 18.762,
+   "end": 40.255
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 40.255,
+   "end": 60.155
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 60.155,
+   "end": 79.192
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 79.192,
+   "end": 117.489
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 117.489,
+   "end": 138.98
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 138.98,
+   "end": 163.876
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 163.876,
+   "end": 185.204
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 185.204,
+   "end": 209.265
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 209.265,
+   "end": 231.995
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 231.995,
+   "end": 254.198
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 254.198,
+   "end": 275.318
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 275.318,
+   "end": 298.08
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 298.08,
+   "end": 322.624
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 322.624,
+   "end": 342.877
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 342.877,
+   "end": 365.923
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 365.923,
+   "end": 388.884
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 388.884,
+   "end": 411.619
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 411.619,
+   "end": 434.664
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 434.664,
+   "end": 457.818
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 457.818,
+   "end": 479.474
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 479.474,
+   "end": 503.343
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 503.343,
+   "end": 525.999
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 525.999,
+   "end": 548.423
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 548.423,
+   "end": 571.085
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 571.085,
+   "end": 594.663
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 594.663,
+   "end": 618.468
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 618.468,
+   "end": 676.848
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 676.848,
+   "end": 699.677
+  }
+ ],
+ "made_at": "2026-12-16T11:08:04"
+}
