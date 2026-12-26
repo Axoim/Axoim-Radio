@@ -1,0 +1,1777 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Kim Jong Un Visits Beijing for Talks with Xi Jinping",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Tuesday, December first.",
+   "show": "Good morning, this is Axoim Radio. It's Tuesday, December 1."
+  },
+  {
+   "say": "In part one, world, business and tech news, including Kim Jong Un in Beijing and overnight markets.",
+   "show": "In Part 1, world, business and tech news, including Kim Jong Un in Beijing and overnight markets."
+  },
+  {
+   "say": "In part two, war and conflict, from Kyiv strikes and Gulf shipping to autonomous A I cyberattacks.",
+   "show": "In Part 2, war and conflict, from Kyiv strikes and Gulf shipping to autonomous AI cyberattacks."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Kim Jong Un Meets Xi in Beijing",
+   "points": [
+    "First state visit to China",
+    "Accompanied by foreign minister",
+    "Follows failed U.S. summit bid"
+   ],
+   "details": [
+    "Kim arrived in Beijing by armored train Tuesday morning for talks with President Xi Jinping at the Great Hall of the People.",
+    "Xinhua described the trip with Foreign Minister Choe Son Hui as a formal state visit, the first by a North Korean leader since 1982.",
+    "The meeting follows President Donald Trump's unsuccessful attempt to meet Kim in November and precedes Xi's expected G20 talks with Trump."
+   ],
+   "lines": [
+    {
+     "say": "North Korean leader Kim Jong Un arrived in Beijing Tuesday morning by armored train for talks with Chinese President Xi Jinping.",
+     "show": "North Korean leader Kim Jong Un arrived in Beijing Tuesday morning by armored train for talks with Chinese President Xi Jinping."
+    },
+    {
+     "say": "Chinese state media calls it Kim's first formal state visit, coming weeks after President Donald Trump failed to secure a meeting with him.",
+     "show": "Chinese state media calls it Kim's first formal state visit, coming weeks after President Donald Trump failed to secure a meeting with him."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+    "site": "BBC News",
+    "description": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UN Alleges Israel War Crimes in Lebanon",
+   "points": [
+    "Reasonable grounds for war crimes",
+    "Hezbollah attacks also cited",
+    "Evidence available to prosecutors"
+   ],
+   "details": [
+    "A Geneva-based UN human rights report published Tuesday said Israel may have committed war crimes and crimes against humanity in Lebanon since March 2026.",
+    "Investigators also cited indiscriminate and targeted attacks by Hezbollah on northern Israel during the conflict.",
+    "While non-binding, the UN findings can be drawn upon by international prosecutors in future investigations or trials."
+   ],
+   "lines": [
+    {
+     "say": "A U N human rights report published Tuesday says there are reasonable grounds to believe Israel committed war crimes in Lebanon since March.",
+     "show": "A UN human rights report published Tuesday says there are reasonable grounds to believe Israel committed war crimes in Lebanon since March."
+    },
+    {
+     "say": "The report also cites indiscriminate and targeted Hezbollah attacks on northern Israel, and its findings could inform future international prosecutions.",
+     "show": "The report also cites indiscriminate and targeted Hezbollah attacks on northern Israel, and its findings could inform future international prosecutions."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+     "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+    "title": "UN investigation says Israel committed war crimes in Lebanon",
+    "site": "Al Jazeera",
+    "description": "Report details violations including intentional killings, enforced disappearances and the razing of whole villages.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-18T101809Z_1067764911_RC2QFKAJZRR8_RTRMADP_3_YEAR-END-2026-PHOTOS-BEST-1796117220.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Estonia Shuts Russia Border Crossings",
+   "points": [
+    "All land crossings shut six months",
+    "Tallinn cites Russian sabotage",
+    "Moscow denies claims and objects"
+   ],
+   "details": [
+    "Estonia closed all road and pedestrian crossings with Russia at Narva, Koidula, Luhamaa, and Saatse late Monday for at least six months.",
+    "Foreign Minister Margus Tsahkna said the border will remain shut until threats recede following an alleged Russian-backed arson plot at a drone maker.",
+    "Moscow denied responsibility for the November 14 incident and criticized Tallinn's closure as unfriendly politics affecting border families."
+   ],
+   "lines": [
+    {
+     "say": "Estonia closed all road and pedestrian border crossings with Russia Monday evening for at least six months, stranding regular cross border commuters.",
+     "show": "Estonia closed all road and pedestrian border crossings with Russia Monday evening for at least six months, stranding regular cross-border commuters."
+    },
+    {
+     "say": "Tallinn says the shutdown responds to an alleged Russian sabotage campaign, an accusation Moscow denies and calls unfriendly politics.",
+     "show": "Tallinn says the shutdown responds to an alleged Russian sabotage campaign, an accusation Moscow denies and calls unfriendly politics."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+     "title": "Estonia's border shutdown with Russia poses dilemma for families",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+    "title": "Why is Estonia closing all border crossings with Russia?",
+    "site": "Al Jazeera",
+    "description": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0e8e656a52-1796116069.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets Overnight: Tech Up, Oil Jumps",
+   "points": [
+    "U.S. closes up, futures higher",
+    "Asia mixed; Europe opens up",
+    "Yields near 5%, oil over $90"
+   ],
+   "details": [
+    "On Monday, the S&P 500 rose 0.65% to 7,344.73, the Nasdaq jumped 1.45% to 24,479.21, and early Tuesday U.S. futures edged up 0.2% to 0.3%.",
+    "On Tuesday, Tokyo's Nikkei 225 rose 0.5% to 60,355.85 and Seoul's KOSPI gained 1.2%, while Shanghai fell 0.6% and London's FTSE 100 opened up 0.5%.",
+    "The U.S. 10-year yield sat near 4.97%, Brent crude topped $90.80 a barrel, spot gold traded near $3,630, and USD/JPY hovered near 159.88."
+   ],
+   "lines": [
+    {
+     "say": "Wall Street closed higher Monday led by tech, with the S and P five hundred up zero point six five percent, and Tuesday futures are slightly higher.",
+     "show": "Wall Street closed higher Monday led by tech, with the S&P 500 up 0.65%, and Tuesday futures are slightly higher."
+    },
+    {
+     "say": "In Asia Tuesday, Tokyo's Nikkei gained zero point five percent while Shanghai fell zero point six percent, and European shares opened higher.",
+     "show": "In Asia Tuesday, Tokyo's Nikkei gained 0.5% while Shanghai fell 0.6%, and European shares opened higher."
+    },
+    {
+     "say": "Ten year Treasury yields sit near four point nine seven percent, Brent oil rose above ninety dollars eighty cents on Hormuz risks, and gold is near three thousand six hundred thirty dollars.",
+     "show": "10-year Treasury yields sit near 4.97%, Brent oil rose above $90.80 on Hormuz risks, and gold is near $3,630."
+    },
+    {
+     "say": "In currencies, the dollar bought one point four two seven eight Canadian dollars, one hundred fifty nine point eight eight yen, and six point six five yuan, while the pound bought one point three zero five dollars.",
+     "show": "In currencies, USD/CAD closed at 1.4278, USD/JPY traded at 159.88, USD/CNY at 6.6524, and GBP/USD at 1.3050."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfGXGo5Bp51sSWqOeb7lvkzIjApfsQAb7Ti8EISSRs2MNyWQj-pvxuyK_N-Ek-00fXRdelVRaKJfClWsH-3njh4hpB1Y6v4R6f4r3-lEle-YevdVsS5cZ5PTJNwN4ci_5LysgdAGWq6WR0AuP2Wo5WwhXXqYUzm5nUbVA=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5g6oKM12jQZE6UYtrK9ng6taDpVLxudYPZ4-wLM0fMzhz1zPEP-xLn2USbQTHD7LnU8WnosL-QNIyRmINpXn9ey2QDTNAUApGn_wrirf4PmyjA3-fZ9Nalrs03AqTwOjZiBL9ABPcgjTnNEwZsjWXtghTJfPo6zxt6bht9jbQM-tkusOt1fs_YckDZx7su-plmQaGbQ==",
+     "title": "Market Morning Brew: December 1, 2026",
+     "site": "Saxo"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF23mrXlZAxTgyiB8sGeBkCeDWnu5reGKzXCB9RImJCd7EWneLTEksLpz4coxy5JcF8ySNaY5Y76b4ZlyoF8u3xgS4mUv238j40csCfCZgf8zEt0r7z5teEsLHs3Mm_rGw18UAmrFU33m8Aats4PPAXPA==",
+     "title": "USD/CAD Historical Data",
+     "site": "Investing.com"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGytaQIs5LNVQTV1hmQFohCckYZZKkidgL0i9KIDStsr9w1cy3k6eIz_BsSGORo-SPM7ZINKUTGCMXGURpPubSoyDxyE2TonnAJHH-Mt5MZewoocHYkTfmlGitgzimrJGdDj9WSlJPYIRHhZxtZ2c6YFg==",
+     "title": "USD/CNY Historical Data",
+     "site": "Investing.com"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfGXGo5Bp51sSWqOeb7lvkzIjApfsQAb7Ti8EISSRs2MNyWQj-pvxuyK_N-Ek-00fXRdelVRaKJfClWsH-3njh4hpB1Y6v4R6f4r3-lEle-YevdVsS5cZ5PTJNwN4ci_5LysgdAGWq6WR0AuP2Wo5WwhXXqYUzm5nUbVA=",
+    "title": "World markets are mixed after technology stocks led gains on Wall Street - Newsday",
+    "site": "Newsday",
+    "description": "World shares are mixed after technology stocks drove gains on Wall Street.",
+    "image": "https://cdn.newsday.com/ace/c:OTczODhiZmMtNjVmZi00:MWFmNzhmMjYtNjFmMi00/landscape/1280",
+    "icon": "https://www.newsday.com/img/newsday/apple-touch-icon-120x120.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Thames Water Lenders Offer Rescue Plan",
+   "points": [
+    "10 billion pound capital package",
+    "40% write-off on existing debt",
+    "Ten-year ban on shareholder dividends"
+   ],
+   "details": [
+    "Senior creditors including Elliott Management and BlackRock offered £3.5 billion in equity and up to £6.55 billion in new debt on Tuesday.",
+    "The proposal writes off roughly 40% of Thames Water's £17 billion debt burden to stave off temporary nationalization.",
+    "The plan adds a £1.5 billion ringfenced fund for pollution upgrades, a 10-year dividend ban, and a government golden share."
+   ],
+   "lines": [
+    {
+     "say": "Senior lenders to Britain's Thames Water submitted a last ditch ten billion pound rescue package Tuesday to avoid temporary nationalization.",
+     "show": "Senior lenders to Britain's Thames Water submitted a last-ditch £10 billion rescue package Tuesday to avoid temporary nationalization."
+    },
+    {
+     "say": "The plan writes off roughly forty percent of the utility's seventeen billion pound debt, bans dividends for ten years, and gives ministers a golden share.",
+     "show": "The plan writes off roughly 40% of the utility's £17 billion debt, bans dividends for 10 years, and gives ministers a golden share."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+    "title": "Thames Water's lenders submit last ditch rescue plan",
+    "site": "BBC News",
+    "description": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "US Warns Firms on China Business Risks",
+   "points": [
+    "Rare U.S. investment risk alert",
+    "Data and supply-chain legal friction",
+    "Gulf banking merger creates $159B giant"
+   ],
+   "details": [
+    "The Trump administration warned American companies overnight of a significant deterioration in China's investment climate.",
+    "Officials cautioned that new Chinese supply-chain and data rules could create legal conflicts between Chinese and U.S. compliance obligations.",
+    "Separately in Gulf finance, Dubai Islamic Bank agreed to buy Emirates Islamic in an all-share deal creating a $159.2 billion asset base."
+   ],
+   "lines": [
+    {
+     "say": "Washington issued a rare advisory warning U S firms of a significant deterioration in China's business climate and new legal traps over data and supply chains.",
+     "show": "Washington issued a rare advisory warning U.S. firms of a significant deterioration in China's business climate and new legal traps over data and supply chains."
+    },
+    {
+     "say": "Separately in Gulf banking, Dubai Islamic Bank agreed to buy Emirates Islamic in an all share deal creating a one hundred fifty nine billion dollar institution.",
+     "show": "Separately in Gulf banking, Dubai Islamic Bank agreed to buy Emirates Islamic in an all-share deal creating a $159.2 billion institution."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVupA3HMTSyIXfN0eLZjuZmktgQPPoW-2neXdtEXua-FzFCgWen3ZUnOu1ADsvfncyD5ok0k9gZsUXHXXpUrKY8hXv7uNYuQyh0zOer9qVm7gfIRpB7jw=",
+     "title": "Dubai Islamic Bank agrees all-share deal to acquire Emirates Islamic",
+     "site": "International Finance"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+    "title": "US issues rare warning over risks of doing business in China",
+    "site": "BBC News",
+    "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Nvidia CEO Faces Congress on China Chips",
+   "points": [
+    "Closed-door House interviews Tuesday",
+    "Probing China chip diversion, Megaspeed",
+    "Public Senate hearing on Thursday"
+   ],
+   "details": [
+    "Reinstated Nvidia CEO Jensen Huang appears before two House committees Tuesday for transcribed interviews under oath.",
+    "Lawmakers are investigating how advanced Nvidia AI chips reached China and probing Huang's ties to former Singapore customer executive Alice Huang, whom U.S. officials accuse of spying.",
+    "China denies espionage, while Nvidia announced a new Chief Compliance Officer role ahead of Huang's televised Senate hearing Thursday."
+   ],
+   "lines": [
+    {
+     "say": "Reinstated Nvidia Chief Executive Jensen Huang appears before two House committees today for closed door interviews over how banned A I chips reached China.",
+     "show": "Reinstated Nvidia CEO Jensen Huang appears before two House committees today for closed-door interviews over how banned AI chips reached China."
+    },
+    {
+     "say": "Lawmakers are also probing his ties to a former Singapore executive accused by U S officials of spying for China, which Beijing denies.",
+     "show": "Lawmakers are also probing his ties to a former Singapore executive accused by U.S. officials of spying for China, which Beijing denies."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+     "title": "Nvidia's Jensen Huang to appear before US Congress: What to expect",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "title": "Nvidia's Jensen Huang faces Congress over China 'spy' scandal",
+    "site": "BBC News",
+    "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Claude AI Finds Post-Quantum Math Flaw",
+   "points": [
+    "Targets ML-KEM and ML-DSA math",
+    "No practical real-world threat now",
+    "Google adds AI training opt-out"
+   ],
+   "details": [
+    "Anthropic reported late Monday that an internal Claude model uncovered a theoretical quantum algorithm targeting structured lattice problems in NIST's ML-KEM and ML-DSA standards.",
+    "Anthropic and independent cryptographers stressed the attack requires impractical quantum hardware and poses no threat to current banking or Bitcoin encryption.",
+    "Separately, Google announced a new privacy setting letting users opt out of AI training on Search and Maps activity without losing Search history."
+   ],
+   "lines": [
+    {
+     "say": "Anthropic says an internal Claude A I model discovered a theoretical quantum flaw in math underlying U S post quantum encryption standards.",
+     "show": "Anthropic says an internal Claude AI model discovered a theoretical quantum flaw in math underlying U.S. post-quantum encryption standards."
+    },
+    {
+     "say": "Researchers say the attack is far from practical today and leaves current internet encryption safe, though it lowers long term confidence in structured lattices.",
+     "show": "Researchers say the attack is far from practical today and leaves current internet encryption safe, though it lowers long-term confidence in structured lattices."
+    },
+    {
+     "say": "Elsewhere in tech, Google is rolling out a setting letting users stop A I training on their data without losing Search history.",
+     "show": "Elsewhere in tech, Google is rolling out a setting letting users stop AI training on their data without losing Search history."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "site": "BBC News",
+    "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: AI Cyberattack & Q3 GDP Beat",
+   "points": [
+    "Military export portal breached",
+    "Q3 GDP grows 2.2% annualized",
+    "September monthly GDP slips 0.3%"
+   ],
+   "details": [
+    "Ottawa disclosed Monday that suspected AI-enabled cyber intrusions hit government networks, including a November 25 breach of Global Affairs Canada's military export permit portal.",
+    "Statistics Canada reported Monday that third-quarter real GDP rose 2.2% annualized, beating the 1.5% consensus forecast ahead of next week's Bank of Canada rate decision.",
+    "However, monthly GDP contracted 0.3% in September, its steepest drop since late 2022, as trade with the United States fell."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, officials disclosed suspected A I assisted cyberattacks across federal networks, including a November twenty fifth breach of the military export permit system.",
+     "show": "In Canada, officials disclosed suspected AI-assisted cyberattacks across federal networks, including a November 25 breach of the military export permit system."
+    },
+    {
+     "say": "On the economy, third quarter G D P grew two point two percent annualized, beating forecasts even as September monthly output dipped zero point three percent.",
+     "show": "On the economy, third-quarter GDP grew 2.2% annualized, beating forecasts even as September monthly output dipped 0.3%."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+     "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECQbL0mwyd8vmX8qycI7mccOT0k6W2R_yZaF2Qih8nCLUhRIzcLYkiksgvtcQ2SSuc79rlXXBknlmKPPrDHeYcUnNX4fx57hXJRCQvLmmG2qpRUZr6f-Bc0v8OOJaRVVTBDp1-dJfGaCMEGsZA0lr54Lj-41FkCaUVkf3OSw8=",
+     "title": "Gross domestic product, income and expenditure, third quarter 2026",
+     "site": "Statistics Canada"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "title": "Canadian government detects suspected AI-assisted cyberattack",
+    "site": "NPR",
+    "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: LA Storm, Funding & Fort Hood Stay",
+   "points": [
+    "Los Angeles storm emergency declared",
+    "Congress faces Dec. 11 shutdown",
+    "Judge delays Fort Hood execution"
+   ],
+   "details": [
+    "Los Angeles Mayor Karen Bass declared a state of emergency ahead of a storm bringing up to eight inches of mountain rain and flash-flood evacuations today.",
+    "Lawmakers returned to Washington Monday with less than two weeks to avert a December 11 federal shutdown amid disputes over defense and Iran war spending.",
+    "A federal judge paused Thursday's scheduled firing-squad execution of 2009 Fort Hood shooter Nidal Hasan until at least June 2027."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, Los Angeles is under a state of emergency today as heavy storms threaten flash floods and mudslides in burn scar areas.",
+     "show": "In the United States, Los Angeles is under a state of emergency today as heavy storms threaten flash floods and mudslides in burn-scar areas."
+    },
+    {
+     "say": "In Washington, Congress has until December eleventh to avoid a shutdown, while a federal judge paused the Fort Hood attacker's Thursday execution until June twenty twenty seven.",
+     "show": "In Washington, Congress has until December 11 to avoid a shutdown, while a federal judge paused the Fort Hood attacker's Thursday execution until June 2027."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+     "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+     "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "site": "BBC News",
+    "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: BOJ Hike Signal, ETFs Hit 100T",
+   "points": [
+    "Ueda flags possible Dec. 18 hike",
+    "BOJ ETF portfolio tops 100T yen",
+    "October jobless rate holds at 2.4%"
+   ],
+   "details": [
+    "Bank of Japan Governor Kazuo Ueda said in Nagoya on Monday that the board will weigh policy appropriately at its December 17 to 18 meeting, boosting rate-hike odds to 86%.",
+    "Bloomberg reported Tuesday that rising Tokyo stocks pushed the market value of the central bank's ETF holdings above 100 trillion yen for the first time.",
+    "Official data also showed Japan's October unemployment rate held steady at 2.4% while the yen hovered near 160 per dollar."
+   ],
+   "lines": [
+    {
+     "say": "In Japan, Bank of Japan Governor Kazuo Ueda signaled Monday that policymakers could raise interest rates at their December seventeenth to eighteenth meeting.",
+     "show": "In Japan, Bank of Japan Governor Kazuo Ueda signaled Monday that policymakers could raise interest rates at their December 17-18 meeting."
+    },
+    {
+     "say": "Market data Tuesday also showed the central bank's stock fund holdings topping one hundred trillion yen for the first time as October unemployment held at two point four percent.",
+     "show": "Market data Tuesday also showed the central bank's ETF holdings topping 100 trillion yen for the first time as October unemployment held at 2.4%."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsbpv0vaJjr-CtYdj6OE3GZQqtzhOYOsWuRILt-_-bcvLbGfY-5pEOverNeRQ27p8nwun6h8pDgkWm-AMxPMiczYmQ7MgBDtul2WFh1sR-Ja41NTj5PbhDHI-fTg1hfszIX_8ENJ1p2_I8u7rCtZok6yw=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ7NBVZyJANn6loB_BrEHapDszbNLj7LLcI2nx4rsAieWgkeXRhciGkwR9aWcmZ52ZQKfgca2Jd6dML9JQS0pl2QiDLkiDVfiUVxxscYiBT6werbilOEkaTNejvuBQLPwMzsetFlGUAgkZrWFh2MOW_KBvuQq4d6x-m62xFAbI5LcN5N5E",
+     "title": "BOJ's ETF Holdings Top ¥100 Trillion for the First Time",
+     "site": "Bloomberg"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsbpv0vaJjr-CtYdj6OE3GZQqtzhOYOsWuRILt-_-bcvLbGfY-5pEOverNeRQ27p8nwun6h8pDgkWm-AMxPMiczYmQ7MgBDtul2WFh1sR-Ja41NTj5PbhDHI-fTg1hfszIX_8ENJ1p2_I8u7rCtZok6yw=",
+    "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)  : 日本銀行 Bank of Japan",
+    "site": "Bank of Japan",
+    "description": "",
+    "image": "https://www.boj.or.jp/common2/img/common/og_img.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: DWP AI Cyberattack & Horizon Probe",
+   "points": [
+    "Welfare outage blamed on AI attack",
+    "Horizon inquiry narrows to 15 suspects",
+    "Unions warn on public sector pay"
+   ],
+   "details": [
+    "Prime Minister Andy Burnham told lawmakers Monday that an outage keeping welfare and pension websites offline since Friday was likely carried out using AI.",
+    "Police investigating the Post Office Horizon wrongful-prosecution scandal announced they have narrowed their criminal probe to 15 suspects.",
+    "Meanwhile, British unions warned Tuesday that below-inflation public-sector pay offers would be a disgrace after Treasury calls for restraint."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, Prime Minister Andy Burnham told lawmakers Monday that a cyberattack keeping online benefits portals down since Friday was likely carried out using A I.",
+     "show": "In the UK, Prime Minister Andy Burnham told lawmakers Monday that a cyberattack keeping online benefits portals down since Friday was likely carried out using AI."
+    },
+    {
+     "say": "Separately, detectives probing the Post Office Horizon scandal narrowed their criminal focus to fifteen suspects, while unions warned against below inflation public sector pay.",
+     "show": "Separately, detectives probing the Post Office Horizon scandal narrowed their criminal focus to 15 suspects, while unions warned against below-inflation public-sector pay."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+     "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+     "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "title": "DWP cyber attack likely carried out using AI, says Burnham",
+    "site": "BBC News",
+    "description": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Factory PMI Splits, Robot Curbs",
+   "points": [
+    "Official November PMI at 49.4",
+    "Private PMI eases to 51.6",
+    "Export curbs on humanoid robots"
+   ],
+   "details": [
+    "China's official manufacturing PMI edged up to 49.4 in November, remaining in contraction for a second month due to soft domestic demand.",
+    "A private manufacturing survey released Tuesday fell to 51.6 from 52.0 in October, its slowest expansion in three months.",
+    "Beijing also introduced export controls on certain humanoid robots on security grounds and launched satellites from a sea-based rocket Tuesday."
+   ],
+   "lines": [
+    {
+     "say": "In China, official November manufacturing activity came in at forty nine point four, staying in contraction for a second month on weak domestic demand.",
+     "show": "In China, official November manufacturing activity came in at 49.4, staying in contraction for a second month on weak domestic demand."
+    },
+    {
+     "say": "A separate private survey slowed to fifty one point six Tuesday, as Beijing imposed new export restrictions on certain humanoid robots.",
+     "show": "A separate private survey slowed to 51.6 Tuesday, as Beijing imposed new export restrictions on certain humanoid robots."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC7PCUaae1XrrjdNaVMJe0QyEkMLO3C5ey62N80UN1k5HTRPMk8d1gRqYlkUyEd0Sb1xkX8qSNWG5uZKlk_cVFNMd8jNEFGDRh1UvubEoCj6DZ0akEqLNVJwAyqW2iMmgqHyovPVqG23SG8oIUS39fvWGmTrvtmr6x0sKgwlqx35nLYgHXIvO1NeCN6NjIxERmswr8KEJwJbkx_HaRBRYobJmauZ5zdsLE9U3qIdxlj8SRN1iY",
+   "sources": null,
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC7PCUaae1XrrjdNaVMJe0QyEkMLO3C5ey62N80UN1k5HTRPMk8d1gRqYlkUyEd0Sb1xkX8qSNWG5uZKlk_cVFNMd8jNEFGDRh1UvubEoCj6DZ0akEqLNVJwAyqW2iMmgqHyovPVqG23SG8oIUS39fvWGmTrvtmr6x0sKgwlqx35nLYgHXIvO1NeCN6NjIxERmswr8KEJwJbkx_HaRBRYobJmauZ5zdsLE9U3qIdxlj8SRN1iY",
+    "title": "China manufacturing contracts as weak domestic spending offsets export demand",
+    "site": "WKMG",
+    "description": "Factory activity in China has contracted for a second straight month, though there were signs of improvement in exports.",
+    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/47QABYNV7NBSXOXNYVEFVDOYUM.jpg?api_key=clickorlando_488cff2bcc157b2e",
+    "icon": "https://www.clickorlando.com/pf/resources/images/wkmg/apple-touch-icon.png?d=1244"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Spain Right Wins, France Slows",
+   "points": [
+    "Iberia: Spanish conservatives win vote",
+    "Western Europe: Sarkozy jail upheld",
+    "France slips into economic contraction"
+   ],
+   "details": [
+    "Spain's conservative People's Party won 132 seats on record turnout, prompting Prime Minister Pedro Sánchez to resign as Socialist leader Monday.",
+    "In France, an appeals court upheld former President Nicolas Sarkozy's jail sentence in the Libya campaign financing case on Monday.",
+    "Official figures also showed France's economy contracted 0.2% after S&P placed a negative outlook on its sovereign rating."
+   ],
+   "lines": [
+    {
+     "say": "In Europe, Spain's conservative People's Party won one hundred thirty two seats, unseating Prime Minister Pedro Sanchez, though it needs far right Vox to govern.",
+     "show": "In Europe, Spain's conservative People's Party won 132 seats, unseating Prime Minister Pedro Sánchez, though it needs far-right Vox to govern."
+    },
+    {
+     "say": "In France, a court upheld former President Nicolas Sarkozy's Libya campaign finance sentence Monday, as new data showed the French economy contracting zero point two percent.",
+     "show": "In France, a court upheld former President Nicolas Sarkozy's Libya campaign-finance sentence Monday, as new data showed the French economy contracting 0.2%."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMPsOZen0YcrpsjR4eYKQLvlBjvid7vaIreIeCKYQOAEQxrGVS-6ca8QxZPVGSVxhLM7bseKb0swOG0PjuWUUFskjlTN1Fs7BKReZkTmEhajY99eCe9-pMiwhhCOIULM-F9VzOzh_6kXMwf2scPMwIan3HBnbUHpA1rD63Z1q8Z63J6wRXNQCRpRNWkmHLvKcVr5blhNCPTXaubYn-kmO-ow==",
+     "title": "French court upholds Sarkozy sentence; regional briefs",
+     "site": "Africanews"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+    "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+    "site": "NPR",
+    "description": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2250+0+209/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F8e%2F9e7932be4728982a1104ef8960f5%2Fgettyimages-2242507117.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Levant",
+   "points": [
+    "West Bank: Settlers burn churches",
+    "Lebanon: Former Syrian general held",
+    "Gulf: Shipping alert after Hormuz hits"
+   ],
+   "details": [
+    "Israeli settlers set fire to a church in the Christian village of Taybeh and attacked a church in Aboud overnight, drawing U.S. and Israeli condemnation.",
+    "Lebanese authorities arrested former Syrian Major General Bassam al-Hassan Monday on a French warrant over 2013 chemical-weapons allegations.",
+    "In the Gulf, commercial vessels off Oman and the UAE remain on high alert after multiple drone and projectile strikes on tankers."
+   ],
+   "lines": [
+    {
+     "say": "Across the Middle East, Israeli settlers set fire to a church in the occupied West Bank village of Taybeh overnight, drawing U S and Israeli condemnation.",
+     "show": "Across the Middle East, Israeli settlers set fire to a church in the occupied West Bank village of Taybeh overnight, drawing U.S. and Israeli condemnation."
+    },
+    {
+     "say": "In Lebanon, authorities arrested former Syrian general Bassam al Hassan Monday on a French chemical weapons warrant, while Gulf shipping remains on high alert.",
+     "show": "In Lebanon, authorities arrested former Syrian general Bassam al-Hassan Monday on a French chemical-weapons warrant, while Gulf shipping remains on high alert."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+     "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+     "site": "NPR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGBuaMvwVw1wY8xWpRKhsDo4kXhYdkYSP91WkpZTouVXWLzk5yK0HSNZdWYbiCdqv9fneJqeOrAwatkUE8z1v7qRR4OPqXkQk93WKHUPmsXs05EsQR3m0h71HobJBA5q4TV9EC4aYDNM_NMTuAKEk9KkhK5wTLjxGn26i_zSvKUuevye0L2HA81JskWvIcXQLQ2H9Yn_uBnSmt",
+     "title": "Fourth ship hit by drone off Oman and UAE",
+     "site": "Seatrade Maritime"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+    "title": "Israeli settlers target churches in attacks on Palestinian villages",
+    "site": "Al Jazeera",
+    "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0e7ff86e631-1796112376.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Debt & Protests",
+   "points": [
+    "Southern Africa: S&P upgrades South Africa",
+    "Horn: Fuel protests hit Port Sudan",
+    "West Africa: Dangote raises $2B IPO"
+   ],
+   "details": [
+    "S&P Global Ratings upgraded South Africa's local-currency sovereign debt back to investment grade, its first such rating since 2017.",
+    "Security forces dispersed demonstrations in Port Sudan Monday over fuel shortages, while regional blocs formed a joint task force for South Sudan's transition.",
+    "In West Africa, Nigeria's Dangote Refinery raised $2 billion in Africa's largest-ever IPO as Niger sanctioned Chinese firms over unmet contract terms."
+   ],
+   "lines": [
+    {
+     "say": "In Sub Saharan Africa, S and P upgraded South Africa's local currency debt back to investment grade for the first time since twenty seventeen.",
+     "show": "In Sub-Saharan Africa, S&P upgraded South Africa's local-currency debt back to investment grade for the first time since 2017."
+    },
+    {
+     "say": "In East Africa, fuel shortage protests erupted in Port Sudan Monday, while West Africa saw Nigeria's Dangote Refinery raise two billion dollars in Africa's largest listing.",
+     "show": "In East Africa, fuel-shortage protests erupted in Port Sudan Monday, while West Africa saw Nigeria's Dangote Refinery raise $2 billion in Africa's largest listing."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMPsOZen0YcrpsjR4eYKQLvlBjvid7vaIreIeCKYQOAEQxrGVS-6ca8QxZPVGSVxhLM7bseKb0swOG0PjuWUUFskjlTN1Fs7BKReZkTmEhajY99eCe9-pMiwhhCOIULM-F9VzOzh_6kXMwf2scPMwIan3HBnbUHpA1rD63Z1q8Z63J6wRXNQCRpRNWkmHLvKcVr5blhNCPTXaubYn-kmO-ow==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHwfxiklpAVGjPGDjxHOz65CBC9AOrTRKXent3iyza6eidAB4tR2u7083IuKYUoTqnoILDlV52qy0-UBww7e-Dt7mXjyaoPm8Jok_8PFFvXuihjsIMZWcRcbvtE-KZn1utbrDOGSzFuAVXRsMRBGP8dNI_lHI8mwn9hy_D10Ah_saj88NFHoJ7VQ==",
+     "title": "South Africa Regains Investment-Grade Local Currency Debt Rating",
+     "site": "MarketForces Africa"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMPsOZen0YcrpsjR4eYKQLvlBjvid7vaIreIeCKYQOAEQxrGVS-6ca8QxZPVGSVxhLM7bseKb0swOG0PjuWUUFskjlTN1Fs7BKReZkTmEhajY99eCe9-pMiwhhCOIULM-F9VzOzh_6kXMwf2scPMwIan3HBnbUHpA1rD63Z1q8Z63J6wRXNQCRpRNWkmHLvKcVr5blhNCPTXaubYn-kmO-ow==",
+    "title": "African Union, UN launch initiative to support South Sudan transition | Africanews",
+    "site": "Africanews",
+    "description": "The African Union and the UN have launched a task force to help support South Sudan’s political transition. The mission comes at a critical time as the country grapples with a fragile political, se...",
+    "image": "https://images.euronews.com/articles/stories/10/01/43/89/1024x538_cmsv2_c5509f86-e794-5dc4-b734-9711c6428e57-10014389.jpg",
+    "icon": "https://www.africanews.com/apple-touch-icon-57x57.png?v=3"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Netflix & Chess",
+   "points": [
+    "South Asia: Pakistan asks Netflix block",
+    "Central Asia: Sindarov leads Gukesh 4-2",
+    "India markets dip on food inflation"
+   ],
+   "details": [
+    "Pakistan's telecom regulator asked Netflix to block Indian films and series in Pakistan in retaliation for India blocking a new Pakistani original series.",
+    "In Central Asian sports, Uzbekistan's Javokhir Sindarov built a 4 to 2 lead over India's Gukesh Dommaraju in the World Chess Championship Tuesday.",
+    "Indian equities dipped nearly 1% Tuesday morning as rising rice prices pushed food inflation concerns higher."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, Pakistan's telecom regulator asked Netflix to block Indian films and series in Pakistan after India barred a new Pakistani Netflix show.",
+     "show": "In South Asia, Pakistan's telecom regulator asked Netflix to block Indian films and series in Pakistan after India barred a new Pakistani Netflix show."
+    },
+    {
+     "say": "In Central Asian news, Uzbekistan's Javokhir Sindarov leads India's Gukesh four to two in the World Chess Championship Tuesday as Indian shares dipped on food inflation.",
+     "show": "In Central Asian news, Uzbekistan's Javokhir Sindarov leads India's Gukesh 4-2 in the World Chess Championship Tuesday as Indian shares dipped on food inflation."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
+     "title": "Uzbekistan's Sindarov leads Gukesh 4-2 in World Chess Championship",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+    "title": "Jo Bachay Hain Sang Samait Lo: Pakistan asks Netflix to block Indian content in tit-for-tat move",
+    "site": "BBC News",
+    "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Indonesia, ICC & Korea",
+   "points": [
+    "Indonesia: Prabowo alleges treason plot",
+    "Philippines: Duterte pleads not guilty",
+    "South Korea: Record $121.6B exports"
+   ],
+   "details": [
+    "Indonesian President Prabowo Subianto accused his former national police chief and five ex-officers of plotting to kill him, without presenting public evidence.",
+    "Former Philippine President Rodrigo Duterte pleaded not guilty at The Hague Monday as his ICC crimes-against-humanity trial opened over drug-war killings.",
+    "In Northeast Asia, South Korea reported record November exports of $121.64 billion Tuesday on AI chip demand and expanded its market stabilization fund."
+   ],
+   "lines": [
+    {
+     "say": "In Southeast Asia, Indonesian President Prabowo Subianto accused his former police chief of plotting to kill him, while ex Philippine leader Rodrigo Duterte pleaded not guilty at the Hague.",
+     "show": "In Southeast Asia, Indonesian President Prabowo Subianto accused his former police chief of plotting to kill him, while ex-Philippine leader Rodrigo Duterte pleaded not guilty at The Hague."
+    },
+    {
+     "say": "Further north, South Korea reported record November exports of one hundred twenty one point six four billion dollars Tuesday on surging A I memory chip demand.",
+     "show": "Further north, South Korea reported record November exports of $121.64 billion Tuesday on surging AI memory-chip demand."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+     "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+     "site": "NPR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfGXGo5Bp51sSWqOeb7lvkzIjApfsQAb7Ti8EISSRs2MNyWQj-pvxuyK_N-Ek-00fXRdelVRaKJfClWsH-3njh4hpB1Y6v4R6f4r3-lEle-YevdVsS5cZ5PTJNwN4ci_5LysgdAGWq6WR0AuP2Wo5WwhXXqYUzm5nUbVA=",
+     "title": "World Markets and South Korea Record November Exports",
+     "site": "AP"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+    "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+    "site": "NPR",
+    "description": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x3923+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Quake & Raid",
+   "points": [
+    "Mexico: 6.8 quake injures seven",
+    "Caribbean: U.S. boat strike kills six",
+    "Haiti: Police seize gang stronghold"
+   ],
+   "details": [
+    "A deep 6.8-magnitude earthquake hit southern Mexico Monday morning, injuring at least seven people and prompting precautionary refinery unit shutdowns.",
+    "U.S. Southern Command announced a strike on an alleged drug-smuggling boat in the Caribbean killed six people, raising the campaign's toll to at least 246.",
+    "Haitian police seized the Maranatha stronghold of gang leader Ti Lapli Monday as nearly 100 Salvadoran troops prepared to return home."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America, a six point eight magnitude earthquake struck southern Mexico Monday, injuring at least seven people and shaking Mexico City.",
+     "show": "In Latin America, a 6.8-magnitude earthquake struck southern Mexico Monday, injuring at least seven people and shaking Mexico City."
+    },
+    {
+     "say": "In the Caribbean, a U S military strike on a suspected drug boat killed six people, while Haitian police captured a major gang stronghold in Maranatha.",
+     "show": "In the Caribbean, a U.S. military strike on a suspected drug boat killed six people, while Haitian police captured a major gang stronghold in Maranatha."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECp-tDREvcdfOcR6ldzumEcrXeOpwmNaFEWH-OWd8mlJvXgPoNuySwiW7gneJPV7uTFF5iofFSuQvB-YcyhQR6FgOQS0YnkXtKlIr9sHeohzMzwfgUPFOCfMaNHPrBMIRO8UTdo6LVQ1Gdw-mTwytjrGpdbvjaLholc6Xd-Fa8T5M77KwQrE7jtxAIriozH2npmcYh3X2diHl8fSyF1tlOi25Orm9Wx3mNi5A_SpLXawYBq4s7jvJUXFif",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzZIui6StrtbdAAPFQIpHP8gVSU6vvi-kcMCQIPsjlo0gljwEmoYHaWWVI1ykZfyVdBGoXsmxARRxtTGA_xIcy1M-njJgx-jDYZLt556bnG7zECM2vzQbN6McCq2EjA1b8e8VhqRRGU_MumJqAUZhh90ri6jYon6cpAM9kjdDTb02kqY6mjBzjTGFJyY1o3PFkNQXL7aM3X1nEL4GFUxBPRy1pn4QT1aAN",
+     "title": "US military kills 6 in Caribbean boat strike",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy0bZuBaFM_BvM5oI4H6lMomoJqy3tHzNycupsR45eLmkVS2zeJr74ShhRIJBf2wQe43PtBerWAaYwkMSDIdLmTbSVOWz7oIMJw590mxI75QRMno_GUROS_90f_limqF--_k82pXw1aLOFe4bmMc0v_Pg3",
+     "title": "Haitian police capture Ti Lapli gang stronghold",
+     "site": "Miami Herald"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECp-tDREvcdfOcR6ldzumEcrXeOpwmNaFEWH-OWd8mlJvXgPoNuySwiW7gneJPV7uTFF5iofFSuQvB-YcyhQR6FgOQS0YnkXtKlIr9sHeohzMzwfgUPFOCfMaNHPrBMIRO8UTdo6LVQ1Gdw-mTwytjrGpdbvjaLholc6Xd-Fa8T5M77KwQrE7jtxAIriozH2npmcYh3X2diHl8fSyF1tlOi25Orm9Wx3mNi5A_SpLXawYBq4s7jvJUXFif",
+    "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no major damage reported",
+    "site": "WSLS",
+    "description": "A powerful 6.8 magnitude earthquake has rocked southern Mexico, shaking cities across the region and sending tremors as far as Mexico City and Guatemala.",
+    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/UNB2AT43WFAXHKQBX5GPSHZZEA.jpg?api_key=wsls_8c3a4bc35af7684e",
+    "icon": "https://www.wsls.com/pf/resources/images/wsls/apple-touch-icon.png?d=1244"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Kyiv Strikes & Rail Attacks",
+   "points": [
+    "At least two killed in Kyiv barrage",
+    "Russia targets Ukrainian rail lines",
+    "Moscow claims 408 drones downed"
+   ],
+   "details": [
+    "Ukrainian officials reported Russian missiles and drones killed at least two people in Kyiv overnight into Tuesday and forced the closure of Dnipro River bridges.",
+    "NPR reported Russia has stepped up strikes on moving Ukrainian trains and rail infrastructure, while Moscow claimed hits on locomotives and power substations.",
+    "Russia's Defense Ministry also claimed air defenses intercepted 408 Ukrainian drones overnight, a figure that could not be independently verified."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Russian drones and missiles struck Kyiv overnight into Tuesday, killing at least two people and closing Dnipro River bridges.",
+     "show": "Now to part two: war and conflict. Russian drones and missiles struck Kyiv overnight into Tuesday, killing at least two people and closing Dnipro River bridges."
+    },
+    {
+     "say": "N P R reports Russia has also escalated strikes on Ukraine's railways, while Moscow claimed overnight hits on locomotives and said it downed four hundred eight Ukrainian drones, unverified independently.",
+     "show": "NPR reports Russia has also escalated strikes on Ukraine's railways, while Moscow claimed overnight hits on locomotives and said it downed 408 Ukrainian drones, unverified independently."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1dsSdDNCDt27d4EDiXKYZYGV-jrD_qeX1iPBbBS9KiBQHj0Dmqfq19RgbtGaiL4c2MC2JwNKgz2Q1mQdszjnXShJSEMKhaft-kY3w6lpbuZK8ptdWDBZ2xYOyw8mxKyBEVcAL5qhXP5lYv6I7E69_Gd_hQqmFG16_KNURaT58OaOt0iRrXsuHrtszoNCyj7QV6LlEPJhFAJsU5R1MlzWpEiForg==",
+     "title": "Russian drone and missile barrage kills 2 in Kyiv",
+     "site": "AP"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+    "title": "Ukrainians adapt to Russian attacks on railway system",
+    "site": "NPR",
+    "description": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hormuz Mines & Tanker Strikes",
+   "points": [
+    "Four ships hit off Oman and UAE",
+    "US destroys Iranian mine-laying drone",
+    "Iran claims tankers hit sea mines"
+   ],
+   "details": [
+    "Maritime monitors reported four commercial ships struck by drones or projectiles off Oman and the UAE over recent days amid heightened Gulf hostilities.",
+    "U.S. Central Command said American forces destroyed an Iranian uncrewed vessel laying sea mines in the Strait of Hormuz.",
+    "Iran claimed Monday that tankers struck naval mines near the strait, contradicting earlier U.S. statements that primary shipping lanes were clear."
+   ],
+   "lines": [
+    {
+     "say": "In the Gulf, maritime monitors confirm four commercial vessels have been struck by drones or projectiles off Oman and the U A E over recent days.",
+     "show": "In the Gulf, maritime monitors confirm four commercial vessels have been struck by drones or projectiles off Oman and the UAE over recent days."
+    },
+    {
+     "say": "U S Central Command says American forces destroyed an Iranian drone boat laying mines in the Strait of Hormuz, while Iran claimed tankers struck sea mines Monday.",
+     "show": "U.S. Central Command says American forces destroyed an Iranian drone boat laying mines in the Strait of Hormuz, while Iran claimed tankers struck sea mines Monday."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGBuaMvwVw1wY8xWpRKhsDo4kXhYdkYSP91WkpZTouVXWLzk5yK0HSNZdWYbiCdqv9fneJqeOrAwatkUE8z1v7qRR4OPqXkQk93WKHUPmsXs05EsQR3m0h71HobJBA5q4TV9EC4aYDNM_NMTuAKEk9KkhK5wTLjxGn26i_zSvKUuevye0L2HA81JskWvIcXQLQ2H9Yn_uBnSmt",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbBn6j-EIZKigqHW_PnxWtQt60-PQ1Kx3md3WOlK3iPIJPfg35sny6XVkuOZk2uj-pQ9g0JsOUwzGXIvqQnLDyKX4biJNJNxsWW7Fu5BPsTiREyLa6OSfT08j6omYNR72QafMnIhH6bvfIXYlMJ6kERcQq-FMAEztVw4b_HmPRD6IsApwyWFJz5FQ70dSUYy_QSqlY9QkjoD5NLBlhoAqERj9uYZXjDJBC3WjVbQ4oHA==",
+     "title": "Iran claims tankers hit mines near Strait of Hormuz",
+     "site": "Arab News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGBuaMvwVw1wY8xWpRKhsDo4kXhYdkYSP91WkpZTouVXWLzk5yK0HSNZdWYbiCdqv9fneJqeOrAwatkUE8z1v7qRR4OPqXkQk93WKHUPmsXs05EsQR3m0h71HobJBA5q4TV9EC4aYDNM_NMTuAKEk9KkhK5wTLjxGn26i_zSvKUuevye0L2HA81JskWvIcXQLQ2H9Yn_uBnSmt",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Lebanon War Crimes & ISWAP",
+   "points": [
+    "UN documents Lebanon war abuses",
+    "ISWAP builds explosive drones locally",
+    "Nigerian military bases targeted"
+   ],
+   "details": [
+    "Tuesday's UN human rights report documented alleged war crimes in Lebanon since March 2026 alongside ongoing Israeli raids and Hezbollah rocket fire.",
+    "In West Africa, an Institute for Security Studies report warned Islamic State West Africa Province now builds explosive-laden commercial drones in local workshops.",
+    "Analysts say the militants trained specialist operators to launch coordinated drone strikes against Nigerian military bases."
+   ],
+   "lines": [
+    {
+     "say": "In the Levant, today's U N report cited alleged Israeli war crimes and Hezbollah strikes in Lebanon since March as border raids continue.",
+     "show": "In the Levant, today's UN report cited alleged Israeli war crimes and Hezbollah strikes in Lebanon since March as border raids continue."
+    },
+    {
+     "say": "In Nigeria, a new security study warns Islamic State West Africa Province is now manufacturing homemade explosive drones in local workshops to attack military camps.",
+     "show": "In Nigeria, a new security study warns Islamic State West Africa Province is now manufacturing homemade explosive drones in local workshops to attack military camps."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVU4Ua14wllhhdqULHBVyZsrOw2wBo5tvZpJdzF7PtzePv1EA_LoDcRM56zbYfL_nwIxnV5TsQGhtuxEz6YgN2VsGE6UHjCC3LzNCYZRd4bcyPmZynNfdsLN38TskEn24ZP8M6KGJyvYqaRl7OBxlbsLik5sSDsTdyKgZw5lmGtDeiBt9y2D45kUd5L7EYZdOfUsVtFICl80bhRjThmIdP0kTI-mUc",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+     "title": "UN investigation says Israel committed war crimes in Lebanon",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVU4Ua14wllhhdqULHBVyZsrOw2wBo5tvZpJdzF7PtzePv1EA_LoDcRM56zbYfL_nwIxnV5TsQGhtuxEz6YgN2VsGE6UHjCC3LzNCYZRd4bcyPmZynNfdsLN38TskEn24ZP8M6KGJyvYqaRl7OBxlbsLik5sSDsTdyKgZw5lmGtDeiBt9y2D45kUd5L7EYZdOfUsVtFICl80bhRjThmIdP0kTI-mUc",
+    "title": "A militant group in Nigeria ramps up homemade drones for attacks on the military",
+    "site": "Courthouse News Service",
+    "description": "The group was recently in the crosshairs of U.S. troops when, in a joint operation with Nigerian forces, they killed one of its most senior local leaders in the Islamic State group in May.",
+    "image": "https://courthousenews.com/wp-content/uploads/2026/11/nigeria-extremists.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: CISA AI Alert & Canada Breach",
+   "points": [
+    "CISA warns on agentic AI tools",
+    "Rejetto HFS and TYPO3 flaws flagged",
+    "Canada and UK hit by AI attacks"
+   ],
+   "details": [
+    "CISA warned Monday that hackers are using autonomous LLM-driven offensive frameworks like ARTEX, Cairn, and PentAGI against federal and critical networks.",
+    "The agency also added two actively exploited vulnerabilities in Rejetto HTTP File Server and TYPO3 CMS to its catalog, including attacks on Check Point servers.",
+    "Neither Canada nor the UK has attributed recent suspected AI-assisted breaches hitting Ottawa's export portal and Britain's welfare agency."
+   ],
+   "lines": [
+    {
+     "say": "The U S cybersecurity agency C I S A warned Monday that hackers are using autonomous A I attack frameworks to breach government and critical networks.",
+     "show": "The U.S. cybersecurity agency CISA warned Monday that hackers are using autonomous AI attack frameworks to breach government and critical networks."
+    },
+    {
+     "say": "C I S A also flagged active exploits hitting Rejetto and TYPO3 servers, while neither Canada nor Britain has publicly attributed recent suspected A I cyberattacks.",
+     "show": "CISA also flagged active exploits hitting Rejetto and TYPO3 servers, while neither Canada nor Britain has publicly attributed recent suspected AI cyberattacks."
+    }
+   ],
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "sources": [
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "site": "CISA"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+     "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks | CISA",
+    "site": "Cybersecurity and Infrastructure Security Agency CISA",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Spyware & AI Tool Counter-Hack",
+   "points": [
+    "Protopterus spyware hits activist families",
+    "Fake journalist personas used",
+    "ARTEX AI tool hacked by targets"
+   ],
+   "details": [
+    "Researchers uncovered Protopterus Windows spyware targeting families of imprisoned Azerbaijani dissidents via spear-phishing posing as press-freedom advocates; attribution remains unconfirmed.",
+    "The malware logs keystrokes and records audio after targets are lured via fake WhatsApp and Facebook messages.",
+    "Separately, NebuSec and Café Security showed targets can counter-hack the ARTEX AI hacking tool, seizing control in 33 of 36 lab tests."
+   ],
+   "lines": [
+    {
+     "say": "Citizen Lab and Access Now uncovered new Windows spyware called Protopterus targeting families of Azerbaijani political prisoners through fake journalist personas, with attribution unconfirmed.",
+     "show": "Citizen Lab and Access Now uncovered new Windows spyware called Protopterus targeting families of Azerbaijani political prisoners through fake journalist personas, with attribution unconfirmed."
+    },
+    {
+     "say": "Separately, researchers demonstrated that targets can counter hack the ARTEX A I attack tool itself, hijacking operator containers in thirty three of thirty six lab tests.",
+     "show": "Separately, researchers demonstrated that targets can counter-hack the ARTEX AI attack tool itself, hijacking operator containers in 33 of 36 lab tests."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+     "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "site": "The Hacker News",
+    "description": "Spear-phishing attacks target Azerbaijani civil society with Protopterus, a Windows spyware capable of logging keystrokes and recording audio.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Baltic Sabotage & Spyware",
+   "points": [
+    "Estonia blames GRU for drone arson",
+    "Border closure disrupts border towns",
+    "Spyware extends transnational pressure"
+   ],
+   "details": [
+    "Estonian officials attributed an attempted November 14 arson attack at drone manufacturer Threod Systems to Russian military intelligence, which Moscow denies.",
+    "The alleged sabotage prompted Tallinn's six-month border shutdown, fueling social and economic strain in Russian-speaking border towns like Narva.",
+    "Meanwhile, the Protopterus campaign illustrates how covert digital surveillance continues to intimidate exiles and activists beyond national borders."
+   ],
+   "lines": [
+    {
+     "say": "Estonia's border shutdown highlights escalating hybrid warfare, with Tallinn blaming Russian military intelligence for an attempted November arson attack on drone maker Threod Systems.",
+     "show": "Estonia's border shutdown highlights escalating hybrid warfare, with Tallinn blaming Russian military intelligence for an attempted November arson attack on drone maker Threod Systems."
+    },
+    {
+     "say": "Moscow denies the claim, while the closure strains border communities like Narva and underscores how physical sabotage pairs with political pressure on frontline states.",
+     "show": "Moscow denies the claim, while the closure strains border communities like Narva and underscores how physical sabotage pairs with political pressure on frontline states."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+     "title": "Why is Estonia closing all border crossings with Russia?",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+    "title": "Estonia Russia: Border shutdown poses dilemma for families",
+    "site": "BBC News",
+    "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/77d6/live/6ab4ede0-ed68-11f1-99b6-a35a62fa4264.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Settler Arson & Hezbollah",
+   "points": [
+    "West Bank church arson fuels fear",
+    "UN logs 53 settler attacks weekly",
+    "Lebanon tense over Hezbollah explosives"
+   ],
+   "details": [
+    "Israeli settlers burned a church in Taybeh and scrawled religious-war graffiti overnight, an escalation condemned by both U.S. and Israeli leaders.",
+    "UN monitors report settler violence has averaged 53 attacks per week in 2026, displacing nearly 2,900 Palestinians across the occupied West Bank.",
+    "In Lebanon, security forces went on alert ahead of a cabinet vote on referring an 800-kilogram Hezbollah explosives smuggling case to civilian judges."
+   ],
+   "lines": [
+    {
+     "say": "In irregular conflict, overnight settler arson attacks on Palestinian Christian churches in the occupied West Bank came as U N monitors record fifty three settler attacks weekly this year.",
+     "show": "In irregular conflict, overnight settler arson attacks on Palestinian Christian churches in the occupied West Bank came as UN monitors record 53 settler attacks weekly this year."
+    },
+    {
+     "say": "In Lebanon, security forces deployed ahead of a Tuesday cabinet vote on moving an eight hundred kilogram Hezbollah explosives smuggling case to the highest criminal court.",
+     "show": "In Lebanon, security forces deployed ahead of a Tuesday cabinet vote on moving an 800-kilogram Hezbollah explosives smuggling case to the highest criminal court."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqAgnsUWKMEp8NcasCf8wfGpuXGN_wCdvBlpLSK7eAhlWVngNGhhT8cIAhEcBswJfxwUcXTt7LSz_POXcDVGJrtyPAD1cdAofjQiQwH1msj63RF9_VvRMdUOZ8Pd2qqIJf2Vo2Noq3gh6TG5M7q-fP4o0cWSPaWbEXhw0icVtpLFJNAFk=",
+     "title": "Iran Update: Lebanon Cabinet and Hezbollah Explosives Case",
+     "site": "Institute for the Study of War"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+    "title": "Israeli settlers target churches in attacks on Palestinian villages",
+    "site": "Al Jazeera",
+    "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0e7ff86e631-1796112376.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Agentic AI Cyber Operations",
+   "points": [
+    "Three allies flag AI-driven breaches",
+    "Automation shrinks defender patch time",
+    "Unisolated AI agents invite counter-hacks",
+    "Watch attributions and defense pacts"
+   ],
+   "details": [
+    "Within 24 hours, the U.S., Canada, and the UK all warned that autonomous agentic offensive frameworks are actively hitting government and critical infrastructure systems.",
+    "By chaining known vulnerabilities at machine speed, small proxy or criminal teams can now run parallel intrusions once limited to top intelligence agencies.",
+    "Yet lab tests on ARTEX show these autonomous tools often lack sandboxing, exposing operator keys and allowing defenders to strike back inside attacker containers.",
+    "Observers are watching for formal attributions from Ottawa and London, faster patching of known flaws, and international agreements on human control in cyber warfare."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, autonomous A I cyber tools crossed a major threshold over the past twenty four hours across three allied nations.",
+     "show": "For today's deep dive, autonomous AI cyber tools crossed a major threshold over the past 24 hours across three allied nations."
+    },
+    {
+     "say": "Washington's C I S A warned on Monday that agentic offensive frameworks like ARTEX and PentAGI are attacking federal and critical networks, while Canada and Britain disclosed suspected A I enabled breaches.",
+     "show": "Washington's CISA warned Monday that agentic offensive frameworks like ARTEX and PentAGI are attacking federal and critical networks, while Canada and Britain disclosed suspected AI-enabled breaches."
+    },
+    {
+     "say": "Strategically, these tools matter because they do not need exotic zero day flaws; they chain known vulnerabilities at machine speed, collapsing the time defenders have to patch.",
+     "show": "Strategically, these tools matter because they do not need exotic zero-day flaws; they chain known vulnerabilities at machine speed, collapsing the time defenders have to patch."
+    },
+    {
+     "say": "That asymmetric shift allows small criminal groups or state proxies to conduct wide, parallel intrusions once possible only for elite intelligence services.",
+     "show": "That asymmetric shift allows small criminal groups or state proxies to conduct wide, parallel intrusions once possible only for elite intelligence services."
+    },
+    {
+     "say": "Yet new research Tuesday reveals a surprising weakness: tools like ARTEX lack isolation, letting decoy targets execute code back onto the attacker's own infrastructure.",
+     "show": "Yet new research Tuesday reveals a surprising weakness: tools like ARTEX lack isolation, letting decoy targets execute code back onto the attacker's own infrastructure."
+    },
+    {
+     "say": "Looking ahead, watch whether London and Ottawa name the actors behind their breaches, and whether allies deploy deceptive honeypots or new international rules for A I cyber operations.",
+     "show": "Looking ahead, watch whether London and Ottawa name the actors behind their breaches, and whether allies deploy deceptive honeypots or new international rules for AI cyber operations."
+    }
+   ],
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+     "title": "DWP cyber attack likely carried out using AI, says Burnham",
+     "site": "BBC"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+     "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks | CISA",
+    "site": "Cybersecurity and Infrastructure Security Agency CISA",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is Anthropic's discovery of a theoretical quantum flaw in post quantum encryption math.",
+   "show": "Before we go, today's story worth reading in depth is Anthropic's discovery of a theoretical quantum flaw in post-quantum encryption math."
+  },
+  {
+   "say": "Even though everyday security remains safe today, it marks a milestone where an A I system independently probed newly adopted encryption standards and raised long term questions for cryptographers.",
+   "show": "Even though everyday security remains safe today, it marks a milestone where an AI system independently probed newly adopted encryption standards and raised long-term questions for cryptographers."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 7,
+ "date": "2026-12-01",
+ "lang": "en",
+ "seconds": 710.66,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.662,
+   "show": "Good morning, this is Axoim Radio. It's Tuesday, December 1.",
+   "part": 0
+  },
+  {
+   "start": 4.912,
+   "end": 11.334,
+   "show": "In Part 1, world, business and tech news, including Kim Jong Un in Beijing and overnight markets.",
+   "part": 0
+  },
+  {
+   "start": 11.584,
+   "end": 17.948,
+   "show": "In Part 2, war and conflict, from Kyiv strikes and Gulf shipping to autonomous AI cyberattacks.",
+   "part": 0
+  },
+  {
+   "start": 18.998,
+   "end": 27.33,
+   "show": "North Korean leader Kim Jong Un arrived in Beijing Tuesday morning by armored train for talks with Chinese President Xi Jinping.",
+   "part": 1
+  },
+  {
+   "start": 27.58,
+   "end": 36.007,
+   "show": "Chinese state media calls it Kim's first formal state visit, coming weeks after President Donald Trump failed to secure a meeting with him.",
+   "part": 1
+  },
+  {
+   "start": 37.057,
+   "end": 46.11,
+   "show": "A UN human rights report published Tuesday says there are reasonable grounds to believe Israel committed war crimes in Lebanon since March.",
+   "part": 2
+  },
+  {
+   "start": 46.36,
+   "end": 55.788,
+   "show": "The report also cites indiscriminate and targeted Hezbollah attacks on northern Israel, and its findings could inform future international prosecutions.",
+   "part": 2
+  },
+  {
+   "start": 56.838,
+   "end": 65.962,
+   "show": "Estonia closed all road and pedestrian border crossings with Russia Monday evening for at least six months, stranding regular cross-border commuters.",
+   "part": 3
+  },
+  {
+   "start": 66.212,
+   "end": 74.923,
+   "show": "Tallinn says the shutdown responds to an alleged Russian sabotage campaign, an accusation Moscow denies and calls unfriendly politics.",
+   "part": 3
+  },
+  {
+   "start": 75.973,
+   "end": 85.311,
+   "show": "Wall Street closed higher Monday led by tech, with the S&P 500 up 0.65%, and Tuesday futures are slightly higher.",
+   "part": 4
+  },
+  {
+   "start": 85.561,
+   "end": 94.699,
+   "show": "In Asia Tuesday, Tokyo's Nikkei gained 0.5% while Shanghai fell 0.6%, and European shares opened higher.",
+   "part": 4
+  },
+  {
+   "start": 94.949,
+   "end": 106.569,
+   "show": "10-year Treasury yields sit near 4.97%, Brent oil rose above $90.80 on Hormuz risks, and gold is near $3,630.",
+   "part": 4
+  },
+  {
+   "start": 106.819,
+   "end": 120.046,
+   "show": "In currencies, USD/CAD closed at 1.4278, USD/JPY traded at 159.88, USD/CNY at 6.6524, and GBP/USD at 1.3050.",
+   "part": 4
+  },
+  {
+   "start": 121.096,
+   "end": 129.891,
+   "show": "Senior lenders to Britain's Thames Water submitted a last-ditch £10 billion rescue package Tuesday to avoid temporary nationalization.",
+   "part": 5
+  },
+  {
+   "start": 130.141,
+   "end": 139.505,
+   "show": "The plan writes off roughly 40% of the utility's £17 billion debt, bans dividends for 10 years, and gives ministers a golden share.",
+   "part": 5
+  },
+  {
+   "start": 140.555,
+   "end": 151.404,
+   "show": "Washington issued a rare advisory warning U.S. firms of a significant deterioration in China's business climate and new legal traps over data and supply chains.",
+   "part": 6
+  },
+  {
+   "start": 151.654,
+   "end": 161.488,
+   "show": "Separately in Gulf banking, Dubai Islamic Bank agreed to buy Emirates Islamic in an all-share deal creating a $159.2 billion institution.",
+   "part": 6
+  },
+  {
+   "start": 162.538,
+   "end": 172.575,
+   "show": "Reinstated Nvidia CEO Jensen Huang appears before two House committees today for closed-door interviews over how banned AI chips reached China.",
+   "part": 7
+  },
+  {
+   "start": 172.825,
+   "end": 182.043,
+   "show": "Lawmakers are also probing his ties to a former Singapore executive accused by U.S. officials of spying for China, which Beijing denies.",
+   "part": 7
+  },
+  {
+   "start": 183.093,
+   "end": 192.452,
+   "show": "Anthropic says an internal Claude AI model discovered a theoretical quantum flaw in math underlying U.S. post-quantum encryption standards.",
+   "part": 8
+  },
+  {
+   "start": 192.702,
+   "end": 201.809,
+   "show": "Researchers say the attack is far from practical today and leaves current internet encryption safe, though it lowers long-term confidence in structured lattices.",
+   "part": 8
+  },
+  {
+   "start": 202.059,
+   "end": 209.479,
+   "show": "Elsewhere in tech, Google is rolling out a setting letting users stop AI training on their data without losing Search history.",
+   "part": 8
+  },
+  {
+   "start": 210.529,
+   "end": 221.396,
+   "show": "In Canada, officials disclosed suspected AI-assisted cyberattacks across federal networks, including a November 25 breach of the military export permit system.",
+   "part": 9
+  },
+  {
+   "start": 221.646,
+   "end": 232.303,
+   "show": "On the economy, third-quarter GDP grew 2.2% annualized, beating forecasts even as September monthly output dipped 0.3%.",
+   "part": 9
+  },
+  {
+   "start": 233.353,
+   "end": 242.632,
+   "show": "In the United States, Los Angeles is under a state of emergency today as heavy storms threaten flash floods and mudslides in burn-scar areas.",
+   "part": 10
+  },
+  {
+   "start": 242.882,
+   "end": 254.099,
+   "show": "In Washington, Congress has until December 11 to avoid a shutdown, while a federal judge paused the Fort Hood attacker's Thursday execution until June 2027.",
+   "part": 10
+  },
+  {
+   "start": 255.149,
+   "end": 265.06,
+   "show": "In Japan, Bank of Japan Governor Kazuo Ueda signaled Monday that policymakers could raise interest rates at their December 17-18 meeting.",
+   "part": 11
+  },
+  {
+   "start": 265.31,
+   "end": 276.607,
+   "show": "Market data Tuesday also showed the central bank's ETF holdings topping 100 trillion yen for the first time as October unemployment held at 2.4%.",
+   "part": 11
+  },
+  {
+   "start": 277.657,
+   "end": 287.986,
+   "show": "In the UK, Prime Minister Andy Burnham told lawmakers Monday that a cyberattack keeping online benefits portals down since Friday was likely carried out using AI.",
+   "part": 12
+  },
+  {
+   "start": 288.236,
+   "end": 299.022,
+   "show": "Separately, detectives probing the Post Office Horizon scandal narrowed their criminal focus to 15 suspects, while unions warned against below-inflation public-sector pay.",
+   "part": 12
+  },
+  {
+   "start": 300.072,
+   "end": 309.647,
+   "show": "In China, official November manufacturing activity came in at 49.4, staying in contraction for a second month on weak domestic demand.",
+   "part": 13
+  },
+  {
+   "start": 309.897,
+   "end": 318.661,
+   "show": "A separate private survey slowed to 51.6 Tuesday, as Beijing imposed new export restrictions on certain humanoid robots.",
+   "part": 13
+  },
+  {
+   "start": 319.711,
+   "end": 329.475,
+   "show": "In Europe, Spain's conservative People's Party won 132 seats, unseating Prime Minister Pedro Sánchez, though it needs far-right Vox to govern.",
+   "part": 14
+  },
+  {
+   "start": 329.725,
+   "end": 341.071,
+   "show": "In France, a court upheld former President Nicolas Sarkozy's Libya campaign-finance sentence Monday, as new data showed the French economy contracting 0.2%.",
+   "part": 14
+  },
+  {
+   "start": 342.121,
+   "end": 351.903,
+   "show": "Across the Middle East, Israeli settlers set fire to a church in the occupied West Bank village of Taybeh overnight, drawing U.S. and Israeli condemnation.",
+   "part": 15
+  },
+  {
+   "start": 352.153,
+   "end": 362.399,
+   "show": "In Lebanon, authorities arrested former Syrian general Bassam al-Hassan Monday on a French chemical-weapons warrant, while Gulf shipping remains on high alert.",
+   "part": 15
+  },
+  {
+   "start": 363.449,
+   "end": 373.356,
+   "show": "In Sub-Saharan Africa, S&P upgraded South Africa's local-currency debt back to investment grade for the first time since 2017.",
+   "part": 16
+  },
+  {
+   "start": 373.606,
+   "end": 385.464,
+   "show": "In East Africa, fuel-shortage protests erupted in Port Sudan Monday, while West Africa saw Nigeria's Dangote Refinery raise $2 billion in Africa's largest listing.",
+   "part": 16
+  },
+  {
+   "start": 386.514,
+   "end": 397.117,
+   "show": "In South Asia, Pakistan's telecom regulator asked Netflix to block Indian films and series in Pakistan after India barred a new Pakistani Netflix show.",
+   "part": 17
+  },
+  {
+   "start": 397.367,
+   "end": 408.585,
+   "show": "In Central Asian news, Uzbekistan's Javokhir Sindarov leads India's Gukesh 4-2 in the World Chess Championship Tuesday as Indian shares dipped on food inflation.",
+   "part": 17
+  },
+  {
+   "start": 409.635,
+   "end": 421.858,
+   "show": "In Southeast Asia, Indonesian President Prabowo Subianto accused his former police chief of plotting to kill him, while ex-Philippine leader Rodrigo Duterte pleaded not guilty at The Hague.",
+   "part": 18
+  },
+  {
+   "start": 422.108,
+   "end": 432.218,
+   "show": "Further north, South Korea reported record November exports of $121.64 billion Tuesday on surging AI memory-chip demand.",
+   "part": 18
+  },
+  {
+   "start": 433.268,
+   "end": 442.605,
+   "show": "In Latin America, a 6.8-magnitude earthquake struck southern Mexico Monday, injuring at least seven people and shaking Mexico City.",
+   "part": 19
+  },
+  {
+   "start": 442.855,
+   "end": 452.634,
+   "show": "In the Caribbean, a U.S. military strike on a suspected drug boat killed six people, while Haitian police captured a major gang stronghold in Maranatha.",
+   "part": 19
+  },
+  {
+   "start": 453.684,
+   "end": 463.972,
+   "show": "Now to part two: war and conflict. Russian drones and missiles struck Kyiv overnight into Tuesday, killing at least two people and closing Dnipro River bridges.",
+   "part": 20
+  },
+  {
+   "start": 464.222,
+   "end": 477.754,
+   "show": "NPR reports Russia has also escalated strikes on Ukraine's railways, while Moscow claimed overnight hits on locomotives and said it downed 408 Ukrainian drones, unverified independently.",
+   "part": 20
+  },
+  {
+   "start": 478.804,
+   "end": 488.073,
+   "show": "In the Gulf, maritime monitors confirm four commercial vessels have been struck by drones or projectiles off Oman and the UAE over recent days.",
+   "part": 21
+  },
+  {
+   "start": 488.323,
+   "end": 498.786,
+   "show": "U.S. Central Command says American forces destroyed an Iranian drone boat laying mines in the Strait of Hormuz, while Iran claimed tankers struck sea mines Monday.",
+   "part": 21
+  },
+  {
+   "start": 499.836,
+   "end": 509.305,
+   "show": "In the Levant, today's UN report cited alleged Israeli war crimes and Hezbollah strikes in Lebanon since March as border raids continue.",
+   "part": 22
+  },
+  {
+   "start": 509.555,
+   "end": 521.195,
+   "show": "In Nigeria, a new security study warns Islamic State West Africa Province is now manufacturing homemade explosive drones in local workshops to attack military camps.",
+   "part": 22
+  },
+  {
+   "start": 522.245,
+   "end": 532.519,
+   "show": "The U.S. cybersecurity agency CISA warned Monday that hackers are using autonomous AI attack frameworks to breach government and critical networks.",
+   "part": 23
+  },
+  {
+   "start": 532.769,
+   "end": 544.085,
+   "show": "CISA also flagged active exploits hitting Rejetto and TYPO3 servers, while neither Canada nor Britain has publicly attributed recent suspected AI cyberattacks.",
+   "part": 23
+  },
+  {
+   "start": 545.135,
+   "end": 558.016,
+   "show": "Citizen Lab and Access Now uncovered new Windows spyware called Protopterus targeting families of Azerbaijani political prisoners through fake journalist personas, with attribution unconfirmed.",
+   "part": 24
+  },
+  {
+   "start": 558.266,
+   "end": 569.234,
+   "show": "Separately, researchers demonstrated that targets can counter-hack the ARTEX AI attack tool itself, hijacking operator containers in 33 of 36 lab tests.",
+   "part": 24
+  },
+  {
+   "start": 570.284,
+   "end": 581.936,
+   "show": "Estonia's border shutdown highlights escalating hybrid warfare, with Tallinn blaming Russian military intelligence for an attempted November arson attack on drone maker Threod Systems.",
+   "part": 25
+  },
+  {
+   "start": 582.186,
+   "end": 592.363,
+   "show": "Moscow denies the claim, while the closure strains border communities like Narva and underscores how physical sabotage pairs with political pressure on frontline states.",
+   "part": 25
+  },
+  {
+   "start": 593.413,
+   "end": 605.825,
+   "show": "In irregular conflict, overnight settler arson attacks on Palestinian Christian churches in the occupied West Bank came as UN monitors record 53 settler attacks weekly this year.",
+   "part": 26
+  },
+  {
+   "start": 606.075,
+   "end": 616.832,
+   "show": "In Lebanon, security forces deployed ahead of a Tuesday cabinet vote on moving an 800-kilogram Hezbollah explosives smuggling case to the highest criminal court.",
+   "part": 26
+  },
+  {
+   "start": 617.882,
+   "end": 626.58,
+   "show": "For today's deep dive, autonomous AI cyber tools crossed a major threshold over the past 24 hours across three allied nations.",
+   "part": 27
+  },
+  {
+   "start": 626.83,
+   "end": 640.92,
+   "show": "Washington's CISA warned Monday that agentic offensive frameworks like ARTEX and PentAGI are attacking federal and critical networks, while Canada and Britain disclosed suspected AI-enabled breaches.",
+   "part": 27
+  },
+  {
+   "start": 641.17,
+   "end": 651.942,
+   "show": "Strategically, these tools matter because they do not need exotic zero-day flaws; they chain known vulnerabilities at machine speed, collapsing the time defenders have to patch.",
+   "part": 27
+  },
+  {
+   "start": 652.192,
+   "end": 662.597,
+   "show": "That asymmetric shift allows small criminal groups or state proxies to conduct wide, parallel intrusions once possible only for elite intelligence services.",
+   "part": 27
+  },
+  {
+   "start": 662.847,
+   "end": 674.042,
+   "show": "Yet new research Tuesday reveals a surprising weakness: tools like ARTEX lack isolation, letting decoy targets execute code back onto the attacker's own infrastructure.",
+   "part": 27
+  },
+  {
+   "start": 674.292,
+   "end": 685.476,
+   "show": "Looking ahead, watch whether London and Ottawa name the actors behind their breaches, and whether allies deploy deceptive honeypots or new international rules for AI cyber operations.",
+   "part": 27
+  },
+  {
+   "start": 686.526,
+   "end": 695.334,
+   "show": "Before we go, today's story worth reading in depth is Anthropic's discovery of a theoretical quantum flaw in post-quantum encryption math.",
+   "part": 28
+  },
+  {
+   "start": 695.584,
+   "end": 708.046,
+   "show": "Even though everyday security remains safe today, it marks a milestone where an AI system independently probed newly adopted encryption standards and raised long-term questions for cryptographers.",
+   "part": 28
+  },
+  {
+   "start": 708.296,
+   "end": 710.665,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 18.998
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 18.998,
+   "end": 37.057
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 37.057,
+   "end": 56.838
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.838,
+   "end": 75.973
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 75.973,
+   "end": 121.096
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 121.096,
+   "end": 140.555
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 140.555,
+   "end": 162.538
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 162.538,
+   "end": 183.093
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 183.093,
+   "end": 210.529
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 210.529,
+   "end": 233.353
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 233.353,
+   "end": 255.149
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 255.149,
+   "end": 277.657
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 277.657,
+   "end": 300.072
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 300.072,
+   "end": 319.711
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 319.711,
+   "end": 342.121
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 342.121,
+   "end": 363.449
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 363.449,
+   "end": 386.514
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 386.514,
+   "end": 409.635
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 409.635,
+   "end": 433.268
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 433.268,
+   "end": 453.684
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 453.684,
+   "end": 478.804
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 478.804,
+   "end": 499.836
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 499.836,
+   "end": 522.245
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 522.245,
+   "end": 545.135
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 545.135,
+   "end": 570.284
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 570.284,
+   "end": 593.413
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 593.413,
+   "end": 617.882
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 617.882,
+   "end": 686.526
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 686.526,
+   "end": 710.665
+  }
+ ],
+ "made_at": "2026-12-01T11:10:59"
+}

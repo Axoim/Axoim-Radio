@@ -1,0 +1,1806 @@
+{
+ "format": "monoradio/news-1",
+ "title": "G20 Clashes Over Ukraine as US Signs Trade Pacts",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Tuesday, December fifteenth.",
+   "show": "Good morning, this is Axoim Radio. It's Tuesday, December 15."
+  },
+  {
+   "say": "In part one: world headlines, business, and tech, including G twenty clashes over Ukraine and Nvidia halting China chip shipments.",
+   "show": "In part one: world headlines, business, and tech, including G20 clashes over Ukraine and Nvidia halting China chip shipments."
+  },
+  {
+   "say": "In part two: war and conflict, covering holiday ceasefire plans, Middle East strikes, and major cyber sanctions.",
+   "show": "In part two: war and conflict, covering holiday ceasefire plans, Middle East strikes, and major cyber sanctions."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "G20 Opens With Ukraine War Clashes",
+   "points": [
+    "Putin joins G20 by video link",
+    "Western allies press Moscow",
+    "Trump says 'takes two to tango'"
+   ],
+   "details": [
+    "Russian President Vladimir Putin told Monday's Florida G20 session by video that Russia did not invade Ukraine.",
+    "Leaders from Britain, Germany, France, Italy, and Canada urged Putin to halt the nearly five-year war.",
+    "President Donald Trump broke with European allies by saying excluded Ukrainian President Volodymyr Zelenskyy must also work for peace."
+   ],
+   "lines": [
+    {
+     "say": "Day one of the G twenty summit in Florida opened with sharp divisions over Ukraine after Vladimir Putin addressed leaders by video link.",
+     "show": "Day one of the G20 summit in Florida opened with sharp divisions over Ukraine after Vladimir Putin addressed leaders by video link."
+    },
+    {
+     "say": "Western allies pressed Moscow to end the war, while President Donald Trump said it takes two to tango and urged Ukraine to work for peace.",
+     "show": "Western allies pressed Moscow to end the war, while President Donald Trump said it takes two to tango and urged Ukraine to work for peace."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
+     "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
+    "site": "BBC News",
+    "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Trump and Xi Meet Ahead of Truce Expiry",
+   "points": [
+    "Fourth bilateral meeting of 2026",
+    "Tariff truce expires January 10",
+    "Chip curbs cloud prospects"
+   ],
+   "details": [
+    "Trump hosted Chinese President Xi Jinping as guest of honor at Mar-a-Lago on Monday night before Tuesday's private talks.",
+    "The summit precedes the January 10 expiry of their bilateral freeze on higher tariffs and critical-mineral export curbs.",
+    "White House aides downplayed hopes for major breakthroughs amid acute U.S.-China tensions over AI chips and security."
+   ],
+   "lines": [
+    {
+     "say": "President Trump hosted Chinese President Xi Jinping at Mar a Lago on Monday night ahead of their fourth bilateral meeting this year.",
+     "show": "President Trump hosted Chinese President Xi Jinping at Mar-a-Lago on Monday night ahead of their fourth bilateral meeting this year."
+    },
+    {
+     "say": "White House aides played down hopes of a breakthrough before a tariff and critical mineral truce expires on January tenth.",
+     "show": "White House aides played down hopes of a breakthrough before a tariff and critical mineral truce expires on January 10."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpkhIL_Nz88sdrFwB8GbX0GWkkB3UO04bdhtTKD60P7MniIBcq00Klh60EIhC_2a-Poq7Ckm5OrpGMWf3-jFqfnZCTs-bWQPhjVcJCT4S5tlNNBdmP5VKTjHOsAP-h4_x2AffxdFseskLlnoGSLylQswgwxBk-_fKG1Dx8mEDukJ5bVhEPptZDNAXQkav8fEbAEnioeTNNhJA8",
+     "title": "Trump-Xi summit at Florida G20 begins with Mar-a-Lago dinner",
+     "site": "Al-Monitor / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+    "title": "Trump-Xi G20 meeting: What's at stake as they meet for the fourth time this year?",
+    "site": "BBC News",
+    "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "US Signs India and Vietnam Trade Pacts",
+   "points": [
+    "Interim pacts inked at G20",
+    "17% US tariff rate for India",
+    "Vietnam pledges $19.2B in deals"
+   ],
+   "details": [
+    "President Trump signed preliminary bilateral trade frameworks with India and Vietnam on Monday in Florida, with final rates due in early 2027.",
+    "India said eligible exports will face a 17% U.S. tariff while dairy, corn, and sensitive farm products remain protected.",
+    "Vietnam agreed to drop tariffs on most U.S. goods and buy 20 Boeing jets, farm goods, and nuclear cooperation worth $19.2 billion."
+   ],
+   "lines": [
+    {
+     "say": "On the G twenty sidelines, Washington signed interim trade agreements with India and Vietnam, with final tariff rates set for early next year.",
+     "show": "On the G20 sidelines, Washington signed interim trade agreements with India and Vietnam, with final tariff rates set for early next year."
+    },
+    {
+     "say": "India could see a seventeen percent tariff while shielding farm sectors, and Vietnam pledged nineteen point two billion dollars in U S purchases.",
+     "show": "India could see a 17% tariff while shielding farm sectors, and Vietnam pledged $19.2 billion in U.S. purchases."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAejEh-i2nB-EqDL7C-8vfX913HGhaRVlGDCS7WEOXcRKYuNgeO6F65EccqWvZCh0fhYRgpw56-CC9A-7-2vPjrv_B7OSduLLakDG_71YmZiQGljLYtdx7-vegV5wnhlOL518a6Glu8V2x6zdUFrMDIJC63KOF5UnqdpKE9A_RSF6RMY0UtFktM3U79sov2Tawp3M12h6dgLTkHzvpqJAF2m_yUEjp2iJDse0KTyJ8",
+     "title": "US seals trade agreements with India and Vietnam at G20 summit in Florida",
+     "site": "South China Morning Post"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "site": "BBC News",
+    "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets Overnight: Asia Tech Sells Off",
+   "points": [
+    "US stocks fall; futures rebound",
+    "Kospi drops 4.3%; Nikkei -1.0%",
+    "Dollar strong; 10-year yield 4.86%",
+    "WTI oil ~$77; gold tops $3,700"
+   ],
+   "details": [
+    "The S&P 500 and Nasdaq each closed down 1.2% Monday on AI spending doubts, before futures rose 0.7% early Tuesday.",
+    "Asian equities slid Tuesday as Seoul's Kospi dropped 4.3%, Tokyo's Nikkei fell 1.0%, and Europe opened slightly lower.",
+    "USD held near 1.44 CAD, 161.3 JPY, 1.29 GBP, and 6.68 CNY while 10-year U.S. Treasury yields sat at 4.86%.",
+    "Early Tuesday, WTI crude traded near $77 a barrel and spot gold rebounded above $3,700 an ounce."
+   ],
+   "lines": [
+    {
+     "say": "Wall Street fell Monday with the S and P five hundred and Nasdaq down one point two percent, though U S futures rebounded zero point seven percent early Tuesday.",
+     "show": "Wall Street fell Monday with the S&P 500 and Nasdaq down 1.2%, though U.S. futures rebounded 0.7% early Tuesday."
+    },
+    {
+     "say": "In Asia Tuesday, South Korea's Kospi plunged four point three percent and Japan's Nikkei fell one percent, while Europe opened slightly lower.",
+     "show": "In Asia Tuesday, South Korea's Kospi plunged 4.3% and Japan's Nikkei fell 1.0%, while Europe opened slightly lower."
+    },
+    {
+     "say": "The U S dollar traded near one point four four Canadian, one sixty one point three yen, one point two nine pounds, and six point six eight yuan.",
+     "show": "The U.S. dollar traded near 1.44 Canadian, 161.3 yen, 1.29 pounds, and 6.68 yuan."
+    },
+    {
+     "say": "Early Tuesday, W T I oil traded near seventy seven dollars, gold topped three thousand seven hundred, and ten year Treasury yields held at four point eight six percent.",
+     "show": "Early Tuesday, WTI oil traded near $77, gold topped $3,700, and 10-year Treasury yields held at 4.86%."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN-U4kYQzFByalNYIn9sJMlfjBVFe0tZq-gBnSnkI1rpdugqZGNhe6uDz8CzQiWBMZzYRUaK7nrYu1QW_tMAHIC2X2LsCTM5KypTSdlOofxXGBuNlOgdI7v4gG7JZmTotVhxxhwdNbYFXpajIfGARfxZbr9YBKrjgh01Le3LdCamDPOYE=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDz6MxSGsMi29ctBZXdPnHR1_Cz4wOExSk0NgzWUwzC562tY3TZnrkV6wopD4dq85YZOevIMUiBD1QrFs7q6M_BsPxxwBGvEXJQ9FLh1NIKVYMb1pBUbslDdPRe-D2ZkyOrRR05cYHokfIfJxAIPC7kOOOLwbENb9lINtW3GmRl6nZGtiGO2k3adwx0SGmgAS9ndHHVwoLEKQHD7L30yGbgjSyADjua3KfTBg=",
+     "title": "Asian stocks trade broadly lower; Kospi slides over 4%",
+     "site": "FXStreet"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuZnWPpYr3LzzK0dukqxm8uMAyQXxzBHRi2_hgaRScoBfopRb1vbU3eQKR6xYyHB25sBRN9o52-o9Za72yyYdYNETrXzzqoj9MlGeMy2S_mCiBOEK9gpf94C79c6CVz-e7nQmpVWXM6DXa-TxeSaKTybEqItuazBADhhetgUJH5sh2q1UOGAMEwIveaLSGSVUvcrSHXCD0eTzDd3-XDVak2bAK5bFBRvVI644OXkQ=",
+     "title": "European shares dip ahead of central bank meetings",
+     "site": "Investing.com"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUbkirR243Qe8FwVkNFOlLBtX3GiuQtPM71iQIZbvA1IopXUu6oL9lpaTul5AmtEyDY1EikquNGrFY3rPSUtpvLSxRh3gsI7rIkWUNwD_zC2_CJJXZn7B_hWTSl-oAQW-SgGoGmqiPcmlxmzV21MuPCmKSFs5llVKFNINhP0fu7dQY691igAY5TVNVzUuWtcz0t_BqAsRQbacK2umORQSxi0xcOH4Xnp4LpRC-TfdHLwQOZc71UjKqiq6s1H42Rr9XIw==",
+     "title": "Asian stocks fall amid tech weakness, oil prices edge down",
+     "site": "Anadolu Agency"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN-U4kYQzFByalNYIn9sJMlfjBVFe0tZq-gBnSnkI1rpdugqZGNhe6uDz8CzQiWBMZzYRUaK7nrYu1QW_tMAHIC2X2LsCTM5KypTSdlOofxXGBuNlOgdI7v4gG7JZmTotVhxxhwdNbYFXpajIfGARfxZbr9YBKrjgh01Le3LdCamDPOYE=",
+    "title": "What happened overnight – Tuesday 15th December 2026",
+    "site": "Share Talk",
+    "description": "International attention remains on the G20 summit near Miami, where leaders are discussing trade, artificial intelligence, geopolitical conflicts and the global economic outlook.",
+    "image": "https://i0.wp.com/www.share-talk.com/wp-content/uploads/2026/11/182abb14-cee9-4e0b-8857-38a6f5cea2af-1.webp?fit=1500%2C812&quality=80&ssl=1",
+    "icon": "https://i0.wp.com/www.share-talk.com/wp-content/uploads/2026/11/cropped-web-app-manifest-512x512-1.png?fit=180%2C180&quality=80&ssl=1"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK Scraps £9.1B Car Finance Scheme",
+   "points": [
+    "FCA drops industry-wide redress plan",
+    "12.1M loan agreements affected",
+    "UK bank shares slide in London"
+   ],
+   "details": [
+    "Britain's Financial Conduct Authority today halted defense of its £9.1 billion motor-finance redress plan after finding a data categorization error.",
+    "With no replacement industry scheme planned, roughly 12.1 million borrowers face delays as lenders must resolve complaints directly.",
+    "Lloyds dropped 2.5%, Close Brothers fell 4.6%, and Barclays slipped 1.5% in early Tuesday London trading."
+   ],
+   "lines": [
+    {
+     "say": "Britain's financial watchdog today scrapped its nine point one billion pound car finance compensation scheme after uncovering a data categorization error.",
+     "show": "Britain's financial watchdog today scrapped its £9.1 billion car finance compensation scheme after uncovering a data categorization error."
+    },
+    {
+     "say": "Roughly twelve million borrowers now face payment delays as lenders handle claims directly, sending Lloyds and Close Brothers shares lower in London.",
+     "show": "Roughly 12 million borrowers now face payment delays as lenders handle claims directly, sending Lloyds and Close Brothers shares lower in London."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsmVg6x-exe6-nW3X3c_JOnNGSj01lpU259LO7hkEXQPpc_VPVwk01nsRXXnr3F3hVTy0_neK32pegNCf4KbMfAqN9vXoxGGrr1Thv8R1P0Cztbpapc8zYiDT9YgG8yWpJ4Vgl0U_O4i5fSlr_OZQGFBVoq7gkDFuGiXETmDkJhTD6SnIdhEVQ-5UC5ms2NQLWppw8MIHa",
+     "title": "FCA scraps £9.1bn car finance compensation scheme after data error",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+    "site": "BBC News",
+    "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Buffett Will Leaves Millions to Staff",
+   "points": [
+    "HQ staff receive $100,000 or more",
+    "Executives and family inheritances set",
+    "~$160B pledged to charity by 2034"
+   ],
+   "details": [
+    "Following Warren Buffett's December 1 death at 96, his Omaha will awards at least $100,000 to each longtime headquarters employee.",
+    "His longtime assistant gets $3 million, former CFO Marc Hamburg gets $2 million, and his wife receives $100 million.",
+    "The will preserves instructions for his three children to distribute nearly $160 billion in Berkshire Hathaway shares to charity by 2034."
+   ],
+   "lines": [
+    {
+     "say": "Court filings in Omaha show late billionaire Warren Buffett left at least one hundred thousand dollars to each longtime headquarters employee.",
+     "show": "Court filings in Omaha show late billionaire Warren Buffett left at least $100,000 to each longtime headquarters employee."
+    },
+    {
+     "say": "His will keeps intact a plan for his children to donate nearly one hundred sixty billion dollars in Berkshire shares by twenty thirty four.",
+     "show": "His will keeps intact a plan for his children to donate nearly $160 billion in Berkshire shares by 2034."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1274E5FUd0Ly4bnldGnDVUyKEcrPVbIRRPhItesVUyizAlEZSm3yycfNd6VWCKnNF66D4H99dF1MhqI1cML_QyCSFa5yMSjDz2nCn8-S03BBKkE6XO0o_-BPEBtBNaeZzs4zQ91vpJkg_CPurSa64rneHQltzHgusQu_99IdDpJrT9JpVxs-NC2Sicj5byNS8cHNgvEp_boErdkaxxXh2hGRHuS-AVn_Durqm5tGcltyZBrAtlz7VyVyJ5xQFyknvHg==",
+     "title": "Warren Buffett's will leaves millions to longtime employees and wife",
+     "site": "Associated Press"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "site": "BBC News",
+    "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Nvidia Halts China AI Chip Shipments",
+   "points": [
+    "Four export-compliant chips halted",
+    "$35B RTX Pro 5500 orders paused",
+    "Bipartisan scrutiny over smuggling"
+   ],
+   "details": [
+    "Reuters reports today that Nvidia told Chinese clients it is suspending shipments of four compliant AI chips, including the L20 and RTX Pro 6000D.",
+    "Nvidia also canceled December deliveries of its new RTX Pro 5500, for which ByteDance, Alibaba, and Tencent ordered over 3 million cards.",
+    "The shift follows U.S. scrutiny over alleged chip diversion and executive ties to Singapore cloud firm Megaspeed."
+   ],
+   "lines": [
+    {
+     "say": "Reuters reports Nvidia told Chinese clients it is halting shipments of four export compliant A I chips, including its L twenty and R T X Pro models.",
+     "show": "Reuters reports Nvidia told Chinese clients it is halting shipments of four export-compliant AI chips, including its L20 and RTX Pro models."
+    },
+    {
+     "say": "The freeze cancels December deliveries of a new chip with thirty five billion dollars in Chinese orders amid U S scrutiny over alleged chip diversion.",
+     "show": "The freeze cancels December deliveries of a new chip with $35 billion in Chinese orders amid U.S. scrutiny over alleged chip diversion."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPyPVVAnYJlDN6RclwZE1L85M5lrulyU2Gm9oyLc02iBkKC-_5HnCdRAIsmSVY6_onRCo29gAlPUgkUYHfL98cFvrSU6XJvOxrzaipKXfc6izlWCCi1beaciMUvembhrYTZ3coKIh66I5JSLbG4oHb0f2LEqMVl3lopwP6F6N1UCx4sZeP-e7PQ5LZWfImPAPG38V7ZzSaMPupewqBXBrU9BjCJrQNgudRs1etJrJdEGTJS2YD_Ss=",
+     "title": "Nvidia tells Chinese clients it is halting shipments of export-compliant AI chips",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+    "title": "Rival firms look to take bites from Nvidia's market share",
+    "site": "BBC News",
+    "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Anthropic AI Warning and Meta Outage",
+   "points": [
+    "Amodei urges AI 'speed limit'",
+    "Labs 'don't know how' models work",
+    "Meta resolves global platform outage"
+   ],
+   "details": [
+    "Anthropic CEO Dario Amodei told CBS 60 Minutes that AI progress needs a speed limit so humans can keep track of risks.",
+    "He compared neural networks to growing a plant rather than designing a bridge, saying extinction risk is far below 10%.",
+    "Separately, Meta blamed an internal system fault for a multi-hour global outage Monday on Instagram, Facebook, and WhatsApp."
+   ],
+   "lines": [
+    {
+     "say": "Anthropic chief executive Dario Amodei told C B S Sixty Minutes that developers do not fully know how A I models work and urged a speed limit.",
+     "show": "Anthropic CEO Dario Amodei told CBS 60 Minutes that developers do not fully know how AI models work and urged a speed limit."
+    },
+    {
+     "say": "Separately, Meta resolved a multi hour global outage Monday that knocked Instagram, Facebook, and WhatsApp offline due to an internal system fault.",
+     "show": "Separately, Meta resolved a multi-hour global outage Monday that knocked Instagram, Facebook, and WhatsApp offline due to an internal system fault."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+     "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+     "site": "BBC Tech"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "site": "BBC News",
+    "description": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Porter Pilots Give Strike Notice",
+   "points": [
+    "920 pilots set Thursday deadline",
+    "Big Six banks hit $75B in profits",
+    "Crime Stoppers faces breach lawsuit"
+   ],
+   "details": [
+    "The Air Line Pilots Association issued 72-hour strike notice Monday evening at Porter Airlines, though Porter says talks continue with no disruption expected.",
+    "Canada's six largest banks earned over $75 billion in 2026 as advocates urged stronger fraud-victim protections from Ottawa.",
+    "Tax filings show the Canadian Crime Stoppers Association had minimal reserves before a breach exposed 1.5 million anonymous tips."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, nine hundred twenty Porter Airlines pilots issued seventy two hour strike notice Monday evening, raising holiday travel disruption risks if talks stall.",
+     "show": "In Canada, 920 Porter Airlines pilots issued 72-hour strike notice Monday evening, raising holiday travel disruption risks if talks stall."
+    },
+    {
+     "say": "Elsewhere, Canada's six largest banks topped seventy five billion dollars in annual profit amid calls for fraud reform, while Crime Stoppers faces a tip breach lawsuit.",
+     "show": "Elsewhere, Canada's six largest banks topped $75 billion in annual profit amid calls for fraud reform, while Crime Stoppers faces a tip breach lawsuit."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgLzDPFs-nf0GwfAYql_tSRGWQE33fVQ47Hx-lvmcG88jH1dcKQiEnNEy53eyY-DAPtsmCAJ18o4kSK2HDFh793Jny6aNxu0aNZinIjyUpHJpE_KkpNv62svqEFUowCvXdSwNcv54jeIoYzaCUXvI4RnY63KdpO9o_e9xM",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiXfIpA8vHgoQiAaf26os_IpFZefd8hyacocSZ_m4Y99gXhB93_eGKQ2ZMKButkV7p_H9hIBZhIkC37Z25xRnuInwgo2-LCTSPMUdNwoTP443T62DScauDtlwki363vtrBbSRttzzV4S-5oPyxqvLGgVjhQPl3S54oWyGwgTaqsmwn_RV_L8vszvVEBELnVHnE",
+     "title": "Canada's Big Six banks top $75B in profits amid fraud protection debate",
+     "site": "CBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV5fCK2NE2sPWx-iOipat2y-JhG_F7IkZP4jxXYNHZKxZiEy_JmqoEkiozNzhRhqIHUyHQSTXxZIv7H-1KOkbarzNRgmQ5XTD-q0sXDkn1dK5szBNimJQAsyZQZXIyMc-PpBzdpj2ODQCCFKvppC1rteRqI4VDxdnCrVFR44hx7wD1qg==",
+     "title": "Crime Stoppers finances questioned after breach of 1.5 million tips",
+     "site": "CBC News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgLzDPFs-nf0GwfAYql_tSRGWQE33fVQ47Hx-lvmcG88jH1dcKQiEnNEy53eyY-DAPtsmCAJ18o4kSK2HDFh793Jny6aNxu0aNZinIjyUpHJpE_KkpNv62svqEFUowCvXdSwNcv54jeIoYzaCUXvI4RnY63KdpO9o_e9xM",
+    "title": "Porter Airlines pilots issue 72-hour strike notice | CBC News",
+    "site": "CBC",
+    "description": "The Porter Airlines pilots union issued a 72-hour strike notice on Monday, right as the peak winter travel season takes off in earnest.",
+    "image": "https://i.cbc.ca/ais/c7a4fba9-53f0-46c4-8249-6eb2d2492f37,1797298804771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C198%2C3500%2C1968%29%3BResize%3D620",
+    "icon": "https://www.cbc.ca/a/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Hearing Held on Fed's Lisa Cook",
+   "points": [
+    "Cook boycotts White House hearing",
+    "Oklahoma town police force quits",
+    "Milwaukee mosque shooter named"
+   ],
+   "details": [
+    "Three White House officials held a closed-door proceeding Monday on removing Fed Governor Lisa Cook despite acknowledging no active DOJ criminal probe.",
+    "All four police officers in Howe, Oklahoma resigned after bodycam video showed an officer using pepper spray and a Taser on a 70-year-old woman.",
+    "Milwaukee police identified a 19-year-old gunman who died after livestreaming a targeted attack that killed a 21-year-old mosque guard."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, White House officials held a closed door hearing Monday on potentially ousting Federal Reserve Governor Lisa Cook, who boycotted the session.",
+     "show": "In the United States, White House officials held a closed-door hearing Monday on potentially ousting Federal Reserve Governor Lisa Cook, who boycotted the session."
+    },
+    {
+     "say": "Separately, the entire police force in Howe, Oklahoma resigned after a violent traffic stop video, and Milwaukee police identified a teenager behind a fatal mosque shooting.",
+     "show": "Separately, the entire police force in Howe, Oklahoma resigned after a violent traffic stop video, and Milwaukee police identified a teenager behind a fatal mosque shooting."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqdn6bSs1esWab7DcfTDeKHBcaLkWeXuY18ks4i9LbyyObheeDsNZXAVjUR41Eav9TC_101wxuF5FLGGomqgEaqrfqGKtwzYosLkTzS6L1COsGOGXyXQDfkGvlp6zzxmpuCKzl4BidLCzyTlKvl89IHLEwn_2ozomcJ4XjOp-5pMMAr29KLJMnZNk=",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+     "title": "Oklahoma town reels after police force quits following violent traffic stop",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGItPUg3z6GC7UtFoWXhPJuJ3ptXlAYrznOcmhzeKYrY0NPEsBUUUdtLcwc_rWEyRndFeUuWkuO__oGxiMZDaOUag9e8hj6O-EcKm07wFdrOMC5Y2_E18jjpnnh_4M7JCv4S4r9EUiuMAMurcrkB8EZPIog-RUnBAyxYOxu0sQqIVmFqDObQ7SJ",
+     "title": "Police identify shooter in deadly Milwaukee mosque attack",
+     "site": "CNN"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqdn6bSs1esWab7DcfTDeKHBcaLkWeXuY18ks4i9LbyyObheeDsNZXAVjUR41Eav9TC_101wxuF5FLGGomqgEaqrfqGKtwzYosLkTzS6L1COsGOGXyXQDfkGvlp6zzxmpuCKzl4BidLCzyTlKvl89IHLEwn_2ozomcJ4XjOp-5pMMAr29KLJMnZNk=",
+    "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+    "site": "the Guardian",
+    "description": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal",
+    "image": "https://i.guim.co.uk/img/media/5d13158b9f63ef0edb2e6a14ae7ba733b68fb7d4/1080_0_6078_4864/master/6078.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69d02d3666df510b9724e9f5d0fad2c2",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Food Tax Cut and Defense Plan",
+   "points": [
+    "Food sales tax cut to 1% for 2027",
+    "$99B sought for 5-year defense boost",
+    "Aegis destroyer replacement delayed"
+   ],
+   "details": [
+    "Japan's upper house passed Prime Minister Sanae Takaichi's bill Monday cutting food consumption tax from 8% to 1% for two years at a $61.9 billion cost.",
+    "A government document seen by Reuters shows Tokyo aims to raise 16 trillion yen via reforms toward a 66.3 trillion yen five-year defense budget.",
+    "Three sources told Reuters today that Japan will delay replacing four aging Kongo-class Aegis missile-defense destroyers due to budget strain."
+   ],
+   "lines": [
+    {
+     "say": "In Japan, parliament's upper house passed Prime Minister Sanae Takaichi's bill cutting food sales tax to one percent for two years starting in twenty twenty seven.",
+     "show": "In Japan, parliament's upper house passed Prime Minister Sanae Takaichi's bill cutting food sales tax to 1% for two years starting in 2027."
+    },
+    {
+     "say": "Meanwhile, a government document shows Tokyo seeks ninety nine billion dollars in extra funding for defense while delaying replacements for aging Aegis destroyers.",
+     "show": "Meanwhile, a government document shows Tokyo seeks $99 billion in extra funding for defense while delaying replacements for aging Aegis destroyers."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHupLuTMc9ckIp6kYZm9I6f87DqoEvwmCSrYECVQqgD0CngLuc80cMlzkRr29OFTx6dYNJxX8ZQeDgXqplcIjf1mwWeyhJb2qmxkW3Bb-uxZpqfhhYkjPQzL0f_C_8=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD_iPruf6AbV-KtyS6ijI3zSorJiBZsG4_GPDgfyGzyxu6LMNVTlsuxLzgsyZlOYR3lKfaz2m6ykwsVGjBomYkDiLaoL3jsrj_TnlvmQQHOm_UlvFg6T8V0f98ufNNIJSuWccYVcXPLEgf-0hSnse03FexSycr2mBHSrepZifzdvfAQHsZi-LnMxMT-a9WmDXBkOz8S-b3CRk=",
+     "title": "Japan eyes $99 billion in extra funding for five-year defence plan",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh9dwpSGoAkoHmItzTNcIHGpt7YE7Ier9_WPxA1Wl7wYRcKJAMWiSM6YNOQxR-BUt_cDJZxn1ZeoooYK4KpFUR_TuyJvUNq9ULderS9LQWM24lhikIPuWAmQt2eVQyy7-EgPuBoBIt_fVdy6CRv6Z9N_wn1yj0WdMN0tR5DpZ5ph1MSWc0wMQ0ak6amOEdQEogwbTuYGreWql8xP-H9U5l7EzMANF0F775x4w=",
+     "title": "Japan plans to delay replacing aging Aegis destroyers due to budget pressure",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHupLuTMc9ckIp6kYZm9I6f87DqoEvwmCSrYECVQqgD0CngLuc80cMlzkRr29OFTx6dYNJxX8ZQeDgXqplcIjf1mwWeyhJb2qmxkW3Bb-uxZpqfhhYkjPQzL0f_C_8=",
+    "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+    "site": "The Edge Malaysia",
+    "description": "Japan's Parliament on Monday passed legislation for a two-year cut in the consumption tax on food, delivering a political victory for Prime Minister Sanae Takaichi that will cushion households from...",
+    "image": "https://assets.theedgemarkets.com/Sanae_Takaichi_Bloomberg_(confirmed)_20260525174730_Bloomberg_5.jpg",
+    "icon": "https://theedgemalaysia.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Pay Growth Stalls Behind Inflation",
+   "points": [
+    "Pay growth 3.4%; jobless rate 4.7%",
+    "PM warns of AI risk 'weeks away'",
+    "2030 EV mandate could be slashed"
+   ],
+   "details": [
+    "ONS data today showed regular pay growth fell behind inflation for the first time in over three years as markets priced a Bank of England hike Thursday.",
+    "At the G20, Prime Minister Andy Burnham urged a global AI safety pact after meeting Sam Altman and Tim Cook, warning a dangerous incident could be weeks away.",
+    "BBC reports ministers are considering lowering the 2030 electric vehicle sales target from 80% to as low as 53% after automaker lobbying."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, official figures today showed regular pay growth slowed to three point four percent, falling behind inflation as unemployment rose to four point seven percent.",
+     "show": "In the UK, official figures today showed regular pay growth slowed to 3.4%, falling behind inflation as unemployment rose to 4.7%."
+    },
+    {
+     "say": "At the G twenty, Prime Minister Andy Burnham warned a dangerous A I incident could be weeks away, while ministers consider cutting twenty thirty electric car targets.",
+     "show": "At the G20, Prime Minister Andy Burnham warned a dangerous AI incident could be weeks away, while ministers consider cutting 2030 electric car targets."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+     "title": "Dangerous AI incident could be weeks away, warns PM",
+     "site": "BBC Tech"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+     "title": "UK electric vehicle sales target to be cut by government",
+     "site": "BBC Business"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+    "site": "BBC News",
+    "description": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Deadly Gansu Quake Leaves 62 Dead",
+   "points": [
+    "At least 62 dead in Gansu quake",
+    "Over 7,000 face -4C cold and snow",
+    "Shanghai vice mayor visits Taipei"
+   ],
+   "details": [
+    "A shallow earthquake in Huining County, Gansu early Monday killed at least 62 people across Gansu and Ningxia and injured over 120.",
+    "More than 7,000 displaced residents are sheltering in tents or with relatives as freezing temperatures and snow hamper aid efforts.",
+    "Separately, a Shanghai vice mayor arrived in Taipei today for city-level talks, the sole remaining high-level cross-strait channel."
+   ],
+   "lines": [
+    {
+     "say": "In northwest China, at least sixty two people were killed and more than seven thousand displaced after a shallow earthquake struck Gansu province early Monday.",
+     "show": "In northwest China, at least 62 people were killed and more than 7,000 displaced after a shallow earthquake struck Gansu province early Monday."
+    },
+    {
+     "say": "Subzero temperatures and snow are hampering relief efforts, while separately a Shanghai vice mayor arrived in Taipei for rare city level talks.",
+     "show": "Subzero temperatures and snow are hampering relief efforts, while separately a Shanghai vice mayor arrived in Taipei for rare city-level talks."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdhfBL4LrUitXM0Iu3dI0R03ukDXUla2tuSkmp-jzYoMFqm4_NdhwePTjFpHkTnHjUzIsj-LQ61imkQB-0VztG9AgnuCk0cQ0n818eA13RDyauJyLbNIBfMDQUkk6UquxZtkUl-zti7VsPb-WCipoIx7DgkDz4mN1KhibjIgtIn5IxwEs7xNb-voNGJKLKfFo2Su8dmasosvCmw7YX6ZeQmFZQoKc=",
+     "title": "Deadly quake in China leaves thousands homeless in freezing cold",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpv454oqKRsidxYNakh5td3UK13cTiqIfMHffjzthAzXZWZWspz6PJcF7AdQ3mqXtVXCGLb1sRcXkQgxED8J04YFEZGJGpgzNxXLuJxUBTn-PpMHp57g8nGFHFi-alkCmUtHCOe9wVn694cJH4_ycyZAWt5znbI5oN-Rwi_Aa4Smsi08mn",
+     "title": "Shanghai vice mayor arrives in Taipei for China-Taiwan city talks",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+    "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+    "site": "NPR",
+    "description": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4265x2399+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F53%2F6f659f2543eb888a5c751f0ee409%2Fap26348211252769.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: 14 Dead in Serbia Plant Blasts",
+   "points": [
+    "Balkans: Serbia defense plant toll 14",
+    "EU: Iran unit hit over French hacks",
+    "UK/Aviation: Ryanair, AJ Bell breaches"
+   ],
+   "details": [
+    "Serbia entered three days of mourning after weekend blasts at the Prva Iskra-Namenska explosives plant near Belgrade killed 14 and injured over 1,700.",
+    "On Monday, the EU sanctioned Iran's Revolutionary Guard cyber unit for October attacks hitting 700 French supermarkets and small hydro plants.",
+    "Ryanair and Jet2 reported a 575,000-passenger payment breach, while British investment firm AJ Bell disclosed a suspected cyberattack."
+   ],
+   "lines": [
+    {
+     "say": "Across Europe, Serbia is in mourning after explosives plant blasts near Belgrade left fourteen dead and seventeen hundred injured, with sabotage not ruled out.",
+     "show": "Across Europe, Serbia is in mourning after explosives plant blasts near Belgrade left 14 dead and 1,700 injured, with sabotage not ruled out."
+    },
+    {
+     "say": "In western Europe, the E U sanctioned an Iranian cyber unit over French supermarket attacks, while Ryanair, Jet two, and A J Bell disclosed customer data breaches.",
+     "show": "In western Europe, the EU sanctioned an Iranian cyber unit over French supermarket attacks, while Ryanair, Jet2, and AJ Bell disclosed customer data breaches."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfCDAjSCZKeVGqLMqlD7Abg4j-MbDwX3Ri6rK9_bkW75ge0-HPWNys-lJfONluI1VsWkpm0lxKXq-heU2aHMlGPCO11mvrp9Kccn4qw4Z0sjpsfxJr5KErbTCN8QbcS4dJtmqkpbNvi-6h2wLv2WwfJQmhQXb1uYhH8mjosYHFi8fdS8Vxef3b8FYPO0NVmCOj98hYfpyVh8oh",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYWPS_2TKlleDgylgAiiK_wvXSQk1aW8A7Bh_7L-j0u9LhvzP6PVBgxKE_boZQ2ssgisWU1ou4FMgSEqVdtLgDzOCCAn8Kss2OYkyPN3g0R3C5OOOBCs-fUB0_PhlIAEOBwWMogGtk77DFtZ4si5i1TCjydBKPb1Y7CBV9IhMS2oDYdJ6NqG4BZkBeaUiJ5JHYdkdsas6e-ycYuw==",
+     "title": "EU sanctions Iranian cyber unit over attacks on French supermarkets",
+     "site": "Associated Press"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "site": "BBC Tech"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+     "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+     "site": "BBC Business"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfCDAjSCZKeVGqLMqlD7Abg4j-MbDwX3Ri6rK9_bkW75ge0-HPWNys-lJfONluI1VsWkpm0lxKXq-heU2aHMlGPCO11mvrp9Kccn4qw4Z0sjpsfxJr5KErbTCN8QbcS4dJtmqkpbNvi-6h2wLv2WwfJQmhQXb1uYhH8mjosYHFi8fdS8Vxef3b8FYPO0NVmCOj98hYfpyVh8oh",
+    "title": "Serbia mourns as factory explosions death toll rises to 14",
+    "site": "Al Jazeera",
+    "description": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T141613Z_87152619_RC276PA2HNXM_RTRMADP_3_SERBIA-BLAST-1797164930.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Oct 7 Inquiry",
+   "points": [
+    "Levant: Israel launches Oct 7 probe",
+    "Maghreb: Morocco names Israel envoy",
+    "Gulf: Qatar LNG carrier hit in Hormuz"
+   ],
+   "details": [
+    "Israel's new coalition under Prime Minister Gadi Eisenkot unanimously approved an independent state inquiry into the October 7, 2023 attacks.",
+    "Morocco's King Mohammed VI appointed career diplomat Zineb Bentakhila as the kingdom's first full ambassador to Israel.",
+    "Qatari shipper Nakilat confirmed an unidentified object damaged its LNG carrier Al Kharsaah in the Strait of Hormuz Monday with crew unharmed."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East, Israel's new government led by Gadi Eisenkot approved an independent state inquiry into the October seventh attacks after years of delay.",
+     "show": "In the Middle East, Israel's new government led by Gadi Eisenkot approved an independent state inquiry into the October 7 attacks after years of delay."
+    },
+    {
+     "say": "In North Africa, Morocco named its first full ambassador to Israel, while in the Gulf, Qatari firm Nakilat said an unidentified object damaged its tanker in Hormuz.",
+     "show": "In North Africa, Morocco named its first full ambassador to Israel, while in the Gulf, Qatari firm Nakilat said an unidentified object damaged its tanker in Hormuz."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
+     "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOf_K1oPT9gSK3OqD55zZ1Wc4e8fyjzMwx8I68-u6v7Of-FM438t-f6vYo6rklHHw66sGS9w9ndZU_TbmnGwwPxG82jaAD-NZqdutiy3SCbPqxm6VCVNbgrXBxy82auz3_yF7vx7Qi_agZ1ltIq2ORHFRmQTa2MknJfHfzl1srjd4cy0sj8i-C_3fXbUU=",
+     "title": "Morocco appoints first full ambassador to Israel",
+     "site": "APA"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExcJ15JlGSu74Bxo9pXZ4ogDP2beYu3D33Bs7PGv0jE0hB5KU7VWjX_PctLRCzDS2ewbFbLaJ5VzZKpMiOvPfva0VsOqUf3k8Oo3VuqUoFbFIZVHlNmIzY_3U2b2eAg9542bah809xvN4acE_tScTyoJEZlPIV6f9XC3E3WpI3iXgTpbCGozydh3X7VlZ3zz8yUYqVgEahaJt1n4kz1JCqcVXMQw==",
+     "title": "Qatari LNG carrier damaged in Strait of Hormuz incident",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+    "site": "NPR",
+    "description": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7305x4109+0+380/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2F57%2Fe4f220f6414a8e549795a3758389%2Fap25281637940468.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Ghana Anti-LGBTQ Bill",
+   "points": [
+    "West: Ghana re-passes anti-LGBTQ bill",
+    "Southern: SA poet Wally Serote dies",
+    "Sahel: ECOWAS normalizes junta ties"
+   ],
+   "details": [
+    "Ghana's Parliament passed a revised bill Monday imposing up to five years in prison for LGBTQ+ groups, sending it to the president for assent.",
+    "Renowned South African poet laureate and anti-apartheid icon Mongane Wally Serote died at age 82, BBC reported today.",
+    "At a summit in Nigeria Monday, ECOWAS leaders moved to normalize relations with the junta-led Alliance of Sahel States."
+   ],
+   "lines": [
+    {
+     "say": "In West Africa, Ghana's parliament passed a revised anti L G B T Q bill imposing prison terms up to five years, sending it to the president.",
+     "show": "In West Africa, Ghana's parliament passed a revised anti-LGBTQ bill imposing prison terms up to five years, sending it to the president."
+    },
+    {
+     "say": "In southern Africa, anti apartheid poet laureate Wally Serote died at eighty two, while West African bloc Ecowas moved to normalize ties with Sahel military regimes.",
+     "show": "In southern Africa, anti-apartheid poet laureate Wally Serote died at 82, while West African bloc ECOWAS moved to normalize ties with Sahel military regimes."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+     "title": "South Africa's poet laureate Wally Serote dies aged 82",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfqtiAtTROxX8E7LKV_c1Hh1gsrbGvJtMFPbFNNv8QcFVmZDm-ea_9PISIEh9vUULw643h7i2c0vvsyJPMjTI9e9Z-wEEDOZj9qWQX8irlu7LDyIwgtJ5D7IU1EvEUyISe1Ucf_FdZEEKZlRgYjLuPAX5frDhmu0g0zJpGRVeSGGI=",
+     "title": "ECOWAS summit moves to normalize ties with Alliance of Sahel States",
+     "site": "CFR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+    "title": "Ghana anti-LGBT bill: MPs pass controversial legislation for third time",
+    "site": "BBC News",
+    "description": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: 50+ Miners Trapped",
+   "points": [
+    "India: 50+ trapped after coal blast",
+    "India: Messaging apps face SIM binding",
+    "Central Asia: Kazakh TRIPP corridor"
+   ],
+   "details": [
+    "Over 50 miners remain trapped in West Bengal's Chinakuri No. 3 mine 36 hours after a blast filled shafts with toxic carbon monoxide.",
+    "India ordered WhatsApp, Telegram, and Signal to bind accounts to SIM cards starting in January 2027 amid ongoing banking scrutiny.",
+    "Kazakhstan signaled readiness to join U.S.-backed regional infrastructure plans as a bus crash in western Nepal killed five people."
+   ],
+   "lines": [
+    {
+     "say": "In eastern India, more than fifty miners remain trapped in a West Bengal coal mine thirty six hours after an explosion filled shafts with toxic gas.",
+     "show": "In eastern India, more than 50 miners remain trapped in a West Bengal coal mine 36 hours after an explosion filled shafts with toxic gas."
+    },
+    {
+     "say": "India also ordered messaging apps to bind accounts to S I M cards from January, while in Central Asia, Kazakhstan offered to join U S corridor plans.",
+     "show": "India also ordered messaging apps to bind accounts to SIM cards from January, while in Central Asia, Kazakhstan offered to join U.S. corridor plans."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+     "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5BI_PQ6dtN7weRwYZMNcWxmPGFAjvgR4vPY8C1xy9YOoVaPHeiYvUV1rQoR_NyFQN7qDhfLPgnrRzTG_bH-_IsnHKMQ68cLK9D69LITVAaqg=",
+     "title": "India orders WhatsApp, Telegram, Signal to bind accounts to SIM cards",
+     "site": "SAINTel"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+    "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
+    "site": "Al Jazeera",
+    "description": "Rescue efforts intensify as teams face debris and toxic gases to save dozens of miners trapped in an Indian coal mine.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2107e2-1797326818.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Woolworths Cyberattack",
+   "points": [
+    "Oceania: Woolworths shelves empty",
+    "SE Asia: Myanmar drafts peace plan",
+    "East Asia: Seoul launches robotaxis"
+   ],
+   "details": [
+    "Australian grocer Woolworths halted online orders and lost A$180 million in sales after cyberattacks compromised 14 million customer records.",
+    "Reuters reported Monday that Myanmar's military-backed rulers are drafting a dual-track peace plan pairing talks with ongoing offensives.",
+    "Driverless taxis launched in Seoul today as South Korea seeks to keep pace with U.S. and Chinese autonomous fleets."
+   ],
+   "lines": [
+    {
+     "say": "In Australia, supermarket giant Woolworths faces empty shelves and one hundred eighty million Australian dollars in lost sales after cyberattacks exposed fourteen million records.",
+     "show": "In Australia, supermarket giant Woolworths faces empty shelves and A$180 million in lost sales after cyberattacks exposed 14 million records."
+    },
+    {
+     "say": "In Southeast Asia, Myanmar's military backed rulers drafted a dual track peace plan, while Seoul launched driverless taxis in South Korea.",
+     "show": "In Southeast Asia, Myanmar's military-backed rulers drafted a dual-track peace plan, while Seoul launched driverless taxis in South Korea."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbe4FAnO06bLrjVKmjTAgBgrz0JeESN5GOX7EpFngbGR3vzV7E87rjsfhPzdMlU3klBfugMOo9ktyjqjMogzyzVTB7IzBH4gme7P0gF7Fcy6g5NVUrtPYIJyUoeS-SA5QtDlpYpwzel-5Sk8Rj3dAxHAJriS_1trDf3JewyTx6GqJvkCaMDtQhZO_woZEG8hNIDH81D8n2Z8PvZ6tlRjuwSGNj6vMWAzUHlw==",
+     "title": "Myanmar military-backed government drafts dual-track peace plan",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+     "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "site": "NPR",
+    "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has fo...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x4307+0+399/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Chief Raoni",
+   "points": [
+    "Brazil: Chief Raoni dies at age 94",
+    "Andes: Venezuela pardons over 1,000",
+    "Caribbean: Haiti gang evacuations"
+   ],
+   "details": [
+    "Indigenous Kayapo leader Chief Raoni Metuktire, who defended the Amazon globally for seven decades, died Monday in Mato Grosso.",
+    "Venezuela's interim president signed a decree pardoning over 1,000 people linked to political unrest as Brussels urged sanctions relief.",
+    "Thousands fled areas near Haiti's capital amid gang battles while Bangladesh readied 317 military and police personnel for deployment."
+   ],
+   "lines": [
+    {
+     "say": "In Brazil, Kayapo leader Chief Raoni Metuktire, who championed the Amazon rainforest globally for seven decades, died Monday at age ninety four.",
+     "show": "In Brazil, Kayapo leader Chief Raoni Metuktire, who championed the Amazon rainforest globally for seven decades, died Monday at age 94."
+    },
+    {
+     "say": "In the Andes, Venezuela's interim leader pardoned more than one thousand people tied to political unrest, while Bangladesh prepared troops for Haiti's anti gang mission.",
+     "show": "In the Andes, Venezuela's interim leader pardoned more than 1,000 people tied to political unrest, while Bangladesh prepared troops for Haiti's anti-gang mission."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdLjS47HgJHrOM_zwVrihAAztlvvj3monPdn1o6a2YtDS7WSByTGQtCaE0i82jqWKgC-6IbwzCN45f7pCiDF87f3o7C3MESFwXTTWrAA4bNgsR1oZblT0OhmWaf1vJXzOzt8u7hO9ooPpYX4IcHyRPvmCRCm6ZOScmNVtitta8Hx6VgtAzOltoIaih3RLVmnuHQuNd6c6s9OvPug==",
+     "title": "Venezuela interim president pardons over 1,000 linked to political conflict",
+     "site": "Nieuwskoerier"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3zhB90ICIT0eEbt3uz51ptL_aechUtvsy4QnfELE3czUgGzXpTa_26CIIWgRkbDfCg5_zYCDn1XwDJcF0BSlv7eKzfUQuLS10tMlU-wduLCYTxEEQ3nhk1EKUy4b6oQcnxod40BUdHT4YF_sXiJNpV5RhialsiaDalZkXqutToLgGf_fsbKgOmqv7E3Y=",
+     "title": "Bangladesh prepares 317 personnel for Haiti anti-gang deployment",
+     "site": "Jamaica Observer"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+    "site": "NPR",
+    "description": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5787x3255+0+301/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd9%2F56%2F629da00b4b3d9bcbc8329e73ddaf%2Fgettyimages-2269816723.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine Holiday Ceasefire Plan",
+   "points": [
+    "Three 48-hour truce windows agreed",
+    "123 Russian drones launched overnight",
+    "Kyiv strikes Russian oil, arms sites"
+   ],
+   "details": [
+    "Moscow and Kyiv agreed in principle Monday to 48-hour ceasefires for Western Christmas, New Year, and Orthodox Christmas, pending military terms.",
+    "The Institute for the Study of War said Russia fired 123 drones overnight and advanced near Hulyaipole and Orikhiv.",
+    "Ukrainian strikes hit defense plants in Voronezh and Rostov oblasts and oil infrastructure in Tambov Oblast, while NASAMS missiles face delays."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Russia and Ukraine agreed in principle Monday to three forty eight hour holiday ceasefires brokered with U S officials.",
+     "show": "Now to part two: war and conflict. Russia and Ukraine agreed in principle Monday to three 48-hour holiday ceasefires brokered with U.S. officials."
+    },
+    {
+     "say": "Military terms remain unsettled, however, and fighting continued overnight as Russia launched one hundred twenty three drones and Ukraine struck oil and defense sites inside Russia.",
+     "show": "Military terms remain unsettled, however, and fighting continued overnight as Russia launched 123 drones and Ukraine struck oil and defense sites inside Russia."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-6FB_jYkCwGKaPkcihWhdhQ-9AlRmK9dQFZ4thXlnIHaHEBVOspmOdrkFNv5kbIE3vGedJrNQIbsBaNVQIay6FA0vYbM06ibYIn3iaEEIvWaO9_pMBS99-L3uzlYAzXgoxizVZEsStmAF0trJJVqMOOFHMmNOr31VieB2WNRF650Jr28IN7FdPhx0U8jtIH8kmOmud8JlxcuirK7RB_jwNWIkpIcntGQbp37GEk1oNrTo7OvzNFPwe0YNrelzYkwUok0a",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlCnIzDEx-14gq4EVEb-7sXRQ5X3JjlSjUsLFESKga1eCwoAKgKcVq_NuY8e4CDNbE5tlWp3EwCOhf0uNHOwRj7QfNg5Xot8EtveKy6q-LtZIib3vmzNCNJg==",
+     "title": "Russian Offensive Campaign Assessment, December 14, 2026",
+     "site": "Kyiv Post / ISW"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-6FB_jYkCwGKaPkcihWhdhQ-9AlRmK9dQFZ4thXlnIHaHEBVOspmOdrkFNv5kbIE3vGedJrNQIbsBaNVQIay6FA0vYbM06ibYIn3iaEEIvWaO9_pMBS99-L3uzlYAzXgoxizVZEsStmAF0trJJVqMOOFHMmNOr31VieB2WNRF650Jr28IN7FdPhx0U8jtIH8kmOmud8JlxcuirK7RB_jwNWIkpIcntGQbp37GEk1oNrTo7OvzNFPwe0YNrelzYkwUok0a",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Bekaa Strikes and Hormuz Hit",
+   "points": [
+    "Israel hits Lebanon's Bekaa Valley",
+    "Projectile strikes Qatari LNG ship",
+    "Iran claims mine hits, unverified"
+   ],
+   "details": [
+    "Israel struck what it called underground Hezbollah missile sites in Lebanon, the first strikes under new PM Eisenkot despite a June 26 truce.",
+    "UKMTO and Qatar's Nakilat confirmed a projectile damaged the LNG carrier Al Kharsaah off Oman Monday with no crew injuries.",
+    "Iran's IRGC Navy claimed two tankers hit naval mines overnight in the Strait of Hormuz, an assertion not independently verified."
+   ],
+   "lines": [
+    {
+     "say": "Israeli aircraft struck sites in Lebanon's Bekaa Valley, saying they targeted underground Hezbollah missile facilities in the first strikes cleared by Israel's new government.",
+     "show": "Israeli aircraft struck sites in Lebanon's Bekaa Valley, saying they targeted underground Hezbollah missile facilities in the first strikes cleared by Israel's new government."
+    },
+    {
+     "say": "In the Strait of Hormuz, an unidentified projectile damaged a Qatari L N G carrier, while Iran claimed mines hit two tankers, a claim not independently verified.",
+     "show": "In the Strait of Hormuz, an unidentified projectile damaged a Qatari LNG carrier, while Iran claimed mines hit two tankers, a claim not independently verified."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnrEUu2BbEqpNj7AHDesXXvhoc_6-TasOQSkPQubwz8LBJFiNKjD5GPxmtqY34iEdMMOrlJhXXQbJrw8sfi80F_q_A6D-TkqNVPY7VRWwth0GdmKCg-IC8MyY7_YThhqnyUDSj9Kgz8AE2CgMKVSSAGRPkpwTJl1Lidk93incAhJct5aT9orDY1DO-OL-t3iwlHHHscq5bJmNVJZubfg9fki0-",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9CSJkoDTA7XWXltaMyUl_FHZwTO3iGjO0onNWuOwqg7DwEEmgu5f4bsRb7bSvCLupSZm-WiGmVxXKb0c3do9HIaM8_yDWFjcBT-fTKh-MeNZKK_EF8paOxCVAQB93NNVitBrTN1JMscJK1gEg3IVymAPM51oIVibLcgp9bCDZCwShmFSeClSNV0asSuA4h3hQm3aOf7zuAAphO67P5gWFbbDx5icBnl0IMoPplV05oaBgLpBtjHj_23mQ0w==",
+     "title": "Tankers hit in Strait of Hormuz amid Qatari vessel projectile strike",
+     "site": "Reuters / FMT"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnrEUu2BbEqpNj7AHDesXXvhoc_6-TasOQSkPQubwz8LBJFiNKjD5GPxmtqY34iEdMMOrlJhXXQbJrw8sfi80F_q_A6D-TkqNVPY7VRWwth0GdmKCg-IC8MyY7_YThhqnyUDSj9Kgz8AE2CgMKVSSAGRPkpwTJl1Lidk93incAhJct5aT9orDY1DO-OL-t3iwlHHHscq5bJmNVJZubfg9fki0-",
+    "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+    "site": "Al Jazeera",
+    "description": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Sudan Army Bombs RSF in Nyala",
+   "points": [
+    "SAF claims 150 RSF killed in Nyala",
+    "Khartoum drone strike kills woman",
+    "IRC ranks Sudan top 2027 crisis"
+   ],
+   "details": [
+    "A Sudanese army source told Al Jazeera military jets bombed RSF headquarters in Darfur today, claiming 150 fighters killed without independent confirmation.",
+    "On Monday, a drone attack on Khartoum killed one woman; Sudan's army alleged the RSF launched it from Ethiopia without evidence.",
+    "The International Rescue Committee warned today that foreign arms transfers keep Sudan the world's top humanitarian crisis."
+   ],
+   "lines": [
+    {
+     "say": "In Sudan, an army source told Al Jazeera military jets bombed Rapid Support Forces headquarters in Nyala today, claiming at least one hundred fifty fighters killed.",
+     "show": "In Sudan, an army source told Al Jazeera military jets bombed Rapid Support Forces headquarters in Nyala today, claiming at least 150 fighters killed."
+    },
+    {
+     "say": "The unverified claim followed a deadly R S F drone strike on Khartoum that Sudan alleged came from Ethiopia, as the International Rescue Committee ranked Sudan the top crisis.",
+     "show": "The unverified claim followed a deadly RSF drone strike on Khartoum that Sudan alleged came from Ethiopia, as the International Rescue Committee ranked Sudan the top crisis."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG86ht7s5UzxH-c4eziKFZ86Tc5oDMWshbPI2Hofpc8kISZGPw1tWrSBY-OZd6gE_4kEOlWBE8t113LVpW0A_XAWLxvy4LTh2ZF21-LBS74615IBVxpQ3KrfWIeCSiv4t6m1-bIigYou434jWUuFBSXbc0nQvqQFWTOOLEk9dIys299HiCPNW5Bkr7DUx1nXpvlrJQ=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1fvlNadPfhgYawVmaP0oFdFXDvJ9kTfxaEtt_4I87nFze0pScROLrwqE1x0uBSf1tVldel4eW5pdwvPkJhnLkDucWmHamJjc-OD7xodHJA2M_ZnO1arPejtSQy8kthClCZD_and2t2sxDHcW7pO0zuW0O4FR35zRpP4AUzOS2aklpD6gD6OTU2ayMqTdmoTY=",
+     "title": "Deadly drone attack hits Khartoum suburb; Sudan blames Ethiopia launch",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3SO4aChW3HESt3YnO-THX4cDKxoO8qad3_qP4wWigwloKF0leqYwXAdzxNkHuiZ3gpVLqvtM7RIFlUgUkUc-Pumd3BsNCvp8Og2mrbOFhIUY-5slPj242fJQt03ax62pn0OgOFrMk_kc4rph3jpOvk846dq4WLDmTA7NADzC3avSS1BR0ACLnxYhLpj_r",
+     "title": "IRC ranks Sudan top humanitarian crisis for fourth year",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG86ht7s5UzxH-c4eziKFZ86Tc5oDMWshbPI2Hofpc8kISZGPw1tWrSBY-OZd6gE_4kEOlWBE8t113LVpW0A_XAWLxvy4LTh2ZF21-LBS74615IBVxpQ3KrfWIeCSiv4t6m1-bIigYou434jWUuFBSXbc0nQvqQFWTOOLEk9dIys299HiCPNW5Bkr7DUx1nXpvlrJQ=",
+    "title": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+    "site": "Al Jazeera",
+    "description": "A senior army source says at least 150 RSF fighters killed in the attack.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644846106-1797324628.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: UK and EU Hit State Cyber Units",
+   "points": [
+    "UK blames FSB for June energy hack",
+    "EU sanctions Iran's Shahid Kaveh",
+    "Iran rejects sabotage allegations"
+   ],
+   "details": [
+    "London sanctioned Russia's FSB Center 16 on Monday over a June cyberattack on British energy networks that caused no power outages.",
+    "Brussels froze assets of the IRGC Shahid Kaveh cyber unit over October hacks hitting 700 French supermarkets, hydro plants, and triggering 15 fires.",
+    "Tehran dismissed the European sanctions and industrial sabotage accusations as baseless."
+   ],
+   "lines": [
+    {
+     "say": "Britain sanctioned Russia's F S B Center sixteen on Monday, blaming the unit for a June cyberattack on the U K energy sector that caused no outages.",
+     "show": "Britain sanctioned Russia's FSB Center 16 on Monday, blaming the unit for a June cyberattack on the UK energy sector that caused no outages."
+    },
+    {
+     "say": "Hours later, the European Union sanctioned Iran's Revolutionary Guard cyber unit over October attacks on French supermarkets and hydroelectric plants that sparked fifteen fires, charges Tehran denied.",
+     "show": "Hours later, the European Union sanctioned Iran's Revolutionary Guard cyber unit over October attacks on French supermarkets and hydroelectric plants that sparked 15 fires, charges Tehran denied."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkOEfUdri0BHFTekoCfEdATjnx35pjsuN74w9LlBOI3fMDDQyMR3rKy1aqJAGuN-iSR9qZKAMFdnvd9ML-frs3e_Z1udxYYLVQw9RhFm3ojfsOX-rZT9eQAsbmGVrI2s2tes9JakmX220c8iUzy41PrduJm5YBKMVAUwbgmR0_iprUmpJfPWh-Wu-SsDg99DCH-AeFxr5s1ATfXAFmGiHC179H7QDGJqobDa8=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYWPS_2TKlleDgylgAiiK_wvXSQk1aW8A7Bh_7L-j0u9LhvzP6PVBgxKE_boZQ2ssgisWU1ou4FMgSEqVdtLgDzOCCAn8Kss2OYkyPN3g0R3C5OOOBCs-fUB0_PhlIAEOBwWMogGtk77DFtZ4si5i1TCjydBKPb1Y7CBV9IhMS2oDYdJ6NqG4BZkBeaUiJ5JHYdkdsas6e-ycYuw==",
+     "title": "EU sanctions Iranian cyber unit over attacks on French supermarkets",
+     "site": "Associated Press"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkOEfUdri0BHFTekoCfEdATjnx35pjsuN74w9LlBOI3fMDDQyMR3rKy1aqJAGuN-iSR9qZKAMFdnvd9ML-frs3e_Z1udxYYLVQw9RhFm3ojfsOX-rZT9eQAsbmGVrI2s2tes9JakmX220c8iUzy41PrduJm5YBKMVAUwbgmR0_iprUmpJfPWh-Wu-SsDg99DCH-AeFxr5s1ATfXAFmGiHC179H7QDGJqobDa8=",
+    "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+    "site": "the Guardian",
+    "description": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB",
+    "image": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f33f4e944894bbb1cf3b38937221c100",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Akira Takedown and IIS Worm",
+   "points": [
+    "300+ Akira servers, €3M seized",
+    "Self-spreading worm hits ASP.NET",
+    "Kryptos Logic tied to Predator"
+   ],
+   "details": [
+    "Europol-led Operation Dystopia disrupted over 300 Akira ransomware servers and domains, seizing €3 million and arresting a suspect in Romania.",
+    "Researchers warned today of a worm logging over 266,000 exploitation attempts against a critical Microsoft ASP.NET IIS flaw.",
+    "Amnesty International identified U.S. firm Kryptos Logic as a zero-day exploit supplier for Intellexa's Predator spyware."
+   ],
+   "lines": [
+    {
+     "say": "International police announced the seizure of over three hundred Akira ransomware servers and three million euros alongside an arrest in Romania.",
+     "show": "International police announced the seizure of over 300 Akira ransomware servers and €3 million alongside an arrest in Romania."
+    },
+    {
+     "say": "Researchers also warned of a self spreading worm hitting Microsoft I I S servers, while Amnesty linked U S firm Kryptos Logic to Predator spyware exploits.",
+     "show": "Researchers also warned of a self-spreading worm hitting Microsoft IIS servers, while Amnesty linked U.S. firm Kryptos Logic to Predator spyware exploits."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+     "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "site": "The Hacker News",
+    "description": "Authorities took down Akira ransomware infrastructure, seizing over 300 servers and domains and €3 million in cryptocurrency and fiat currency.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Putin Narrative and Censors",
+   "points": [
+    "Putin denies invasion at G20",
+    "Loyalist milbloggers elevated",
+    "Kremlin restricts critical sites"
+   ],
+   "details": [
+    "Putin framed Moscow's war around self-determination at the G20 while setting leadership preconditions analysts say are meant to stall talks.",
+    "ISW reported Monday that Russian authorities are promoting loyalist military bloggers who echo official battlefield claims.",
+    "The Kremlin is simultaneously censoring critical voices and tightening domestic blocks on foreign websites."
+   ],
+   "lines": [
+    {
+     "say": "In his G twenty remarks, Putin denied invading Ukraine and demanded Kyiv prove its leadership legitimacy, preconditions analysts say are meant to stall talks.",
+     "show": "In his G20 remarks, Putin denied invading Ukraine and demanded Kyiv prove its leadership legitimacy, preconditions analysts say are meant to stall talks."
+    },
+    {
+     "say": "Inside Russia, the Institute for the Study of War reports the Kremlin is elevating loyalist war bloggers while tightening censorship against critics and foreign websites.",
+     "show": "Inside Russia, the Institute for the Study of War reports the Kremlin is elevating loyalist war bloggers while tightening censorship against critics and foreign websites."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlCnIzDEx-14gq4EVEb-7sXRQ5X3JjlSjUsLFESKga1eCwoAKgKcVq_NuY8e4CDNbE5tlWp3EwCOhf0uNHOwRj7QfNg5Xot8EtveKy6q-LtZIib3vmzNCNJg==",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "site": "BBC World"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlCnIzDEx-14gq4EVEb-7sXRQ5X3JjlSjUsLFESKga1eCwoAKgKcVq_NuY8e4CDNbE5tlWp3EwCOhf0uNHOwRj7QfNg5Xot8EtveKy6q-LtZIib3vmzNCNJg==",
+    "title": "ISW Russian Offensive Campaign Assessment, December 14, 2026",
+    "site": "Kyiv Post",
+    "description": "War in Ukraine - Latest update, key takeaways and map from the Institute for the Study of War on December 14, 2026.",
+    "image": "https://static.kyivpost.com/storage/2026/12/15/3358c216c4c15e736eef8f1d5b725f0a.webp?w=1200&q=90&f=jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Sudan's Hidden War Prisons",
+   "points": [
+    "Both sides run secret prisons",
+    "Online anti-war posts punished",
+    "UK warns on 2027 hybrid sabotage"
+   ],
+   "details": [
+    "A Sudan Tribune investigation Monday documented clandestine detention centers run by both Sudan's army and the RSF.",
+    "Released detainees reported beatings and mock executions after being arrested for anti-war Facebook posts labeled treason.",
+    "Separately, UK military leadership warned NATO allies to brace for rising Russian sub-threshold sabotage in 2027."
+   ],
+   "lines": [
+    {
+     "say": "A Sudan Tribune investigation alleges both Sudan's army and the R S F operate secret prisons where civilians posting anti war Facebook messages face torture for treason.",
+     "show": "A Sudan Tribune investigation alleges both Sudan's army and the RSF operate secret prisons where civilians posting anti-war Facebook messages face torture for treason."
+    },
+    {
+     "say": "Separately, British defense officials warned allies to prepare for rising sub threshold hybrid sabotage from Moscow in twenty twenty seven.",
+     "show": "Separately, British defense officials warned allies to prepare for rising sub-threshold hybrid sabotage from Moscow in 2027."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjl4wv6vmcu4DOdLAs2wQzLj85zXzlsCDv3SWCy5fat6Rt_P65x-a35udi-cVdXVPkd4tusf0xj_nfTb3i97t3miue0gkJ_gcHcT6vlc9qVR-Rs3Yrx3621amgIw==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMgZjPFpucgAd5I3vZM0KV4nktRQ1wn3eADAwcbJQzeSkCXP9CBmvxTkTaizH1Z8w4xf_RrTZ2UzgDJIwdj_iFADFlMwHOzAXzsIrLc10AQutHquFEJ24aUNg0Uc-2X_1X_YLmIvFQNxW7cpfwqRs17E2dGI_SPA4h0ZQhQsI-Wn6e2k-y6DnOCGA_-fMb",
+     "title": "UK military warns of rising sub-threshold hybrid threats from Russia",
+     "site": "Channels TV / AFP"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjl4wv6vmcu4DOdLAs2wQzLj85zXzlsCDv3SWCy5fat6Rt_P65x-a35udi-cVdXVPkd4tusf0xj_nfTb3i97t3miue0gkJ_gcHcT6vlc9qVR-Rs3Yrx3621amgIw==",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Civilian Cyber Sabotage",
+   "points": [
+    "OT hacks hit groceries and power",
+    "Sub-threshold strikes evade retaliation",
+    "Retail data hoarding compounds risk",
+    "Watch 2027 OT rules and deterrence"
+   ],
+   "details": [
+    "Sanctions on Iranian and Russian cyber units plus Australia's Woolworths crisis show digital intrusions disrupting physical food and energy systems.",
+    "Targeting civilian refrigeration, logistics, and local grids inflicts economic cost and anxiety below the threshold for kinetic war.",
+    "Consolidating massive consumer databases alongside automated supply chains magnifies cascading outages when breaches occur.",
+    "Watch whether sanctions deter state OT sabotage in 2027 and whether governments mandate stricter industrial network segmentation."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, cyber conflict is moving directly into everyday civilian supply chains, from supermarket freezers to power grids.",
+     "show": "For today's deep dive, cyber conflict is moving directly into everyday civilian supply chains, from supermarket freezers to power grids."
+    },
+    {
+     "say": "Monday's sanctions against Iranian and Russian cyber units show state hackers increasingly targeting operational technology that controls physical refrigeration and electricity.",
+     "show": "Monday's sanctions against Iranian and Russian cyber units show state hackers increasingly targeting operational technology that controls physical refrigeration and electricity."
+    },
+    {
+     "say": "Meanwhile, the unattributed breach paralyzing Australia's Woolworths wiped one hundred eighty million Australian dollars in sales and left grocery aisles bare.",
+     "show": "Meanwhile, the unattributed breach paralyzing Australia's Woolworths wiped A$180 million in sales and left grocery aisles bare."
+    },
+    {
+     "say": "This matters because disrupting food, retail, and local utilities imposes real economic pain and public anxiety while staying below the threshold for military retaliation.",
+     "show": "This matters because disrupting food, retail, and local utilities imposes real economic pain and public anxiety while staying below the threshold for military retaliation."
+    },
+    {
+     "say": "Looking ahead, watch whether Western sanctions deter sub threshold sabotage in twenty twenty seven and whether governments mandate stricter separation between retail data and industrial controls.",
+     "show": "Looking ahead, watch whether Western sanctions deter sub-threshold sabotage in 2027 and whether governments mandate stricter separation between retail data and industrial controls."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYWPS_2TKlleDgylgAiiK_wvXSQk1aW8A7Bh_7L-j0u9LhvzP6PVBgxKE_boZQ2ssgisWU1ou4FMgSEqVdtLgDzOCCAn8Kss2OYkyPN3g0R3C5OOOBCs-fUB0_PhlIAEOBwWMogGtk77DFtZ4si5i1TCjydBKPb1Y7CBV9IhMS2oDYdJ6NqG4BZkBeaUiJ5JHYdkdsas6e-ycYuw==",
+     "title": "EU sanctions Iranian cyber unit over attacks on French supermarkets",
+     "site": "Associated Press"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkOEfUdri0BHFTekoCfEdATjnx35pjsuN74w9LlBOI3fMDDQyMR3rKy1aqJAGuN-iSR9qZKAMFdnvd9ML-frs3e_Z1udxYYLVQw9RhFm3ojfsOX-rZT9eQAsbmGVrI2s2tes9JakmX220c8iUzy41PrduJm5YBKMVAUwbgmR0_iprUmpJfPWh-Wu-SsDg99DCH-AeFxr5s1ATfXAFmGiHC179H7QDGJqobDa8=",
+     "title": "UK accuses Russia's FSB Center 16 of June energy sector cyberattack",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "site": "NPR",
+    "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has fo...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x4307+0+399/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is our report on Nvidia halting export compliant A I chip shipments to China.",
+   "show": "Before we go, today's story worth reading in depth is our report on Nvidia halting export-compliant AI chip shipments to China."
+  },
+  {
+   "say": "With thirty five billion dollars in orders canceled amid U S export scrutiny, it shows how Washington's chip rules are reshaping global tech supply chains.",
+   "show": "With $35 billion in orders canceled amid U.S. export scrutiny, it shows how Washington's chip rules are reshaping global tech supply chains."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 6,
+ "date": "2026-12-15",
+ "lang": "en",
+ "seconds": 673.71,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.813,
+   "show": "Good morning, this is Axoim Radio. It's Tuesday, December 15.",
+   "part": 0
+  },
+  {
+   "start": 5.063,
+   "end": 13.379,
+   "show": "In part one: world headlines, business, and tech, including G20 clashes over Ukraine and Nvidia halting China chip shipments.",
+   "part": 0
+  },
+  {
+   "start": 13.629,
+   "end": 20.678,
+   "show": "In part two: war and conflict, covering holiday ceasefire plans, Middle East strikes, and major cyber sanctions.",
+   "part": 0
+  },
+  {
+   "start": 21.728,
+   "end": 30.554,
+   "show": "Day one of the G20 summit in Florida opened with sharp divisions over Ukraine after Vladimir Putin addressed leaders by video link.",
+   "part": 1
+  },
+  {
+   "start": 30.804,
+   "end": 38.792,
+   "show": "Western allies pressed Moscow to end the war, while President Donald Trump said it takes two to tango and urged Ukraine to work for peace.",
+   "part": 1
+  },
+  {
+   "start": 39.842,
+   "end": 47.913,
+   "show": "President Trump hosted Chinese President Xi Jinping at Mar-a-Lago on Monday night ahead of their fourth bilateral meeting this year.",
+   "part": 2
+  },
+  {
+   "start": 48.163,
+   "end": 55.463,
+   "show": "White House aides played down hopes of a breakthrough before a tariff and critical mineral truce expires on January 10.",
+   "part": 2
+  },
+  {
+   "start": 56.513,
+   "end": 65.466,
+   "show": "On the G20 sidelines, Washington signed interim trade agreements with India and Vietnam, with final tariff rates set for early next year.",
+   "part": 3
+  },
+  {
+   "start": 65.716,
+   "end": 74.97,
+   "show": "India could see a 17% tariff while shielding farm sectors, and Vietnam pledged $19.2 billion in U.S. purchases.",
+   "part": 3
+  },
+  {
+   "start": 76.02,
+   "end": 86.439,
+   "show": "Wall Street fell Monday with the S&P 500 and Nasdaq down 1.2%, though U.S. futures rebounded 0.7% early Tuesday.",
+   "part": 4
+  },
+  {
+   "start": 86.689,
+   "end": 95.512,
+   "show": "In Asia Tuesday, South Korea's Kospi plunged 4.3% and Japan's Nikkei fell 1.0%, while Europe opened slightly lower.",
+   "part": 4
+  },
+  {
+   "start": 95.762,
+   "end": 105.399,
+   "show": "The U.S. dollar traded near 1.44 Canadian, 161.3 yen, 1.29 pounds, and 6.68 yuan.",
+   "part": 4
+  },
+  {
+   "start": 105.649,
+   "end": 116.274,
+   "show": "Early Tuesday, WTI oil traded near $77, gold topped $3,700, and 10-year Treasury yields held at 4.86%.",
+   "part": 4
+  },
+  {
+   "start": 117.324,
+   "end": 127.481,
+   "show": "Britain's financial watchdog today scrapped its £9.1 billion car finance compensation scheme after uncovering a data categorization error.",
+   "part": 5
+  },
+  {
+   "start": 127.731,
+   "end": 137.054,
+   "show": "Roughly 12 million borrowers now face payment delays as lenders handle claims directly, sending Lloyds and Close Brothers shares lower in London.",
+   "part": 5
+  },
+  {
+   "start": 138.104,
+   "end": 147.162,
+   "show": "Court filings in Omaha show late billionaire Warren Buffett left at least $100,000 to each longtime headquarters employee.",
+   "part": 6
+  },
+  {
+   "start": 147.412,
+   "end": 155.508,
+   "show": "His will keeps intact a plan for his children to donate nearly $160 billion in Berkshire shares by 2034.",
+   "part": 6
+  },
+  {
+   "start": 156.558,
+   "end": 167.364,
+   "show": "Reuters reports Nvidia told Chinese clients it is halting shipments of four export-compliant AI chips, including its L20 and RTX Pro models.",
+   "part": 7
+  },
+  {
+   "start": 167.614,
+   "end": 177.254,
+   "show": "The freeze cancels December deliveries of a new chip with $35 billion in Chinese orders amid U.S. scrutiny over alleged chip diversion.",
+   "part": 7
+  },
+  {
+   "start": 178.304,
+   "end": 187.969,
+   "show": "Anthropic CEO Dario Amodei told CBS 60 Minutes that developers do not fully know how AI models work and urged a speed limit.",
+   "part": 8
+  },
+  {
+   "start": 188.219,
+   "end": 197.661,
+   "show": "Separately, Meta resolved a multi-hour global outage Monday that knocked Instagram, Facebook, and WhatsApp offline due to an internal system fault.",
+   "part": 8
+  },
+  {
+   "start": 198.711,
+   "end": 209.256,
+   "show": "In Canada, 920 Porter Airlines pilots issued 72-hour strike notice Monday evening, raising holiday travel disruption risks if talks stall.",
+   "part": 9
+  },
+  {
+   "start": 209.506,
+   "end": 220.041,
+   "show": "Elsewhere, Canada's six largest banks topped $75 billion in annual profit amid calls for fraud reform, while Crime Stoppers faces a tip breach lawsuit.",
+   "part": 9
+  },
+  {
+   "start": 221.091,
+   "end": 230.818,
+   "show": "In the United States, White House officials held a closed-door hearing Monday on potentially ousting Federal Reserve Governor Lisa Cook, who boycotted the session.",
+   "part": 10
+  },
+  {
+   "start": 231.068,
+   "end": 242.078,
+   "show": "Separately, the entire police force in Howe, Oklahoma resigned after a violent traffic stop video, and Milwaukee police identified a teenager behind a fatal mosque shooting.",
+   "part": 10
+  },
+  {
+   "start": 243.128,
+   "end": 252.92,
+   "show": "In Japan, parliament's upper house passed Prime Minister Sanae Takaichi's bill cutting food sales tax to 1% for two years starting in 2027.",
+   "part": 11
+  },
+  {
+   "start": 253.17,
+   "end": 263.104,
+   "show": "Meanwhile, a government document shows Tokyo seeks $99 billion in extra funding for defense while delaying replacements for aging Aegis destroyers.",
+   "part": 11
+  },
+  {
+   "start": 264.154,
+   "end": 275.378,
+   "show": "In the UK, official figures today showed regular pay growth slowed to 3.4%, falling behind inflation as unemployment rose to 4.7%.",
+   "part": 12
+  },
+  {
+   "start": 275.628,
+   "end": 285.779,
+   "show": "At the G20, Prime Minister Andy Burnham warned a dangerous AI incident could be weeks away, while ministers consider cutting 2030 electric car targets.",
+   "part": 12
+  },
+  {
+   "start": 286.829,
+   "end": 296.463,
+   "show": "In northwest China, at least 62 people were killed and more than 7,000 displaced after a shallow earthquake struck Gansu province early Monday.",
+   "part": 13
+  },
+  {
+   "start": 296.713,
+   "end": 305.78,
+   "show": "Subzero temperatures and snow are hampering relief efforts, while separately a Shanghai vice mayor arrived in Taipei for rare city-level talks.",
+   "part": 13
+  },
+  {
+   "start": 306.83,
+   "end": 316.799,
+   "show": "Across Europe, Serbia is in mourning after explosives plant blasts near Belgrade left 14 dead and 1,700 injured, with sabotage not ruled out.",
+   "part": 14
+  },
+  {
+   "start": 317.049,
+   "end": 327.851,
+   "show": "In western Europe, the EU sanctioned an Iranian cyber unit over French supermarket attacks, while Ryanair, Jet2, and AJ Bell disclosed customer data breaches.",
+   "part": 14
+  },
+  {
+   "start": 328.901,
+   "end": 338.929,
+   "show": "In the Middle East, Israel's new government led by Gadi Eisenkot approved an independent state inquiry into the October 7 attacks after years of delay.",
+   "part": 15
+  },
+  {
+   "start": 339.179,
+   "end": 350.091,
+   "show": "In North Africa, Morocco named its first full ambassador to Israel, while in the Gulf, Qatari firm Nakilat said an unidentified object damaged its tanker in Hormuz.",
+   "part": 15
+  },
+  {
+   "start": 351.141,
+   "end": 360.933,
+   "show": "In West Africa, Ghana's parliament passed a revised anti-LGBTQ bill imposing prison terms up to five years, sending it to the president.",
+   "part": 16
+  },
+  {
+   "start": 361.183,
+   "end": 372.632,
+   "show": "In southern Africa, anti-apartheid poet laureate Wally Serote died at 82, while West African bloc ECOWAS moved to normalize ties with Sahel military regimes.",
+   "part": 16
+  },
+  {
+   "start": 373.682,
+   "end": 383.15,
+   "show": "In eastern India, more than 50 miners remain trapped in a West Bengal coal mine 36 hours after an explosion filled shafts with toxic gas.",
+   "part": 17
+  },
+  {
+   "start": 383.4,
+   "end": 393.638,
+   "show": "India also ordered messaging apps to bind accounts to SIM cards from January, while in Central Asia, Kazakhstan offered to join U.S. corridor plans.",
+   "part": 17
+  },
+  {
+   "start": 394.688,
+   "end": 406.355,
+   "show": "In Australia, supermarket giant Woolworths faces empty shelves and A$180 million in lost sales after cyberattacks exposed 14 million records.",
+   "part": 18
+  },
+  {
+   "start": 406.605,
+   "end": 415.45,
+   "show": "In Southeast Asia, Myanmar's military-backed rulers drafted a dual-track peace plan, while Seoul launched driverless taxis in South Korea.",
+   "part": 18
+  },
+  {
+   "start": 416.5,
+   "end": 426.278,
+   "show": "In Brazil, Kayapo leader Chief Raoni Metuktire, who championed the Amazon rainforest globally for seven decades, died Monday at age 94.",
+   "part": 19
+  },
+  {
+   "start": 426.528,
+   "end": 437.111,
+   "show": "In the Andes, Venezuela's interim leader pardoned more than 1,000 people tied to political unrest, while Bangladesh prepared troops for Haiti's anti-gang mission.",
+   "part": 19
+  },
+  {
+   "start": 438.161,
+   "end": 448.61,
+   "show": "Now to part two: war and conflict. Russia and Ukraine agreed in principle Monday to three 48-hour holiday ceasefires brokered with U.S. officials.",
+   "part": 20
+  },
+  {
+   "start": 448.86,
+   "end": 459.729,
+   "show": "Military terms remain unsettled, however, and fighting continued overnight as Russia launched 123 drones and Ukraine struck oil and defense sites inside Russia.",
+   "part": 20
+  },
+  {
+   "start": 460.779,
+   "end": 471.251,
+   "show": "Israeli aircraft struck sites in Lebanon's Bekaa Valley, saying they targeted underground Hezbollah missile facilities in the first strikes cleared by Israel's new government.",
+   "part": 21
+  },
+  {
+   "start": 471.501,
+   "end": 482.489,
+   "show": "In the Strait of Hormuz, an unidentified projectile damaged a Qatari LNG carrier, while Iran claimed mines hit two tankers, a claim not independently verified.",
+   "part": 21
+  },
+  {
+   "start": 483.539,
+   "end": 494.188,
+   "show": "In Sudan, an army source told Al Jazeera military jets bombed Rapid Support Forces headquarters in Nyala today, claiming at least 150 fighters killed.",
+   "part": 22
+  },
+  {
+   "start": 494.438,
+   "end": 506.018,
+   "show": "The unverified claim followed a deadly RSF drone strike on Khartoum that Sudan alleged came from Ethiopia, as the International Rescue Committee ranked Sudan the top crisis.",
+   "part": 22
+  },
+  {
+   "start": 507.068,
+   "end": 517.052,
+   "show": "Britain sanctioned Russia's FSB Center 16 on Monday, blaming the unit for a June cyberattack on the UK energy sector that caused no outages.",
+   "part": 23
+  },
+  {
+   "start": 517.302,
+   "end": 530.694,
+   "show": "Hours later, the European Union sanctioned Iran's Revolutionary Guard cyber unit over October attacks on French supermarkets and hydroelectric plants that sparked 15 fires, charges Tehran denied.",
+   "part": 23
+  },
+  {
+   "start": 531.744,
+   "end": 540.749,
+   "show": "International police announced the seizure of over 300 Akira ransomware servers and €3 million alongside an arrest in Romania.",
+   "part": 24
+  },
+  {
+   "start": 540.999,
+   "end": 551.363,
+   "show": "Researchers also warned of a self-spreading worm hitting Microsoft IIS servers, while Amnesty linked U.S. firm Kryptos Logic to Predator spyware exploits.",
+   "part": 24
+  },
+  {
+   "start": 552.413,
+   "end": 562.868,
+   "show": "In his G20 remarks, Putin denied invading Ukraine and demanded Kyiv prove its leadership legitimacy, preconditions analysts say are meant to stall talks.",
+   "part": 25
+  },
+  {
+   "start": 563.118,
+   "end": 573.577,
+   "show": "Inside Russia, the Institute for the Study of War reports the Kremlin is elevating loyalist war bloggers while tightening censorship against critics and foreign websites.",
+   "part": 25
+  },
+  {
+   "start": 574.627,
+   "end": 586.864,
+   "show": "A Sudan Tribune investigation alleges both Sudan's army and the RSF operate secret prisons where civilians posting anti-war Facebook messages face torture for treason.",
+   "part": 26
+  },
+  {
+   "start": 587.114,
+   "end": 595.883,
+   "show": "Separately, British defense officials warned allies to prepare for rising sub-threshold hybrid sabotage from Moscow in 2027.",
+   "part": 26
+  },
+  {
+   "start": 596.933,
+   "end": 605.459,
+   "show": "For today's deep dive, cyber conflict is moving directly into everyday civilian supply chains, from supermarket freezers to power grids.",
+   "part": 27
+  },
+  {
+   "start": 605.709,
+   "end": 617.202,
+   "show": "Monday's sanctions against Iranian and Russian cyber units show state hackers increasingly targeting operational technology that controls physical refrigeration and electricity.",
+   "part": 27
+  },
+  {
+   "start": 617.452,
+   "end": 627.36,
+   "show": "Meanwhile, the unattributed breach paralyzing Australia's Woolworths wiped A$180 million in sales and left grocery aisles bare.",
+   "part": 27
+  },
+  {
+   "start": 627.61,
+   "end": 639.048,
+   "show": "This matters because disrupting food, retail, and local utilities imposes real economic pain and public anxiety while staying below the threshold for military retaliation.",
+   "part": 27
+  },
+  {
+   "start": 639.298,
+   "end": 651.365,
+   "show": "Looking ahead, watch whether Western sanctions deter sub-threshold sabotage in 2027 and whether governments mandate stricter separation between retail data and industrial controls.",
+   "part": 27
+  },
+  {
+   "start": 652.415,
+   "end": 660.766,
+   "show": "Before we go, today's story worth reading in depth is our report on Nvidia halting export-compliant AI chip shipments to China.",
+   "part": 28
+  },
+  {
+   "start": 661.016,
+   "end": 671.091,
+   "show": "With $35 billion in orders canceled amid U.S. export scrutiny, it shows how Washington's chip rules are reshaping global tech supply chains.",
+   "part": 28
+  },
+  {
+   "start": 671.341,
+   "end": 673.71,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 21.728
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 21.728,
+   "end": 39.842
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.842,
+   "end": 56.513
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.513,
+   "end": 76.02
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 76.02,
+   "end": 117.324
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 117.324,
+   "end": 138.104
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 138.104,
+   "end": 156.558
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 156.558,
+   "end": 178.304
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 178.304,
+   "end": 198.711
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 198.711,
+   "end": 221.091
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 221.091,
+   "end": 243.128
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 243.128,
+   "end": 264.154
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 264.154,
+   "end": 286.829
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 286.829,
+   "end": 306.83
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 306.83,
+   "end": 328.901
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 328.901,
+   "end": 351.141
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 351.141,
+   "end": 373.682
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 373.682,
+   "end": 394.688
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 394.688,
+   "end": 416.5
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 416.5,
+   "end": 438.161
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 438.161,
+   "end": 460.779
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 460.779,
+   "end": 483.539
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 483.539,
+   "end": 507.068
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 507.068,
+   "end": 531.744
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 531.744,
+   "end": 552.413
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 552.413,
+   "end": 574.627
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 574.627,
+   "end": 596.933
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 596.933,
+   "end": 652.415
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 652.415,
+   "end": 673.71
+  }
+ ],
+ "made_at": "2026-12-15T11:11:05"
+}

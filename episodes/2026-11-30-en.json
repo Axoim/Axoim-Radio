@@ -1,0 +1,1792 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Spain Shifts Right as Tech Rebounds and Hormuz Tensions Flare",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It is Monday, November thirtieth.",
+   "show": "Good morning, this is Axoim Radio. It's Monday, November 30."
+  },
+  {
+   "say": "Coming up in part one, top world headlines, business, tech, and regional updates. In part two, our daily intelligence brief on war and conflict.",
+   "show": "Coming up in part one: top world headlines, business, tech, and regional updates. In part two: our daily intelligence brief on war and conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Spain's Right-Wing Coalition Wins Majority",
+   "points": [
+    "PP and Vox clear 176-seat threshold",
+    "Record 79.5% voter turnout since 1982",
+    "PM Pedro Sánchez resigns as PSOE leader"
+   ],
+   "details": [
+    "Provisional Interior Ministry results give the conservative People's Party 132 seats and far-right Vox 52 seats in the 350-seat Congress of Deputies.",
+    "Voters turned out at the highest rate in over four decades, reshaping Spain's political landscape.",
+    "Prime Minister Pedro Sánchez stepped down as Socialist party leader on Monday morning after eight years in power."
+   ],
+   "lines": [
+    {
+     "say": "Spain's conservative People's Party and far right Vox won a combined parliamentary majority in Sunday's snap election, clearing one hundred eighty four seats in provisional results.",
+     "show": "Spain's conservative People's Party and far-right Vox won a combined parliamentary majority in Sunday's snap election, clearing 184 seats in provisional results."
+    },
+    {
+     "say": "Turnout hit seventy nine point five percent, the highest since nineteen eighty two, as Prime Minister Pedro Sanchez resigned as Socialist party leader on Monday morning.",
+     "show": "Turnout hit 79.5%, the highest since 1982, as Prime Minister Pedro Sánchez resigned as Socialist party leader on Monday morning."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+     "title": "What Spain's election means for Europe",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+     "title": "Spain's conservative party wins, but will need far-right to govern",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+    "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+    "site": "BBC News",
+    "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Israel Approves Pilot Gaza Stabilization",
+   "points": [
+    "Morocco, Kosovo, and Albania sign onto ISF",
+    "Board of Peace briefs UN and President Trump",
+    "1.4 million in Gaza face severe food insecurity"
+   ],
+   "details": [
+    "Israel's security cabinet authorized an initial pilot deployment of the International Stabilization Force under a newly signed Status of Forces Agreement.",
+    "High Representative Nickolay Mladenov updated the UN Security Council on Monday ahead of a White House briefing with President Donald Trump.",
+    "UN humanitarian chief Tom Fletcher warned that 65% of Gaza residents still live in makeshift shelters while Hamas and Israel remain deadlocked on disarmament."
+   ],
+   "lines": [
+    {
+     "say": "Israel's security cabinet approved a pilot deployment of a multinational Gaza stabilization force, with Morocco, Kosovo, and Albania signing on to participate.",
+     "show": "Israel's security cabinet approved a pilot deployment of a multinational Gaza stabilization force, with Morocco, Kosovo, and Albania signing on to participate."
+    },
+    {
+     "say": "Board of Peace officials briefed the U N Security Council and President Trump on Monday, while Hamas urged a genuine ceasefire and Israel insisted on full disarmament.",
+     "show": "Board of Peace officials briefed the UN Security Council and President Trump on Monday, while Hamas urged a genuine ceasefire and Israel insisted on full disarmament."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://arab.news/53qgp",
+     "title": "Israel authorizes initial pilot Gaza stabilization force",
+     "site": "Arab News"
+    },
+    {
+     "url": "https://arab.news/razn9",
+     "title": "Board of Peace briefs UN Security Council on Gaza plan",
+     "site": "Arab News"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+    "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+    "site": "Al Jazeera",
+    "description": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Xi Invites Kim Jong Un for State Visit",
+   "points": [
+    "First formal state visit designation for Kim",
+    "State media say trip will occur soon",
+    "Seoul eyes coordination before G20 summit"
+   ],
+   "details": [
+    "China's Xinhua and North Korea's KCNA both framed the upcoming trip as a full state visit, the highest level of diplomatic protocol.",
+    "Neither Beijing nor Pyongyang released exact dates, though China promised a welcoming ceremony, talks, and a banquet.",
+    "South Korea's Yonhap News Agency reported Kim could travel by train this week as Beijing and Pyongyang align positions before the G20 summit in Florida."
+   ],
+   "lines": [
+    {
+     "say": "Chinese and North Korean state media announced Monday that President Xi Jinping invited Kim Jong Un to China for his first ever formal state visit.",
+     "show": "Chinese and North Korean state media announced Monday that President Xi Jinping invited Kim Jong Un to China for his first-ever formal state visit."
+    },
+    {
+     "say": "Neither government gave exact travel dates, though South Korean intelligence suggests Kim could depart by train this week ahead of the G twenty summit in Florida.",
+     "show": "Neither government gave exact travel dates, though South Korean intelligence suggests Kim could depart by train this week ahead of the G20 summit in Florida."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+    "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+    "site": "NPR",
+    "description": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2965x1668+0+149/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F64%2F6d42fb7c4798b28476ed77a257d3%2Fap26330009741123.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Tech Lifts Asia and US Equities",
+   "points": [
+    "Nikkei rises 2.32%; Kospi surges 6.21%",
+    "STOXX 600 flat; US stocks gain in afternoon",
+    "10-year Treasury at 4.94%; Brent oil $94.75"
+   ],
+   "details": [
+    "Japan's Nikkei 225 closed at 60,070.75 and South Korea's Kospi jumped to 5,221.17 on Monday alongside gains of 1.89% in Shanghai and 0.75% to 0.92% in Hong Kong.",
+    "Europe's STOXX 600 ended flat at 643.92, while the S&P 500 rose 0.62% to 7,342.73 and the Nasdaq added 1.02% in Monday afternoon US trading.",
+    "At 16:21 UTC, USD/CAD stood at 1.4278 and GBP/USD at 1.3029, with USD/JPY near 159.63, USD/CNY at 6.653, gold at $3,623 an ounce, and Brent crude at $94.75."
+   ],
+   "lines": [
+    {
+     "say": "Asian equities rallied Monday as Japan's Nikkei rose two point three two percent and South Korea's Kospi surged six point two one percent on chip and stabilization news.",
+     "show": "Asian equities rallied Monday as Japan's Nikkei rose 2.32% and South Korea's Kospi surged 6.21% on chip and stabilization news."
+    },
+    {
+     "say": "Europe's STOXX six hundred closed flat, while the S and P five hundred gained zero point six two percent and the Nasdaq added one percent in afternoon trading.",
+     "show": "Europe's STOXX 600 closed flat, while the S&P 500 gained 0.62% and the Nasdaq added 1% in afternoon trading."
+    },
+    {
+     "say": "The ten year U S yield hovered near four point nine four percent, Brent crude traded at ninety four dollars and seventy five cents, and gold stood at three thousand six hundred twenty three dollars.",
+     "show": "The 10-year US yield hovered near 4.94%, Brent crude traded at $94.75, and gold stood at $3,623."
+    },
+    {
+     "say": "In currencies, the U S dollar bought one point four two seven eight Canadian dollars, one hundred fifty nine point six three yen, and six point six five three yuan, with sterling at one point three zero two nine.",
+     "show": "In currencies, the US dollar bought 1.4278 CAD, 159.63 JPY, and 6.653 CNY, with sterling at 1.3029."
+    }
+   ],
+   "url": "https://www.thejakartapost.com/business/2026/11/30/dollar-hovers-near-20-month-high",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLiwN_67Rkvxkja_2mKbSj5f56TqMMK7oIolijmqpRolBeZK9YKlkdJIkCzn8p3lltz6jBdXk_m_euLoAj66YEKbtZ5V1LtCfIC6Jyo6Qz4oqMhh-YhldGPs_KG80WVrjzMypQTiJm1XB7pIb7HgQsL3kOn8JSdFPnPgdx9B0WlyZC5hDPHEs4VSktTCLgzWUlpU3kqFhPndnXX5g2EaKlLOfG2wkgjrtMvIoxp9sC2Qp9coJtLJW5QaM=",
+     "title": "Asia stocks rally as tech rebounds",
+     "site": "Investing.com"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF18nDXU0dqho5-Tq1YI3-QTLlHWj855Gx-FXVYERyu8O0qpz8ghK5rDEeX_jqhM_sogUshVaQ2l0hL9UZaKTsKQ7_7-IuB2n12GvL_nHxwZHdhmg6KAM8oBi50lyLcg7AEFBH_XVPRTAPAyfr08S-zZO_Gi252XxOXbVrfBko5c2Llfeq7BwFpV__exUyiqlipTFk1_qFqrH1jlritwh7xu2HjOXZl7n8=",
+     "title": "European shares end flat to close volatile November",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.thejakartapost.com/business/2026/11/30/dollar-hovers-near-20-month-high",
+    "title": "Dollar hovers near 20-month high - Economy - The Jakarta Post",
+    "site": "The Jakarta Post",
+    "description": "The US dollar index, which measures the currency against six major peers, rose 0.1 percent to 104.19, putting it on track for a 2.2 percent gain this month.",
+    "image": "https://img.jakpost.net/c/2026/06/04/2026_06_04_176379_1780573302._large.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Clariant Buys Ashland for $4.7B",
+   "points": [
+    "All-cash offer of $74 per Ashland share",
+    "Adsorbents unit sold for $957 million",
+    "CD&R invests for a 30% stake in Clariant"
+   ],
+   "details": [
+    "The Swiss specialty chemicals group's Monday agreement values Delaware-based Ashland at $4.7 billion in enterprise value and targets closure by late 2027.",
+    "Clariant is simultaneously divesting its Adsorbents business to Minerals Technologies to help fund the pivot toward higher-margin pharma and personal care additives.",
+    "Private equity firm Clayton, Dubilier & Rice will inject up to 1.5 billion Swiss francs for a 30% stake as Clariant targets $170 million in annual synergies."
+   ],
+   "lines": [
+    {
+     "say": "Swiss specialty chemicals maker Clariant agreed Monday to buy U S rival Ashland for seventy four dollars per share in cash, valuing the deal at four point seven billion dollars.",
+     "show": "Swiss specialty chemicals maker Clariant agreed Monday to buy US rival Ashland for $74 per share in cash, valuing the deal at $4.7 billion."
+    },
+    {
+     "say": "To finance the buyout, Clariant is selling its Adsorbents unit for nine hundred fifty seven million dollars and taking a thirty percent investment from private equity firm C D and R.",
+     "show": "To finance the buyout, Clariant is selling its Adsorbents unit for $957 million and taking a 30% investment from private equity firm CD&R."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvyauSGc9dfemZNIsONDzmk-lVa4DIbwDd477dP7p4hGO9cT5v1YdqWD3J_7OBnehVU2DqjN3MbuDb_tJxm6teR8TJn_Ud3GWKKIMa239T2Xu_pwNiNqNBZQMKNLCWqnl8RR3Bfo8qmEzUiTeae-498D77rA8fboR1D35pY3e-LWgGqSVOrMJSgikvtw5oyGIAJRvSeSqjTEhCGBXPONlHTbHXJQlhjbUDhfuVvQ==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeryEX9Nj1ebTAEVpsCZ8NZbn5jugDBabhe8eB6e5ERH1d_gfOT-B43h3bhlWVDr77uYIJo9bOXbXYsIfva2MV1xUZwCFalRYYVMguyOcSL69RkXKZcbQ6FR_3MGs_OTPG0L4nywKKI4srfteynSMy0zmmr4qqgSz-xbUkMUJbQeP3bViA92muoE_rpRTAZU88lRqzoFhsZnkNo_RDiFJuD57zI3C4ocTI",
+     "title": "Clariant to acquire Ashland in $4.7B deal",
+     "site": "Manufacturing Dive"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvyauSGc9dfemZNIsONDzmk-lVa4DIbwDd477dP7p4hGO9cT5v1YdqWD3J_7OBnehVU2DqjN3MbuDb_tJxm6teR8TJn_Ud3GWKKIMa239T2Xu_pwNiNqNBZQMKNLCWqnl8RR3Bfo8qmEzUiTeae-498D77rA8fboR1D35pY3e-LWgGqSVOrMJSgikvtw5oyGIAJRvSeSqjTEhCGBXPONlHTbHXJQlhjbUDhfuVvQ==",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Black Friday Hits $13.1B Online",
+   "points": [
+    "US online spend up 11% year-over-year",
+    "Physical store traffic fell up to 4.2%",
+    "Cyber Monday forecast at record $15.1B"
+   ],
+   "details": [
+    "Adobe Analytics reported US shoppers spent a record $13.1 billion online on Black Friday despite 3.8% annual inflation.",
+    "While Mastercard SpendingPulse showed total retail sales up 5.8%, store foot traffic trackers logged declines between 2.2% and 4.2%.",
+    "Adobe projects Cyber Monday will reach a record $15.1 billion, capping a $47.5 billion five-day holiday shopping weekend."
+   ],
+   "lines": [
+    {
+     "say": "U S shoppers spent a record thirteen point one billion dollars online on Black Friday, up eleven percent from last year according to Adobe Analytics.",
+     "show": "US shoppers spent a record $13.1 billion online on Black Friday, up 11% from last year according to Adobe Analytics."
+    },
+    {
+     "say": "Even as physical store traffic slipped up to four point two percent, Adobe forecasts a record fifteen point one billion dollars in Cyber Monday online spending today.",
+     "show": "Even as physical store traffic slipped up to 4.2%, Adobe forecasts a record $15.1 billion in Cyber Monday online spending today."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjN0C3eK1cpvxT-4QGVyzLskQtIAaDJ21H_-wI5Bcx1tyhjYaNMc5eLlCFq9GtpvVSZM2AyyasnmCb3ASvfqOgeP06qppjnDKJcM-fu4HHJ3rjik9iaSeG11NtmLVdR6QmTdcwtYolVXaBZeTTtsH9fIUWPLEgjH4nxJmul587NmC1tcL_kyciaJQQJM9WNYer9bWUNUAoDLn_E9wpGEOQRm4rt5gwJiirqq_i0IN1FD6dunei0H3vVT-_dK0LzrqaQvmJYg==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlpjVJToRXNnAlOYVp0lP7HtYLnjvIQpWNovDIcPypmeOvMp6cZKbOIHEMDV7PIKT01aqX67jl5wjQz66TnAus8YwPg1WRRLR55LUnIgP8mPv-SEwVIzO0elr7o-8c2vq7zS6knuNSh63yMt-98p6IShaWT5aZyE1G1XwVT1BydqM4HHrDseOfOU1A_jzaebSE6LZDDV_wTy3OaIXB3Im99g==",
+     "title": "Black Friday online spending tops estimates at $13.1B",
+     "site": "Seeking Alpha"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjN0C3eK1cpvxT-4QGVyzLskQtIAaDJ21H_-wI5Bcx1tyhjYaNMc5eLlCFq9GtpvVSZM2AyyasnmCb3ASvfqOgeP06qppjnDKJcM-fu4HHJ3rjik9iaSeG11NtmLVdR6QmTdcwtYolVXaBZeTTtsH9fIUWPLEgjH4nxJmul587NmC1tcL_kyciaJQQJM9WNYer9bWUNUAoDLn_E9wpGEOQRm4rt5gwJiirqq_i0IN1FD6dunei0H3vVT-_dK0LzrqaQvmJYg==",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Anthropic Delays Frontier AI Model",
+   "points": [
+    "Pretraining pushed six weeks to January",
+    "Over 100 staff shifted to AI safety work",
+    "14-day wait tested for self-improvement"
+   ],
+   "details": [
+    "CEO Dario Amodei announced on Monday that Anthropic is delaying pretraining of its next frontier model and pausing some releases to harden model weights and misuse classifiers.",
+    "The newly public firm fixed over 18,000 internal security issues and embedded independent evaluators from nonprofit METR.",
+    "Anthropic is piloting a two-week wait before new models can help build successors, while urging lawmakers to mandate 60-to-90-day statutory pauses."
+   ],
+   "lines": [
+    {
+     "say": "Anthropic announced Monday it is delaying pretraining on its next frontier A I model by at least six weeks until January to strengthen safety and weights security.",
+     "show": "Anthropic announced Monday it is delaying pretraining on its next frontier AI model by at least six weeks until January to strengthen safety and weights security."
+    },
+    {
+     "say": "Chief executive Dario Amodei shifted over one hundred staff to safety work and began testing a fourteen day wait before new models assist in building successors.",
+     "show": "CEO Dario Amodei shifted over 100 staff to safety work and began testing a 14-day wait before new models assist in building successors."
+    },
+    {
+     "say": "Amodei also called on lawmakers to enact federal safety floors and mandatory third party testing, sending Anthropic shares up roughly eight percent.",
+     "show": "Amodei also called on lawmakers to enact federal safety floors and mandatory third-party testing, sending Anthropic shares up roughly 8%."
+    }
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw0CfcsAmWHiPcO9Pyp9ckSx_aq5StAaxM0wDel4iYnmTKdkLWZ70zAfmnSFc7BcdwVUfnHxTUgZfLMsSB6JuHf0xwJPsqJNCjbJqS1xih9rXdK28gw9bK_wbFisERW-hHmMoLPx7DgPLUfCt6_nyhejIlHbLkt0Krln6wlJI8oxMRnXV15sQaBLKjesbF1d_PDeqbMbedTY3isBNSh89MGUpebqI-8Bc=",
+     "title": "Anthropic delays frontier AI model to focus on safety",
+     "site": "TechCrunch"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
+    "title": "Anthropic delays AI model release to focus on safer technology",
+    "site": "Al Jazeera",
+    "description": "Anthropic advocates for regulations allowing the US government to halt development of overly powerful AI models.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0da7698bde4-1796056937.jpg?resize=1920%2C1350",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: OpenAI Countersues Apple Over AI Gear",
+   "points": [
+    "Filing alleges stolen AI hardware plans",
+    "Claims Apple pressured shared suppliers",
+    "Apple calls suit a distraction from July case"
+   ],
+   "details": [
+    "OpenAI filed counterclaims in California federal court accusing Apple of obtaining confidential device blueprints by rehiring a former OpenAI engineer.",
+    "OpenAI also alleged Apple used coercive employment clauses and warned shared suppliers against collaborating on OpenAI hardware.",
+    "Apple, which originally sued OpenAI in July over alleged staff poaching and IP theft, denied the claims."
+   ],
+   "lines": [
+    {
+     "say": "OpenAI has countersued Apple in California federal court, accusing the iPhone maker of stealing confidential A I hardware blueprints through a rehired engineer.",
+     "show": "OpenAI has countersued Apple in California federal court, accusing the iPhone maker of stealing confidential AI hardware blueprints through a rehired engineer."
+    },
+    {
+     "say": "OpenAI also alleged Apple pressured shared suppliers not to work with it, while Apple dismissed the filing as a distraction from its July trade secrets lawsuit.",
+     "show": "OpenAI also alleged Apple pressured shared suppliers not to work with it, while Apple dismissed the filing as a distraction from its July trade-secrets lawsuit."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "site": "BBC News",
+    "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Q3 GDP Beats Forecasts at 2.2%",
+   "points": [
+    "Growth tops 1.5% consensus despite Sept dip",
+    "Ottawa adds $30M for East End Montreal",
+    "High-speed rail station reveal delayed"
+   ],
+   "details": [
+    "Statistics Canada reported Monday that third-quarter real GDP rose 2.2% annualized on strong public and residential investment, even as exports fell 0.6% and September output dipped 0.3%.",
+    "Industry Minister Mélanie Joly announced $30 million over two years to extend economic development funding in Montreal's East End.",
+    "Ottawa delayed announcing the first high-speed rail station location until January 2027, while Luxembourg confirmed signing a Canada-led global defence bank charter."
+   ],
+   "lines": [
+    {
+     "say": "Canada's economy grew two point two percent annualized in the third quarter, beating the one point five percent consensus on public and housing investment despite weaker exports.",
+     "show": "Canada's economy grew 2.2% annualized in Q3, beating the 1.5% consensus on public and housing investment despite weaker exports."
+    },
+    {
+     "say": "Separately, Ottawa added thirty million dollars for East End Montreal small businesses and pushed its high speed rail station announcement to January.",
+     "show": "Separately, Ottawa added $30 million for East End Montreal small businesses and pushed its high-speed rail station announcement to January."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7IlLbh-GAidDIhMqeQazVtCkeIlyITWJXbtBWF8F0ZyFuYKKN8dpPRs9rZviQXXKYsQ6Nw-dhltg41W-6rHxsx_3hX0nh5IAnfST2t4Jn9G72bGPQDurHQbwoI5fv9qYpT6g9HHnP3Qd6HFOeZnPWi7OsM_wClam9VOi2Ow==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzK17uo3avy3J_1WsVQi_yzw5lGFqumwFKYIdqiSKp3hYxUQ9P23GkEQPacP-2k9CbLvHjs8L6fAtDDoxpwij_YRtJFI0nUo9FKRK9MX6K8vthcpCEKmVBh1irAKW8z0BqIDzbH8_ZzWsepUyjtPaGW716asfafWRrzpGUDCL4-FE8pXs5jbjvQ4nNSAyyJLgAUTz_G8GOComLvz7D5XdJd-OgP0w4mJzTf3cfZF5syuV-_LcdgA07xymlvNBLyUtOGdlljdyjcuUkg2pK2xPKQBBiLWk846SCksJIeHHzLJeuo_TOsPmJO7Yh",
+     "title": "Government of Canada invests $30M in Montreal East End",
+     "site": "Canada Economic Development"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7IlLbh-GAidDIhMqeQazVtCkeIlyITWJXbtBWF8F0ZyFuYKKN8dpPRs9rZviQXXKYsQ6Nw-dhltg41W-6rHxsx_3hX0nh5IAnfST2t4Jn9G72bGPQDurHQbwoI5fv9qYpT6g9HHnP3Qd6HFOeZnPWi7OsM_wClam9VOi2Ow==",
+    "title": "The Daily — Gross domestic product, income and expenditure, third quarter 2026",
+    "site": "vertexaisearch.cloud.google.com",
+    "description": "Real gross domestic product rose 0.5% in the third quarter, led by higher final domestic demand, primarily investment in non-residential and residential structures and household spending.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Nvidia CEO Faces Congress Grilling",
+   "points": [
+    "Jensen Huang questioned on China chips",
+    "Congress faces Dec. 11 shutdown deadline",
+    "LA sees 100+ aftershocks and storm alert"
+   ],
+   "details": [
+    "Reinstated Nvidia CEO Jensen Huang faces closed-door House questioning Tuesday and a public Senate Banking hearing Thursday over chip smuggling and an affair with a suspected Chinese intelligence asset.",
+    "Lawmakers returned Monday with 11 days to avert a federal government shutdown amid disputes over defense and Iran-war funding.",
+    "More than 100 aftershocks followed Los Angeles earthquakes as residents received evacuation warnings ahead of a winter storm."
+   ],
+   "lines": [
+    {
+     "say": "Nvidia chief executive Jensen Huang faces closed door House questioning Tuesday and a Senate hearing Thursday over China chip smuggling allegations and compliance oversight.",
+     "show": "Nvidia CEO Jensen Huang faces closed-door House questioning Tuesday and a Senate hearing Thursday over China chip smuggling allegations and compliance oversight."
+    },
+    {
+     "say": "Meanwhile, Congress returned with eleven days before a December eleventh shutdown deadline, and Los Angeles faced winter storm evacuation alerts after over one hundred earthquake aftershocks.",
+     "show": "Meanwhile, Congress returned with 11 days before a Dec. 11 shutdown deadline, and Los Angeles faced winter storm evacuation alerts after over 100 earthquake aftershocks."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+     "title": "Congress has 2 weeks to avoid shutdown",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+     "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "site": "BBC News",
+    "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: BOJ Signals December Rate Hike",
+   "points": [
+    "Ueda warns weak yen risks inflation overshoot",
+    "Oct factory output drops 1.6%; retail up 3.6%",
+    "Top power firm JERA discloses cyber breach"
+   ],
+   "details": [
+    "Bank of Japan Governor Kazuo Ueda told Nagoya business leaders Monday that policymakers will weigh a rate decision in December as the yen nears 160 per dollar.",
+    "October industrial production unexpectedly fell 1.6% month-on-month on weaker chip gear, though retail sales climbed 3.6% from a year earlier.",
+    "Japan's largest power generator JERA reported a cyber intrusion on Monday amid a 138% surge in national cyber incidents, saying power supply remains unaffected."
+   ],
+   "lines": [
+    {
+     "say": "Bank of Japan Governor Kazuo Ueda signaled Monday that policymakers will weigh a rate hike in December, warning that yen weakness near one hundred sixty risks stoking inflation.",
+     "show": "Bank of Japan Governor Kazuo Ueda signaled Monday that policymakers will weigh a rate hike in December, warning that yen weakness near 160 risks stoking inflation."
+    },
+    {
+     "say": "October factory output unexpectedly fell one point six percent while retail sales rose three point six percent, and top power producer JERA disclosed a cyber intrusion.",
+     "show": "October factory output unexpectedly fell 1.6% while retail sales rose 3.6%, and top power producer JERA disclosed a cyber intrusion."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFonr8sFmH6YNmiNKEmQ5e1WepOixgwQaQ_XTmt1MxsQYMpsclfIhi7hakWUP8diSqjgzsqC3lpuRtgIanUqmAbQqLQ_BzatUuxhLjgNq7e-ppF6oBF4-zlsoYs2y5gfdM6lTLeu_-E2D5fPVSm8ZQ0ZJ4eyQoLHpWTnB4R20xRrHIwdblHH8l-fuM=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjDwh7-Yijsc5RR0JsTrhQfTx7c51QD4KQUKjclaEtxsAaKYn1RaQT8ABKMlfDQ1OMuq5m6y05gQkZjVAQc8NZkWBQ1Po4CJlZd79OFLlHJ9wwzzQqHMpXG3jpLeojhVJhdL-VXJm6lgwn1cMlaFwam2qWteZ2naA4tIzZmue_khTj8HwklWPdFH3UMNxRU8o5Zaxlu2TYUq5YLkhIr1lQZALAVUFDzB0JqsK7X01sMNZevnB7umoE",
+     "title": "Japan October factory output falls, retail sales beat",
+     "site": "Investing.com"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDoLiElz6X5FQiqEY4oysVW7mzuMIvfx6KiSWLXzGi4gKVuIkrTBtciPjCWUWlQwpA1IO6VJ2sop2LDQz6ZWJrRITJ_2pCjvJJFyXcDJS6l5JVpLFNlt9OVpsZqCBZs0Ak5mG0EpVTntHM",
+     "title": "Japan power giant JERA discloses cyberattack",
+     "site": "The Record"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFonr8sFmH6YNmiNKEmQ5e1WepOixgwQaQ_XTmt1MxsQYMpsclfIhi7hakWUP8diSqjgzsqC3lpuRtgIanUqmAbQqLQ_BzatUuxhLjgNq7e-ppF6oBF4-zlsoYs2y5gfdM6lTLeu_-E2D5fPVSm8ZQ0ZJ4eyQoLHpWTnB4R20xRrHIwdblHH8l-fuM=",
+    "title": "Speech by BOJ’s Ueda reinforces December rate hike bets",
+    "site": "The Japan Times",
+    "description": "The Bank of Japan governor was speaking to local business leaders in Nagoya ahead of the central bank’s Dec. 17-18 meeting.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576626.jpg?v=3.1",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: DWP Attack Confirmed AI-Enabled",
+   "points": [
+    "PM Burnham confirms AI role; 600 staff added",
+    "Healey to urge fixing bills before Jan cap hike",
+    "East Midlands Rail nationalized in May 2027"
+   ],
+   "details": [
+    "Prime Minister Andy Burnham told MPs on Monday that the attack disrupting pensions and benefits portals was AI-enabled, prompting a cross-government cyber review.",
+    "Chancellor John Healey plans to advise households to consider fixed tariffs ahead of January's 26% Ofgem energy price cap increase.",
+    "East Midlands Railway will enter public ownership on May 30, 2027, while Edinburgh Airport resumed flights after an EasyJet aircraft incident."
+   ],
+   "lines": [
+    {
+     "say": "Prime Minister Andy Burnham told M P s Monday that the cyberattack disrupting the Department for Work and Pensions was A I enabled, prompting a cross government review.",
+     "show": "Prime Minister Andy Burnham told MPs Monday that the cyberattack disrupting the Department for Work and Pensions was AI-enabled, prompting a cross-government review."
+    },
+    {
+     "say": "Meanwhile, Chancellor John Healey will urge households to consider fixing energy tariffs before January's twenty six percent cap jump, and East Midlands Railway enters public ownership in May.",
+     "show": "Meanwhile, Chancellor John Healey will urge households to consider fixing energy tariffs before January's 26% cap jump, and East Midlands Railway enters public ownership in May."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+     "title": "East Midlands Railway to enter public ownership in May",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "title": "DWP cyber attack likely carried out using AI, says Burnham",
+    "site": "BBC News",
+    "description": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Factory Activity Contracts Again",
+   "points": [
+    "Nov manufacturing PMI inches to 49.4",
+    "State 'national team' pledges stock support",
+    "Goldman sees 4.5% China growth in 2027"
+   ],
+   "details": [
+    "Official figures Monday showed factory activity contracted for a second consecutive month as weak domestic demand weighed on non-tech sectors, though high-tech manufacturing stayed at 50.9.",
+    "Mainland stocks rallied after Beijing's State Council pledged a larger stabilizing role for state-backed funds and Central Huijin Investment.",
+    "Goldman Sachs projected 4.5% GDP growth in 2027, citing US-China friction and potential slowdowns in AI capital spending."
+   ],
+   "lines": [
+    {
+     "say": "China's official manufacturing purchasing managers index edged up to forty nine point four in November, marking a second straight month of contraction despite resilient high tech output.",
+     "show": "China's official manufacturing PMI edged up to 49.4 in November, marking a second straight month of contraction despite resilient high-tech output."
+    },
+    {
+     "say": "Mainland shares rallied after Beijing pledged stronger state fund support for markets, as Goldman Sachs forecast four point five percent Chinese growth next year.",
+     "show": "Mainland shares rallied after Beijing pledged stronger state fund support for markets, as Goldman Sachs forecast 4.5% Chinese growth next year."
+    }
+   ],
+   "url": "https://www.thejakartapost.com/business/2026/11/30/china-sees-second-month-of-contraction-in-factory-activity",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjW88NQ1yl4vnVCjpqKQvAu3MRQKbqT-hAfNy_HNs90Cq2QbQ5JLhnlFJjwME8rkv-j6d9uCd6xAsYfmB3vwr5hBk5uUHs-7nXSdFg5HLGO4pVCisTLzdRWg7HaIYHqutPdOG3_lO04SbH6BBRyKW54kmxs4HDLisHAcxyz1GDI5rEmZob3NDFaUm-d5p3JqLpXFYBdKv78gtuSfJrBwQ=",
+     "title": "China rallies on state support pledge",
+     "site": "Business Insider"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfFHA3PChGXllCfP_SfPqLZ1F8xWcQaB3hUcf9EGEZZ5jXw57HZ5zMNckWm1a-kx2HT7UrXGu_ARpD2yW_XScduoeEYHFl3bmu5WQL2h4RuY5uqGXaTZdllct8B2gaV2AQkAbNpiGZPgUd5zX6HkPFNKl1CuEmVBBCSfcQFf-xSL7lU6lEO3-ZIZj-X6hbesFuseSwTmb7gSmnYCT8aosa1DQ2o4A8FMc_lTudYgQ=",
+     "title": "Goldman projects 4.5% China growth in 2027",
+     "site": "Caixin Global"
+    }
+   ],
+   "link": {
+    "url": "https://www.thejakartapost.com/business/2026/11/30/china-sees-second-month-of-contraction-in-factory-activity",
+    "title": "China sees second month of contraction in factory activity - Economy - The Jakarta Post",
+    "site": "The Jakarta Post",
+    "description": "China's National Bureau of Statistics on Monday emphasized the uptick from October, saying it was fueled by a healthy technology sector, which has been buoyed by booming demand for artificial intel...",
+    "image": "https://img.jakpost.net/c/2026/11/30/2026_11_30_182089_1796015219._large.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Court Rejects Sarkozy Appeal",
+   "points": [
+    "France: 5-year Libya-case sentence upheld",
+    "France: MEP Rima Hassan gets suspended term",
+    "Balkans: Dozens hurt in Albania protests"
+   ],
+   "details": [
+    "A Paris appeals court upheld former President Nicolas Sarkozy's criminal conspiracy conviction and five-year sentence in the 2007 Libya campaign financing case, though he remains free pending Supreme Court review.",
+    "Separately, a Paris court handed French-Palestinian MEP Rima Hassan a six-month suspended sentence for glorifying terrorism over a deleted social media post.",
+    "In Albania, two days of anti-government protests in Tirana turned violent over the weekend as police fired tear gas and water cannons, injuring dozens."
+   ],
+   "lines": [
+    {
+     "say": "In France, an appeals court upheld former President Nicolas Sarkozy's five year sentence over Libyan campaign financing, while MEP Rima Hassan received a suspended sentence over a terrorism post.",
+     "show": "In France, an appeals court upheld former President Nicolas Sarkozy's five-year sentence over Libyan campaign financing, while MEP Rima Hassan received a suspended sentence over a terrorism post."
+    },
+    {
+     "say": "In the Balkans, weekend anti government protests in Albania's capital Tirana turned violent, leaving dozens injured after police deployed tear gas and water cannons.",
+     "show": "In the Balkans, weekend anti-government protests in Albania's capital Tirana turned violent, leaving dozens injured after police deployed tear gas and water cannons."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+     "title": "French court finds MEP Rima Hassan guilty of glorifying 'terrorism'",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBgA4QKCvPLPsrscaKiAw66iT4a6x7jL3JYpZtGwrjYUNksLUFpD_PhgSK7GgIVFJkZfGgTdr9Aro-2C_yNYCMSTCBWSMnS-fHhQd_7ZxQpu_P4w3kQuewCBRb7kWYzGfnrSoRSvQbsyBbgtFiWknyRhwjqUQWUt6WPH1smQXfV_Si5slebr_An3UWWx9dSc0MixcZPfRNnw==",
+     "title": "Violent protests rock Albania's capital",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+    "title": "Nicolas Sarkozy: Court rejects appeal against conviction in Libya campaign financing case",
+    "site": "BBC News",
+    "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Lebanon Arrest",
+   "points": [
+    "Levant: Syrian ex-general held on warrant",
+    "Israel: Coalition talks with Eisenkot stall",
+    "North Africa: Libya recalls envoy from Kyiv"
+   ],
+   "details": [
+    "Lebanese security forces arrested former Syrian Maj. Gen. Bassam al-Hassan on Monday on a French Interpol warrant linked to the 2013 Damascus chemical weapons attacks.",
+    "Negotiations between Israeli caretaker PM Benjamin Netanyahu and Gadi Eisenkot collapsed Sunday without a unity deal, as UNRWA urged a policy reset under a future government.",
+    "Libya's Tripoli government recalled its ambassador to Ukraine over a recent Ukrainian maritime strike inside Benghazi port."
+   ],
+   "lines": [
+    {
+     "say": "Lebanon arrested former Syrian general Bassam al Hassan on Monday on a French Interpol warrant over the twenty thirteen chemical weapons attacks near Damascus.",
+     "show": "Lebanon arrested former Syrian general Bassam al-Hassan on Monday on a French Interpol warrant over the 2013 chemical weapons attacks near Damascus."
+    },
+    {
+     "say": "In Israel, unity government talks between Benjamin Netanyahu and Gadi Eisenkot collapsed without agreement, while Libya recalled its ambassador from Ukraine over a port strike.",
+     "show": "In Israel, unity government talks between Benjamin Netanyahu and Gadi Eisenkot collapsed without agreement, while Libya recalled its ambassador from Ukraine over a port strike."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+     "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+     "site": "NPR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOWTbBqqZEM1jIK2W2ptcSrI6db_oEScRWaXpYMDAylIaJ1mOQahxO9ImHSc0U6dgwHN0Nt7UUH4sXEFsw3Var0LhOLek8Z3JucjLXn3bwy3NT4lvzvFNX9a2LLRh-K3LIAdi-oLAKfozf9nuKxKLY2m03dVRr79A3VH720Ptfp4s7VClYzim9HRsmafPWVkjv1r2878_-0ag4XMC4VTMRkABcVkNREMWuiFUSvCmoqQbKaJbzRxeuGYoE_xqNxZGkwhG-OALWvSFKq1XNEcAbJ_w3Fw==",
+     "title": "Libya recalls ambassador to Ukraine over Benghazi strike",
+     "site": "Euromaidan Press"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "title": "Lebanon arrests Syria ex-general Bassam al-Hassan",
+    "site": "BBC News",
+    "description": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: DRC Halts Cobalt",
+   "points": [
+    "Central Africa: Congo bans cobalt exports",
+    "East Africa: Over 383,000 fled in Kordofan",
+    "West Africa: Senegal eyes budget by decree"
+   ],
+   "details": [
+    "Starting Monday, the DR Congo—which mines about three-quarters of global cobalt—suspended all exports to prop up prices, as 27 Kolwezi residents sue a Chinese-owned mine over toxic pollution.",
+    "Humanitarian monitors report more than 383,000 people displaced across Sudan's Kordofan region and over 257,000 in Blue Nile state this year.",
+    "Senegalese President Bassirou Diomaye Faye indicated he is preparing to enact the 2027 budget by decree amid a standoff with lawmakers."
+   ],
+   "lines": [
+    {
+     "say": "The Democratic Republic of Congo suspended all cobalt exports starting Monday to curb global oversupply, as twenty seven Kolwezi residents sue over alleged mine pollution.",
+     "show": "The Democratic Republic of Congo suspended all cobalt exports starting Monday to curb global oversupply, as 27 Kolwezi residents sue over alleged mine pollution."
+    },
+    {
+     "say": "Elsewhere, displacement in Sudan's Kordofan region topped three hundred eighty three thousand, and Senegal's president moved toward enacting the twenty twenty seven budget by decree.",
+     "show": "Elsewhere, displacement in Sudan's Kordofan region topped 383,000, and Senegal's president moved toward enacting the 2027 budget by decree."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9_YsA0eKvcXghxMiFigJrVGfPYSx4-JmnC_LVbW9KTIRFe0p8nx64Jw_6otYiV-Uujy-gGg0uXKFNFBMJnla-bSWlQAS-lcbZ0nkKTqkQvId4oYVFVmgH20_6wvgsv0Fb9kMoIgvEls_sU0mNlRVm3PpCc64EubAvvA==",
+     "title": "DR Congo suspends cobalt exports indefinitely",
+     "site": "AP"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrfKLPhJIfFsma87uX4wjNgQv1xNjGSS3TRRkm9EogftESo-9BN4R0YmQul9aHx2om2KeWe0Gr7k_pAddJYVX0jz8Tlou0hJhO-5DyWG-OZYKqDMyrf3uqqr1Hc7izP4ZITf-5Y_Jikdz6ClINFf33U3nx8HeKlWBDT9r5Mvy1gNUml02F8-VRR0j9_iusZXPgFSe8GMOQEP1JKhy6G3jpG6-KExoSZ3jEwqVDJDZZ6ITCiykjf_kYs87KRtGrQW_-0sg51Uq1NugslpefDm3u-Cgjx-e89w==",
+     "title": "Senegal president prepares to enact 2027 budget by decree",
+     "site": "Financial Afrik"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+    "title": "Communities say race for Congo's cobalt is poisoning their lives",
+    "site": "NPR",
+    "description": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: India Map Overhaul",
+   "points": [
+    "India: Bills expand Parliament up to 850 seats",
+    "Pakistan confirms troop deployment to Riyadh",
+    "Islamabad challenges Netflix over content"
+   ],
+   "details": [
+    "Prime Minister Narendra Modi's government introduced bills Monday to expand Lok Sabha seats by 50% and reserve one-third for women, sparking opposition protests.",
+    "Pakistan confirmed deploying soldiers to Saudi Arabia under the August Mecca defense pact, which Iran said would not widen regional rifts.",
+    "Pakistan's telecom regulator urged Netflix to suspend Indian programming after India blocked a Pakistani original series."
+   ],
+   "lines": [
+    {
+     "say": "India's government introduced legislation Monday to expand parliamentary seats by fifty percent to up to eight hundred fifty and reserve a third for women, drawing opposition protests.",
+     "show": "India's government introduced legislation Monday to expand parliamentary seats by 50% to up to 850 and reserve a third for women, drawing opposition protests."
+    },
+    {
+     "say": "Next door, Pakistan confirmed deploying troops to Saudi Arabia under a mutual defense pact and demanded Netflix pull Indian content over a streaming dispute.",
+     "show": "Next door, Pakistan confirmed deploying troops to Saudi Arabia under a mutual defense pact and demanded Netflix pull Indian content over a streaming dispute."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
+     "title": "Pakistan and India tussle over Netflix programming",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmHjg5rWFiEb8AN3UQIbGQToFQL9NGCZg8OnurcIe9bjRF1vsh0jbzGh4iiWV3yhlre6vqwfOZDfUTQB_cSmen75-2OfFFFdOgJanIeUpKrcETU2RZfTdphzCkzVY8ihmRNYm13FkKcgA0joRpUjmiuD48i0rU0wMuVNuGK0kaBPxjNtbMPJZ3h_T-n733E-8OfjeFSLDHK7s0XnbLlyGmpyPRqNQL43zqBE1w",
+     "title": "Pakistan deploys troops to Saudi Arabia under defense pact",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+    "title": "Delimitation bill: Narendra Modi revives bill to expand parliament and redraw India's electoral map",
+    "site": "BBC News",
+    "description": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Prabowo Plot; Duterte Trial",
+   "points": [
+    "Indonesia: Prabowo accuses ex-police chief",
+    "Philippines: Duterte pleads not guilty at ICC",
+    "South Korea weighs expanding $8.1B fund"
+   ],
+   "details": [
+    "President Prabowo Subianto accused sacked police chief Listyo Sigit Prabowo of an assassination and treason plot without public evidence, as an ethics panel ordered his dismissal.",
+    "Former Philippine President Rodrigo Duterte, 81, pleaded not guilty to crimes against humanity as his ICC 'drug war' trial opened in The Hague.",
+    "South Korean financial regulators met Monday with bank executives on expanding the country's $8.1 billion stock stabilization fund."
+   ],
+   "lines": [
+    {
+     "say": "Indonesian President Prabowo Subianto accused his sacked former police chief of a treason and assassination plot, as an ethics panel ordered the officer's dismissal.",
+     "show": "Indonesian President Prabowo Subianto accused his sacked former police chief of a treason and assassination plot, as an ethics panel ordered the officer's dismissal."
+    },
+    {
+     "say": "In The Hague, former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity at the opening of his drug war trial, while South Korea weighed expanding its market fund.",
+     "show": "In The Hague, former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity at the opening of his drug-war trial, while South Korea weighed expanding its market fund."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+     "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+     "site": "NPR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-06S6KkxvNHUbUdkpfo4QaPwA5tzReYOseb7OmmyVoRjHoMWaPHD7SasvnPip2tlUYmLEHhn4aLo3cAo0JFnnQCOTxPhwSWqnrLDux6hHqB-H3sOilKTs5-XvfrAnVZ0W7cV9CT5b1Os1_4PLeL3J_sqOoq93Yr5nSi7_-jz5Sg==",
+     "title": "South Korea plans expansion of $8.1B market stabilization fund",
+     "site": "City AM"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+    "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+    "site": "NPR",
+    "description": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x3923+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Bolivia Strike",
+   "points": [
+    "Andes: Bolivia deploys army over fuel strike",
+    "Southern Cone: Lula-Milei summit meeting nixed",
+    "Venezuela: Ford keeps assembly plant closed"
+   ],
+   "details": [
+    "Bolivia ordered nationwide military deployments Monday as transport unions struck and blocked roads over a 14.6% diesel price hike.",
+    "Brazil ruled out a bilateral Lula-Milei meeting at next week's Mercosur summit in Montevideo after withdrawing its ambassador from Argentina.",
+    "Ford told Bloomberg it will supply Venezuela's recovering auto market via imports rather than reopening its shuttered local factory."
+   ],
+   "lines": [
+    {
+     "say": "Bolivia deployed the armed forces nationwide Monday after transport unions launched an indefinite strike and blocked highways over a fourteen point six percent diesel price hike.",
+     "show": "Bolivia deployed the armed forces nationwide Monday after transport unions launched an indefinite strike and blocked highways over a 14.6% diesel price hike."
+    },
+    {
+     "say": "Elsewhere, Brazil ruled out a Lula Milei meeting before next week's Mercosur summit, and Ford said it will serve Venezuela through imports rather than reopen its plant.",
+     "show": "Elsewhere, Brazil ruled out a Lula-Milei meeting before next week's Mercosur summit, and Ford said it will serve Venezuela through imports rather than reopen its plant."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDkURANveXO8oCHDXHJYXrnxHo9NSqRh3A9OTKd8bzf8vfSqEfgsQHVo6vkwatjB0RvqI2XqD41gBLPbp16jLJe51Atrv_ptGnTfkKlyN7z1xfFctmWALt9BdfRKYyAStJCgGM4N3e-dU=",
+     "title": "Brazil rules out Lula-Milei meeting ahead of Mercosur summit",
+     "site": "teleSUR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOtqpWx-yToxzKs_tLZTPOuQtclwIEbYWMhP1q_WK4_kidCSZlS_VXH4QSVs_iB3Wkvanc2QyLR-X2y_6mlaD2dLPsuUFAc5OcPe7-UNYbQR0wE7g13qgD3zdXJ3UoUDg0M36V6iYAjQE8-sCwhKSf60t6LubSXKBOFuXxM4SI3rj9M7uspunuadupFZ4ZyfKP1rNG5yvzrXHFmyencoHjP9NjY6DgJ6MA5_YEezIHdBvN",
+     "title": "Ford rules out reopening Venezuela plant",
+     "site": "Investing.com"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+    "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+    "site": "Al Jazeera",
+    "description": "Bolivia's ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dac0e-1796058126.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine Strikes & Baltic Leader",
+   "points": [
+    "Russian strikes kill 5 Sunday, hurt 5 overnight",
+    "Moscow claims 1,000+ Ukrainian drones downed",
+    "Russian ship Baltic Leader sunk off Egypt"
+   ],
+   "details": [
+    "Ukrainian authorities said Sunday strikes killed civilians across Vinnytsia, Zaporizhzhia, and Odesa, while overnight strikes wounded five more including two children.",
+    "Russia's Defense Ministry claimed without independent confirmation that air defenses downed over 1,000 Ukrainian drones across two nights.",
+    "Reuters reported Monday the Russian vessel Baltic Leader is presumed sunk off Egypt after small-craft drone attack indications, as Germany and Italy cautioned Kyiv on widening sea strikes."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Ukrainian officials say Russian strikes killed five civilians Sunday and wounded five overnight in Zaporizhzhia, while Moscow claims over one thousand drones downed.",
+     "show": "Now to part two: war and conflict. Ukrainian officials say Russian strikes killed five civilians Sunday and wounded five overnight in Zaporizhzhia, while Moscow claims over 1,000 drones downed."
+    },
+    {
+     "say": "Meanwhile, Reuters reported the Russian cargo ship Baltic Leader likely sank off Egypt after suspected drone activity, prompting Germany and Italy to caution Kyiv against widening maritime strikes.",
+     "show": "Meanwhile, Reuters reported the Russian cargo ship Baltic Leader likely sank off Egypt after suspected drone activity, prompting Germany and Italy to caution Kyiv against widening maritime strikes."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6KwO_KvcyXG1-7Xiw89zFYKqfe0thiJL9Bxtaf-sKnDu4TxESPPku9nNZ8G4v3hvCYH1K5kBilMndUZdRi2qWMatbn3xbUTtUEAGTiPDUjqPhK5LTZSAo3f-NLddyEn46Kc6AIEyRcXRQc8QRrr4SgT_hkhJnRMB-uyU7v573LYs89JRQPG6GX0AomsKITvz9jN5_zIRF13Q3OV9uNCFT",
+     "title": "Russian vessel Baltic Leader presumed sunk off Egypt",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+    "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+    "site": "Al Jazeera",
+    "description": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hormuz Sea Mines & Gulf Strikes",
+   "points": [
+    "CENTCOM destroys IRGC mine-laying drone boat",
+    "Kuwait says 4 hurt in drone strike; Saudis intercept",
+    "Israeli strikes hit southern Lebanon"
+   ],
+   "details": [
+    "US Central Command destroyed an Iranian Revolutionary Guard unmanned vessel attempting to lay mines in the Strait of Hormuz on Sunday as ship transits fell to nine, while unverified Iranian claims said three tankers caught fire.",
+    "Kuwait reported four injured in an Iranian drone strike on a vital site, and Saudi air defenses intercepted three cruise missiles and a drone as Houthis floated a seven-point ceasefire plan.",
+    "Israeli airstrikes hit southern Lebanon and drones buzzed Beirut on Monday amid ceasefire breaches."
+   ],
+   "lines": [
+    {
+     "say": "U S Central Command destroyed an Iranian Revolutionary Guard drone boat laying mines in the Strait of Hormuz Sunday, where daily commercial transits have dropped to nine.",
+     "show": "US Central Command destroyed an Iranian Revolutionary Guard drone boat laying mines in the Strait of Hormuz Sunday, where daily commercial transits have dropped to nine."
+    },
+    {
+     "say": "Kuwait reported four wounded in an Iranian drone strike, Saudi defenses intercepted three cruise missiles, and Israeli airstrikes hit southern Lebanon despite a fragile truce.",
+     "show": "Kuwait reported four wounded in an Iranian drone strike, Saudi defenses intercepted three cruise missiles, and Israeli airstrikes hit southern Lebanon despite a fragile truce."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3whdqjifDD5MOoNOa9tx10xk9PlYGk2oYiB30eFZuxiUdKdwOcL21yp28hOqG6EYjs_0uXAobWt4e3ptv_z3DcYn2VzaVMbiOU_H-Zv1XWBBkuaYCLD-fgbjoqwOlJNfZffK_vefwWNfUbT1D1_G45SmcrkeoeQSA3eSzW2b3oAdI35i1BKBpTIRcwLhZbakb8g==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdlRO90RpZ9J6ULC2w7SetVBhAPurNCrlyRSmQqbuYazQSn-G8njaeddi9Loh39UpORs4msmrlkz_nWZt5BFPO4cjCHafWInfTxEYZmmUo8Z-KMdgaBy95Caae-dZPFGm8eH3zuRQOQT6MEmgOhZjMD6dD1SvIUdhSHIXmW_xEjk7lsOI9GpC3DcOhR8qmGlmslplbFOfcVfbp24XsqvM1uD-nrfcb_Nw1F-D6kDw6FS4_83A=",
+     "title": "Strait of Hormuz transits drop to nine",
+     "site": "Al Arabiya"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIECfyQFHHgAJ9CulthEtVqhgl62SWgpCyjv3LHi2wI8K378Nu4V4pZtnSnYHHlRhptnjv2MbBN7-WK5A_nLYNIemFZvV2mSJhmUpYrUreNK4li27o4-zL_nxX-gTZTlxpJDbOkusU0IDYzuAildr4O7nYMU_R2SHjXoeIGt2l612wiJq77fgglR9X5NDI7oPd2urPq2ewUUVyadTb7XvlbbslbI5UX7nhogSrJ_KHEC4yq4QmaZHmguQyzCGjUt2qU0R4UEst-EmWsQ==",
+     "title": "Saudi air defenses intercept cruise missiles and drone",
+     "site": "Gulf News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3whdqjifDD5MOoNOa9tx10xk9PlYGk2oYiB30eFZuxiUdKdwOcL21yp28hOqG6EYjs_0uXAobWt4e3ptv_z3DcYn2VzaVMbiOU_H-Zv1XWBBkuaYCLD-fgbjoqwOlJNfZffK_vefwWNfUbT1D1_G45SmcrkeoeQSA3eSzW2b3oAdI35i1BKBpTIRcwLhZbakb8g==",
+    "title": "CENTCOM takes out minelaying Iranian USV in Strait of Hormuz",
+    "site": "Marine Log",
+    "description": "Helping Maritime Professionals Make Informed Decisions",
+    "image": "https://www.marinelog.com/wp-content/uploads/2026/06/231026-M-LM779-001.jpg",
+    "icon": "https://www.marinelog.com/wp-content/themes/marinelog/images/favicons/apple-touch-icon-iphone_57.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Sudan Strikes & DRC M23 Surge",
+   "points": [
+    "14 civilians killed in West Kordofan strikes",
+    "SAF claims 150 RSF vehicles destroyed in week",
+    "Rebranded M23 forces escalate east DRC attacks"
+   ],
+   "details": [
+    "Two Sunday drone strikes allegedly carried out by Sudan's military killed 14 civilians in West Kordofan, while militia attacks burned four villages in East Darfur.",
+    "Sudan's army claimed without independent verification to have destroyed around 150 Rapid Support Forces vehicles across three regions over the past week.",
+    "In eastern Democratic Republic of Congo, rebranded M23 fighters have launched a fresh wave of attacks despite regional peace efforts."
+   ],
+   "lines": [
+    {
+     "say": "In Sudan, alleged military drone strikes killed fourteen civilians in West Kordofan on Sunday, while militia raids burned four villages in East Darfur.",
+     "show": "In Sudan, alleged military drone strikes killed 14 civilians in West Kordofan on Sunday, while militia raids burned four villages in East Darfur."
+    },
+    {
+     "say": "Sudan's army also made unverified claims of destroying one hundred fifty rival vehicles, as rebranded M twenty three rebels stepped up attacks in eastern Congo.",
+     "show": "Sudan's army also made unverified claims of destroying 150 rival vehicles, as rebranded M23 rebels stepped up attacks in eastern Congo."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENAAHIkPJaAkzfyVcIVYRYdIbzHO-YXVGD29A23bVMIExscSgtHJsyiVCUiL-DFqzhSgfvF76nJXDUqwzRPjjuirE51Fs6dgorlLda5WgAI20q4a01CtFtFC1kXUT94blJm6-5RGJHjYR_g-RnzJPhy_qJZhF1n_EknoOU5r7s0btn3vFu9xIv3A==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEvmN2dviAZ0OPwe6Ym2DpcvKseHwz4j6n4a9OARNUH-VloBqbsm-IY6r6yNvlriYYFo_JPS-NP4b3XO9WukoyjpqhHSd7Xuxg9-QyP6WlVhgDZpzoDg==",
+     "title": "Rebranded M23 unleashes new violence in eastern DRC",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENAAHIkPJaAkzfyVcIVYRYdIbzHO-YXVGD29A23bVMIExscSgtHJsyiVCUiL-DFqzhSgfvF76nJXDUqwzRPjjuirE51Fs6dgorlLda5WgAI20q4a01CtFtFC1kXUT94blJm6-5RGJHjYR_g-RnzJPhy_qJZhF1n_EknoOU5r7s0btn3vFu9xIv3A==",
+    "title": "EEPA reports on ethnic violence kills dozens in East Darfur",
+    "site": "IDN-InDepthNews",
+    "description": "BRUSSELS | 30 November 2026 (IDN | EEPA) — The following are the situation reports on the situation in Sudan, the situation in Ethiopia, the regional and international situation, ethnic violence ki...",
+    "image": "https://indepthnews.net/wp-content/uploads/2026/11/Situation-report-1-300x187.jpg",
+    "icon": "https://indepthnews.net/wp-content/uploads/2023/07/cropped-favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: UK AI Breach & Czech Portal Outage",
+   "points": [
+    "NCSC sees spike in AI-assisted UK attacks",
+    "Czechia keeps digital ID app offline 2nd day",
+    "'Gothic Panda' claim unconfirmed by Prague"
+   ],
+   "details": [
+    "UK officials noted the National Cyber Security Centre logged more AI-assisted attacks in November than in the prior six months combined following the DWP breach.",
+    "Czechia kept its Citizen Portal and eDoklady digital ID app shut down Monday after Sunday's breach, though early checks found no data leak.",
+    "Hackers defaced Czech portals with a Gothic Panda Enterprises message linked to Chinese APT3, though Czech authorities say attribution remains unverified."
+   ],
+   "lines": [
+    {
+     "say": "British cyber officials warned November saw more A I assisted attacks than the previous six months combined, following the confirmed breach at the pensions ministry.",
+     "show": "British cyber officials warned November saw more AI-assisted attacks than the previous six months combined, following the confirmed breach at the pensions ministry."
+    },
+    {
+     "say": "Meanwhile, Czechia kept its Citizen Portal and digital I D app offline for a second day Monday after a breach carrying an unconfirmed Gothic Panda defacement.",
+     "show": "Meanwhile, Czechia kept its Citizen Portal and digital ID app offline for a second day Monday after a breach carrying an unconfirmed Gothic Panda defacement."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECk8QkK_HGmM-kY1FVN0sGUauynxkh9hpMOx_HPA64paVhN9cmyYS8TaownMCT7q7rQ4dorLmwbCR5DLWQO2fMExnToWecf0LufL8_K4xPfSVyztJdYkU0L37OhB2g5dAWQP7-VXc8y1wlDBygLmeDzL8rsWlSuyt49XwQKri2Dx2YKjNJVygT6mojZUuRVee1Q_gHzPmQQQIvWbl1",
+     "title": "Czechia digital portals offline after cyberattack",
+     "site": "Radio Prague"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "title": "DWP cyber attack likely carried out using AI, says Burnham",
+    "site": "BBC News",
+    "description": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: easyDNS Breach & CyberStrikeAI",
+   "points": [
+    "easyDNS AWS keys misused; mail hashes leaked",
+    "ThreatBook pulls open-source CyberStrikeAI",
+    "Weight2Shell and RabbitMQ flaws disclosed"
+   ],
+   "details": [
+    "Canadian DNS firm easyDNS disclosed that attackers breached its AWS account, exposing about 600 customer Route 53 keys—with misuse reported—and email password hashes.",
+    "China's ThreatBook permanently removed the open-source version of its agentic pentesting tool CyberStrikeAI from GitHub after hackers used it to automate attacks.",
+    "Researchers also flagged Weight2Shell hardware-triggered AI backdoors and a critical RabbitMQ OAuth2 flaw alongside three new CISA exploited vulnerabilities."
+   ],
+   "lines": [
+    {
+     "say": "Canadian provider easyDNS disclosed an A W S breach exposing customer cloud keys with reported misuse, while China's ThreatBook pulled its open source CyberStrikeAI tool after hacker abuse.",
+     "show": "Canadian provider easyDNS disclosed an AWS breach exposing customer cloud keys with reported misuse, while China's ThreatBook pulled its open-source CyberStrikeAI tool after hacker abuse."
+    },
+    {
+     "say": "Security researchers also disclosed Weight two Shell hardware triggered A I backdoors and a critical RabbitMQ flaw, as CISA listed three newly exploited vulnerabilities.",
+     "show": "Security researchers also disclosed Weight2Shell hardware-triggered AI backdoors and a critical RabbitMQ flaw, as CISA listed three newly exploited vulnerabilities."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+     "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "site": "CISA"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "site": "The Hacker News",
+    "description": "easyDNS disclosed a breach exposing customer data, stored AWS keys, and easyMail password hashes, with customers reporting unauthorized key use.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Iran Starlink Controversy",
+   "points": [
+    "Report alleges Iran used Starlink for drones",
+    "SpaceX and Pentagon deny or cite no record",
+    "Tehran hints at 'lawful spoils of war'"
+   ],
+   "details": [
+    "The Washington Post reported Iran used SpaceX Starlink terminals for wartime drone guidance and communications in March after conventional networks were degraded.",
+    "SpaceX called the allegation patently false and the Pentagon said it had no record of a CENTCOM report, though President Trump said it was possible.",
+    "Iran's Foreign Ministry spokesperson called captured hardware 'lawful spoils of war' on Monday as House Intelligence Democrats demanded answers from SpaceX."
+   ],
+   "lines": [
+    {
+     "say": "A Washington Post report claiming Iran used Starlink terminals for wartime drone guidance drew denials from SpaceX and a statement from the Pentagon citing no record of such intelligence.",
+     "show": "A Washington Post report claiming Iran used Starlink terminals for wartime drone guidance drew denials from SpaceX and a statement from the Pentagon citing no record of such intelligence."
+    },
+    {
+     "say": "President Trump said Iranian use was possible, while Tehran called captured gear lawful spoils of war as U S lawmakers pressed SpaceX for answers.",
+     "show": "President Trump said Iranian use was possible, while Tehran called captured gear 'lawful spoils of war' as US lawmakers pressed SpaceX for answers."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0GIbYET7s2FC4ApEZ0ZS5OkY0r48N_PvPwtc6eqULGWHy9QBxR-Cv853N5V8OcaHBZmmlWFERH96fZFM4FtstOgE__RqNdmqAyiakvxWgb-PFgTt6Ge61-aHJlbNptxNJaAYx59aVIv-fXJyE2DkhZ_LGdIdvANxLU-7UAXw0EESNb_DcQbsovJ-ZjyA2lr4F36I8",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-h8r-863RGiyaYQQLrWnDCQwtj9etVXHnzfCbU79dFfiCLZg4Vq5TeDLaQ3zQn3zWBiUyfTDAX4GfrTKepO-eu69t2qNQkDBdZRKvZtCgAk8x49lgOrgS1afyOVFQAgg2H0dGwfY0ALi2Jkf5ZFAwJ8E6_v_Cqoip_UJ7vHaoI1hBkax-r2crST_x3EPnQpIBywSrIygIuufMDKJJXMLLm9fvUJMY53dMUqaWCmuWOCp8lX0Af3Y=",
+     "title": "SpaceX denies Iran used Starlink in wartime",
+     "site": "Space.com"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0GIbYET7s2FC4ApEZ0ZS5OkY0r48N_PvPwtc6eqULGWHy9QBxR-Cv853N5V8OcaHBZmmlWFERH96fZFM4FtstOgE__RqNdmqAyiakvxWgb-PFgTt6Ge61-aHJlbNptxNJaAYx59aVIv-fXJyE2DkhZ_LGdIdvANxLU-7UAXw0EESNb_DcQbsovJ-ZjyA2lr4F36I8",
+    "title": "Iran hints at use of Starlink in war after SpaceX denies it, but Trump calls it possible",
+    "site": "CBS News",
+    "description": "Asked about a report that Iran used Elon Musk's Starlink system to target U.S. forces, the foreign ministry said Tehran would decide how to use the \"spoils of war.\"",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/4f8a40fa-0729-424a-a3e0-a04d58129a1b/thumbnail/1200x630/4465978c8a995df94d394a032ff2ba3b/starlink-unit-2229120675.jpg",
+    "icon": "https://www.cbsnews.com/fly/bundles/cbsnewscore/icons/icon-192x192.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Hybrid Threats & Border Drones",
+   "points": [
+    "HUR flags Russian plans in Baltics, Central Asia",
+    "Matryoshka disinformation targeted Spain vote",
+    "US and Mexico boost counter-drone patrols"
+   ],
+   "details": [
+    "Ukrainian President Volodymyr Zelensky said Monday that military intelligence uncovered Russian plans to expand destabilization campaigns in the Baltic states and Central Asia.",
+    "Monitors documented Russia's Matryoshka network impersonating media outlets to spread false vote-rigging claims ahead of Spain's Sunday election.",
+    "Washington and Mexico expanded joint border counter-drone operations against cartel FPV drones, while Taiwan warned of 20,000 China-linked fake Facebook accounts."
+   ],
+   "lines": [
+    {
+     "say": "President Zelensky said Monday Ukrainian intelligence uncovered Russian plans to expand destabilization campaigns in the Baltic states and Central Asia, after Matryoshka networks targeted Spain's election.",
+     "show": "President Zelensky said Monday Ukrainian intelligence uncovered Russian plans to expand destabilization campaigns in the Baltic states and Central Asia, after Matryoshka networks targeted Spain's election."
+    },
+    {
+     "say": "Elsewhere, Taiwan flagged twenty thousand suspected Chinese fake accounts, and the U S and Mexico expanded joint border patrols against weaponized cartel drones.",
+     "show": "Elsewhere, Taiwan flagged 20,000 suspected Chinese fake accounts, and the US and Mexico expanded joint border patrols against weaponized cartel drones."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB7VXZo4jQ6YZQleidiuQgmGLTFvhxI_QiotUbOjZjjFrgfID1gfRxScCNhbQeGJvCIpwYBH5E_SEd-T5gd9Mm2m_IJUtvJ4Lt4tOPhUuZ2ZBCiWHCoPXNMSdfuo5HbcaXQAQYiupZVLvuJvaVZxJt-eLDq-ix321WM80XVYgJzIO-8YrP8el25DiWxnGkXhtI8o3GGMvPEIf4QV4IbGzp9bLX1r5DF6PhY1AprjZAHvznsEVSVun-1g==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFXtMgfy2v3RAzgm14Xzl-FdpcYc-RL6-rYLdoIRTuV1aM9IyvLl55ItFPD_2R3wJ3OXdfzX9Gx-Xl_MldRbix6Fingol8tMiNtAmTrKzLqPodm1f2LLm9wo6O1bDF0LurNtSTDKKvKeD7gam2-8bEiXPxSADkQE2WW7WXJp98BFDB776xhi6d9r6doNOHSZTfz7Isz7PDVjiOVTbf7-oepiuf2udMw4qqWgM00kskLrXxAng-YmsEvSbSO-tCaEu85OCA7uUjl9rmTOcCliQ=",
+     "title": "Russian disinformation networks target Spanish election",
+     "site": "El País"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc0om3AXEmoHwFO09wPyvxryzmuJ9EHNeUoLy7hPvwqPWGRuA6p13xlkNPrxhdzEyjIGRsqQElAXCjQw1FKAYUke34H9q-zIp628YHvQn0eGjVE_AmTQyZjbsMJQj6pOCgkPqH2nTfY1j9T2mOvZvzectR5fJm43n9LgNRmPmlQJrR0cC9rHH8uswoKee_5Ts50X9SdFjFkowiTp0=",
+     "title": "US and Mexico coordinate counter-drone border patrols",
+     "site": "Diálogo Américas"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB7VXZo4jQ6YZQleidiuQgmGLTFvhxI_QiotUbOjZjjFrgfID1gfRxScCNhbQeGJvCIpwYBH5E_SEd-T5gd9Mm2m_IJUtvJ4Lt4tOPhUuZ2ZBCiWHCoPXNMSdfuo5HbcaXQAQYiupZVLvuJvaVZxJt-eLDq-ix321WM80XVYgJzIO-8YrP8el25DiWxnGkXhtI8o3GGMvPEIf4QV4IbGzp9bLX1r5DF6PhY1AprjZAHvznsEVSVun-1g==",
+    "title": "Ukraine has intelligence on Russian destabilization plans in Baltic states, Central Asia, Zelensky says",
+    "site": "The Kyiv Independent",
+    "description": "\"Putin has not abandoned the idea of fully controlling the entire former sphere of Soviet influence. We are ready to inform our partners about the threats and intentions of the Russians,\" Zelensky...",
+    "image": "https://assets.kyivindependent.com/content/images/2026/11/GettyImages-2305940461--1-_20261130-180940.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Ukraine's Out-of-Theater War",
+   "points": [
+    "Baltic Leader loss follows Libya, Baltic hits",
+    "Campaign strains Russia's Africa supply chain",
+    "Libya and EU allies warn on shipping risks",
+    "Watch European conditions and Suez security"
+   ],
+   "details": [
+    "Reuters reported Monday the Russian freighter Baltic Leader likely sank off Egypt after suspected drone activity, extending strikes seen recently in Benghazi and the Gulf of Finland.",
+    "Without a blue-water navy, Kyiv is using covert maritime drones to disrupt Moscow's Mediterranean-to-Africa logistics and sanctioned shadow fleet.",
+    "However, the strikes prompted Libya to recall its ambassador from Kyiv and drew public warnings Monday from Germany and Italy over freedom of navigation.",
+    "Analysts are watching whether European capitals attach geographic restrictions to military aid near vital chokepoints like Suez."
+   ],
+   "lines": [
+    {
+     "say": "In today's deep dive, we examine Ukraine's expanding maritime campaign far beyond the Black Sea.",
+     "show": "In today's deep dive, we examine Ukraine's expanding maritime campaign far beyond the Black Sea."
+    },
+    {
+     "say": "Following drone strikes against Russian vessels in Benghazi and the Baltic Sea, Reuters reported Monday that the freighter Baltic Leader likely sank off Egypt near Suez approaches.",
+     "show": "Following drone strikes against Russian vessels in Benghazi and the Baltic Sea, Reuters reported Monday that the freighter Baltic Leader likely sank off Egypt near Suez approaches."
+    },
+    {
+     "say": "Lacking a conventional fleet, Kyiv is using uncrewed craft and covert logistics to interdict Russia's Africa Corps supply lines and sanctioned shipping.",
+     "show": "Lacking a conventional fleet, Kyiv is using uncrewed craft and covert logistics to interdict Russia's Africa Corps supply lines and sanctioned shipping."
+    },
+    {
+     "say": "That asymmetric reach raises Moscow's operating costs, yet it is also creating acute diplomatic friction.",
+     "show": "That asymmetric reach raises Moscow's operating costs, yet it is also creating acute diplomatic friction."
+    },
+    {
+     "say": "Libya recalled its ambassador from Kyiv on Sunday, and Germany and Italy cautioned Ukraine on Monday not to endanger commercial shipping lanes.",
+     "show": "Libya recalled its ambassador from Kyiv on Sunday, and Germany and Italy cautioned Ukraine on Monday not to endanger commercial shipping lanes."
+    },
+    {
+     "say": "With Suez already absorbing oil diverted from Hormuz, watch whether European allies place strict geographic limits on future naval intelligence and weapons aid.",
+     "show": "With Suez already absorbing oil diverted from Hormuz, watch whether European allies place strict geographic limits on future naval intelligence and weapons aid."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6KwO_KvcyXG1-7Xiw89zFYKqfe0thiJL9Bxtaf-sKnDu4TxESPPku9nNZ8G4v3hvCYH1K5kBilMndUZdRi2qWMatbn3xbUTtUEAGTiPDUjqPhK5LTZSAo3f-NLddyEn46Kc6AIEyRcXRQc8QRrr4SgT_hkhJnRMB-uyU7v573LYs89JRQPG6GX0AomsKITvz9jN5_zIRF13Q3OV9uNCFT",
+     "title": "Russian vessel Baltic Leader presumed sunk off Egypt",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOWTbBqqZEM1jIK2W2ptcSrI6db_oEScRWaXpYMDAylIaJ1mOQahxO9ImHSc0U6dgwHN0Nt7UUH4sXEFsw3Var0LhOLek8Z3JucjLXn3bwy3NT4lvzvFNX9a2LLRh-K3LIAdi-oLAKfozf9nuKxKLY2m03dVRr79A3VH720Ptfp4s7VClYzim9HRsmafPWVkjv1r2878_-0ag4XMC4VTMRkABcVkNREMWuiFUSvCmoqQbKaJbzRxeuGYoE_xqNxZGkwhG-OALWvSFKq1XNEcAbJ_w3Fw==",
+     "title": "Libya recalls ambassador to Ukraine over Benghazi strike",
+     "site": "Euromaidan Press"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+    "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+    "site": "Al Jazeera",
+    "description": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is Anthropic's decision to delay pretraining on its next frontier A I model.",
+   "show": "Before we go, today's story worth reading in depth is Anthropic's decision to delay pretraining on its next frontier AI model."
+  },
+  {
+   "say": "Dario Amodei's essay details how a newly public trillion dollar lab is weighing commercial speed against recursive self improvement risks and federal safety rules.",
+   "show": "Dario Amodei's essay details how a newly public trillion-dollar lab is weighing commercial speed against recursive self-improvement risks and federal safety rules."
+  },
+  {
+   "say": "It is a rare inside look at how frontier safety pauses may shape both markets and regulation. That's Axoim Radio. See you tomorrow.",
+   "show": "It's a rare inside look at how frontier safety pauses may shape both markets and regulation. That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 6,
+ "date": "2026-11-30",
+ "lang": "en",
+ "seconds": 741.72,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.831,
+   "show": "Good morning, this is Axoim Radio. It's Monday, November 30.",
+   "part": 0
+  },
+  {
+   "start": 5.081,
+   "end": 14.432,
+   "show": "Coming up in part one: top world headlines, business, tech, and regional updates. In part two: our daily intelligence brief on war and conflict.",
+   "part": 0
+  },
+  {
+   "start": 15.482,
+   "end": 27.061,
+   "show": "Spain's conservative People's Party and far-right Vox won a combined parliamentary majority in Sunday's snap election, clearing 184 seats in provisional results.",
+   "part": 1
+  },
+  {
+   "start": 27.311,
+   "end": 38.017,
+   "show": "Turnout hit 79.5%, the highest since 1982, as Prime Minister Pedro Sánchez resigned as Socialist party leader on Monday morning.",
+   "part": 1
+  },
+  {
+   "start": 39.067,
+   "end": 50.13,
+   "show": "Israel's security cabinet approved a pilot deployment of a multinational Gaza stabilization force, with Morocco, Kosovo, and Albania signing on to participate.",
+   "part": 2
+  },
+  {
+   "start": 50.38,
+   "end": 60.876,
+   "show": "Board of Peace officials briefed the UN Security Council and President Trump on Monday, while Hamas urged a genuine ceasefire and Israel insisted on full disarmament.",
+   "part": 2
+  },
+  {
+   "start": 61.926,
+   "end": 71.806,
+   "show": "Chinese and North Korean state media announced Monday that President Xi Jinping invited Kim Jong Un to China for his first-ever formal state visit.",
+   "part": 3
+  },
+  {
+   "start": 72.056,
+   "end": 81.675,
+   "show": "Neither government gave exact travel dates, though South Korean intelligence suggests Kim could depart by train this week ahead of the G20 summit in Florida.",
+   "part": 3
+  },
+  {
+   "start": 82.725,
+   "end": 93.99,
+   "show": "Asian equities rallied Monday as Japan's Nikkei rose 2.32% and South Korea's Kospi surged 6.21% on chip and stabilization news.",
+   "part": 4
+  },
+  {
+   "start": 94.24,
+   "end": 104.25,
+   "show": "Europe's STOXX 600 closed flat, while the S&P 500 gained 0.62% and the Nasdaq added 1% in afternoon trading.",
+   "part": 4
+  },
+  {
+   "start": 104.5,
+   "end": 116.46,
+   "show": "The 10-year US yield hovered near 4.94%, Brent crude traded at $94.75, and gold stood at $3,623.",
+   "part": 4
+  },
+  {
+   "start": 116.71,
+   "end": 130.142,
+   "show": "In currencies, the US dollar bought 1.4278 CAD, 159.63 JPY, and 6.653 CNY, with sterling at 1.3029.",
+   "part": 4
+  },
+  {
+   "start": 131.192,
+   "end": 142.817,
+   "show": "Swiss specialty chemicals maker Clariant agreed Monday to buy US rival Ashland for $74 per share in cash, valuing the deal at $4.7 billion.",
+   "part": 5
+  },
+  {
+   "start": 143.067,
+   "end": 154.494,
+   "show": "To finance the buyout, Clariant is selling its Adsorbents unit for $957 million and taking a 30% investment from private equity firm CD&R.",
+   "part": 5
+  },
+  {
+   "start": 155.544,
+   "end": 165.059,
+   "show": "US shoppers spent a record $13.1 billion online on Black Friday, up 11% from last year according to Adobe Analytics.",
+   "part": 6
+  },
+  {
+   "start": 165.309,
+   "end": 175.859,
+   "show": "Even as physical store traffic slipped up to 4.2%, Adobe forecasts a record $15.1 billion in Cyber Monday online spending today.",
+   "part": 6
+  },
+  {
+   "start": 176.909,
+   "end": 187.029,
+   "show": "Anthropic announced Monday it is delaying pretraining on its next frontier AI model by at least six weeks until January to strengthen safety and weights security.",
+   "part": 7
+  },
+  {
+   "start": 187.279,
+   "end": 197.891,
+   "show": "CEO Dario Amodei shifted over 100 staff to safety work and began testing a 14-day wait before new models assist in building successors.",
+   "part": 7
+  },
+  {
+   "start": 198.141,
+   "end": 207.788,
+   "show": "Amodei also called on lawmakers to enact federal safety floors and mandatory third-party testing, sending Anthropic shares up roughly 8%.",
+   "part": 7
+  },
+  {
+   "start": 208.838,
+   "end": 219.537,
+   "show": "OpenAI has countersued Apple in California federal court, accusing the iPhone maker of stealing confidential AI hardware blueprints through a rehired engineer.",
+   "part": 8
+  },
+  {
+   "start": 219.787,
+   "end": 230.18,
+   "show": "OpenAI also alleged Apple pressured shared suppliers not to work with it, while Apple dismissed the filing as a distraction from its July trade-secrets lawsuit.",
+   "part": 8
+  },
+  {
+   "start": 231.23,
+   "end": 242.872,
+   "show": "Canada's economy grew 2.2% annualized in Q3, beating the 1.5% consensus on public and housing investment despite weaker exports.",
+   "part": 9
+  },
+  {
+   "start": 243.122,
+   "end": 252.188,
+   "show": "Separately, Ottawa added $30 million for East End Montreal small businesses and pushed its high-speed rail station announcement to January.",
+   "part": 9
+  },
+  {
+   "start": 253.238,
+   "end": 264.75,
+   "show": "Nvidia CEO Jensen Huang faces closed-door House questioning Tuesday and a Senate hearing Thursday over China chip smuggling allegations and compliance oversight.",
+   "part": 10
+  },
+  {
+   "start": 265.0,
+   "end": 276.717,
+   "show": "Meanwhile, Congress returned with 11 days before a Dec. 11 shutdown deadline, and Los Angeles faced winter storm evacuation alerts after over 100 earthquake aftershocks.",
+   "part": 10
+  },
+  {
+   "start": 277.767,
+   "end": 289.142,
+   "show": "Bank of Japan Governor Kazuo Ueda signaled Monday that policymakers will weigh a rate hike in December, warning that yen weakness near 160 risks stoking inflation.",
+   "part": 11
+  },
+  {
+   "start": 289.392,
+   "end": 300.727,
+   "show": "October factory output unexpectedly fell 1.6% while retail sales rose 3.6%, and top power producer JERA disclosed a cyber intrusion.",
+   "part": 11
+  },
+  {
+   "start": 301.777,
+   "end": 312.746,
+   "show": "Prime Minister Andy Burnham told MPs Monday that the cyberattack disrupting the Department for Work and Pensions was AI-enabled, prompting a cross-government review.",
+   "part": 12
+  },
+  {
+   "start": 312.996,
+   "end": 325.014,
+   "show": "Meanwhile, Chancellor John Healey will urge households to consider fixing energy tariffs before January's 26% cap jump, and East Midlands Railway enters public ownership in May.",
+   "part": 12
+  },
+  {
+   "start": 326.064,
+   "end": 337.764,
+   "show": "China's official manufacturing PMI edged up to 49.4 in November, marking a second straight month of contraction despite resilient high-tech output.",
+   "part": 13
+  },
+  {
+   "start": 338.014,
+   "end": 347.913,
+   "show": "Mainland shares rallied after Beijing pledged stronger state fund support for markets, as Goldman Sachs forecast 4.5% Chinese growth next year.",
+   "part": 13
+  },
+  {
+   "start": 348.963,
+   "end": 362.393,
+   "show": "In France, an appeals court upheld former President Nicolas Sarkozy's five-year sentence over Libyan campaign financing, while MEP Rima Hassan received a suspended sentence over a terrorism post.",
+   "part": 14
+  },
+  {
+   "start": 362.643,
+   "end": 373.381,
+   "show": "In the Balkans, weekend anti-government protests in Albania's capital Tirana turned violent, leaving dozens injured after police deployed tear gas and water cannons.",
+   "part": 14
+  },
+  {
+   "start": 374.431,
+   "end": 384.702,
+   "show": "Lebanon arrested former Syrian general Bassam al-Hassan on Monday on a French Interpol warrant over the 2013 chemical weapons attacks near Damascus.",
+   "part": 15
+  },
+  {
+   "start": 384.952,
+   "end": 395.85,
+   "show": "In Israel, unity government talks between Benjamin Netanyahu and Gadi Eisenkot collapsed without agreement, while Libya recalled its ambassador from Ukraine over a port strike.",
+   "part": 15
+  },
+  {
+   "start": 396.9,
+   "end": 408.483,
+   "show": "The Democratic Republic of Congo suspended all cobalt exports starting Monday to curb global oversupply, as 27 Kolwezi residents sue over alleged mine pollution.",
+   "part": 16
+  },
+  {
+   "start": 408.733,
+   "end": 419.479,
+   "show": "Elsewhere, displacement in Sudan's Kordofan region topped 383,000, and Senegal's president moved toward enacting the 2027 budget by decree.",
+   "part": 16
+  },
+  {
+   "start": 420.529,
+   "end": 432.191,
+   "show": "India's government introduced legislation Monday to expand parliamentary seats by 50% to up to 850 and reserve a third for women, drawing opposition protests.",
+   "part": 17
+  },
+  {
+   "start": 432.441,
+   "end": 442.494,
+   "show": "Next door, Pakistan confirmed deploying troops to Saudi Arabia under a mutual defense pact and demanded Netflix pull Indian content over a streaming dispute.",
+   "part": 17
+  },
+  {
+   "start": 443.544,
+   "end": 454.467,
+   "show": "Indonesian President Prabowo Subianto accused his sacked former police chief of a treason and assassination plot, as an ethics panel ordered the officer's dismissal.",
+   "part": 18
+  },
+  {
+   "start": 454.717,
+   "end": 466.641,
+   "show": "In The Hague, former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity at the opening of his drug-war trial, while South Korea weighed expanding its market fund.",
+   "part": 18
+  },
+  {
+   "start": 467.691,
+   "end": 478.799,
+   "show": "Bolivia deployed the armed forces nationwide Monday after transport unions launched an indefinite strike and blocked highways over a 14.6% diesel price hike.",
+   "part": 19
+  },
+  {
+   "start": 479.049,
+   "end": 489.123,
+   "show": "Elsewhere, Brazil ruled out a Lula-Milei meeting before next week's Mercosur summit, and Ford said it will serve Venezuela through imports rather than reopen its plant.",
+   "part": 19
+  },
+  {
+   "start": 490.173,
+   "end": 503.118,
+   "show": "Now to part two: war and conflict. Ukrainian officials say Russian strikes killed five civilians Sunday and wounded five overnight in Zaporizhzhia, while Moscow claims over 1,000 drones downed.",
+   "part": 20
+  },
+  {
+   "start": 503.368,
+   "end": 516.452,
+   "show": "Meanwhile, Reuters reported the Russian cargo ship Baltic Leader likely sank off Egypt after suspected drone activity, prompting Germany and Italy to caution Kyiv against widening maritime strikes.",
+   "part": 20
+  },
+  {
+   "start": 517.502,
+   "end": 528.085,
+   "show": "US Central Command destroyed an Iranian Revolutionary Guard drone boat laying mines in the Strait of Hormuz Sunday, where daily commercial transits have dropped to nine.",
+   "part": 21
+  },
+  {
+   "start": 528.335,
+   "end": 539.605,
+   "show": "Kuwait reported four wounded in an Iranian drone strike, Saudi defenses intercepted three cruise missiles, and Israeli airstrikes hit southern Lebanon despite a fragile truce.",
+   "part": 21
+  },
+  {
+   "start": 540.655,
+   "end": 550.268,
+   "show": "In Sudan, alleged military drone strikes killed 14 civilians in West Kordofan on Sunday, while militia raids burned four villages in East Darfur.",
+   "part": 22
+  },
+  {
+   "start": 550.518,
+   "end": 561.198,
+   "show": "Sudan's army also made unverified claims of destroying 150 rival vehicles, as rebranded M23 rebels stepped up attacks in eastern Congo.",
+   "part": 22
+  },
+  {
+   "start": 562.248,
+   "end": 572.054,
+   "show": "British cyber officials warned November saw more AI-assisted attacks than the previous six months combined, following the confirmed breach at the pensions ministry.",
+   "part": 23
+  },
+  {
+   "start": 572.304,
+   "end": 582.4,
+   "show": "Meanwhile, Czechia kept its Citizen Portal and digital ID app offline for a second day Monday after a breach carrying an unconfirmed Gothic Panda defacement.",
+   "part": 23
+  },
+  {
+   "start": 583.45,
+   "end": 597.705,
+   "show": "Canadian provider easyDNS disclosed an AWS breach exposing customer cloud keys with reported misuse, while China's ThreatBook pulled its open-source CyberStrikeAI tool after hacker abuse.",
+   "part": 24
+  },
+  {
+   "start": 597.955,
+   "end": 609.019,
+   "show": "Security researchers also disclosed Weight2Shell hardware-triggered AI backdoors and a critical RabbitMQ flaw, as CISA listed three newly exploited vulnerabilities.",
+   "part": 24
+  },
+  {
+   "start": 610.069,
+   "end": 622.937,
+   "show": "A Washington Post report claiming Iran used Starlink terminals for wartime drone guidance drew denials from SpaceX and a statement from the Pentagon citing no record of such intelligence.",
+   "part": 25
+  },
+  {
+   "start": 623.187,
+   "end": 632.527,
+   "show": "President Trump said Iranian use was possible, while Tehran called captured gear 'lawful spoils of war' as US lawmakers pressed SpaceX for answers.",
+   "part": 25
+  },
+  {
+   "start": 633.577,
+   "end": 647.217,
+   "show": "President Zelensky said Monday Ukrainian intelligence uncovered Russian plans to expand destabilization campaigns in the Baltic states and Central Asia, after Matryoshka networks targeted Spain's election.",
+   "part": 26
+  },
+  {
+   "start": 647.467,
+   "end": 657.998,
+   "show": "Elsewhere, Taiwan flagged 20,000 suspected Chinese fake accounts, and the US and Mexico expanded joint border patrols against weaponized cartel drones.",
+   "part": 26
+  },
+  {
+   "start": 659.048,
+   "end": 665.057,
+   "show": "In today's deep dive, we examine Ukraine's expanding maritime campaign far beyond the Black Sea.",
+   "part": 27
+  },
+  {
+   "start": 665.307,
+   "end": 676.325,
+   "show": "Following drone strikes against Russian vessels in Benghazi and the Baltic Sea, Reuters reported Monday that the freighter Baltic Leader likely sank off Egypt near Suez approaches.",
+   "part": 27
+  },
+  {
+   "start": 676.575,
+   "end": 686.068,
+   "show": "Lacking a conventional fleet, Kyiv is using uncrewed craft and covert logistics to interdict Russia's Africa Corps supply lines and sanctioned shipping.",
+   "part": 27
+  },
+  {
+   "start": 686.318,
+   "end": 693.586,
+   "show": "That asymmetric reach raises Moscow's operating costs, yet it is also creating acute diplomatic friction.",
+   "part": 27
+  },
+  {
+   "start": 693.836,
+   "end": 702.59,
+   "show": "Libya recalled its ambassador from Kyiv on Sunday, and Germany and Italy cautioned Ukraine on Monday not to endanger commercial shipping lanes.",
+   "part": 27
+  },
+  {
+   "start": 702.84,
+   "end": 712.926,
+   "show": "With Suez already absorbing oil diverted from Hormuz, watch whether European allies place strict geographic limits on future naval intelligence and weapons aid.",
+   "part": 27
+  },
+  {
+   "start": 713.976,
+   "end": 721.976,
+   "show": "Before we go, today's story worth reading in depth is Anthropic's decision to delay pretraining on its next frontier AI model.",
+   "part": 28
+  },
+  {
+   "start": 722.226,
+   "end": 732.878,
+   "show": "Dario Amodei's essay details how a newly public trillion-dollar lab is weighing commercial speed against recursive self-improvement risks and federal safety rules.",
+   "part": 28
+  },
+  {
+   "start": 733.128,
+   "end": 741.723,
+   "show": "It's a rare inside look at how frontier safety pauses may shape both markets and regulation. That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.482
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.482,
+   "end": 39.067
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.067,
+   "end": 61.926
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 61.926,
+   "end": 82.725
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 82.725,
+   "end": 131.192
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 131.192,
+   "end": 155.544
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 155.544,
+   "end": 176.909
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 176.909,
+   "end": 208.838
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 208.838,
+   "end": 231.23
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 231.23,
+   "end": 253.238
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 253.238,
+   "end": 277.767
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 277.767,
+   "end": 301.777
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 301.777,
+   "end": 326.064
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 326.064,
+   "end": 348.963
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 348.963,
+   "end": 374.431
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 374.431,
+   "end": 396.9
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 396.9,
+   "end": 420.529
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 420.529,
+   "end": 443.544
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 443.544,
+   "end": 467.691
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 467.691,
+   "end": 490.173
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 490.173,
+   "end": 517.502
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 517.502,
+   "end": 540.655
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 540.655,
+   "end": 562.248
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 562.248,
+   "end": 583.45
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 583.45,
+   "end": 610.069
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 610.069,
+   "end": 633.577
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 633.577,
+   "end": 659.048
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 659.048,
+   "end": 713.976
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 713.976,
+   "end": 741.723
+  }
+ ],
+ "made_at": "2026-11-30T20:44:51"
+}

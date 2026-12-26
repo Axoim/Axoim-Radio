@@ -1,0 +1,1916 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Ukraine Christmas Truce Holds; US-China Extend Tariff Pause",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Friday, December twenty-fifth.",
+   "show": "Good morning, this is Axoim Radio. It's Friday, December 25."
+  },
+  {
+   "say": "In part one today, world headlines, overnight markets, business, tech, and regional updates.",
+   "show": "In part one today: world headlines, overnight markets, business, tech, and regional updates."
+  },
+  {
+   "say": "In part two, our daily intelligence brief on war and conflict. Let's begin.",
+   "show": "In part two: our daily intelligence brief on war and conflict. Let's begin."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Ukraine truce holds for Christmas",
+   "points": [
+    "48-hour US-brokered pause ends Friday 21:01 GMT",
+    "Zelensky reports localized drone, shelling casualties",
+    "Putin calls breaches minor; Pope Leo prays for peace"
+   ],
+   "details": [
+    "The temporary ceasefire largely halted major aerial missile barrages after pre-truce strikes on Dec 23 killed at least 16 to 20 people.",
+    "Ukraine's military logged 99 attacks in 24 hours, while Zaporizhzhia's governor reported four people wounded across 47 settlements.",
+    "Two more 48-hour truces are scheduled around New Year and Orthodox Christmas as Pope Leo XIV urged peace at St. Peter's Basilica."
+   ],
+   "lines": [
+    {
+     "say": "A U S-brokered forty-eight-hour Christmas truce between Russia and Ukraine largely held into Friday, though smaller drone and shelling attacks continued.",
+     "show": "A US-brokered 48-hour Christmas truce between Russia and Ukraine largely held into Friday, though smaller drone and shelling attacks continued."
+    },
+    {
+     "say": "Ukraine reported ninety-nine attacks and four injured in Zaporizhzhia, while President Putin dismissed breaches as minor as Pope Leo urged peace.",
+     "show": "Ukraine reported 99 attacks and four injured in Zaporizhzhia, while President Putin dismissed breaches as minor as Pope Leo urged peace."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "site": "BBC News",
+    "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "US-China truce extended amid chip bill",
+   "points": [
+    "Busan tariff and rare-earth truce extended to July 2027",
+    "Trump vows to sign unanimous AI chip-tracking bill",
+    "Beijing warns of resolute countermeasures on Dec 25"
+   ],
+   "details": [
+    "China's Commerce Ministry confirmed Thursday the six-month extension preserving tariff caps, farm purchases, and rare-earth flows.",
+    "Congress passed the Export Controls Modernisation Act 331-0 in the House, mandating location verification on advanced US AI chips.",
+    "China's embassy in Washington accused the US of weaponising trade and threatened retaliation just hours after the truce renewal."
+   ],
+   "lines": [
+    {
+     "say": "Washington and Beijing extended their Busan trade truce by six months to July twenty twenty-seven, preserving tariff caps and rare-earth access.",
+     "show": "Washington and Beijing extended their Busan trade truce by six months to July 2027, preserving tariff caps and rare-earth access."
+    },
+    {
+     "say": "Yet President Trump agreed to sign unanimous congressional legislation tightening A I chip export tracking, prompting Beijing to warn of countermeasures.",
+     "show": "Yet President Trump agreed to sign unanimous congressional legislation tightening AI chip export tracking, prompting Beijing to warn of countermeasures."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+     "title": "US, China agree 6-month extension to Busan trade pact",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "title": "US and China agree to extend trade truce by six months",
+    "site": "BBC News",
+    "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Turkiye starts Russian S-400 transfer",
+   "points": [
+    "Ankara begins transferring Russian S-400 ownership",
+    "Reuters reports systems heading to Indonesia",
+    "Move aims to lift CAATSA sanctions and unlock F-35s"
+   ],
+   "details": [
+    "Turkiye's defense ministry announced Thursday it initiated the handover of the surface-to-air missile batteries bought from Russia.",
+    "While Ankara did not name the recipient publicly, Reuters reported physical transfer to Indonesia was set to begin within hours.",
+    "Turkiye was expelled from the F-35 program in 2019 and sanctioned by Washington in 2020 over Russian radar security risks."
+   ],
+   "lines": [
+    {
+     "say": "Turkiye's defense ministry announced Thursday it has begun transferring ownership of its Russian S four hundred missile defense systems.",
+     "show": "Turkiye's defense ministry announced Thursday it has begun transferring ownership of its Russian S-400 missile defense systems."
+    },
+    {
+     "say": "Reuters reports the systems are bound for Indonesia, potentially clearing a path to lift U S sanctions and rejoin the F thirty-five program.",
+     "show": "Reuters reports the systems are bound for Indonesia, potentially clearing a path to lift US sanctions and rejoin the F-35 program."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+   "sources": [
+    {
+     "url": "https://www.timesofisrael.com/turkey-begins-transfer-of-russian-s-400s-to-indonesia-paving-way-for-purchase-of-us-f-35s/amp/",
+     "title": "Turkey begins transfer of Russian S-400s to Indonesia, paving way for purchase of US F-35s",
+     "site": "Times of Israel"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+    "title": "Turkiye begins transfer of Russian S-400 missile systems",
+    "site": "Al Jazeera",
+    "description": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2238878931-1777806734-1790252679.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets overnight: Thin holiday trade",
+   "points": [
+    "Dec 25 Asia: Nikkei -0.6% to 60,245; Shanghai down",
+    "Dec 24 Europe & US: FTSE +0.28%, S&P 500 +0.7%",
+    "FX Dec 24: USD/JPY 161.95, USD/CAD 1.4364, GBP/USD 1.2775",
+    "Oil $88.22/bbl, Gold $3,636.25/oz, 10Y UST 5.04%"
+   ],
+   "details": [
+    "Most Asian exchanges closed for Christmas Friday; Shanghai fell 0.4% to 0.8% in quiet trade while Thailand edged higher.",
+    "On Dec 24, London's FTSE 100 settled at 10,938, CAC 40 at 8,382.20, S&P 500 at 7,430.93, Dow at 50,539.15, and Nasdaq at 25,187.15.",
+    "ECB cross-rates at 1 PM ET Dec 24 put USD/CNY at 6.6791, while AP noted the dollar eased slightly against the yen Friday.",
+    "At Dec 24 close, Brent crude slipped 0.3%, gold rose 0.30%, and the US 10-year yield held steady near 5.03% to 5.04%."
+   ],
+   "lines": [
+    {
+     "say": "In holiday-thinned markets Friday, Tokyo's Nikkei two twenty-five fell zero point six percent to sixty thousand two hundred forty-five, while Shanghai slipped.",
+     "show": "In holiday-thinned markets Friday, Tokyo's Nikkei 225 fell 0.6% to 60,245, while Shanghai slipped."
+    },
+    {
+     "say": "In Europe's shortened Thursday session, London's F T S E one hundred rose zero point two eight percent and France's C A C forty gained.",
+     "show": "In Europe's shortened Thursday session, London's FTSE 100 rose 0.28% and France's CAC 40 gained."
+    },
+    {
+     "say": "On Wall Street Thursday, the S and P five hundred gained zero point seven percent to seven thousand four hundred thirty-one.",
+     "show": "On Wall Street Thursday, the S&P 500 gained 0.7% to 7,431."
+    },
+    {
+     "say": "The dollar traded near one hundred sixty-one point nine five yen and one point four four Canadian, while Brent crude settled near eighty-eight dollars.",
+     "show": "The dollar traded near 161.95 yen and 1.44 Canadian, while Brent crude settled near $88."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaz9ubF2NaV1PJp-BvgAUbUg2aJSXdGbKD_ki218mt8bsS3qZv7-DOejrRamxs4jhGt0Pg-m-y3FSaLM22CL4p7ZV5JRKCbV6xrJdD1xwLaTHxJsTSIC_MA70V_2Oaa--EJEpBDnWFWylZpg_ijjCwfrIbn7p2-G9GC8GvDyRR7pATHf3MsgGQI6A5pWmEpC5pg_DO4kFmVnwVMmYkqc2ZPLtKDLNTREwf0_FZFunISOBAqJ6FHaevcn4um3D1ZKQZTZ9fiDtVfLEQvJx9vDyAP5Y31wGRgXXfbCRms-ufr6ZzoHI-OFp-jHZNqCU=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVX73D24_FMz85aVW-4FvqAYM9vpqOMEQGMwvHQH0P01z2ihj84ToAP3pJ6CFDZkjAc6grMuqs-EDbV7esB3pzSuAFEk7BnJQGkc_5No1E1Tk2QBSW-NKjerwVAXM6CZiQOHUcoZPWvczBwwhcI39aL4EP1m9pvrm3wtg=",
+     "title": "European Markets Close On Positive Note In Shortened Session",
+     "site": "Nasdaq / RTTNews"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuSh7Rp1yMIZlWentD4ajjjbStBqfDTKzTl6QfdT4GujPFho8EOUpx_KqVP-xBHeKeyr09wceDMaC2kDV9xqF3oC7KmnGc1glV-TtgRYzoHIcEBBkxrqvDb7VSRFp6sTHUN5Vi37VVYNLaKVFC",
+     "title": "Gold & Treasury Close Dec 24, 2026",
+     "site": "Ausecure"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHIFEytQO1YCv27fgY15dBOE7iuPXdn8l1MSN074AHW_Li2zVc1pBWD0kieDd-lOJwbZZOqBl0zQNIsdv0OiDqSIcIFUTxRh9gmJfVDAEOH-U_U8rMLcZnkNsz32_hsIKdIbdEtJ_NT-tzBJXUpZnIJcBCNSa2MLAsmQ=",
+     "title": "Foreign Exchange Rates Dec 24, 2026",
+     "site": "STL.News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaz9ubF2NaV1PJp-BvgAUbUg2aJSXdGbKD_ki218mt8bsS3qZv7-DOejrRamxs4jhGt0Pg-m-y3FSaLM22CL4p7ZV5JRKCbV6xrJdD1xwLaTHxJsTSIC_MA70V_2Oaa--EJEpBDnWFWylZpg_ijjCwfrIbn7p2-G9GC8GvDyRR7pATHf3MsgGQI6A5pWmEpC5pg_DO4kFmVnwVMmYkqc2ZPLtKDLNTREwf0_FZFunISOBAqJ6FHaevcn4um3D1ZKQZTZ9fiDtVfLEQvJx9vDyAP5Y31wGRgXXfbCRms-ufr6ZzoHI-OFp-jHZNqCU=",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Imperial Brands backs £30.2bn offer",
+   "points": [
+    "Board minded to back £40/share bid from Altria, JT",
+    "Deal values UK tobacco giant at £30.2bn ($38.5bn)",
+    "Shares jump 4.9% to £38.31; deadline Jan 15"
+   ],
+   "details": [
+    "The fifth, best-and-final proposal also lets Imperial Brands shareholders retain up to £1.70 per share in pre-completion dividends.",
+    "Under the proposed carve-up, Altria would take most global operations while Japan Tobacco would acquire Imperial's US arm.",
+    "The stock reached its highest price since April 2017 as the UK Takeover Panel extended the firm-offer deadline to January 15."
+   ],
+   "lines": [
+    {
+     "say": "British tobacco group Imperial Brands said Thursday its board is minded to back a thirty point two billion pound takeover bid.",
+     "show": "British tobacco group Imperial Brands said Thursday its board is minded to back a £30.2 billion takeover bid."
+    },
+    {
+     "say": "The cash offer of forty pounds per share from Altria and Japan Tobacco sent Imperial shares up nearly five percent.",
+     "show": "The cash offer of £40 per share from Altria and Japan Tobacco sent Imperial shares up nearly 5%."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtQLSPGp4cdO1Ukk9lRP8TwYXtNWbqav-d7LwB9MOblbGbAzWh0qxRlHE15rd7rbWTArBSiQaHMtsPXXKP6fkQf8BJ34vndV1v2S4CSq9Zp3VRqPkNJFtcPgFWNWL0R0BPxZEMsd2X24mYXSVW6A1i-g0MCis8hE7SkwQBKNBHuvdEe8uLsGCg7pUiyFE2e6cdHnh747hyZhkreuwdVsvaAIhdGorRjyFAYP_HUM_cLJDl5tw=",
+     "title": "Imperial Brands backs $38.5bn takeover proposal from Altria, Japan Tobacco",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "title": "Imperial Brands: Tobacco firm to leave UK stock market after £30bn takeover offer",
+    "site": "BBC News",
+    "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Honda approaches Nissan on tie-up",
+   "points": [
+    "Honda seeks deeper ties, potential capital alliance",
+    "Toyota separately offered engine and hybrid help",
+    "Nissan shares surged up to 14.55% on Dec 24"
+   ],
+   "details": [
+    "NHK and Reuters reported the fresh outreach nearly two years after earlier Honda-Nissan merger negotiations collapsed in February 2025.",
+    "Toyota confirmed it is not considering a capital stake, though it offered technical cooperation as rivals battle Chinese EV makers.",
+    "Struggling Nissan is cutting 20,000 jobs and closing seven plants amid 493 billion yen in six-month automotive cash burn."
+   ],
+   "lines": [
+    {
+     "say": "Japanese broadcaster N H K and Reuters report Honda has approached rival Nissan about deeper ties, including a potential capital alliance.",
+     "show": "Japanese broadcaster NHK and Reuters report Honda has approached rival Nissan about deeper ties, including a potential capital alliance."
+    },
+    {
+     "say": "Nissan shares surged over fourteen percent in Tokyo after Toyota also offered hybrid cooperation amid fierce Chinese electric-vehicle competition.",
+     "show": "Nissan shares surged over 14% in Tokyo after Toyota also offered hybrid cooperation amid fierce Chinese EV competition."
+    }
+   ],
+   "url": "https://www.reuters.com/world/asia-pacific/honda-has-approached-nissan-ties-including-capital-tie-up-nhk-reports-2026-12-24/",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/business/autos-transportation/china-competition-software-costs-push-nissan-towards-japanese-rivals-2026-12-24/",
+     "title": "China competition, software costs push Nissan towards Japanese rivals",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/asia-pacific/honda-has-approached-nissan-ties-including-capital-tie-up-nhk-reports-2026-12-24/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Meta smart glasses banned in Netherlands",
+   "points": [
+    "Amsterdam court halts Meta smart glasses sales",
+    "Judges cite covert filming risks and weak LED",
+    "Fines of €100,000/day loom from Jan 18; Meta appeals"
+   ],
+   "details": [
+    "The interim Dec 24 injunction blocks sales immediately across the Netherlands over privacy concerns.",
+    "The court also barred Meta from processing identifiable Dutch recordings or using them to train AI models without a legal basis.",
+    "Non-compliance carries penalties capped at €10 million starting January 18, 2027."
+   ],
+   "lines": [
+    {
+     "say": "An Amsterdam court ordered Meta on Thursday to halt sales of its camera-equipped smart glasses in the Netherlands over covert-filming privacy risks.",
+     "show": "An Amsterdam court ordered Meta on Thursday to halt sales of its camera-equipped smart glasses in the Netherlands over covert-filming privacy risks."
+    },
+    {
+     "say": "Meta must also stop using identifiable Dutch recordings to train A I models or face fines starting January eighteenth.",
+     "show": "Meta must also stop using identifiable Dutch recordings to train AI models or face fines starting January 18."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "site": "BBC News",
+    "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Altman urges AI oversight; ISS repair",
+   "points": [
+    "OpenAI's Altman calls for federal AI regulator",
+    "Singapore to charge Megaspeed in Nvidia chip case",
+    "Christmas Eve ISS spacewalk hit by finicky connector"
+   ],
+   "details": [
+    "Altman said Dec 24 that models now outperform humans in key areas and claimed OpenAI slowed capability gains to prioritize safety.",
+    "Singapore plans Monday criminal charges against Megaspeed over alleged Nvidia AI chip smuggling.",
+    "US and Canadian astronauts ran into a connector snag while working on a cooling pump outside the International Space Station."
+   ],
+   "lines": [
+    {
+     "say": "Open A I chief Sam Altman urged stronger U S federal oversight Thursday, warning models now outperform humans in key areas.",
+     "show": "OpenAI chief Sam Altman urged stronger US federal oversight Thursday, warning models now outperform humans in key areas."
+    },
+    {
+     "say": "Separately, Singapore plans Monday charges in an Nvidia chip-smuggling case, while a connector glitch disrupted an International Space Station spacewalk.",
+     "show": "Separately, Singapore plans Monday charges in an Nvidia chip-smuggling case, while a connector glitch disrupted an ISS spacewalk."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwy3G44kev2W38l3AOZxpN5cBs8kJclYv5YDsDGWp3EvG8Gbi5ScpCFsHCYF8domj1rusRkZdAcqQppGOC2HdovlKTFeUfdMn6lm13yodir5-VEPcNVj51i4HZdT72n2jfVXKhg5K4n84pObB4T98jD4ZhuegTZWF2ToXbZjlHG9jF4o_haK-Wa9ZJXm_INlEisPS_bYo=",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "site": "BBC"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmkuBFwUyR5lGh3YOG_RJ9768T_28UH9MGP_CStzbwAvHd1JL6fbv3ZtxBmyKyuleoEaZg5S5dMTNbb0OnTY9sDEGj6bHPr_gg3d1ZNMciKR9twPaQeyce",
+     "title": "Singapore to charge Megaspeed over Nvidia chip smuggling",
+     "site": "Reuters / TigZig"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwy3G44kev2W38l3AOZxpN5cBs8kJclYv5YDsDGWp3EvG8Gbi5ScpCFsHCYF8domj1rusRkZdAcqQppGOC2HdovlKTFeUfdMn6lm13yodir5-VEPcNVj51i4HZdT72n2jfVXKhg5K4n84pObB4T98jD4ZhuegTZWF2ToXbZjlHG9jF4o_haK-Wa9ZJXm_INlEisPS_bYo=",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Cyber warnings spark cash rush",
+   "points": [
+    "Federal 72-hour cash advice strains some ATMs",
+    "Bank of Canada notes high demand, no bank run",
+    "Vancouver tarmac clip; Saint-Jerome AI traffic jam"
+   ],
+   "details": [
+    "Emergency preparedness warnings and a Dec 17 CDIC social media post about cyber-fraud exclusions spurred higher cash withdrawals.",
+    "Desjardins and other branches faced temporary small-bill shortages while officials reassured Canadians that bank deposits remain protected.",
+    "An Air Canada plane clipped an Air New Zealand jet at Vancouver airport Thursday morning, and AI traffic lights snagged Saint-Jerome."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, cash demand jumped this week after federal cyber-preparedness guidance and a deposit-insurance post caused temporary A T M shortages.",
+     "show": "In Canada, cash demand jumped this week after federal cyber-preparedness guidance and a deposit-insurance post caused temporary ATM shortages."
+    },
+    {
+     "say": "The Bank of Canada confirmed elevated banknote withdrawals while officials stressed there is no bank run.",
+     "show": "The Bank of Canada confirmed elevated banknote withdrawals while officials stressed there is no bank run."
+    },
+    {
+     "say": "Also Thursday, an Air Canada jet clipped an Air New Zealand plane in Vancouver, and Saint-Jerome A I traffic lights caused gridlock.",
+     "show": "Also Thursday, an Air Canada jet clipped an Air New Zealand plane in Vancouver, and Saint-Jérôme AI traffic lights caused gridlock."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRMlQ4hg0gPLJ276RwBK3p0kECDcLkr0ScDoofl0rWL-jjFEP5_8Ky-tCeELLdNMwQW7dsHeEnEHC6lTJ_Cr3wKV69NCwdTWkbP-LmmIq0bMX9UEG7WDmOTkyOvGg=",
+     "title": "Cyber warnings trigger cash shortages at some Canadian branches and ATMs",
+     "site": "CBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyr14_yfNQp7z4LhB2_O2xJSW9koaPGiaRKejKvJGJMah_ojxfOustw7JUvyVZYadiMKTS05Psf4TxLiuqI2NVZQ5cEuF6K7KAINzEOCktC102OkhaGVeO",
+     "title": "Morning headlines: Vancouver airport collision and Saint-Jérôme traffic lights",
+     "site": "CTV / NEWSTALK 1010"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "site": "BBC News",
+    "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Storms hit travel; $1tn spend",
+   "points": [
+    "1,200+ flights canceled, 6,800+ delayed Dec 24",
+    "250,000 peak outages; Connecticut, California floods",
+    "Visa sees 5% spending jump toward $1.01tn season"
+   ],
+   "details": [
+    "Severe winter storms triggered ground stops at JFK and Newark airports during peak Christmas Eve travel.",
+    "Poweroutage.us reported roughly 250,000 outages at 3 PM EST, easing to 185,000 by 8 PM EST.",
+    "Retailers expect record holiday sales despite inflation pressures, while Trump said he will decide on Cuba action within weeks."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, Christmas Eve storms canceled over one thousand two hundred flights, delayed six thousand eight hundred, and cut power.",
+     "show": "In the United States, Christmas Eve storms canceled over 1,200 flights, delayed 6,800, and cut power."
+    },
+    {
+     "say": "Roughly two hundred fifty thousand customers lost electricity at peak outages alongside flood alerts in Connecticut and California.",
+     "show": "Roughly 250,000 customers lost electricity at peak outages alongside flood alerts in Connecticut and California."
+    },
+    {
+     "say": "Meanwhile, Visa estimates U S holiday spending is up five percent toward a record one trillion dollars.",
+     "show": "Meanwhile, Visa estimates US holiday spending is up 5% toward a record $1 trillion."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELeP4GWWVW9w6V3R9LSHZBCyJsiBXXGb3uCE80y6ZA5C_JDTot4CvGEtKQzSQfCkpLnuzCJUZLl_KVTqzvdyPK9X2L18aqsBrnDRpfRglbveRz-VQiM051rjxYwVGDXJhirXMAEABJLg2VPcR-fMUxFFORrO1bqjxnBCEAlAVFqWMpD6_N6gI9KeBhcJbHyvAst9Z3iRdd-bEcIvRu5w==",
+     "title": "US holiday shopping heads for record $1 trillion despite inflation",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU588ktf3ajR-7-g5aUxVK13a8usg2YaPUIiJ8bFhfZfNm2nZInl4voGNck5VMQNI1SseldgKfa8wcdmr--r1kiwHJjiQGjvtmIQjaPqk_Sg9BNGpKOhmSF7r2bZ_GUUcRjfzKFcdVZRJA66Ti0NfgSdieEIwQML46QJm_lwb56yZGEoKQzour2ooujwxNo9EsRlXnos738pSL7JxQbqnTuyWrXacqO8AD",
+     "title": "Trump says decision on military action against Cuba within weeks",
+     "site": "France 24 / Nieuwskoerier"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "site": "BBC News",
+    "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Record $937bn budget lifts defense",
+   "points": [
+    "Cabinet OKs ¥151.7tn ($937bn) FY2027 draft budget",
+    "Defense jumps nearly 50% to record ¥13.4tn ($82.8bn)",
+    "Cyberattacks hit keirin races, LivePocket, Iris Ohyama"
+   ],
+   "details": [
+    "Approved Friday, general-account spending rises 24% on projected record ¥99.8 trillion tax revenue and ¥39.5 trillion in new bonds.",
+    "Defense funds target drones, hypersonic weapons, stealth submarines, and a $10.25 billion five-year US troop support pledge.",
+    "Dec 24 cyber disclosures halted keirin bicycle betting and exposed millions of user emails at LivePocket and Iris Ohyama."
+   ],
+   "lines": [
+    {
+     "say": "Japan's cabinet approved a record one hundred fifty-one point seven trillion yen draft budget Friday, up twenty-four percent year over year.",
+     "show": "Japan's cabinet approved a record ¥151.7 trillion draft budget Friday, up 24% year over year."
+    },
+    {
+     "say": "Defense spending surges nearly fifty percent to thirteen point four trillion yen for drones, hypersonic weapons, and stealth submarines.",
+     "show": "Defense spending surges nearly 50% to ¥13.4 trillion for drones, hypersonic weapons, and stealth submarines."
+    },
+    {
+     "say": "Separately, cyberattacks disrupted nationwide keirin racing and prompted major customer data-leak disclosures at LivePocket and Iris Ohyama.",
+     "show": "Separately, cyberattacks disrupted nationwide keirin racing and prompted major customer data-leak disclosures at LivePocket and Iris Ohyama."
+    }
+   ],
+   "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
+   "sources": [
+    {
+     "url": "https://english.kyodonews.net/articles/-/95558",
+     "title": "Japan Cabinet approves record fiscal 2027 draft budget",
+     "site": "Kyodo News"
+    },
+    {
+     "url": "https://www3.nhk.or.jp/nhkworld/news/20261225de97318/",
+     "title": "Japan unveils record defense budget for fiscal 2027",
+     "site": "NHK World"
+    }
+   ],
+   "link": {
+    "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
+    "title": "Cabinet approves record ¥151.7 trillion budget",
+    "site": "The Japan Times",
+    "description": "The total for fiscal 2027 is up 24% from this year as inflation and changes in the budget process helped inflate the number.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581107.jpg?v=3.1",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Airlander maker enters administration",
+   "points": [
+    "Hybrid Air Vehicles enters insolvency administration",
+    "UK veterinary cost-transparency reforms take effect",
+    "FTSE 100 posts sixth consecutive daily gain"
+   ],
+   "details": [
+    "The Bedford-based firm appointed Begbies Traynor as joint administrators after failing to raise funding for Airlander 10 production.",
+    "New UK rules require veterinary practices to give pet owners clearer upfront breakdowns on treatment and medication fees.",
+    "London's blue-chip index closed up 0.28% at 10,938 on Dec 24, on track for six straight annual gains."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, Bedford-based airship developer Hybrid Air Vehicles entered administration after failing to secure production funding for its Airlander ten.",
+     "show": "In the UK, Bedford-based airship developer Hybrid Air Vehicles entered administration after failing to secure production funding for its Airlander 10."
+    },
+    {
+     "say": "Meanwhile, new U K veterinary reforms requiring upfront pricing took effect, and London's F T S E logged six straight gains.",
+     "show": "Meanwhile, new UK veterinary reforms requiring upfront pricing took effect, and London's FTSE logged six straight gains."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+     "title": "Pet owners given more information on vet costs as reforms kick in",
+     "site": "BBC"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSbVf8gn9B-DIhurhLG5j4UWGwqXfpdKwK_cuBJyGx4A9J79o6YGoveH9giY87jQurQ2agW_qA2FNT4Ut8HYUXmuIgqYESm3Aawpr58fZQ6oqvd98mTaHTGO6BH2-9zTqj6G9mQV8PjDG6TMdTHxS_xm0PfLp9jRiRFYBZslQ32a5eVOGn7Zd68ZlRtvd7xvWb7WISKnjbrASssSm6nwco3n1M26yf0Mpyp3DfyCk=",
+     "title": "FTSE 100 extends winning run on Christmas Eve",
+     "site": "London Loves Business"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+    "title": "Bedford-based giant airship company enters administration",
+    "site": "BBC News",
+    "description": "The company says it has been unable to secure the necessary funding to take it into production.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Beijing warns US over chip bill",
+   "points": [
+    "Embassy vows countermeasures against AI chip bill",
+    "Shanghai Composite dips in quiet Dec 25 trade",
+    "Toyota China sales decline for 10th straight month"
+   ],
+   "details": [
+    "China accused Washington of weaponising trade after Trump agreed to sign the Export Controls Modernisation Act.",
+    "Mainland stocks softened 0.4% to 0.8% Friday as chip friction offset relief from the six-month tariff truce extension.",
+    "Foreign automakers continue losing share to domestic Chinese EV rivals whose global sales surpassed Japan last year."
+   ],
+   "lines": [
+    {
+     "say": "China's Washington embassy warned Friday of resolute countermeasures after President Trump backed the bipartisan bill curbing A I chip exports.",
+     "show": "China's Washington embassy warned Friday of resolute countermeasures after President Trump backed the bipartisan bill curbing AI chip exports."
+    },
+    {
+     "say": "The friction weighed on Shanghai stocks in quiet Friday trade, while Toyota reported a tenth straight monthly sales drop in China.",
+     "show": "The friction weighed on Shanghai stocks in quiet Friday trade, while Toyota reported a 10th straight monthly sales drop in China."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeyNaoWfG3J4OgKJerxE0QhYBztvkDEBX3gop8gPIBGCYjn7FY0Uj2F1jTQ3OBdH2aE48SNvFeq_0IotGh6qj1xbilo23U65Q2IJz48F-Uyg==",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+     "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeyNaoWfG3J4OgKJerxE0QhYBztvkDEBX3gop8gPIBGCYjn7FY0Uj2F1jTQ3OBdH2aE48SNvFeq_0IotGh6qj1xbilo23U65Q2IJz48F-Uyg==",
+    "title": "Breaking News, World News and Video from Al Jazeera",
+    "site": "Al Jazeera",
+    "description": "News, analysis from the Middle East & worldwide, multimedia & interactives, opinions, documentaries, podcasts, long reads and broadcast schedule.",
+    "image": "https://www.aljazeera.com/images/logo_aje_social.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Belgium crisis & Nordic alert",
+   "points": [
+    "Benelux: Belgian king urges end to coalition crisis",
+    "Nordics: Finland shoots down unidentified object",
+    "Balkans: Serbia student bloc picks PM-designate"
+   ],
+   "details": [
+    "King Philippe called the collapse of Bart De Wever's five-party coalition over an austerity budget a collective failure on Dec 24.",
+    "Finland's Air Force downed the object over a sparsely populated zone Thursday and opened an airspace-violation probe.",
+    "Winners of Serbia's October election asked former central bank governor Dejan Soskic to form the next government."
+   ],
+   "lines": [
+    {
+     "say": "In Europe, Belgium's King Philippe used his Christmas address Thursday to urge a swift end to the country's coalition crisis.",
+     "show": "In Europe, Belgium's King Philippe used his Christmas address Thursday to urge a swift end to the country's coalition crisis."
+    },
+    {
+     "say": "In the Nordics, Finland's air force shot down an unidentified flying object Thursday and launched an airspace-violation investigation.",
+     "show": "In the Nordics, Finland's air force shot down an unidentified flying object Thursday and launched an airspace-violation investigation."
+    },
+    {
+     "say": "In Serbia, the student movement that won October's election asked former central bank chief Dejan Soskic to form a government.",
+     "show": "In Serbia, the student movement that won October's election asked former central bank chief Dejan Šoškić to form a government."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsdqYOFXCKtLYY6c7o1KHVFOy_iFx7omIdJIv013ezuz0t3LQ59l_jkz71FTcXklHeBIoSAkC9qNiESYv3JJnhConrHFCa22WVuRB8wEssrONRb5olICcnizKvBA==",
+     "title": "Finland shoots down object; Serbia taps PM-designate",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "site": "BBC News",
+    "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Hormuz, Gaza",
+   "points": [
+    "Gulf: Iran links Hormuz reopening to halting war",
+    "Levant: Israel Gaza probe; Damascus taxi blast",
+    "Iraq & North Africa: Militia plan; Tripoli airport"
+   ],
+   "details": [
+    "Iranian FM Abbas Araghchi spoke Dec 25 as two Indian crew remained missing after tankers were struck off Oman.",
+    "An Israeli army probe found it likely killed captive Staff Sgt. Tamir Nimrodi in 2023; a Dec 24 Damascus blast killed three.",
+    "Iraq's PM vowed Friday to rein in armed groups within six months, while Libya reopened Tripoli's airport after 12 years."
+   ],
+   "lines": [
+    {
+     "say": "Iran's foreign minister said Friday reopening the Strait of Hormuz depends on ending U S aggression, as two Indian crew remain missing.",
+     "show": "Iran's foreign minister said Friday reopening the Strait of Hormuz depends on ending US aggression, as two Indian crew remain missing."
+    },
+    {
+     "say": "An Israeli military probe released Friday found Israeli forces likely killed captive soldier Tamir Nimrodi in an October twenty twenty-three strike.",
+     "show": "An Israeli military probe released Friday found Israeli forces likely killed captive soldier Tamir Nimrodi in an October 2023 strike."
+    },
+    {
+     "say": "Elsewhere, Iraq's prime minister pledged nationwide militia disarmament within six months, and Libya reopened Tripoli's airport after twelve years.",
+     "show": "Elsewhere, Iraq's prime minister pledged nationwide militia disarmament within six months, and Libya reopened Tripoli's airport after 12 years."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMSXR-H8xb4rExtZcgJ3i3psN5-eIZdFEHu-w7gDuZFIOE7pAnLzppdWEIcDNhJlF8hJtIe5jbzgMzQ6N7vETmjPVOgBxTD2Bus0mRwQ3de4UY2sy0",
+     "title": "Iran links Strait of Hormuz reopening to US halting aggression",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2TvFbQbXfnAsUcQOl-iY6lAk3-88q4Wox1yBJVzSFQAqtm1-K6et1OaGwvDmYArwDjTT3uYyFDcyFxjGflyowB3BxmTeBs1dqbXF6-TEygqn5zHzVaj3qBD-D1zyCHm1_vvHxywQ2NHouJPD0l8AsARIBeBazWHRoA2GjffzaXylsDXxl32xY8MgR_Gv-M5R892mgE_BnI_Y49A==",
+     "title": "Iraq pledges to bring weapons under state control within six months",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEff5fBclLBBLa2LkE4bPIELSSR0b8g0nQEx11vvHhCax0fcg8Jpi-L-CSAF-8M-HntVmRjQ6CzxVNblR5-oDb9nKwxLg03NQJQRRVd01zYSk9vuMManVUGdEs-pCbVT7Oy3A21EPLwbTaEMpvYe8Ldj2J52LOP2MUrHXv2ClfIg3DMphRsJnUvfAD2A4CMvX7F5wl9qaD3KnPDQ4jAvnKf93PAcLQ=",
+     "title": "Libya reopens Tripoli International Airport after 12-year closure",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "title": "Israel finds its military most likely killed captive soldier in Gaza",
+    "site": "Al Jazeera",
+    "description": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e316c2af02-1798189420.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Kinshasa floods",
+   "points": [
+    "Central Africa: DR Congo floods kill at least 115",
+    "Horn of Africa: Sudan-Ethiopia border RSF clash",
+    "Sahel: AES junta bloc warns of foreign plots"
+   ],
+   "details": [
+    "Torrential rains and landslides hit 5,600 households and 10 health clinics in Kinshasa, with 81 deaths logged Dec 23-24 alone.",
+    "Sudan's military reported Friday clashing with RSF fighters crossing from Ethiopia after Addis Ababa warned the group off.",
+    "Military leaders of Mali, Burkina Faso, and Niger warned Dec 24 against external destabilization efforts."
+   ],
+   "lines": [
+    {
+     "say": "In Sub-Saharan Africa, heavy rains and landslides in Kinshasa killed at least one hundred fifteen people and affected five thousand six hundred households.",
+     "show": "In Sub-Saharan Africa, heavy rains and landslides in Kinshasa killed at least 115 people and affected 5,600 households."
+    },
+    {
+     "say": "In the Horn of Africa, Sudan's army reported Friday clashing with Rapid Support Forces fighters crossing from Ethiopia.",
+     "show": "In the Horn of Africa, Sudan's army reported Friday clashing with Rapid Support Forces fighters crossing from Ethiopia."
+    },
+    {
+     "say": "In the Sahel, military leaders of Mali, Burkina Faso, and Niger warned against external plots to destabilize their alliance.",
+     "show": "In the Sahel, military leaders of Mali, Burkina Faso, and Niger warned against external plots to destabilize their alliance."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG0gusxK0ecHD2jstOWzRL9W5IhNAsLgrcISAS_T014oOBVdkzaskwGC0QHHljeeFENyK991HhGiag0APJ5vUbXRVyIGvcWIkEYkUjjD_cwZMY3P54rDejeAv4Fee2U8Fm1ubqsO73dxjctilpa8KacbWh2wftbf3KhDiLU3a7ih-XFbw-N6wipRY0LS-Y7m8KVFjeKG5TqgNbyYZwCpsENNwHZyiLRNFhcRNxVc8=",
+     "title": "Sahel AES junta bloc warns against destabilization plots",
+     "site": "Al Jazeera / Nieuwskoerier"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+    "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+    "site": "Al Jazeera",
+    "description": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Dhaka, Pakistan",
+   "points": [
+    "Bangladesh: Ex-PM Hasina vows Dec 25-27 return",
+    "Pakistan: Funeral suicide blast kills at least 27",
+    "Afghanistan: Taliban oust female polio workers"
+   ],
+   "details": [
+    "Dhaka deployed 136 Border Guard platoons and warned Hasina faces immediate arrest after her November 2025 death sentence.",
+    "At least 20 to 37 were wounded in the Dec 24 attack in Khyber Pakhtunkhwa; the TTP denied involvement.",
+    "NPR reported Thursday that barring female vaccinators threatens crucial door-to-door polio immunization campaigns."
+   ],
+   "lines": [
+    {
+     "say": "In Bangladesh, ousted prime minister Sheikh Hasina vowed to return from exile by December twenty-seventh, prompting border deployments and arrest warnings.",
+     "show": "In Bangladesh, ousted prime minister Sheikh Hasina vowed to return from exile by December 27, prompting border deployments and arrest warnings."
+    },
+    {
+     "say": "In northwestern Pakistan, a suicide bombing at a funeral Thursday killed at least twenty-seven mourners and wounded at least twenty others.",
+     "show": "In northwestern Pakistan, a suicide bombing at a funeral Thursday killed at least 27 mourners and wounded at least 20 others."
+    },
+    {
+     "say": "In Afghanistan, N P R reports Taliban authorities have ousted female polio vaccinators, threatening door-to-door immunization.",
+     "show": "In Afghanistan, NPR reports Taliban authorities have ousted female polio vaccinators, threatening door-to-door immunization."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "title": "As Bangladesh's ousted leader Sheikh Hasina says she'll return any minute, people fear violence",
+    "site": "BBC News",
+    "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: SK divorce & Myanmar",
+   "points": [
+    "South Korea: Supreme Court seals $706m settlement",
+    "Singapore & Malaysia: Chip trial, highway shooting",
+    "Myanmar: Military declares 36-hour holiday pause"
+   ],
+   "details": [
+    "The Dec 24 ruling ends SK Group chief Chey Tae-won's nine-year divorce case while letting him retain his SK Inc. stake.",
+    "Singapore charges Megaspeed Monday over Nvidia chips and fatally shot a bus driver who injured 21; Malaysia raised cyber alerts.",
+    "Myanmar's junta announced a temporary Christmas offensive pause even as airstrikes continued in parts of the country."
+   ],
+   "lines": [
+    {
+     "say": "South Korea's Supreme Court finalized a seven hundred six million dollar divorce settlement Thursday against S K Group chairman Chey Tae-won.",
+     "show": "South Korea's Supreme Court finalized a $706 million divorce settlement Thursday against SK Group chairman Chey Tae-won."
+    },
+    {
+     "say": "In Singapore, authorities will file charges Monday over Nvidia chip smuggling, while police fatally shot a bus driver after a highway ramming.",
+     "show": "In Singapore, authorities will file charges Monday over Nvidia chip smuggling, while police fatally shot a bus driver after a highway ramming."
+    },
+    {
+     "say": "In Myanmar, the military announced a thirty-six-hour Christmas pause even as airstrikes continued in parts of the country.",
+     "show": "In Myanmar, the military announced a 36-hour Christmas pause even as airstrikes continued in parts of the country."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj5UmFjcnda83JZK6s6Erdak5SvzPdnJmXL2z3rMY7asuc-yIX6V8GcCB-Rm8HXKFEbQY7SbeGzYrr8XJW5xJtjkAIg-LTCjty85XOJdGkEc9K_zJbA5U3WIWcKM9cQbJdeH5GO4jJMQeNPOxHqQ==",
+     "title": "Malaysia raises cyberthreat level to caution",
+     "site": "Google News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUoTUDqkhAET2Danj6GpVMqamQoklaBhoflG7HCjatcLX2EeHxkXSzUl6bPRzGgELFNxFGNCAmggW3bTxhNIKDsYhCcX7ndidAqmedCMSVkdNyRsXq6mTgVUGOqeMvwcP4Z-252LUMow==",
+     "title": "Myanmar military announces 36-hour Christmas pause",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "site": "BBC News",
+    "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Peru, Cuba",
+   "points": [
+    "Andes: Peru landslide toll climbs to 64",
+    "Caribbean: Trinidad downgrades ties with Cuba",
+    "Venezuela marks somber Christmas after quake"
+   ],
+   "details": [
+    "Rescue crews continue searching along Puno's Interoceanic Highway following torrential El Niño rains.",
+    "Trinidad pulled diplomats from Havana Dec 24; Cuba condemned the shift as submission to US pressure amid Caribbean drills.",
+    "Venezuelan families marked six months since a major earthquake left communities still struggling to rebuild."
+   ],
+   "lines": [
+    {
+     "say": "In Peru, the death toll from a massive rain-triggered landslide on the Interoceanic Highway climbed to sixty-four on Thursday.",
+     "show": "In Peru, the death toll from a massive rain-triggered landslide on the Interoceanic Highway climbed to 64 on Thursday."
+    },
+    {
+     "say": "In the Caribbean, Trinidad and Tobago downgraded diplomatic ties with Cuba, which condemned the move as submission to U S pressure.",
+     "show": "In the Caribbean, Trinidad and Tobago downgraded diplomatic ties with Cuba, which condemned the move as submission to US pressure."
+    },
+    {
+     "say": "Meanwhile, families in Venezuela marked a somber Christmas six months after a deadly earthquake.",
+     "show": "Meanwhile, families in Venezuela marked a somber Christmas six months after a deadly earthquake."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQWW25hZGSnJqITEXvBhPfiydihkXQgfXESch3zyfMltsd6sLMI8qoFk2AqnTwbErz6t2nfBZ0az0_tWO7jvfX5-oSlh-RmvZHe5Jpqq09xOLuGKzAI5nbrCibI4svWqzGlEE7d-0tDRF_UgGmJj1OJeGyHpyEmFg34Fz333zzd_URXMBRF1HCUxF9uUuvujWpBJo2fdTHUNgTLMFvLDzcBC8=",
+     "title": "Trinidad and Tobago downgrades diplomatic relations with Cuba",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+     "title": "A Christmas of grief for Venezuela families six months after earthquake",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+    "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+    "site": "Al Jazeera",
+    "description": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine truce sees light fire",
+   "points": [
+    "48-hour truce enters final hours Dec 25",
+    "Kyiv logs 99 strikes; Moscow cites minor breaches",
+    "Pre-truce Dec 23 strikes killed 16 to 20 civilians"
+   ],
+   "details": [
+    "The US-brokered pause expires at 21:01 GMT Friday ahead of planned New Year and Orthodox Christmas truces.",
+    "Ukraine reported deaths and injuries from drones and shelling, while Russia claimed its forces were observing the ceasefire.",
+    "Heavy bombardment across Kyiv, Zaporizhzhia, and Dnipro immediately preceded the start of the truce."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. The forty-eight-hour Ukraine ceasefire largely paused major missile barrages into Friday, though localized firing persisted.",
+     "show": "Now to part two: war and conflict. The 48-hour Ukraine ceasefire largely paused major missile barrages into Friday, though localized firing persisted."
+    },
+    {
+     "say": "Ukraine reported ninety-nine attacks in twenty-four hours, while pre-truce Russian strikes on December twenty-third killed at least sixteen people.",
+     "show": "Ukraine reported 99 attacks in 24 hours, while pre-truce Russian strikes on December 23 killed at least 16 people."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "site": "BBC News",
+    "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Sudan border, Yemen & Hormuz",
+   "points": [
+    "Sudan clashes with RSF crossing from Ethiopia",
+    "Saudi forces intercept Houthi missile Dec 24",
+    "Iran claims 14 ships hit Hormuz mines; US disputes"
+   ],
+   "details": [
+    "Clashes erupted Friday a day after Ethiopian PM Abiy Ahmed warned the paramilitary RSF to stay clear of Ethiopian territory.",
+    "Fighting raged in Yemen's Taiz while the Houthis claimed strikes on three Saudi energy facilities following coalition raids.",
+    "Two Indian mariners remain missing after vessels were struck off Oman on Dec 24."
+   ],
+   "lines": [
+    {
+     "say": "Sudan's military reported clashes Friday with Rapid Support Forces fighters who crossed from Ethiopia following a border warning from Addis Ababa.",
+     "show": "Sudan's military reported clashes Friday with Rapid Support Forces fighters who crossed from Ethiopia following a border warning from Addis Ababa."
+    },
+    {
+     "say": "In Yemen, Saudi forces intercepted a Houthi missile Thursday amid fighting in Taiz, while Houthis claimed strikes on Saudi energy sites.",
+     "show": "In Yemen, Saudi forces intercepted a Houthi missile Thursday amid fighting in Taiz, while Houthis claimed strikes on Saudi energy sites."
+    },
+    {
+     "say": "In the Strait of Hormuz, Iran claimed fourteen vessels struck mines over two days, a claim disputed by Washington.",
+     "show": "In the Strait of Hormuz, Iran claimed 14 vessels struck mines over two days, a claim disputed by Washington."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUlJmWtCEN97R4YBtvh5wCGmVwVv_xoofqsArd3PXzfoZUz28s7bbP0qy57IaHHTxfsZdd3ORWx9UiZsNKxCFF9O9gxDdL3uyZl1Hm5JtyNzywUl6DWe2Gmv6UUxh3elFXYGU=",
+     "title": "Yemen missile intercept and Hormuz mine claims",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+    "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+    "site": "Al Jazeera",
+    "description": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: S-400 transfer & Gaza probe",
+   "points": [
+    "Turkiye initiates S-400 transfer to lift sanctions",
+    "IDF probe: Israeli strike likely killed captive",
+    "Gaza health officials cite 1,829 post-truce deaths"
+   ],
+   "details": [
+    "Ankara aims to clear US CAATSA barriers to F-35 fighter procurement via the handover reportedly headed to Indonesia.",
+    "Israel's military concluded Friday that Staff Sgt. Tamir Nimrodi was most likely killed in an October 9, 2023 airstrike.",
+    "Casualty counts cited by local Gaza health authorities since October 2025 remain unverified independently."
+   ],
+   "lines": [
+    {
+     "say": "Turkiye began transferring its Russian S four hundred air defenses Thursday to lift U S sanctions and rejoin the F thirty-five program.",
+     "show": "Turkiye began transferring its Russian S-400 air defenses Thursday to lift US sanctions and rejoin the F-35 program."
+    },
+    {
+     "say": "Separately, an Israeli probe concluded Friday its forces likely killed captive Tamir Nimrodi in Gaza, where authorities report rising ceasefire-era casualties.",
+     "show": "Separately, an Israeli probe concluded Friday its forces likely killed captive Tamir Nimrodi in Gaza, where authorities report rising ceasefire-era casualties."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+     "title": "Israeli army probe finds it killed its own soldier in Gaza",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+    "title": "Turkiye begins transfer of Russian S-400 missile systems",
+    "site": "Al Jazeera",
+    "description": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2238878931-1777806734-1790252679.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: SpaceX caps Starlink; Iran call",
+   "points": [
+    "SpaceX confirms Ukraine Starlink, Starshield caps",
+    "Iran's Pezeshkian rejects French cyberattack charge",
+    "France accused IRGC of hitting store freezers"
+   ],
+   "details": [
+    "SpaceX said Dec 24 it enforced October speed limits over unauthorized drone warfare; caps remain in occupied territories.",
+    "In a Dec 24 call with Emmanuel Macron, Iran's president denied responsibility for October European supermarket hacks.",
+    "French officials alleged Iranian actors caused tens of millions of dollars in spoiled food via tampered refrigeration controls."
+   ],
+   "lines": [
+    {
+     "say": "Space X confirmed Thursday it imposed October speed caps on Starlink and Starshield in Ukraine over unauthorized drone warfare.",
+     "show": "SpaceX confirmed Thursday it imposed October speed caps on Starlink and Starshield in Ukraine over unauthorized drone warfare."
+    },
+    {
+     "say": "Elsewhere, Iranian President Masoud Pezeshkian rejected French President Emmanuel Macron's allegations that Iran hacked European supermarket refrigeration systems in October.",
+     "show": "Elsewhere, Iranian President Masoud Pezeshkian rejected French President Emmanuel Macron's allegations that Iran hacked European supermarket refrigeration systems in October."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFul3e4afmE8SQ3xRcS-zORbkFQmyHmq0z2LxhX-yqRKHq_e9v1z7Vmb0Siw1lIuJZ1l7qIp7mLf9hgytHjJnfnvlh43B-5SL4PEPU-r6-vGF1cEQOxR_m-2HhV1oktug_LxRuhXdXNBxdv7l90QqwFfLnu-lVsax5fXT7z_uD1FPL5HjvfeJIQPXfrUe1GQpL_5ZQRU4KVnzGGG5nMJetQTZqklok=",
+     "title": "Iran's Pezeshkian rejects Macron's cyberattack accusation",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "site": "BBC News",
+    "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Lazarus malware & Linux flaw",
+   "points": [
+    "North Korea Lazarus updates BLINDINGCAN malware",
+    "Google finds backdoor in Debian, Ubuntu anacron",
+    "PaperCut warns of active unpatched server attacks"
+   ],
+   "details": [
+    "The rewritten backdoor pairs ChaCha20 encryption with Chrome and Edge password-decrypting tools, seen hitting Japan in November.",
+    "Discovered in Debian anacron packages shipped since December 2025, the hidden code could run a 4 KB root payload.",
+    "PaperCut urged urgent patching Dec 24 alongside reports of card skimmers planted on over 300 payment portals."
+   ],
+   "lines": [
+    {
+     "say": "Cyber researchers disclosed Friday that North Korea's Lazarus group deployed a rewritten BLINDINGCAN backdoor with password-stealing tools against a Japanese target.",
+     "show": "Cyber researchers disclosed Friday that North Korea's Lazarus group deployed a rewritten BLINDINGCAN backdoor with password-stealing tools against a Japanese target."
+    },
+    {
+     "say": "Separately, Google uncovered a Linux backdoor hidden in Debian's anacron package affecting Ubuntu, while PaperCut warned of active server exploitation.",
+     "show": "Separately, Google uncovered a Linux backdoor hidden in Debian's anacron package affecting Ubuntu, while PaperCut warned of active server exploitation."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "site": "The Hacker News",
+    "description": "Lazarus Group used a rewritten BLINDINGCAN backdoor in Japan to deploy tools that can decrypt Chrome and Edge cookies and saved passwords.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Cyber fear strains cash",
+   "points": [
+    "Canada cyber-readiness warning fuels ATM rush",
+    "Deposit-insurance confusion amplified withdrawals",
+    "Demonstrates cognitive friction without an attack"
+   ],
+   "details": [
+    "Federal guidance advising 72 hours of emergency cash spurred abnormal banknote demand across multiple regions.",
+    "A Dec 17 CDIC post noting deposit insurance excludes cyber fraud prompted official clarifications this week.",
+    "Bank of Canada confirmed no banking failure occurred, showing public anxiety alone can strain physical cash logistics."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, federal cyber-disruption advisories urging households to hold seventy-two hours of cash triggered elevated A T M withdrawals this week.",
+     "show": "In Canada, federal cyber-disruption advisories urging households to hold 72 hours of cash triggered elevated ATM withdrawals this week."
+    },
+    {
+     "say": "No banking failure occurred, yet the episode shows how cyber-threat warnings can trigger real-world liquidity strain and anxiety.",
+     "show": "No banking failure occurred, yet the episode shows how cyber-threat warnings can trigger real-world liquidity strain and anxiety."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnyL6z7RmVxDZa3FZdRAVU6hv-jB2OS95BCrJvyP59h4rp9FlyYHp_1YLog6V6vrbHhaZoAD06msPAI9lYOAYqTp84m7OerCzRD-ZbWsZZzY9jOUrIGqcaPliKOI9JS1S6QEtne7xACZVRXmDSUcrdDSPYQ9JtwHYhoDjtn3TfRVOae2Vex_An_MlG1oBGjNerrwJK6S4pz-gRNjUbJlCtWzO5GatfZfs_4hsiO--xnjN5i_fh_E6TUIKjvw==",
+     "title": "Cyber warnings spur cash run concerns in Canada",
+     "site": "BNN Bloomberg / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "site": "BBC News",
+    "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Pakistan blast & Sahel",
+   "points": [
+    "Pakistan funeral bombing kills 27; TTP denies",
+    "Islamabad blames Afghanistan-based militants",
+    "Sahel bloc warns of plots; Damascus bomb kills 3"
+   ],
+   "details": [
+    "Police said the Dec 24 attack in Khyber targeted mourners for a slain peace-committee member and guard.",
+    "Tensions remain elevated after recent Pakistan-Afghanistan border strikes, though Islamabad presented no new proof.",
+    "Mali, Burkina Faso, and Niger warned Dec 24 of destabilization plots as a suspected taxi bomb hit Syria's capital."
+   ],
+   "lines": [
+    {
+     "say": "Pakistan blamed militants operating from Afghanistan for Thursday's funeral suicide bombing killing twenty-seven in Khyber, though the Pakistani Taliban denied responsibility.",
+     "show": "Pakistan blamed militants operating from Afghanistan for Thursday's funeral suicide bombing killing 27 in Khyber, though the Pakistani Taliban denied responsibility."
+    },
+    {
+     "say": "Elsewhere, Burkina Faso, Mali, and Niger warned of external destabilization plots, while a Damascus taxi explosion killed three people.",
+     "show": "Elsewhere, Burkina Faso, Mali, and Niger warned of external destabilization plots, while a Damascus taxi explosion killed three people."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "site": "NPR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYde2DVpBtwf6YLpl_KGr3Xsj0ZsSIebFhjKK31hBhaCfNdNH5HR_BznO_jj3XFavf-cqXvs43nhdEUUnwDFts2HK6XvTrx9NKuzpU6h4iXSyxha20rJGAq982YFt5bb_6WsBXliZxlcxC98PMd9QhwQOK1x9SI7u07F1Yo33Uz-HE8cRtZUXaxki84PYOGLJ9vq5mP1k=",
+     "title": "Damascus taxi explosion kills three",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "site": "BBC News",
+    "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Commercial satellites in war",
+   "points": [
+    "SpaceX throttled Ukraine Starlink & Starshield speeds",
+    "80-100 mph caps hampered anti-Shahed interceptors",
+    "Vendor terms create wartime operational vulnerability",
+    "Watch US Starshield probes and Eutelsat OneWeb shifts"
+   ],
+   "details": [
+    "Confirmed Dec 24, the October curbs targeted unauthorized offensive drone use while restrictions persist in occupied areas.",
+    "Ukrainian operators reported slower links prevented interceptor drones from overtaking faster Russian attack drones.",
+    "Relying on private LEO constellations exposes armies to corporate policy, compliance limits, and mid-conflict throttling.",
+    "Lawmakers are scrutinizing Pentagon Starshield contracts while European allies explore sovereign multi-constellation backups."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, we examine Space X confirming it restricted Starlink and military-grade Starshield speeds across Ukraine.",
+     "show": "For today's deep dive, we examine SpaceX confirming it restricted Starlink and military-grade Starshield speeds across Ukraine."
+    },
+    {
+     "say": "Space X says Kyiv used retail terminals for unauthorized offensive drones, while restrictions remain active across Russian-occupied Ukrainian territory.",
+     "show": "SpaceX says Kyiv used retail terminals for unauthorized offensive drones, while restrictions remain active across Russian-occupied Ukrainian territory."
+    },
+    {
+     "say": "Reports indicate speed caps around eighty to one hundred miles per hour left Ukrainian interceptors unable to catch Russian Shahed drones.",
+     "show": "Reports indicate speed caps around 80 to 100 miles per hour left Ukrainian interceptors unable to catch Russian Shahed drones."
+    },
+    {
+     "say": "The dispute exposes an acute strategic vulnerability as modern militaries increasingly rely on commercial satellite networks for tactical links.",
+     "show": "The dispute exposes an acute strategic vulnerability as modern militaries increasingly rely on commercial satellite networks for tactical links."
+    },
+    {
+     "say": "Unlike state-owned satellites, private constellations remain subject to corporate terms of service and unilateral technical throttling during active combat.",
+     "show": "Unlike state-owned satellites, private constellations remain subject to corporate terms of service and unilateral technical throttling during active combat."
+    },
+    {
+     "say": "Watch for U S congressional inquiries into Starshield contracts and faster allied shifts toward European alternatives like Eutelsat OneWeb.",
+     "show": "Watch for US congressional inquiries into Starshield contracts and faster allied shifts toward European alternatives like Eutelsat OneWeb."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+     "title": "SpaceX explains Starlink restrictions in Ukraine",
+     "site": "CBS News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "site": "BBC News",
+    "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is the collision between the U S-China trade truce and new chip curbs.",
+   "show": "Before we go, today's story worth reading in depth is the collision between the US-China trade truce and new chip curbs."
+  },
+  {
+   "say": "Extending the Busan pact stabilizes tariffs and rare earths, yet unanimous U S chip-tracking legislation threatens immediate retaliation from Beijing.",
+   "show": "Extending the Busan pact stabilizes tariffs and rare earths, yet unanimous US chip-tracking legislation threatens immediate retaliation from Beijing."
+  },
+  {
+   "say": "How Washington and Beijing balance economic stabilization against technology decoupling will shape global supply chains through twenty twenty-seven.",
+   "show": "How Washington and Beijing balance economic stabilization against technology decoupling will shape global supply chains through 2027."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 1,
+ "date": "2026-12-25",
+ "lang": "en",
+ "seconds": 703.61,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.933,
+   "show": "Good morning, this is Axoim Radio. It's Friday, December 25.",
+   "part": 0
+  },
+  {
+   "start": 5.183,
+   "end": 10.638,
+   "show": "In part one today: world headlines, overnight markets, business, tech, and regional updates.",
+   "part": 0
+  },
+  {
+   "start": 10.888,
+   "end": 15.827,
+   "show": "In part two: our daily intelligence brief on war and conflict. Let's begin.",
+   "part": 0
+  },
+  {
+   "start": 16.877,
+   "end": 25.99,
+   "show": "A US-brokered 48-hour Christmas truce between Russia and Ukraine largely held into Friday, though smaller drone and shelling attacks continued.",
+   "part": 1
+  },
+  {
+   "start": 26.24,
+   "end": 35.45,
+   "show": "Ukraine reported 99 attacks and four injured in Zaporizhzhia, while President Putin dismissed breaches as minor as Pope Leo urged peace.",
+   "part": 1
+  },
+  {
+   "start": 36.499,
+   "end": 45.641,
+   "show": "Washington and Beijing extended their Busan trade truce by six months to July 2027, preserving tariff caps and rare-earth access.",
+   "part": 2
+  },
+  {
+   "start": 45.891,
+   "end": 55.45,
+   "show": "Yet President Trump agreed to sign unanimous congressional legislation tightening AI chip export tracking, prompting Beijing to warn of countermeasures.",
+   "part": 2
+  },
+  {
+   "start": 56.5,
+   "end": 64.821,
+   "show": "Turkiye's defense ministry announced Thursday it has begun transferring ownership of its Russian S-400 missile defense systems.",
+   "part": 3
+  },
+  {
+   "start": 65.071,
+   "end": 74.025,
+   "show": "Reuters reports the systems are bound for Indonesia, potentially clearing a path to lift US sanctions and rejoin the F-35 program.",
+   "part": 3
+  },
+  {
+   "start": 75.075,
+   "end": 85.107,
+   "show": "In holiday-thinned markets Friday, Tokyo's Nikkei 225 fell 0.6% to 60,245, while Shanghai slipped.",
+   "part": 4
+  },
+  {
+   "start": 85.357,
+   "end": 94.481,
+   "show": "In Europe's shortened Thursday session, London's FTSE 100 rose 0.28% and France's CAC 40 gained.",
+   "part": 4
+  },
+  {
+   "start": 94.731,
+   "end": 102.39,
+   "show": "On Wall Street Thursday, the S&P 500 gained 0.7% to 7,431.",
+   "part": 4
+  },
+  {
+   "start": 102.64,
+   "end": 111.788,
+   "show": "The dollar traded near 161.95 yen and 1.44 Canadian, while Brent crude settled near $88.",
+   "part": 4
+  },
+  {
+   "start": 112.838,
+   "end": 120.784,
+   "show": "British tobacco group Imperial Brands said Thursday its board is minded to back a £30.2 billion takeover bid.",
+   "part": 5
+  },
+  {
+   "start": 121.034,
+   "end": 128.464,
+   "show": "The cash offer of £40 per share from Altria and Japan Tobacco sent Imperial shares up nearly 5%.",
+   "part": 5
+  },
+  {
+   "start": 129.514,
+   "end": 139.039,
+   "show": "Japanese broadcaster NHK and Reuters report Honda has approached rival Nissan about deeper ties, including a potential capital alliance.",
+   "part": 6
+  },
+  {
+   "start": 139.289,
+   "end": 149.44,
+   "show": "Nissan shares surged over 14% in Tokyo after Toyota also offered hybrid cooperation amid fierce Chinese EV competition.",
+   "part": 6
+  },
+  {
+   "start": 150.49,
+   "end": 159.758,
+   "show": "An Amsterdam court ordered Meta on Thursday to halt sales of its camera-equipped smart glasses in the Netherlands over covert-filming privacy risks.",
+   "part": 7
+  },
+  {
+   "start": 160.008,
+   "end": 168.215,
+   "show": "Meta must also stop using identifiable Dutch recordings to train AI models or face fines starting January 18.",
+   "part": 7
+  },
+  {
+   "start": 169.265,
+   "end": 177.846,
+   "show": "OpenAI chief Sam Altman urged stronger US federal oversight Thursday, warning models now outperform humans in key areas.",
+   "part": 8
+  },
+  {
+   "start": 178.096,
+   "end": 187.136,
+   "show": "Separately, Singapore plans Monday charges in an Nvidia chip-smuggling case, while a connector glitch disrupted an ISS spacewalk.",
+   "part": 8
+  },
+  {
+   "start": 188.186,
+   "end": 197.731,
+   "show": "In Canada, cash demand jumped this week after federal cyber-preparedness guidance and a deposit-insurance post caused temporary ATM shortages.",
+   "part": 9
+  },
+  {
+   "start": 197.981,
+   "end": 203.816,
+   "show": "The Bank of Canada confirmed elevated banknote withdrawals while officials stressed there is no bank run.",
+   "part": 9
+  },
+  {
+   "start": 204.066,
+   "end": 212.293,
+   "show": "Also Thursday, an Air Canada jet clipped an Air New Zealand plane in Vancouver, and Saint-Jérôme AI traffic lights caused gridlock.",
+   "part": 9
+  },
+  {
+   "start": 213.343,
+   "end": 221.387,
+   "show": "In the United States, Christmas Eve storms canceled over 1,200 flights, delayed 6,800, and cut power.",
+   "part": 10
+  },
+  {
+   "start": 221.637,
+   "end": 230.085,
+   "show": "Roughly 250,000 customers lost electricity at peak outages alongside flood alerts in Connecticut and California.",
+   "part": 10
+  },
+  {
+   "start": 230.335,
+   "end": 237.093,
+   "show": "Meanwhile, Visa estimates US holiday spending is up 5% toward a record $1 trillion.",
+   "part": 10
+  },
+  {
+   "start": 238.143,
+   "end": 246.811,
+   "show": "Japan's cabinet approved a record ¥151.7 trillion draft budget Friday, up 24% year over year.",
+   "part": 11
+  },
+  {
+   "start": 247.061,
+   "end": 255.949,
+   "show": "Defense spending surges nearly 50% to ¥13.4 trillion for drones, hypersonic weapons, and stealth submarines.",
+   "part": 11
+  },
+  {
+   "start": 256.199,
+   "end": 265.714,
+   "show": "Separately, cyberattacks disrupted nationwide keirin racing and prompted major customer data-leak disclosures at LivePocket and Iris Ohyama.",
+   "part": 11
+  },
+  {
+   "start": 266.764,
+   "end": 276.326,
+   "show": "In the UK, Bedford-based airship developer Hybrid Air Vehicles entered administration after failing to secure production funding for its Airlander 10.",
+   "part": 12
+  },
+  {
+   "start": 276.576,
+   "end": 285.269,
+   "show": "Meanwhile, new UK veterinary reforms requiring upfront pricing took effect, and London's FTSE logged six straight gains.",
+   "part": 12
+  },
+  {
+   "start": 286.319,
+   "end": 295.505,
+   "show": "China's Washington embassy warned Friday of resolute countermeasures after President Trump backed the bipartisan bill curbing AI chip exports.",
+   "part": 13
+  },
+  {
+   "start": 295.755,
+   "end": 303.506,
+   "show": "The friction weighed on Shanghai stocks in quiet Friday trade, while Toyota reported a 10th straight monthly sales drop in China.",
+   "part": 13
+  },
+  {
+   "start": 304.556,
+   "end": 311.915,
+   "show": "In Europe, Belgium's King Philippe used his Christmas address Thursday to urge a swift end to the country's coalition crisis.",
+   "part": 14
+  },
+  {
+   "start": 312.165,
+   "end": 320.623,
+   "show": "In the Nordics, Finland's air force shot down an unidentified flying object Thursday and launched an airspace-violation investigation.",
+   "part": 14
+  },
+  {
+   "start": 320.873,
+   "end": 329.005,
+   "show": "In Serbia, the student movement that won October's election asked former central bank chief Dejan Šoškić to form a government.",
+   "part": 14
+  },
+  {
+   "start": 330.055,
+   "end": 338.465,
+   "show": "Iran's foreign minister said Friday reopening the Strait of Hormuz depends on ending US aggression, as two Indian crew remain missing.",
+   "part": 15
+  },
+  {
+   "start": 338.715,
+   "end": 348.195,
+   "show": "An Israeli military probe released Friday found Israeli forces likely killed captive soldier Tamir Nimrodi in an October 2023 strike.",
+   "part": 15
+  },
+  {
+   "start": 348.445,
+   "end": 357.466,
+   "show": "Elsewhere, Iraq's prime minister pledged nationwide militia disarmament within six months, and Libya reopened Tripoli's airport after 12 years.",
+   "part": 15
+  },
+  {
+   "start": 358.516,
+   "end": 368.004,
+   "show": "In Sub-Saharan Africa, heavy rains and landslides in Kinshasa killed at least 115 people and affected 5,600 households.",
+   "part": 16
+  },
+  {
+   "start": 368.254,
+   "end": 375.897,
+   "show": "In the Horn of Africa, Sudan's army reported Friday clashing with Rapid Support Forces fighters crossing from Ethiopia.",
+   "part": 16
+  },
+  {
+   "start": 376.147,
+   "end": 384.505,
+   "show": "In the Sahel, military leaders of Mali, Burkina Faso, and Niger warned against external plots to destabilize their alliance.",
+   "part": 16
+  },
+  {
+   "start": 385.555,
+   "end": 395.103,
+   "show": "In Bangladesh, ousted prime minister Sheikh Hasina vowed to return from exile by December 27, prompting border deployments and arrest warnings.",
+   "part": 17
+  },
+  {
+   "start": 395.353,
+   "end": 403.713,
+   "show": "In northwestern Pakistan, a suicide bombing at a funeral Thursday killed at least 27 mourners and wounded at least 20 others.",
+   "part": 17
+  },
+  {
+   "start": 403.963,
+   "end": 412.737,
+   "show": "In Afghanistan, NPR reports Taliban authorities have ousted female polio vaccinators, threatening door-to-door immunization.",
+   "part": 17
+  },
+  {
+   "start": 413.787,
+   "end": 422.659,
+   "show": "South Korea's Supreme Court finalized a $706 million divorce settlement Thursday against SK Group chairman Chey Tae-won.",
+   "part": 18
+  },
+  {
+   "start": 422.909,
+   "end": 431.695,
+   "show": "In Singapore, authorities will file charges Monday over Nvidia chip smuggling, while police fatally shot a bus driver after a highway ramming.",
+   "part": 18
+  },
+  {
+   "start": 431.945,
+   "end": 439.282,
+   "show": "In Myanmar, the military announced a 36-hour Christmas pause even as airstrikes continued in parts of the country.",
+   "part": 18
+  },
+  {
+   "start": 440.332,
+   "end": 447.85,
+   "show": "In Peru, the death toll from a massive rain-triggered landslide on the Interoceanic Highway climbed to 64 on Thursday.",
+   "part": 19
+  },
+  {
+   "start": 448.1,
+   "end": 456.371,
+   "show": "In the Caribbean, Trinidad and Tobago downgraded diplomatic ties with Cuba, which condemned the move as submission to US pressure.",
+   "part": 19
+  },
+  {
+   "start": 456.621,
+   "end": 462.508,
+   "show": "Meanwhile, families in Venezuela marked a somber Christmas six months after a deadly earthquake.",
+   "part": 19
+  },
+  {
+   "start": 463.558,
+   "end": 474.282,
+   "show": "Now to part two: war and conflict. The 48-hour Ukraine ceasefire largely paused major missile barrages into Friday, though localized firing persisted.",
+   "part": 20
+  },
+  {
+   "start": 474.532,
+   "end": 482.929,
+   "show": "Ukraine reported 99 attacks in 24 hours, while pre-truce Russian strikes on December 23 killed at least 16 people.",
+   "part": 20
+  },
+  {
+   "start": 483.979,
+   "end": 493.729,
+   "show": "Sudan's military reported clashes Friday with Rapid Support Forces fighters who crossed from Ethiopia following a border warning from Addis Ababa.",
+   "part": 21
+  },
+  {
+   "start": 493.979,
+   "end": 502.804,
+   "show": "In Yemen, Saudi forces intercepted a Houthi missile Thursday amid fighting in Taiz, while Houthis claimed strikes on Saudi energy sites.",
+   "part": 21
+  },
+  {
+   "start": 503.054,
+   "end": 510.106,
+   "show": "In the Strait of Hormuz, Iran claimed 14 vessels struck mines over two days, a claim disputed by Washington.",
+   "part": 21
+  },
+  {
+   "start": 511.156,
+   "end": 520.188,
+   "show": "Turkiye began transferring its Russian S-400 air defenses Thursday to lift US sanctions and rejoin the F-35 program.",
+   "part": 22
+  },
+  {
+   "start": 520.438,
+   "end": 531.108,
+   "show": "Separately, an Israeli probe concluded Friday its forces likely killed captive Tamir Nimrodi in Gaza, where authorities report rising ceasefire-era casualties.",
+   "part": 22
+  },
+  {
+   "start": 532.158,
+   "end": 540.541,
+   "show": "SpaceX confirmed Thursday it imposed October speed caps on Starlink and Starshield in Ukraine over unauthorized drone warfare.",
+   "part": 23
+  },
+  {
+   "start": 540.791,
+   "end": 552.534,
+   "show": "Elsewhere, Iranian President Masoud Pezeshkian rejected French President Emmanuel Macron's allegations that Iran hacked European supermarket refrigeration systems in October.",
+   "part": 23
+  },
+  {
+   "start": 553.584,
+   "end": 564.28,
+   "show": "Cyber researchers disclosed Friday that North Korea's Lazarus group deployed a rewritten BLINDINGCAN backdoor with password-stealing tools against a Japanese target.",
+   "part": 24
+  },
+  {
+   "start": 564.53,
+   "end": 574.557,
+   "show": "Separately, Google uncovered a Linux backdoor hidden in Debian's anacron package affecting Ubuntu, while PaperCut warned of active server exploitation.",
+   "part": 24
+  },
+  {
+   "start": 575.607,
+   "end": 585.214,
+   "show": "In Canada, federal cyber-disruption advisories urging households to hold 72 hours of cash triggered elevated ATM withdrawals this week.",
+   "part": 25
+  },
+  {
+   "start": 585.464,
+   "end": 593.097,
+   "show": "No banking failure occurred, yet the episode shows how cyber-threat warnings can trigger real-world liquidity strain and anxiety.",
+   "part": 25
+  },
+  {
+   "start": 594.147,
+   "end": 605.54,
+   "show": "Pakistan blamed militants operating from Afghanistan for Thursday's funeral suicide bombing killing 27 in Khyber, though the Pakistani Taliban denied responsibility.",
+   "part": 26
+  },
+  {
+   "start": 605.79,
+   "end": 614.878,
+   "show": "Elsewhere, Burkina Faso, Mali, and Niger warned of external destabilization plots, while a Damascus taxi explosion killed three people.",
+   "part": 26
+  },
+  {
+   "start": 615.928,
+   "end": 624.152,
+   "show": "For today's deep dive, we examine SpaceX confirming it restricted Starlink and military-grade Starshield speeds across Ukraine.",
+   "part": 27
+  },
+  {
+   "start": 624.402,
+   "end": 634.681,
+   "show": "SpaceX says Kyiv used retail terminals for unauthorized offensive drones, while restrictions remain active across Russian-occupied Ukrainian territory.",
+   "part": 27
+  },
+  {
+   "start": 634.931,
+   "end": 643.682,
+   "show": "Reports indicate speed caps around 80 to 100 miles per hour left Ukrainian interceptors unable to catch Russian Shahed drones.",
+   "part": 27
+  },
+  {
+   "start": 643.932,
+   "end": 653.044,
+   "show": "The dispute exposes an acute strategic vulnerability as modern militaries increasingly rely on commercial satellite networks for tactical links.",
+   "part": 27
+  },
+  {
+   "start": 653.294,
+   "end": 662.965,
+   "show": "Unlike state-owned satellites, private constellations remain subject to corporate terms of service and unilateral technical throttling during active combat.",
+   "part": 27
+  },
+  {
+   "start": 663.215,
+   "end": 672.626,
+   "show": "Watch for US congressional inquiries into Starshield contracts and faster allied shifts toward European alternatives like Eutelsat OneWeb.",
+   "part": 27
+  },
+  {
+   "start": 673.676,
+   "end": 680.902,
+   "show": "Before we go, today's story worth reading in depth is the collision between the US-China trade truce and new chip curbs.",
+   "part": 28
+  },
+  {
+   "start": 681.152,
+   "end": 691.447,
+   "show": "Extending the Busan pact stabilizes tariffs and rare earths, yet unanimous US chip-tracking legislation threatens immediate retaliation from Beijing.",
+   "part": 28
+  },
+  {
+   "start": 691.697,
+   "end": 700.99,
+   "show": "How Washington and Beijing balance economic stabilization against technology decoupling will shape global supply chains through 2027.",
+   "part": 28
+  },
+  {
+   "start": 701.24,
+   "end": 703.609,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.877
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.877,
+   "end": 36.499
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.499,
+   "end": 56.5
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.5,
+   "end": 75.075
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 75.075,
+   "end": 112.838
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 112.838,
+   "end": 129.514
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 129.514,
+   "end": 150.49
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 150.49,
+   "end": 169.265
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 169.265,
+   "end": 188.186
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 188.186,
+   "end": 213.343
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 213.343,
+   "end": 238.143
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 238.143,
+   "end": 266.764
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 266.764,
+   "end": 286.319
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 286.319,
+   "end": 304.556
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 304.556,
+   "end": 330.055
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 330.055,
+   "end": 358.516
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 358.516,
+   "end": 385.555
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 385.555,
+   "end": 413.787
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 413.787,
+   "end": 440.332
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 440.332,
+   "end": 463.558
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 463.558,
+   "end": 483.979
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 483.979,
+   "end": 511.156
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 511.156,
+   "end": 532.158
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 532.158,
+   "end": 553.584
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 553.584,
+   "end": 575.607
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 575.607,
+   "end": 594.147
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 594.147,
+   "end": 615.928
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 615.928,
+   "end": 673.676
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 673.676,
+   "end": 703.609
+  }
+ ],
+ "made_at": "2026-12-25T11:08:28"
+}

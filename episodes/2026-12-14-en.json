@@ -1,0 +1,2069 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Deadly China Quake, Miami G20 Opens & UK Blames Russia for Hack",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Monday, December fourteenth.",
+   "show": "Good morning, this is Axoim Radio. It's Monday, December 14."
+  },
+  {
+   "say": "Part one covers world news, business, and tech, including a deadly China quake and the Miami G twenty summit.",
+   "show": "Part one covers world news, business, and tech, including a deadly China quake and the Miami G20 summit."
+  },
+  {
+   "say": "Part two turns to war and conflict, with Iranian claims in Kuwait and Russian cyber sanctions.",
+   "show": "Part two turns to war and conflict, with Iranian claims in Kuwait and Russian cyber sanctions."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "World: Deadly quake hits northwest China",
+   "points": [
+    "At least 61 killed in Gansu and Ningxia",
+    "More than 6,300 homes damaged or destroyed",
+    "Freezing weather slows search for trapped"
+   ],
+   "details": [
+    "A shallow magnitude 5.4 to 5.8 earthquake struck Huining County at 5:13 a.m. local time Monday, injuring 121 people.",
+    "Fifty-nine deaths were reported in Gansu and two in neighboring Ningxia, with 41 people feared trapped.",
+    "Nearly 1,000 rescuers are searching in snowy temperatures around minus three degrees Celsius as Beijing pledges 280 million yuan in aid."
+   ],
+   "lines": [
+    {
+     "say": "A shallow earthquake struck northwest China early Monday, killing at least sixty one people and injuring one hundred twenty one in Gansu and Ningxia.",
+     "show": "A shallow earthquake struck northwest China early Monday, killing at least 61 people and injuring 121 in Gansu and Ningxia."
+    },
+    {
+     "say": "State media report more than six thousand three hundred homes were damaged, with forty one people feared trapped in freezing snowy weather.",
+     "show": "State media report more than 6,300 homes were damaged, with 41 people feared trapped in freezing snowy weather."
+    },
+    {
+     "say": "President Xi Jinping ordered all out rescue efforts from Miami as nearly one thousand emergency workers deployed.",
+     "show": "President Xi Jinping ordered all-out rescue efforts from Miami as nearly 1,000 emergency workers deployed."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+     "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+     "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "title": "China: 61 dead in earthquake in Gansu, state media report",
+    "site": "BBC News",
+    "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "World: G20 opens in Miami amid deep rifts",
+   "points": [
+    "Two-day summit opens at Trump Doral Miami",
+    "UK's Burnham vows to confront Putin video",
+    "Vance says era of globalism is over"
+   ],
+   "details": [
+    "President Donald Trump hosts G20 leaders Monday and Tuesday, with Chinese President Xi Jinping set for Tuesday bilateral talks.",
+    "British Prime Minister Andy Burnham vowed to stay in the room and condemn Russia's Ukraine invasion if Vladimir Putin joins by video.",
+    "Ukraine and South Africa are absent while Brazil, Canada, and Mexico hold parallel trade talks amid U.S. tariffs."
+   ],
+   "lines": [
+    {
+     "say": "The G twenty summit opens today in Miami under sharp divisions over trade and Ukraine.",
+     "show": "The G20 summit opens today in Miami under sharp divisions over trade and Ukraine."
+    },
+    {
+     "say": "U K Prime Minister Andy Burnham vowed to call out Russia's invasion if Vladimir Putin joins by video link.",
+     "show": "UK Prime Minister Andy Burnham vowed to call out Russia's invasion if Vladimir Putin joins by video link."
+    },
+    {
+     "say": "Vice President J D Vance told business leaders the era of globalism is over, while President Trump meets Xi Jinping on Tuesday.",
+     "show": "Vice President JD Vance told business leaders the era of globalism is over, while President Trump meets Xi Jinping on Tuesday."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+     "title": "Burnham says he will call out Putin if he joins G20 via video",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+    "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+    "site": "NPR",
+    "description": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "World: Israel approves Oct 7 state inquiry",
+   "points": [
+    "New Eisenkot cabinet approves probe unanimously",
+    "Ends three years of Netanyahu refusals",
+    "Trump to host new Israeli PM next week"
+   ],
+   "details": [
+    "Israel's cabinet voted Monday to create a five-member state commission of inquiry, allocating 25 million shekels and 25 staff.",
+    "Supreme Court President Isaac Amit will appoint members to review security and political failures since 2014.",
+    "Weekend Tel Aviv rallies saw 32 arrests at a Netanyahu-backed protest alongside roughly 10,000 supporting Eisenkot."
+   ],
+   "lines": [
+    {
+     "say": "Israel's new coalition cabinet under Prime Minister Gadi Eisenkot unanimously approved a state commission of inquiry into the October seventh two thousand twenty three attack.",
+     "show": "Israel's new coalition cabinet under Prime Minister Gadi Eisenkot unanimously approved a state commission of inquiry into the October 7, 2023 attack."
+    },
+    {
+     "say": "Monday's vote reverses three years of resistance by former premier Benjamin Netanyahu, who was ousted last week.",
+     "show": "Monday's vote reverses three years of resistance by former premier Benjamin Netanyahu, who was ousted last week."
+    },
+    {
+     "say": "The probe will review policy dating back to two thousand fourteen, ahead of Eisenkot's Florida meeting with President Trump next week.",
+     "show": "The probe will review policy dating back to 2014, ahead of Eisenkot's Florida meeting with President Trump next week."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+     "title": "Trump to host new Israeli PM in Florida next week",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "site": "BBC News",
+    "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Asia rebounds, oil ticks up",
+   "points": [
+    "Nikkei jumps 1.94% on Tankan survey",
+    "Brent rebounds to $85.89; 10Y at 4.88%",
+    "Dollar near 21-month high vs yen, loonie"
+   ],
+   "details": [
+    "Tokyo's Nikkei 225 closed Monday at 58,688 while Seoul's Kospi added 1.3% and European stocks opened higher.",
+    "At 5:40 a.m. Eastern Monday, U.S. S&P 500 futures rose 0.12% and oil bounced after Brent fell 6% Friday; 10-year Treasury yields closed Friday at 4.88%.",
+    "Monday morning FX put USD/JPY near 161.4, USD/CAD just under 1.44, GBP/USD near 1.293, and China's yuan midpoint at 6.7057."
+   ],
+   "lines": [
+    {
+     "say": "In Asia Monday, Tokyo's Nikkei two twenty five jumped one point nine four percent on strong business sentiment, while European markets opened higher.",
+     "show": "In Asia Monday, Tokyo's Nikkei 225 jumped 1.94% on strong business sentiment, while European markets opened higher."
+    },
+    {
+     "say": "At five forty a m Eastern, S and P five hundred futures were up zero point one two percent after closing Friday at seven thousand sixty six.",
+     "show": "At 5:40 a.m. ET, S&P 500 futures were up 0.12% after closing Friday at 7,066."
+    },
+    {
+     "say": "Brent crude bounced one point three two percent to eighty five dollars and eighty nine cents a barrel, gold hovered near three thousand seven hundred forty four dollars, and U S ten year yields stood at four point eight eight percent Friday.",
+     "show": "Brent crude bounced 1.32% to $85.89 a barrel, gold hovered near $3,744, and US 10-year yields stood at 4.88% Friday."
+    },
+    {
+     "say": "The dollar traded near one sixty one point four yen, one point four three eight Canadian dollars, one point two nine three to the pound, and a six point seven zero five seven yuan midpoint.",
+     "show": "The dollar traded near 161.4 yen, 1.438 Canadian dollars, 1.293 to the pound, and a 6.7057 yuan midpoint."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3oOlSO44pTqMJw5m-NgPFpxqsY-cXHHqbJNVdQKkPcXs6BvqCoKeOvUZGC_uwVFgpHdgfOPG7oleFSVZQ0dfwqVYaveelB2N7j3_nESqEoPm4x7UTtCP9Xteme_XxYm2NRCHxFiuhtg4LQUXWmnTqrviAVNrxVqH1gOBtwxgLT9Te9cGBXyd2bvWhcL41v3UzmpHFxSTcVHo-TyzxeqEULjF2sQ==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG45XQK1jy9fmL1xQgJ6YbnN4tiLUA4oErOjdENtfHhAm2eJR66_wnyx7DXqjCCosXK9Buq1bZb9WqhspAavXS6ekifdJZBzTPdQENAYFiFyyiQkHK5T_fSZ8kZAPd4OQ1zLNqlXuEts39JFMS-OsPkdEZwobZTiBnpRuELU9CHxS7G2NcMFYBLvlD4TwZDq2YOBxJNBr0h9FRAN1fusIDV",
+     "title": "Asian stocks advance after Wall Street finishes mixed",
+     "site": "Barchart / AP"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrqrVAhR4Cz0slP9wpQYAa_FNUUqRAYcuhhkL2FHDPaON1lxlbrDXHj0rIk9ADYwcc9IBlHl4tBEA1S1UN9Zf5H2rPmb8shxCyKgkbpZ7drewr5mXpLLskylCv-s1lBhc=",
+     "title": "USD/CAD stalls below 1.4400 ahead of Canada CPI",
+     "site": "FXStreet"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSpwhjH_V8L3tN-qQMjdYdD1RAIkkDok7TxCAoHaT_6vwZEJ8TxdCv2Qev9s1dTRkvDyZwwfmeGKZ-4oOXvoYUtM7ODDWlCWzF7IEgvkvmmFPqsrcdpfAYbYGt5feKgi4OlRsjCZCWiiP86pwRArmuponv304AIWJWXCGAFxiPoAUMvnjOuwpug_USZVMFO5C_8_6Tb62mIQ1vzQaSA02MSq8=",
+     "title": "Central banks and market drivers week ahead",
+     "site": "Investing.com"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3oOlSO44pTqMJw5m-NgPFpxqsY-cXHHqbJNVdQKkPcXs6BvqCoKeOvUZGC_uwVFgpHdgfOPG7oleFSVZQ0dfwqVYaveelB2N7j3_nESqEoPm4x7UTtCP9Xteme_XxYm2NRCHxFiuhtg4LQUXWmnTqrviAVNrxVqH1gOBtwxgLT9Te9cGBXyd2bvWhcL41v3UzmpHFxSTcVHo-TyzxeqEULjF2sQ==",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: BP exits North Sea in $3.6B deal",
+   "points": [
+    "Serica Energy buys remaining UK fields",
+    "Deal ends over 60 years of BP operations",
+    "Baker Hughes sells subsea unit for $3.5B"
+   ],
+   "details": [
+    "BP will receive about $2.45 billion upfront and up to $1.15 billion in contingent payments, closing by late 2027.",
+    "CEO Meg O'Neill said UK North Sea taxes meant the four producing fields no longer compete for capital.",
+    "In a separate energy deal Monday, Baker Hughes agreed to sell its subsea business to Expro for $3.5 billion."
+   ],
+   "lines": [
+    {
+     "say": "B P agreed Monday to sell its remaining British North Sea oil and gas assets to Serica Energy for up to three point six billion dollars.",
+     "show": "BP agreed Monday to sell its remaining British North Sea oil and gas assets to Serica Energy for up to $3.6 billion."
+    },
+    {
+     "say": "The sale ends more than sixty years of B P operations in British waters, with chief executive Meg O'Neill saying U K taxes made the basin uncompetitive.",
+     "show": "The sale ends more than 60 years of BP operations in British waters, with CEO Meg O'Neill saying UK taxes made the basin uncompetitive."
+    },
+    {
+     "say": "Separately Monday, Baker Hughes agreed to sell its subsea unit to Expro for three point five billion dollars.",
+     "show": "Separately Monday, Baker Hughes agreed to sell its subsea unit to Expro for $3.5 billion."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqDYo0l2_j3i2eh9YmHtS39cWR7GWWq3Dxeef70T4YQbkACr47rp-9WI89V5tdy3suLcLz_sgHexqYjPIvhaYRhETztVpuoqIe5n20HSfObJ3TA34n742oLIfYmHqLO26zJzundhxeTyzd6ewccBZ_rqk9Axh1SDCTcnt-l6yqJxHsDDoyAA==",
+     "title": "Baker Hughes agrees $3.5B subsea unit sale to Expro",
+     "site": "PortfolioTrackr"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "site": "BBC News",
+    "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Central banks eye hikes; AI debt",
+   "points": [
+    "BoE, ECB, and BoJ rate decisions this week",
+    "Anthropic data center build paused on funding",
+    "Canada and India seal CEPA trade terms"
+   ],
+   "details": [
+    "After Fed and Bank of Canada hikes last week, economists expect quarter-point hikes from the BoE and ECB Thursday and a BoJ hike to 1.5% Friday.",
+    "Developer Nscale paused a West Virginia data center tied to a $45 billion Anthropic contract ahead of Anthropic's Dec 15 share unlock.",
+    "Ottawa and New Delhi finished talks Saturday on a trade pact cutting tariffs on 95% of goods."
+   ],
+   "lines": [
+    {
+     "say": "Central banks take center stage this week, with markets expecting rate hikes from the Bank of England and European Central Bank on Thursday and the Bank of Japan on Friday.",
+     "show": "Central banks take center stage this week, with markets expecting rate hikes from the BoE and ECB on Thursday and the BoJ on Friday."
+    },
+    {
+     "say": "In corporate tech finance, Nvidia backed Nscale paused work on a West Virginia data center tied to a forty five billion dollar Anthropic contract until early next year.",
+     "show": "In corporate tech finance, Nvidia-backed Nscale paused work on a West Virginia data center tied to a $45B Anthropic contract until early next year."
+    },
+    {
+     "say": "On trade, Canada and India concluded talks Saturday on an agreement cutting tariffs across ninety five percent of bilateral trade.",
+     "show": "On trade, Canada and India concluded talks Saturday on an agreement cutting tariffs across 95% of bilateral trade."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB-TCx0xiXNiFlivGlVOI3KwD8042udsebBiE8F4lfu_rRYoQ-aWL0gGRsQhVqkyORdshYOIaVZo0O7AN8mAAaKqfT8gYsnvZ0ZJDqkHFrqhyYLIco96UQ2azR74MkHMnz4JlNeK5EIeIFJ-3ECUnbe8YWM47RmyawllfaRdgAeeSG81pSMRUSDoGFz_mRoES4vL364oHGzMyrYJS-szOal8bh7V44oYv_eA==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg2q9L5M6JiHxxlDWQmQlt6pIF0FNGt8bXFl8LmPxJvzD7PGXR5poTvqR3iQ4Q7gUAgenBAJZ4fdh2bFt4fm3PSUmxeId1eHQuxfmEKHuKHcUr91HQsBCdbbROo2M2iCZt-i49DswU9iF1HArX6nTLnd-GAylKafieKww8g9guWOsCv0FQnmUexF5wvYs3ZG9gHVQb",
+     "title": "Anthropic stock dips ahead of IPO lockup expiry and data center pause",
+     "site": "TipRanks"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9O83NRRSC1brUb2f9Vd0T_usq2Xfj0oaCa3-SXLkEmWmvFeFbK_yXePW0220WXQ01kJVUsQX5yeGOJJckryf2AlzTeezIZhi7C4zzQbfqSkXeUghGPfkD3K5xPtxP3vGDITcujPkuuFPElH2R-vKba4nsnWPsb_21yvorDXyhLO6Hwl9Ja1YbDvgdpy6C4fiwzrHXL4yccO43HkXGPUdtzbIoDWvkzrkQnRIXPswN",
+     "title": "Canada and India conclude trade agreement talks",
+     "site": "Kathmandu Post / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB-TCx0xiXNiFlivGlVOI3KwD8042udsebBiE8F4lfu_rRYoQ-aWL0gGRsQhVqkyORdshYOIaVZo0O7AN8mAAaKqfT8gYsnvZ0ZJDqkHFrqhyYLIco96UQ2azR74MkHMnz4JlNeK5EIeIFJ-3ECUnbe8YWM47RmyawllfaRdgAeeSG81pSMRUSDoGFz_mRoES4vL364oHGzMyrYJS-szOal8bh7V44oYv_eA==",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Meta and Microsoft Azure outages fixed",
+   "points": [
+    "Meta apps went down globally overnight",
+    "Azure Storage bug disrupted 51,000 flyers",
+    "Microsoft rules out cyberattack in failure"
+   ],
+   "details": [
+    "Instagram, Facebook, WhatsApp, Threads, and Meta ad tools recovered early Monday after peaking past 34,000 U.S. Instagram outage reports.",
+    "An Azure Storage memory-corruption failure between Sunday afternoon and early Monday UTC hit India's IndiGo airline.",
+    "IndiGo cancelled nearly 300 flights, about 12% of its daily schedule, affecting 51,000 passengers before restoring operations Monday."
+   ],
+   "lines": [
+    {
+     "say": "Meta resolved a global outage early Monday that disrupted Instagram, Facebook, WhatsApp, and business ad tools overnight.",
+     "show": "Meta resolved a global outage early Monday that disrupted Instagram, Facebook, WhatsApp, and business ad tools overnight."
+    },
+    {
+     "say": "Downdetector logged over thirty four thousand U S Instagram reports at peak before services recovered.",
+     "show": "Downdetector logged over 34,000 US Instagram reports at peak before services recovered."
+    },
+    {
+     "say": "Separately, a Microsoft Azure Storage bug, not a cyberattack, forced India's biggest airline IndiGo to cancel nearly three hundred flights, affecting fifty one thousand passengers.",
+     "show": "Separately, a Microsoft Azure Storage bug—not a cyberattack—forced India's biggest airline IndiGo to cancel nearly 300 flights, affecting 51,000 passengers."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "site": "BBC News",
+    "description": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Anthropic CEO on AI; India SIM rule",
+   "points": [
+    "Dario Amodei says AI internals remain opaque",
+    "Compares training models to growing plants",
+    "India orders SIM binding for messaging apps"
+   ],
+   "details": [
+    "On CBS 60 Minutes Sunday, Anthropic's CEO said engineers do not know how AI models work and have no single bug to fix.",
+    "Amodei added that extinction risk is much lower than the 10% figure raised by a company researcher in September.",
+    "India ordered WhatsApp, Telegram, and Signal to bind new accounts to active SIM cards from January 1, 2027 to fight $2.5 billion in annual fraud."
+   ],
+   "lines": [
+    {
+     "say": "Anthropic chief executive Dario Amodei told Sixty Minutes on Sunday that engineers still do not know how advanced A I models work internally.",
+     "show": "Anthropic CEO Dario Amodei told 60 Minutes on Sunday that engineers still do not know how advanced AI models work internally."
+    },
+    {
+     "say": "He compared training models to growing a plant rather than designing a bridge, while putting existential risk well below ten percent.",
+     "show": "He compared training models to growing a plant rather than designing a bridge, while putting existential risk well below 10%."
+    },
+    {
+     "say": "Meanwhile, India ordered WhatsApp, Telegram, and Signal to enforce active SIM binding starting January first, aiming to curb two point five billion dollars in fraud.",
+     "show": "Meanwhile, India ordered WhatsApp, Telegram, and Signal to enforce active SIM binding starting January 1, aiming to curb $2.5 billion in fraud."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+     "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "site": "BBC News",
+    "description": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Ex-PM Paul Martin dies; CPI due",
+   "points": [
+    "Former Prime Minister Paul Martin dies at 88",
+    "November CPI due today after BoC rate hike",
+    "US trade talks stalled on steel and autos"
+   ],
+   "details": [
+    "Martin served as prime minister from 2003 to 2006 after eliminating the federal deficit as finance minister and helping create the G20 in 1999.",
+    "Economists expect November inflation today at 2.6% year-on-year, easing from 3.1% in October after last week's hike to 2.75%.",
+    "U.S. talks remain deadlocked on autos, steel, and aluminum as Prime Minister Mark Carney meets allies in Miami and Toronto faces flood warnings."
+   ],
+   "lines": [
+    {
+     "say": "Former Canadian Prime Minister Paul Martin died Sunday evening at age eighty eight, prompting tributes from Prime Minister Mark Carney for his fiscal legacy.",
+     "show": "Former Canadian Prime Minister Paul Martin died Sunday evening at age 88, prompting tributes from Prime Minister Mark Carney for his fiscal legacy."
+    },
+    {
+     "say": "On the economy, Statistics Canada releases November consumer inflation later today, forecast at two point six percent after the Bank of Canada hiked rates last week.",
+     "show": "On the economy, Statistics Canada releases November consumer inflation later today, forecast at 2.6% after the Bank of Canada hiked rates last week."
+    },
+    {
+     "say": "Meanwhile, trade talks with Washington remain stalled on autos, steel, and aluminum, and Toronto faces a heavy rain flood notice.",
+     "show": "Meanwhile, trade talks with Washington remain stalled on autos, steel, and aluminum, and Toronto faces a heavy-rain flood notice."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPIDZecQKDdOmbnip43N0oqJluP5dAYXJbklFuJnZTepb4f6pyawG1fe5Ao1sVCA3joSPA-2uKOj2PRYGAheIbI-Zm9vrAMQ2PwE3z4rroxTk1_fVWKNJxYcFfsAPEHAoClcokpeV59i0g1AYbk7ZTdwwqjUJLZlWYXgiK8ud1UU0A_MXYJV5TiTtC_nM8vGaxqA==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBui90kwIrJllybHJfhKRmlOLGWQadCdMRFVZy50UqwfmFucaVqjWeTzdRX6XMsnB7Q4Tng_R01vpdAQlkhZaR1COomvT9V37anrTir1XE7232uKAywIKpKXU6Ec1e8IzwM8QNAie_KTX8BTl4w4V_ytumIiND7dC8AdcStaWqgO-zb0ao35E213dJ3I8githz9NP9itXPmpH33nwtSrqAhkyjhNJ1isEq9KyxEuoENqiXH49Ue3fjGOS6",
+     "title": "Canada inflation watch and US trade impasse",
+     "site": "BNN / Canadian Press"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPIDZecQKDdOmbnip43N0oqJluP5dAYXJbklFuJnZTepb4f6pyawG1fe5Ao1sVCA3joSPA-2uKOj2PRYGAheIbI-Zm9vrAMQ2PwE3z4rroxTk1_fVWKNJxYcFfsAPEHAoClcokpeV59i0g1AYbk7ZTdwwqjUJLZlWYXgiK8ud1UU0A_MXYJV5TiTtC_nM8vGaxqA==",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Iran war pressure, DNC picks Philly",
+   "points": [
+    "House votes to curb 10-month Iran war",
+    "Democrats pick Philadelphia for 2028",
+    "SSA cuts state links after 17-state hacks"
+   ],
+   "details": [
+    "Four Republicans joined Democrats Thursday in a narrow non-binding House vote seeking an end to U.S. involvement in the Iran conflict.",
+    "On Sunday, the Democratic National Committee selected Philadelphia to host its 2028 presidential nominating convention.",
+    "Separately, Pennsylvania resident Naomi Whitehead, age 116, was named the world's oldest person ahead of U.S. producer inflation and retail data this week."
+   ],
+   "lines": [
+    {
+     "say": "In Washington, Democrats are pressuring the White House after the House passed a narrow non binding resolution Thursday seeking to curb the ten month Iran war.",
+     "show": "In Washington, Democrats are pressuring the White House after the House passed a narrow non-binding resolution Thursday seeking to curb the 10-month Iran war."
+    },
+    {
+     "say": "On Sunday, the Democratic National Committee selected Philadelphia to host its two thousand twenty eight nominating convention.",
+     "show": "On Sunday, the Democratic National Committee selected Philadelphia to host its 2028 nominating convention."
+    },
+    {
+     "say": "Meanwhile, federal officials severed unemployment data links to states after hacks hit seventeen states, and one hundred sixteen year old Naomi Whitehead of Pennsylvania became the world's oldest person.",
+     "show": "Meanwhile, federal officials severed unemployment data links to states after hacks hit 17 states, and 116-year-old Naomi Whitehead of Pennsylvania became the world's oldest person."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRcLVHwRGu8cSthHdBmuotWLHEoqDEa-BedesNS8W493tnaaq_SMr2iycCEAoSeDMslShMBqr0XaUcCHSZHZFw94WB6XR8wr-KR2u_uQr8dQCxRddma_X--Sy_RgCd2XOxy9BnRA4JOh46LKsa7dFvf8rr4yRjWROimzoH9GmRqkaAL_jjI9fbL9xuwun0N7JNjgFJCJSZRJdS15ztIi1Rp1Y4vpxXOQ==",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+     "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRcLVHwRGu8cSthHdBmuotWLHEoqDEa-BedesNS8W493tnaaq_SMr2iycCEAoSeDMslShMBqr0XaUcCHSZHZFw94WB6XR8wr-KR2u_uQr8dQCxRddma_X--Sy_RgCd2XOxy9BnRA4JOh46LKsa7dFvf8rr4yRjWROimzoH9GmRqkaAL_jjI9fbL9xuwun0N7JNjgFJCJSZRJdS15ztIi1Rp1Y4vpxXOQ==",
+    "title": "Democrats announce Philadelphia as pick for 2028 presidential convention",
+    "site": "Al Jazeera",
+    "description": "The Democratic National Committee said the 'diverse city' would represent the 'broad coalition' it hopes to build.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26049031885989-1797209335.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Food tax cut passes; Tankan surges",
+   "points": [
+    "Upper House cuts food sales tax to 1%",
+    "Tankan sentiment hits highest since 1991",
+    "LDP loses 14 seats in Ibaraki election"
+   ],
+   "details": [
+    "Enacted Monday in a rare plenary override, the 10 trillion yen bill trims food and drink tax from 8% to 1% for two years from April 2027.",
+    "The Bank of Japan's Q4 Tankan index for large manufacturers rose to 27, supporting expectations of a rate hike to 1.5% Friday.",
+    "Prime Minister Sanae Takaichi's LDP dropped from 41 to 27 seats in Ibaraki Sunday, while Tokyo presses the EU over EV subsidy rules."
+   ],
+   "lines": [
+    {
+     "say": "Japan's Upper House enacted Prime Minister Sanae Takaichi's flagship bill Monday, cutting the food sales tax from eight percent to one percent for two years starting April two thousand twenty seven.",
+     "show": "Japan's Upper House enacted Prime Minister Sanae Takaichi's flagship bill Monday, cutting the food sales tax from 8% to 1% for two years starting April 2027."
+    },
+    {
+     "say": "The ten trillion yen measure passed despite a committee rejection Friday, even as the Bank of Japan's Tankan manufacturer survey hit its highest level since nineteen ninety one.",
+     "show": "The 10 trillion yen measure passed despite a committee rejection Friday, even as the BoJ's Tankan manufacturer survey hit its highest level since 1991."
+    },
+    {
+     "say": "Locally, the ruling Liberal Democratic Party lost fourteen seats in Sunday's Ibaraki assembly election.",
+     "show": "Locally, the ruling LDP lost 14 seats in Sunday's Ibaraki assembly election."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEr7vfTYgYRT_pbODnmgJA14Rvi9ntuVtqUFT3BXBJaOBagJAd2pcuEv7XdWWId__73w9sk4veiBHBTlayJdtily87JS5ZGhd9uab3PuKpGSq2YRO4EhnHYAfsakF7t3vWH2mUjBK0uzmLVzqRHx4zcXlfqcN5bDU4B-lWo0NpUk4X1HXgJKn1AZTXXp_xKL01Ku_JsQ==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVo3-aw7HbQcxkb_TuOf3qJXhgIpdpXKmxNqJY37g-X1qK7dgoRNThSQZOwVx8HaQHWSuyCg0bRCy-oDXprYsexn_W3LQXWyXOn8fYV_XrSd8Zoy15GMxig_tV9uakd3jEhoGWnj1IX9fNBgsAtE8Qqo2ATPHtyw9D8hdRzfme-YyuoSAhSxyH5bIfQaMHQrQ=",
+     "title": "LDP loses 14 seats in Ibaraki Prefectural Assembly election",
+     "site": "The Japan Times"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF26b7V_isMPSfg-itXroTnFw_gkb8_AXHKHRtrOW9VvqaHfwynyePKasKfkkVj_GjD-EYCpwKsczaVLwguyN7CFNR3WEt_zNpnBS1tL_vTmGynBHdYuWqv7kAkYmffYEKLiphzzPgWJZxaH3nksZIXsAc4PU18DiLzDDO6PiD5yvIVFK8CJnX5KJVt74S3Kw=",
+     "title": "Japan and EU deepen economic security ties ahead of G20",
+     "site": "The Japan Times"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEr7vfTYgYRT_pbODnmgJA14Rvi9ntuVtqUFT3BXBJaOBagJAd2pcuEv7XdWWId__73w9sk4veiBHBTlayJdtily87JS5ZGhd9uab3PuKpGSq2YRO4EhnHYAfsakF7t3vWH2mUjBK0uzmLVzqRHx4zcXlfqcN5bDU4B-lWo0NpUk4X1HXgJKn1AZTXXp_xKL01Ku_JsQ==",
+    "title": "Takaichi’s consumption tax cut bill clears Upper House despite committee rejection",
+    "site": "The Japan Times",
+    "description": "This marks the first time since 1979 that the chamber passed a government-sponsored bill after turning it down at the committee deliberation stage.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579109.JPG?v=3.1",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Airline data breach, BoE hike expected",
+   "points": [
+    "Ryanair and Jet2 hit via payment firm",
+    "UK probes alleged royal and ex-PM passport leak",
+    "Bank of England seen hiking to 4.25% Thursday"
+   ],
+   "details": [
+    "Third-party processor Apexx Global suffered a breach exposing 500,000 Ryanair passengers and 75,000 Jet2 customers, while UK retailers faced cyber disruptions.",
+    "Officials are investigating an unverified leak of redacted passport images including Prince Harry, Meghan Markle, and former prime ministers.",
+    "Markets expect a 25-basis-point BoE hike Thursday after November inflation and jobs data land this week."
+   ],
+   "lines": [
+    {
+     "say": "Ryanair and Jet Two disclosed a data breach affecting five hundred seventy five thousand passengers through third party payment processor Apexx Global.",
+     "show": "Ryanair and Jet2 disclosed a data breach affecting 575,000 passengers through third-party payment processor Apexx Global."
+    },
+    {
+     "say": "Separately, British retailers reported cyber disruptions, and authorities are probing an unverified leak of passport images tied to royals and former prime ministers.",
+     "show": "Separately, British retailers reported cyber disruptions, and authorities are probing an unverified leak of passport images tied to royals and former prime ministers."
+    },
+    {
+     "say": "On the economy, the Bank of England is widely expected to raise rates by a quarter point to four point two five percent on Thursday.",
+     "show": "On the economy, the Bank of England is widely expected to raise rates by a quarter point to 4.25% on Thursday."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHToymy5vMOM1fLcaMAb54D04o8mHOo6V-3dfb0ai7oDyaxE01YZMqLWrnKrJoBc4xnGr58BqlbpJXqhRZBY3Ua5DD83r6DnjrEAbuw077R07fud4NUgIoVr5kfm-hABVHOPIwnkwMAHZuMpHbQYzrS2uXRi6lF0KRz7YIMiBBxovWSG4o8NbkCUVxK2tfxBRHxyYR5oGOYD2a8UQjn",
+     "title": "UK retailers hit in cyber spree",
+     "site": "Computing UK"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "site": "BBC News",
+    "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Xi at G20, chip probe, data watch",
+   "points": [
+    "Xi seeks trade stability at Miami G20",
+    "Report flags $4.6B Nvidia chip diversion",
+    "Tensions with Japan hit cultural events"
+   ],
+   "details": [
+    "President Xi Jinping arrived in Miami Sunday with top economic officials ahead of Tuesday talks with President Trump and retail and factory data this week.",
+    "A C4ADS investigation detailed $4.6 billion in Nvidia AI chip imports via Megaspeed, increasing scrutiny of U.S. export controls.",
+    "Diplomatic friction between Beijing and Tokyo led to cancellations of Japanese cultural and music events in Shanghai and Hong Kong this month."
+   ],
+   "lines": [
+    {
+     "say": "Beyond earthquake relief at home, Chinese President Xi Jinping is in Miami seeking trade truce stability ahead of Tuesday's talks with Donald Trump.",
+     "show": "Beyond earthquake relief at home, Chinese President Xi Jinping is in Miami seeking trade truce stability ahead of Tuesday's talks with Donald Trump."
+    },
+    {
+     "say": "Investors also await Chinese retail and industrial figures this week alongside a report alleging four point six billion dollars in Nvidia chip diversions.",
+     "show": "Investors also await Chinese retail and industrial figures this week alongside a report alleging $4.6 billion in Nvidia chip diversions."
+    },
+    {
+     "say": "Meanwhile, ongoing friction with Tokyo has prompted cancellations of Japanese cultural events in Shanghai and Hong Kong.",
+     "show": "Meanwhile, ongoing friction with Tokyo has prompted cancellations of Japanese cultural events in Shanghai and Hong Kong."
+    }
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgbTPH-rDa8vKV6xH127Q2mzZioSO3xVOYmqZSOsW4PJFDuJLo7a60oUD_dMEafyeB6S1U7qmZmQqdx5m6rKxcfByKMfPdHpFZ6koG71FVkgd6qNSAW6secHFBwl5cW6scCtKgeIZaruu_I5M1ur2YsmQ7vIBiETPiqBNT",
+     "title": "President Xi Jinping arrives in Miami for G20 Summit",
+     "site": "Chinese Embassy in the U.S."
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+    "title": "China, Japan and South Korea bring competing interests to G20",
+    "site": "Al Jazeera",
+    "description": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__2309038345__v1__MidRes__VicePresidentVanceTravelsToMiamiToSpeakAtG20B-1797209818.jpg?resize=1200%2C630",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Belgium PM quits; Serbia, Germany",
+   "points": [
+    "Belgian PM De Wever resigns over budget",
+    "Serbia blast toll hits 14, plants guarded",
+    "Germany protests AfD win; Rome bombs feared"
+   ],
+   "details": [
+    "King Philippe accepted Bart De Wever's resignation Saturday after coalition talks stalled over 10 to 13 billion euros in 2027 budget cuts.",
+    "Saturday's Prva Iskra explosives plant blasts in Baric killed 14, injured over 1,700, and prompted tighter security at Serbian defense factories.",
+    "Tens of thousands protested in Germany after the far-right AfD took Saxony-Anhalt's premiership, while bombings in Rome fuel organized-crime fears."
+   ],
+   "lines": [
+    {
+     "say": "In Western Europe, Belgium's King Philippe accepted Prime Minister Bart De Wever's resignation Saturday after coalition budget talks collapsed.",
+     "show": "In Western Europe, Belgium's King Philippe accepted Prime Minister Bart De Wever's resignation Saturday after coalition budget talks collapsed."
+    },
+    {
+     "say": "In the Balkans, the death toll from Saturday's explosives factory blast near Belgrade rose to fourteen with more than one thousand seven hundred injured.",
+     "show": "In the Balkans, the death toll from Saturday's explosives factory blast near Belgrade rose to 14 with more than 1,700 injured."
+    },
+    {
+     "say": "Across Central and Southern Europe, mass protests followed the far right A f D taking power in a German state, while explosions in Rome stoke turf war fears.",
+     "show": "Across Central and Southern Europe, mass protests followed the far-right AfD taking power in a German state, while explosions in Rome stoke turf-war fears."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmH9R6lOokI-QTwDLkEzs8l0VWfbsAfpcKAGYd5eTbL6wqjii19WlYqEen-vBi6tp3YPJlxdpLOs8ySudf1dwqtyrKokQhM8ogxneURJcbWq4wO277-r9LrymJg9qJL944zpuusoWJfpKoJJCLU5Q1tuv0Y9JyeaBUlf8mLYKgMqK3nX5VQBllgvI8kyn0nIj_IHTqxe_FqX4=",
+     "title": "Serbia mourns 14 dead after munitions factory blast",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1cN3mTGlBYkg3rRqeaw71pJSDrrYtK5L5FA8ygUR_v844i3rGpMDjEpvLsaaN8drhtl9Ky8mLDzDtI3AWCzTlU3gBppblkm5_mF9Eq4UUlG3zjFTwaO6Ba2S3loqRqA6z4hDjSQExC5D-CBv8jQ-5Zs3WyrCGR1uU7EkuuoCzktYdWMp0qjKUrEHJL4M4uhmryw==",
+     "title": "Weekend European political roundup",
+     "site": "Polylog"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+    "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+    "site": "NPR",
+    "description": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Gaza, UNRWA",
+   "points": [
+    "Gaza strikes kill at least four to seven",
+    "Jordan and Israel FMs hold first war call",
+    "Iran rations power; Aden attack kills four"
+   ],
+   "details": [
+    "Gaza civil defense officials said Israeli strikes killed between four and seven people, including a seven-year-old girl, as UNRWA's interim chief fights to keep the agency alive.",
+    "Jordan's Ayman Safadi spoke with new Israeli Foreign Minister Yair Lapid in their first phone call since 2023.",
+    "Iran is curbing winter electricity use amid gas shortages, while a Houthi-blamed drone strike on Yemen's Aden Coast Guard killed four."
+   ],
+   "lines": [
+    {
+     "say": "In the Levant, Gaza emergency officials reported Israeli strikes killed at least four people, while Jordan's foreign minister held a first wartime call with new Israeli counterpart Yair Lapid.",
+     "show": "In the Levant, Gaza emergency officials reported Israeli strikes killed at least four people, while Jordan's foreign minister held a first wartime call with new Israeli counterpart Yair Lapid."
+    },
+    {
+     "say": "Meanwhile, the interim head of the U N Palestinian refugee agency U N R W A is fighting to keep operations running under severe funding strain.",
+     "show": "Meanwhile, the interim head of the UN Palestinian refugee agency UNRWA is fighting to keep operations running under severe funding strain."
+    },
+    {
+     "say": "In the Gulf and Yemen, Iran is rationing winter electricity, and a drone attack blamed on Houthi forces killed four at Aden's Coast Guard headquarters.",
+     "show": "In the Gulf and Yemen, Iran is rationing winter electricity, and a drone attack blamed on Houthi forces killed four at Aden's Coast Guard headquarters."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS4VA_8c3N6Pk3HdXHEMLyDDOL28PBWhqS7_U99JneyT2J9NERuUbrJeTQI4deSkTT9QLyoJQqFrwJHWnh_UhFlK2YtXTsqb5UcRIJ6D9h6BOCUZ-PFCFc5TSWnPg3tu9bqwp4VcjlXTWQINzREitHM-achtHan_iIbji7O_8l8OGMuEK1ecRuG9Ks1KTTXxkoIyuW0KCCcFLY61WEhWFzzddp4_OlHEcqd-92gC7CjbEVVHBdytf6W7nJqA==",
+     "title": "Gaza strikes, Jordan-Israel call and Iran power cuts",
+     "site": "Gulf News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1aUIsXCnIg36pl6y2cbwc7QOERcDqPS0w0UsLVU0TA1JV9uVhd2-1qUwrF77R1kvolTFqHblQ4ekL1w4IzGVCui1zRsjP83G8aoKuhiHF-qi_SizsU7YMxTIlj459u_UCaRCVafbxwjRf-TzXxtCtbUFWNxmO8t5nJcob3wVB5rF_d_kP0UuCaxGzrn7TyFLIUzmexBK7nQ2fQw==",
+     "title": "Four killed in drone attack on Yemen coast guard HQ",
+     "site": "The Defense Post"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+    "title": "UNRWA's interim chief fights to keep the agency alive",
+    "site": "NPR",
+    "description": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Sudan, Horn, SA",
+   "points": [
+    "Sudan's Somoud joins Kigali talks Tuesday",
+    "Horn of Africa faces new 2027 famine risk",
+    "South Africa shut out of Miami G20"
+   ],
+   "details": [
+    "Sudan's civilian Somoud alliance agreed to join Quintet talks in Kigali starting Dec 15 as the UN warns fighting is spilling into Chad and CAR.",
+    "Hunger monitors warn South Sudan and parts of the Horn of Africa risk renewed famine in 2027.",
+    "South Africa is absent from today's G20 summit after the Trump administration excluded Pretoria from 2026 meetings."
+   ],
+   "lines": [
+    {
+     "say": "Sudan's civilian coalition Somoud confirmed it will join humanitarian ceasefire talks in Kigali starting Tuesday, as the U N warns fighting is spilling into Chad and the Central African Republic.",
+     "show": "Sudan's civilian coalition Somoud confirmed it will join humanitarian ceasefire talks in Kigali starting Tuesday, as the UN warns fighting is spilling into Chad and the CAR."
+    },
+    {
+     "say": "In the Horn of Africa, hunger monitors are warning of renewed famine risk across parts of South Sudan and neighboring areas in two thousand twenty seven.",
+     "show": "In the Horn of Africa, hunger monitors are warning of renewed famine risk across parts of South Sudan and neighboring areas in 2027."
+    },
+    {
+     "say": "And in Southern Africa, South Africa is absent from today's Miami G twenty summit after Washington excluded Pretoria from this year's meetings.",
+     "show": "And in Southern Africa, South Africa is absent from today's Miami G20 summit after Washington excluded Pretoria from this year's meetings."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7MGHKJ8vMxP7MXI2ZXDy3oN0JPGt4k248olOvHCeumrKrKyhHJSUg5VIdi0xoMglfHWZg1Vq_jqa8Si2rAVmS1uHl-n3XUZYhRiAFV-MIrXwa_gzIAsFe8O8uG50=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSdIx9BBBd8vvbuW2B1qCslwOA0fCNu1TPiqAnLFYTP1Db2w05YroLG9Ksz_YCWTZgxbOyHP7anv6gDqcRQbA1TxAg9PDlzKYVEG7-KFcKC01g4mrKK_g6TPUVCGfHsLQDpQ==",
+     "title": "Sudan conflict spilling into Chad and CAR, UN warns",
+     "site": "UN Press"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2aKiiJ0wIEeriX8sKxT4GbjCasACieKUL94tdEJIh6Q2yT4tuhacFALaMnGV4dAs50oXpmRkIS_hzYrJ3v44XQwk-Rj7AG6YGUUkFwcJ5AGGGvEpuGtxsSemZiYFD-TfHrNpUu_XxaBcDP08ubjNkqsPm1mfbxOg5PNM=",
+     "title": "South Africa excluded from Miami G20 Summit",
+     "site": "PassBlue"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7MGHKJ8vMxP7MXI2ZXDy3oN0JPGt4k248olOvHCeumrKrKyhHJSUg5VIdi0xoMglfHWZg1Vq_jqa8Si2rAVmS1uHl-n3XUZYhRiAFV-MIrXwa_gzIAsFe8O8uG50=",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: India mine blast",
+   "points": [
+    "Dozens trapped in West Bengal coal mine",
+    "Toxic methane and CO hamper rescue teams",
+    "Kazakhstan and Uzbekistan join G20 guests"
+   ],
+   "details": [
+    "Sunday's blast at the Chinakuri mine killed at least two workers and trapped 48 to 57 others, prompting police to arrest two contractor officials.",
+    "India's air force flew in a 24-member rescue team as carbon monoxide topped 2,000 parts per million; separately, Tamil Nadu rangers captured an escaped tiger.",
+    "Central Asian nations Kazakhstan and Uzbekistan are attending the Miami G20 summit as invited guests."
+   ],
+   "lines": [
+    {
+     "say": "Rescuers in eastern India are racing to reach roughly fifty workers trapped underground after a coal mine explosion in West Bengal killed at least two people.",
+     "show": "Rescuers in eastern India are racing to reach roughly 50 workers trapped underground after a coal mine explosion in West Bengal killed at least two people."
+    },
+    {
+     "say": "The Indian Air Force flew in specialist rescue teams as toxic gas hindered efforts, while BBC examined growing depositor scrutiny of Indian banks.",
+     "show": "The Indian Air Force flew in specialist rescue teams as toxic gas hindered efforts, while BBC examined growing depositor scrutiny of Indian banks."
+    },
+    {
+     "say": "In Central Asia, both Kazakhstan and Uzbekistan joined today's G twenty summit in Miami as invited guests.",
+     "show": "In Central Asia, both Kazakhstan and Uzbekistan joined today's G20 summit in Miami as invited guests."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+     "title": "Should India's bank customers be worried about their money?",
+     "site": "BBC Business"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+     "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+    "title": "West Bengal: More than 50 workers trapped after coal mine explosion in Paschim Bardhaman district",
+    "site": "BBC News",
+    "description": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1336/live/6afb3cb0-f78f-11f1-9763-ff4dc6fa8c92.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Australia, Vietnam, MH370",
+   "points": [
+    "Australia marks Bondi shooting anniversary",
+    "Albanese presses tech CEOs on cyberattacks",
+    "Trump eyes Vietnam pact; MH370 hunt returns"
+   ],
+   "details": [
+    "Flags flew at half-mast Monday one year after the Bondi Beach Hanukkah attack that killed at least 15 people.",
+    "In Miami, Prime Minister Anthony Albanese urged Sam Altman, Dario Amodei, and Sundar Pichai to maintain human oversight after hacks hit Woolworths and NAB.",
+    "Trump is expected to sign a Vietnam trade deal at the G20, while BBC reviewed the resumed search for Malaysia Airlines Flight MH370."
+   ],
+   "lines": [
+    {
+     "say": "Australia marked the first anniversary of the Bondi Beach Hanukkah shooting Monday with flags at half mast and a minute's silence.",
+     "show": "Australia marked the first anniversary of the Bondi Beach Hanukkah shooting Monday with flags at half-mast and a minute's silence."
+    },
+    {
+     "say": "From Miami, Prime Minister Anthony Albanese urged Open A I, Anthropic, and Alphabet chiefs to guard against A I cyberattacks after breaches hit Woolworths and major banks.",
+     "show": "From Miami, Prime Minister Anthony Albanese urged OpenAI, Anthropic, and Alphabet chiefs to guard against AI cyberattacks after breaches hit Woolworths and major banks."
+    },
+    {
+     "say": "In Southeast Asia, President Trump is expected to sign a Vietnam trade deal, and B B C examined the renewed hunt for flight M H three seventy.",
+     "show": "In Southeast Asia, President Trump is expected to sign a Vietnam trade deal, and BBC examined the renewed hunt for flight MH370."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYxldCvWK8--p6ry1aoEm7PXBVUyryorVtaraS8Oc1QOdDPYEnhx6bmAX7nDD8zOlqaoQSnRRUrfJc3gl6uxMlt_cwYHkOr9kkTotV4qPYAyPNFF7sqpXfVQ1WKCIa-Eiu9seP1kZPN6jYYOzfdcFVpE_C8zIF-CFOIQYOlZ3Sny635vKF71pGAkJ4bZ4L0kJhDlVkYZDNZdt337EaYjPk-_fRtYE7aIznvo7ueFWEco8=",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+     "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE28WIMcTs9NNnuEb5bz3TFjlaE7-9OwCg42S4StpLaCnXNKDmcKhbSfH6XJTwfHN_ULHrYFwgg40Pd_ANoxLXwA7JWHaGDIM7bkFtOmPnHXDILp-cHqbayqAbdmTbBgCul1fPwFYqd5TKw_KgyvoMTFfGA-IdWqNnxwIhmimKrMANh40zeoUiuERU1Zks_4BwXew==",
+     "title": "Nation marks Bondi shooting anniversary",
+     "site": "Ticker News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYxldCvWK8--p6ry1aoEm7PXBVUyryorVtaraS8Oc1QOdDPYEnhx6bmAX7nDD8zOlqaoQSnRRUrfJc3gl6uxMlt_cwYHkOr9kkTotV4qPYAyPNFF7sqpXfVQ1WKCIa-Eiu9seP1kZPN6jYYOzfdcFVpE_C8zIF-CFOIQYOlZ3Sny635vKF71pGAkJ4bZ4L0kJhDlVkYZDNZdt337EaYjPk-_fRtYE7aIznvo7ueFWEco8=",
+    "title": "Australian PM Albanese urges human control of AI amid wave of cyberattacks",
+    "site": "The Straits Times",
+    "description": "Albanese urges human control of AI amid cyberattacks on Australian businesses Read more at straitstimes.com.",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9d2d8dd897b6dbc9e13650b5d7e66a89951ffba6050e849a372e3269ad51427a?t=og",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Brazil, Andes",
+   "points": [
+    "Lula talks trade with Xi, Carney, Sheinbaum",
+    "Venezuela clears IDB arrears with US loan",
+    "Ecopetrol eyes 10 Venezuelan oil fields"
+   ],
+   "details": [
+    "Stacked 37.5% U.S. tariffs have dropped America's share of Brazil's exports below 10%, pushing Lula toward China, Canada, and Mexico at the G20.",
+    "Venezuela used a U.S. Treasury bridge loan to settle its debt arrears at the Inter-American Development Bank.",
+    "Colombia's Ecopetrol agreed to explore output at 10 Venezuelan oil fields, while NPR profiled a return to Port-au-Prince's Hotel Oloffson."
+   ],
+   "lines": [
+    {
+     "say": "Brazilian President Lula da Silva is meeting China's Xi Jinping and Canada and Mexico's leaders in Miami today, with stacked U S tariffs pushing American export share below ten percent.",
+     "show": "Brazilian President Lula da Silva is meeting China's Xi Jinping and Canada and Mexico's leaders in Miami today, with stacked US tariffs pushing American export share below 10%."
+    },
+    {
+     "say": "In the Andes, Venezuela cleared its Inter American Development Bank arrears using a U S Treasury bridge loan, while Colombia's Ecopetrol agreed to explore ten Venezuelan oil fields.",
+     "show": "In the Andes, Venezuela cleared its Inter-American Development Bank arrears using a US Treasury bridge loan, while Colombia's Ecopetrol agreed to explore 10 Venezuelan oil fields."
+    },
+    {
+     "say": "In the Caribbean, N P R profiled a cultural return to Haiti's historic Hotel Oloffson amid ongoing gang violence.",
+     "show": "In the Caribbean, NPR profiled a cultural return to Haiti's historic Hotel Oloffson amid ongoing gang violence."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGadm65Jy8ElGpb-qdcEFk4oX5-jNs7jycZMuWKcvtg9Saj2ZAths5yHRH5cfOzA5glSTh-sqCCPciueD-Tjfp5c5pESqtASdpG6eU1ZXBDcYnCyQUM9_VAIfr4ehZX1a0Eu5rbJhQtcTMKqufr_C5c4iax0NmrCiOWFj_ybNQdrcNF5YARKo_6FQe9dJDWzUcCbf5zCDjgRw=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPZ_h5SFohh6_WJLPtw1ZoVIa1YPsUqbl3KvsZYK8BKTuJdfF_vxgWBmEyNRKelnvQebLSwqnucBJ26XPw3Q-FDW3M6XUmELXUdFYYwH_HafvcPdQIQ05BfQ==",
+     "title": "Venezuela clears IDB arrears and signs Ecopetrol exploration pact",
+     "site": "Theta Terminal / Reuters"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+     "title": "A return to Haiti's Hotel Oloffson",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGadm65Jy8ElGpb-qdcEFk4oX5-jNs7jycZMuWKcvtg9Saj2ZAths5yHRH5cfOzA5glSTh-sqCCPciueD-Tjfp5c5pESqtASdpG6eU1ZXBDcYnCyQUM9_VAIfr4ehZX1a0Eu5rbJhQtcTMKqufr_C5c4iax0NmrCiOWFj_ybNQdrcNF5YARKo_6FQe9dJDWzUcCbf5zCDjgRw=",
+    "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+    "site": "Al Jazeera",
+    "description": "Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico, but no one-on-one set with Trump.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1efbaf533f-1797192623_7fa05c-1797198741.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Iran claims Kuwait airbase strike",
+   "points": [
+    "IRGC claims strike on Ali Al Salem base",
+    "Kuwait says air defenses intercepted drones",
+    "US disputes Hormuz tanker mine claims"
+   ],
+   "details": [
+    "Iran's Revolutionary Guard claimed missiles and drones hit a U.S. drone command center in Kuwait early Monday after a reported strike on Hengam Island.",
+    "Kuwait condemned the attacks as a sovereignty violation after intercepting hostile drones, without confirming base damage or casualties.",
+    "U.S. Central Command disputed Iranian claims that five tankers hit mines in the Strait of Hormuz, while Houthis claimed attacks on Saudi ports and pipelines."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Early Monday, Iran's Revolutionary Guard claimed missile and drone strikes hit a U S drone command center at Kuwait's Ali Al Salem Air Base.",
+     "show": "Now to part two: war and conflict. Early Monday, Iran's Revolutionary Guard claimed missile and drone strikes hit a US drone command center at Kuwait's Ali Al Salem Air Base."
+    },
+    {
+     "say": "Kuwait confirmed air defenses intercepted hostile drone threats and condemned Iranian attacks, though neither Kuwait nor U S Central Command confirmed damage at the base.",
+     "show": "Kuwait confirmed air defenses intercepted hostile drone threats and condemned Iranian attacks, though neither Kuwait nor US Central Command confirmed damage at the base."
+    },
+    {
+     "say": "U S Central Command also disputed Iranian claims that five tankers struck mines in the Strait of Hormuz, while Yemen's Houthis claimed strikes on Saudi targets.",
+     "show": "US Central Command also disputed Iranian claims that five tankers struck mines in the Strait of Hormuz, while Yemen's Houthis claimed strikes on Saudi targets."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+     "title": "Kuwait condemns Iranian drone and missile attacks as flagrant violation",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrINmfGakE33l5o2NakW3KDUYrc7p9YOrTbgzOPp2fJ-B5DtG8vMP4EL395TT39U-4jK4TYvpzOhXhfzWH-WUCEiurek-cy2TIp1bFnItYumZugzVQcA81yzPsAGSCDRkipCmzmkf_SOmEc6w87n761Ul3iJpq2CJLSw13l0JfUVnDLFBhhg==",
+     "title": "CENTCOM disputes Iranian Strait of Hormuz mine claims",
+     "site": "Antigua News / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+    "title": "Why has Iran struck Kuwait’s airbase again?",
+    "site": "Al Jazeera",
+    "description": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20250113__36TK697__v1__HighRes__IranArmyDrones-1794901708.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine drone wave, Russia surge",
+   "points": [
+    "Moscow claims 248 Ukraine drones downed",
+    "UK cites 42% jump in Russian missile strikes",
+    "Mediazona tallies 291,929 Russian war dead"
+   ],
+   "details": [
+    "Russia's Defense Ministry claimed 248 drones were intercepted overnight Monday, while Rostov's governor reported fires at Taganrog warehouses with no casualties.",
+    "Declassified UK intelligence reports Russian short-range ballistic strikes rose 42% in 2026 alongside 120 Zircon hypersonic launches.",
+    "Independent outlet Mediazona and BBC Russian updated their verified list of named Russian military deaths to 291,929."
+   ],
+   "lines": [
+    {
+     "say": "Russia's defense ministry claimed Monday it intercepted two hundred forty eight Ukrainian drones overnight, while Rostov officials reported industrial fires in Taganrog with no casualties.",
+     "show": "Russia's defense ministry claimed Monday it intercepted 248 Ukrainian drones overnight, while Rostov officials reported industrial fires in Taganrog with no casualties."
+    },
+    {
+     "say": "Meanwhile, declassified British intelligence reports Russian ballistic missile attacks on Ukraine rose forty two percent this year, alongside one hundred twenty Zircon hypersonic launches.",
+     "show": "Meanwhile, declassified British intelligence reports Russian ballistic missile attacks on Ukraine rose 42% this year, alongside 120 Zircon hypersonic launches."
+    },
+    {
+     "say": "Separately, Mediazona and B B C Russian updated their verified toll of named Russian military deaths to two hundred ninety one thousand nine hundred twenty nine.",
+     "show": "Separately, Mediazona and BBC Russian updated their verified toll of named Russian military deaths to 291,929."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4PNderMMdKqwhwS17LsxwVxUmpjgM9BbIztEzO3boXi5pkjrM0WvxQUqLBUb_Eh3KhkqeOI0l6GfQ2B78a3KIfFEKbM1eGR1cSJZQVSYlxNjn1sJTQfDick8BmDiqJdkP5ZAT0DBYbcUTRb8whXULLBLbkzLOznoYTLRvOpV7YqMk_J5TtOkx5PsPfV29XXqd-GcMgZ4WP1r8Sas6TLjEJl2hA-5CkJbmmOQQWVwWA4DrNvSKG3GN98ycHi2gC8I=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLvaRFDgXrFsqs2ZIljh68aUg1uw7Ayax8zz9dmAzAKNEt7qqK8aY5Ny2CSngakHmvTb51i98Jn9y6YDm-aFMXs9XP6THqZFGTKB4nREQGE816efAEGnOOx5B5At1Ltbwa0A4PKOkfJrWrtGB_mjBe8x08wx8hvCHPbN3ALc9un1s57H0fCfkZ9zWIMhUBZXvL930K1iXuwyV1imec7KPwy32o",
+     "title": "Confirmed Russian military death toll reaches 291,929",
+     "site": "Kyiv Independent / Mediazona"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4PNderMMdKqwhwS17LsxwVxUmpjgM9BbIztEzO3boXi5pkjrM0WvxQUqLBUb_Eh3KhkqeOI0l6GfQ2B78a3KIfFEKbM1eGR1cSJZQVSYlxNjn1sJTQfDick8BmDiqJdkP5ZAT0DBYbcUTRb8whXULLBLbkzLOznoYTLRvOpV7YqMk_J5TtOkx5PsPfV29XXqd-GcMgZ4WP1r8Sas6TLjEJl2hA-5CkJbmmOQQWVwWA4DrNvSKG3GN98ycHi2gC8I=",
+    "title": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
+    "site": "WJXT",
+    "description": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine.",
+    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/P5MGGY2L3RBOXHJPZ3GMUDDNQA.jpg?api_key=news4jax_3f10b25586458189",
+    "icon": "https://www.news4jax.com/pf/resources/images/wjxt/apple-touch-icon.png?d=1254"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Nigeria, Haiti, Myanmar conflicts",
+   "points": [
+    "ACLED ranks Nigeria 2nd deadliest nation",
+    "Thousands evacuated by boat near Haiti capital",
+    "Myanmar junta drafts dual-track war plan"
+   ],
+   "details": [
+    "Monitor ACLED recorded more than 15,400 conflict deaths in Nigeria over 12 months, trailing only Ukraine, with 45% of citizens near violence.",
+    "Haitian police and Salvadoran troops battled gangs near Carrefour over the weekend as authorities evacuated thousands by boat.",
+    "Reuters reports Myanmar's junta is pairing ongoing military offensives with a drafted peace outreach plan in a war that has displaced 3.8 million."
+   ],
+   "lines": [
+    {
+     "say": "Conflict monitor ACLED ranked Nigeria on Monday as the world's second deadliest war zone after Ukraine, recording over fifteen thousand four hundred fatalities in twelve months.",
+     "show": "Conflict monitor ACLED ranked Nigeria on Monday as the world's second-deadliest war zone after Ukraine, recording over 15,400 fatalities in 12 months."
+    },
+    {
+     "say": "In Haiti, authorities evacuated thousands by boat from Carrefour over the weekend as Haitian police and Salvadoran troops battled gangs for a key southern highway.",
+     "show": "In Haiti, authorities evacuated thousands by boat from Carrefour over the weekend as Haitian police and Salvadoran troops battled gangs for a key southern highway."
+    },
+    {
+     "say": "And Reuters reports Myanmar's military government is drafting a dual track plan offering rebel dialogue while continuing offensives.",
+     "show": "And Reuters reports Myanmar's military government is drafting a dual-track plan offering rebel dialogue while continuing offensives."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4M_XWXxPYQE9s0kLpIcc7t7ltzX0ViS4Yc8NrMriHwgvb_iq-nJVTqUJfPtSXpajJafE4dIGiQbl7DEzEPfy4DwBUT2sOq0oqdx-MqvtAZPPrxZb42li9BujxZhgOKtxwO1V4eRrtUrasmLHDYXH9mQZ11MGI8wqhxGNUct7OjEWuTw3sXcjNcrP8NTebZ9HlMMdA",
+     "title": "Boat evacuations near Port-au-Prince amid gang battles",
+     "site": "AP News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9qh8hHz91VXMOimZFv4mQoXB8SY5NgOHHNHFjnrVwa2f8zbJrN2E3BWBxobTjkmDYn9UJrhanGNM54GA5eD8MymRgztIsPMcsckhsgNNRLy4f0leH6CuVdmEiIMWJ4EXrwY6l1ZCd3YGi7ZW72kIIaF-L787QlQ0osEu-aasrct9Pydhb30XTdLzYRmK91RKujtBCmpuMtjBMP3M=",
+     "title": "Myanmar military government drafts dual-track peace plan",
+     "site": "AsiaOne / Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+    "title": "Nigeria is world's second deadliest country after Ukraine - Acled report",
+    "site": "BBC News",
+    "description": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: UK sanctions FSB; China APT exposed",
+   "points": [
+    "UK blames Russia FSB for June energy hack",
+    "Sanctions link unit to Poland grid attack",
+    "China-linked StormBamboo hits 200+ targets"
+   ],
+   "details": [
+    "London said it is almost certain FSB Centre 16 attacked the UK energy sector in June 2026, though supply was never threatened.",
+    "UK sanctions freeze assets and link the same Russian unit to a December 2025 attack on Poland's power grid affecting half a million people.",
+    "Volexity exposed a China-linked group using Nepal-Tibet flood lures and hijacked websites to target over 200 Tibetan and Nepali groups."
+   ],
+   "lines": [
+    {
+     "say": "Britain formally blamed Russia's F S B Centre Sixteen on Monday for a June cyberattack on the U K energy sector, its first such attribution.",
+     "show": "Britain formally blamed Russia's FSB Centre 16 on Monday for a June cyberattack on the UK energy sector, its first such attribution."
+    },
+    {
+     "say": "London sanctioned the unit and linked it to a December two thousand twenty five attack on Poland's power grid, though U K energy supplies were never threatened.",
+     "show": "London sanctioned the unit and linked it to a December 2025 attack on Poland's power grid, though UK energy supplies were never threatened."
+    },
+    {
+     "say": "Separately, researchers exposed a China linked hacking campaign using flood lures to target more than two hundred Tibetan and Nepalese organizations.",
+     "show": "Separately, researchers exposed a China-linked hacking campaign using flood lures to target more than 200 Tibetan and Nepalese organizations."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbgSqqjYCsKklTgU9XV_0Jfgn0xiTNnfvkasq6OZMYq5UHPKpMgFNLT1jAFxu21xZcDbAEpTBeVkGL3YYYOJ5UPSDFSKfriOu8_Z71e0hE9AQEWAVWfs9tKUNOElCqVWlFN0s36AcNhbueH4RoQBmpp7bIEGuoZLASph5Wr6KzKT7IIp2uUI4dQ6p6CCUUEOW8Lw==",
+     "title": "UK sanctions FSB Centre 16 over energy sector cyberattacks",
+     "site": "GOV.UK"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+    "title": "UK accuses Russia of cyberattack on energy sector this summer",
+    "site": "Al Jazeera",
+    "description": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fb26c-1797239404.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: US state systems, AI tools targeted",
+   "points": [
+    "SSA cuts state links amid 17-state hacks",
+    "Vite bug plants stealer for AI coding tools",
+    "Etherscan and HashiCorp confirm server breaches"
+   ],
+   "details": [
+    "Maryland declared a state of emergency Dec 11 and South Carolina saw 2,400 worker records taken in unattributed attacks suspected of using AI.",
+    "Hackers are exploiting a critical Vite flaw to steal credentials from Anthropic Claude Code, OpenAI Codex, and Gemini CLI.",
+    "Etherscan said attackers exploited Microsoft ASP.NET and IIS flaws, while HashiCorp confirmed its HCP Terraform breach impacted customers."
+   ],
+   "lines": [
+    {
+     "say": "The U S Social Security Administration temporarily severed data links to state unemployment programs after unattributed cyberattacks hit at least seventeen states.",
+     "show": "The US Social Security Administration temporarily severed data links to state unemployment programs after unattributed cyberattacks hit at least 17 states."
+    },
+    {
+     "say": "In software threats, hackers are exploiting a critical Vite flaw to plant backdoors targeting Claude Code, Open A I Codex, and Gemini coding credentials.",
+     "show": "In software threats, hackers are exploiting a critical Vite flaw to plant backdoors targeting Claude Code, OpenAI Codex, and Gemini coding credentials."
+    },
+    {
+     "say": "Blockchain explorer Etherscan also disclosed server breaches via Microsoft web flaws, while HashiCorp confirmed customer impact from its cloud breach.",
+     "show": "Blockchain explorer Etherscan also disclosed server breaches via Microsoft web flaws, while HashiCorp confirmed customer impact from its cloud breach."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "site": "The Hacker News",
+    "description": "Attackers exploit CVE-2026-140097 in exposed Vite dev servers to deploy an implant that targets Claude Code, Codex, and Gemini CLI credentials.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: UK warns on 2027 Russian hybrid ops",
+   "points": [
+    "Declassified intel sees 2027 NATO friction",
+    "Warning covers sabotage, arson, information ops",
+    "13 defense site blasts logged in Europe in 2026"
+   ],
+   "details": [
+    "U.K. Defence Chief Sir Richard Knighton's Monday RUSI lecture presents intelligence predicting Russia will expand sub-threshold activity against NATO in 2027.",
+    "British officials said Moscow aims to weaken allies supporting Ukraine through sabotage, arson, cyber, and information manipulation without sparking open war.",
+    "Security trackers note 13 incidents at European defense plants this year, as Serbia investigates Saturday's deadly Baric blast."
+   ],
+   "lines": [
+    {
+     "say": "Britain's defense chief Sir Richard Knighton warned Monday in a declassified assessment that Russia will likely intensify sub threshold activity against NATO states next year.",
+     "show": "Britain's defense chief Sir Richard Knighton warned Monday in a declassified assessment that Russia will likely intensify sub-threshold activity against NATO states next year."
+    },
+    {
+     "say": "Officials said Moscow seeks to divide allies without triggering open war, using sabotage, arson, cyberattacks, and information manipulation.",
+     "show": "Officials said Moscow seeks to divide allies without triggering open war, using sabotage, arson, cyberattacks, and information manipulation."
+    },
+    {
+     "say": "The warning follows thirteen explosions and fires at European defense facilities this year, including Saturday's unattributed factory blast in Serbia.",
+     "show": "The warning follows 13 explosions and fires at European defense facilities this year, including Saturday's unattributed factory blast in Serbia."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcJa9FssiJ9DUPv_Cqzj8rfd9oltNiXKHbMzDqF3c1BFYNwQc__HSQjO0tfC-0FOHMissdbASF_RyzZj94e2h0FJ0pADaIO43QpJvYkL3SBt6j4X5go3VUd2hi3U1AKIcflr6IkIkA0aMO0ElyC7ssp1vknja_ggki_8h8d8C4a-0kYCNbhpFzR1Vn2LKdjFECX6_e5LD9Gr8Pa5grWCkUeE4yiFFN4MPaXv69Dbg58g==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF94tCStnTQLLws_TYX8_qVr1KUhol163zMVtIQfoiee7DlD7OjZ10A_4Zy174WqRsjMwp4zbQvSfY0Veef7Yd5ac14LyFkGvtmKAnUEcAorno7-i3JsqIi-ZnHzPdiewxf8qSMz9L61LYhc1m8d7iBzdhuvA42hTHpseYc60FkglfVj2PZaPKQKV3D8uS3j9rClStVhG8qdg==",
+     "title": "Europe faces wave of defense plant blasts as Serbia probes Baric explosion",
+     "site": "AP News"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcJa9FssiJ9DUPv_Cqzj8rfd9oltNiXKHbMzDqF3c1BFYNwQc__HSQjO0tfC-0FOHMissdbASF_RyzZj94e2h0FJ0pADaIO43QpJvYkL3SBt6j4X5go3VUd2hi3U1AKIcflr6IkIkA0aMO0ElyC7ssp1vknja_ggki_8h8d8C4a-0kYCNbhpFzR1Vn2LKdjFECX6_e5LD9Gr8Pa5grWCkUeE4yiFFN4MPaXv69Dbg58g==",
+    "title": "Russia Likely to Intensify Ukraine Attacks and Hybrid War on Europe in 2027, UK Warns",
+    "site": "UNITED24 Media",
+    "description": "A UK intelligence assessment warns Russia may ramp up attacks on Ukraine and hybrid warfare against Europe in 2027, citing recent missile and drone escalation.",
+    "image": "https://storage.united24media.com/og/7/7f/321f8bfbdca8b15314e8931f7874e7f7.jpg",
+    "icon": "https://united24media.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Beirut blockade, arms & Yemen",
+   "points": [
+    "Hezbollah backers blockade Lebanon central bank",
+    "Israeli arms firms sign 54 overseas pacts",
+    "HRW warns of Yemen censorship and arrests"
+   ],
+   "details": [
+    "On day 14 of protests, Hezbollah supporters blocked Beirut streets around the central bank over a half-ton explosives case sent to state security court.",
+    "An Al Jazeera investigation found Israeli weapons makers signed 54 foreign deals across 18 countries since 2023 to bypass boycotts, while Aston Martin dropped Ondas.",
+    "Human Rights Watch said Houthi and other Yemeni authorities are threatening journalists with arrest and disappearance for covering military strikes."
+   ],
+   "lines": [
+    {
+     "say": "In Beirut, pro Hezbollah protesters entered a fourteenth day of demonstrations Monday, blocking roads near Lebanon's central bank over an explosives smuggling prosecution.",
+     "show": "In Beirut, pro-Hezbollah protesters entered a 14th day of demonstrations Monday, blocking roads near Lebanon's central bank over an explosives-smuggling prosecution."
+    },
+    {
+     "say": "Meanwhile, an Al Jazeera investigation mapped fifty four overseas deals by Israeli arms firms since two thousand twenty three aimed at skirting boycotts and sanctions.",
+     "show": "Meanwhile, an Al Jazeera investigation mapped 54 overseas deals by Israeli arms firms since 2023 aimed at skirting boycotts and sanctions."
+    },
+    {
+     "say": "And Human Rights Watch warned warring parties in Yemen, especially the Houthis, are threatening journalists to silence strike reporting.",
+     "show": "And Human Rights Watch warned warring parties in Yemen, especially the Houthis, are threatening journalists to silence strike reporting."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+     "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+     "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiDlqUS7bZRimmBWqwgjqAlj2He_KKGcUw3fiRou_dmVnJYwrgZfCNRCUIX5-teey51VUE-I6qKSxNrJHCe0sdJSMZ2BWZIjO8C6Awtpz7XlmnYdcZHzqkTj0sP5mSYa5lDdmCepYq74WC9g6cwzaqvveOI8U9UFRr5H8SZ1ucjSWKllk4C25TFnGuFjar-gE=",
+     "title": "Yemen: Warring parties escalate censorship and journalist intimidation",
+     "site": "Human Rights Watch"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+    "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+    "site": "Al Jazeera",
+    "description": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T065633Z_1196927299_RC2I7PAH810R_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1797234695.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Iran targets Gulf bypass routes",
+   "points": [
+    "Kuwait, Hormuz, and Saudi pipeline targeted",
+    "Pressure hits Hormuz and its Red Sea bypass",
+    "Strikes lifted oil after Friday's 6% drop",
+    "Watch Jan 1 transit ban and war-risk rates"
+   ],
+   "details": [
+    "Iran's claims against Kuwait's Ali Al Salem base and Hormuz tankers coincided with Houthi claims targeting Jeddah port and Saudi Arabia's East-West pipeline.",
+    "Together, those nodes threaten both the Strait of Hormuz chokepoint and the overland pipeline corridor shippers rely on to bypass it.",
+    "The attacks re-injected risk premiums into Brent crude Monday just as Israel's coalition shift and a U.S. House vote had pushed prices to four-month lows.",
+    "Analysts are watching maritime insurance costs, Kuwaiti base assessments, and Tehran's threatened Jan. 1 transit ban on vessels serving Israel."
+   ],
+   "lines": [
+    {
+     "say": "For our deep dive, look at the strategic geometry linking Iran's claimed strike on Kuwait's airbase, Hormuz mine claims, and Houthi attacks in Saudi Arabia.",
+     "show": "For our deep dive, look at the strategic geometry linking Iran's claimed strike on Kuwait's airbase, Hormuz mine claims, and Houthi attacks in Saudi Arabia."
+    },
+    {
+     "say": "Experts note Tehran is targeting U S drone command infrastructure in Kuwait to blind surveillance protecting Gulf shipping lanes.",
+     "show": "Experts note Tehran is targeting US drone command infrastructure in Kuwait to blind surveillance protecting Gulf shipping lanes."
+    },
+    {
+     "say": "At the same time, Houthi claims targeting Jeddah port and Saudi Arabia's East West oil pipeline strike the exact overland bypass corridor used to avoid Hormuz.",
+     "show": "At the same time, Houthi claims targeting Jeddah port and Saudi Arabia's East-West oil pipeline strike the exact overland bypass corridor used to avoid Hormuz."
+    },
+    {
+     "say": "This dual chokepoint pressure demonstrates how asymmetric drones, mines, and proxy strikes can raise global risk premiums at low cost.",
+     "show": "This dual-chokepoint pressure demonstrates how asymmetric drones, mines, and proxy strikes can raise global risk premiums at low cost."
+    },
+    {
+     "say": "The escalation landed just after Brent crude fell six percent Friday on hopes that Israel's political shift and a U S House vote might ease tensions.",
+     "show": "The escalation landed just after Brent crude fell 6% Friday on hopes that Israel's political shift and a US House vote might ease tensions."
+    },
+    {
+     "say": "In the coming days, watch war risk shipping insurance rates, whether Kuwait confirms any base damage, and Iran's threatened January first transit ban.",
+     "show": "In the coming days, watch war-risk shipping insurance rates, whether Kuwait confirms any base damage, and Iran's threatened January 1 transit ban."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrINmfGakE33l5o2NakW3KDUYrc7p9YOrTbgzOPp2fJ-B5DtG8vMP4EL395TT39U-4jK4TYvpzOhXhfzWH-WUCEiurek-cy2TIp1bFnItYumZugzVQcA81yzPsAGSCDRkipCmzmkf_SOmEc6w87n761Ul3iJpq2CJLSw13l0JfUVnDLFBhhg==",
+     "title": "CENTCOM disputes Iranian Hormuz mine claims",
+     "site": "Antigua News / Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcWV7BdMpfcDzmx6ivKaTGKppeW7v8yd22GOIPcLtMHrI2UU2IWAm1TDU6wZKtTRK1COAxlpIUud2AdrjPw9WDODKxtML6rbA_DmyNCV0-HxYsmeGobLmWX1mHUz-GwjSLkHPU2MFxxn-nrKyJtc9zw73BNzCLRtrPlWy3VaLa0YAIXAyb",
+     "title": "Houthis claim attacks on Jeddah port and Saudi pipeline",
+     "site": "Antigua News / Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELDyWZ3OPhBPW11c-91QGvAlv8aVbc0qHL_P-oyY5IhfRRZLxqqz4J0cllb9swMFL-yoZXFpVtE8BxieiU1Zz2R8PG3C4Fc83X89qRaNHLm2qQ4McgrSn4LjiEe61NJw_SxollKk3815yOYlATFGtIgf8k-p_2H6sP4Y4AnS7P6h3cS29x",
+     "title": "Red Sea and Gulf of Aden Maritime Security Advisory",
+     "site": "JMIC / UKMTO"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+    "title": "Why has Iran struck Kuwait’s airbase again?",
+    "site": "Al Jazeera",
+    "description": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20250113__36TK697__v1__HighRes__IranArmyDrones-1794901708.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "For our story worth reading in depth, revisit Anthropic chief executive Dario Amodei's candid interview admitting engineers still do not know how A I models work.",
+   "show": "For our story worth reading in depth, revisit Anthropic CEO Dario Amodei's candid interview admitting engineers still do not know how AI models work."
+  },
+  {
+   "say": "As governments warn of A I accelerated hacks and leaders debate oversight at the G twenty, his plant growing analogy explains why interpretability has become an urgent security issue.",
+   "show": "As governments warn of AI-accelerated hacks and leaders debate oversight at the G20, his plant-growing analogy explains why interpretability has become an urgent security issue."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 7,
+ "date": "2026-12-14",
+ "lang": "en",
+ "seconds": 916.29,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.749,
+   "show": "Good morning, this is Axoim Radio. It's Monday, December 14.",
+   "part": 0
+  },
+  {
+   "start": 4.999,
+   "end": 12.042,
+   "show": "Part one covers world news, business, and tech, including a deadly China quake and the Miami G20 summit.",
+   "part": 0
+  },
+  {
+   "start": 12.292,
+   "end": 18.327,
+   "show": "Part two turns to war and conflict, with Iranian claims in Kuwait and Russian cyber sanctions.",
+   "part": 0
+  },
+  {
+   "start": 19.377,
+   "end": 28.477,
+   "show": "A shallow earthquake struck northwest China early Monday, killing at least 61 people and injuring 121 in Gansu and Ningxia.",
+   "part": 1
+  },
+  {
+   "start": 28.727,
+   "end": 36.861,
+   "show": "State media report more than 6,300 homes were damaged, with 41 people feared trapped in freezing snowy weather.",
+   "part": 1
+  },
+  {
+   "start": 37.111,
+   "end": 44.407,
+   "show": "President Xi Jinping ordered all-out rescue efforts from Miami as nearly 1,000 emergency workers deployed.",
+   "part": 1
+  },
+  {
+   "start": 45.457,
+   "end": 50.964,
+   "show": "The G20 summit opens today in Miami under sharp divisions over trade and Ukraine.",
+   "part": 2
+  },
+  {
+   "start": 51.214,
+   "end": 58.673,
+   "show": "UK Prime Minister Andy Burnham vowed to call out Russia's invasion if Vladimir Putin joins by video link.",
+   "part": 2
+  },
+  {
+   "start": 58.923,
+   "end": 67.42,
+   "show": "Vice President JD Vance told business leaders the era of globalism is over, while President Trump meets Xi Jinping on Tuesday.",
+   "part": 2
+  },
+  {
+   "start": 68.47,
+   "end": 79.595,
+   "show": "Israel's new coalition cabinet under Prime Minister Gadi Eisenkot unanimously approved a state commission of inquiry into the October 7, 2023 attack.",
+   "part": 3
+  },
+  {
+   "start": 79.845,
+   "end": 87.035,
+   "show": "Monday's vote reverses three years of resistance by former premier Benjamin Netanyahu, who was ousted last week.",
+   "part": 3
+  },
+  {
+   "start": 87.285,
+   "end": 95.079,
+   "show": "The probe will review policy dating back to 2014, ahead of Eisenkot's Florida meeting with President Trump next week.",
+   "part": 3
+  },
+  {
+   "start": 96.129,
+   "end": 105.416,
+   "show": "In Asia Monday, Tokyo's Nikkei 225 jumped 1.94% on strong business sentiment, while European markets opened higher.",
+   "part": 4
+  },
+  {
+   "start": 105.666,
+   "end": 115.43,
+   "show": "At 5:40 a.m. ET, S&P 500 futures were up 0.12% after closing Friday at 7,066.",
+   "part": 4
+  },
+  {
+   "start": 115.68,
+   "end": 129.546,
+   "show": "Brent crude bounced 1.32% to $85.89 a barrel, gold hovered near $3,744, and US 10-year yields stood at 4.88% Friday.",
+   "part": 4
+  },
+  {
+   "start": 129.796,
+   "end": 141.953,
+   "show": "The dollar traded near 161.4 yen, 1.438 Canadian dollars, 1.293 to the pound, and a 6.7057 yuan midpoint.",
+   "part": 4
+  },
+  {
+   "start": 143.003,
+   "end": 152.131,
+   "show": "BP agreed Monday to sell its remaining British North Sea oil and gas assets to Serica Energy for up to $3.6 billion.",
+   "part": 5
+  },
+  {
+   "start": 152.381,
+   "end": 162.868,
+   "show": "The sale ends more than 60 years of BP operations in British waters, with CEO Meg O'Neill saying UK taxes made the basin uncompetitive.",
+   "part": 5
+  },
+  {
+   "start": 163.118,
+   "end": 169.833,
+   "show": "Separately Monday, Baker Hughes agreed to sell its subsea unit to Expro for $3.5 billion.",
+   "part": 5
+  },
+  {
+   "start": 170.883,
+   "end": 181.268,
+   "show": "Central banks take center stage this week, with markets expecting rate hikes from the BoE and ECB on Thursday and the BoJ on Friday.",
+   "part": 6
+  },
+  {
+   "start": 181.518,
+   "end": 192.812,
+   "show": "In corporate tech finance, Nvidia-backed Nscale paused work on a West Virginia data center tied to a $45B Anthropic contract until early next year.",
+   "part": 6
+  },
+  {
+   "start": 193.062,
+   "end": 201.181,
+   "show": "On trade, Canada and India concluded talks Saturday on an agreement cutting tariffs across 95% of bilateral trade.",
+   "part": 6
+  },
+  {
+   "start": 202.231,
+   "end": 210.154,
+   "show": "Meta resolved a global outage early Monday that disrupted Instagram, Facebook, WhatsApp, and business ad tools overnight.",
+   "part": 7
+  },
+  {
+   "start": 210.404,
+   "end": 217.028,
+   "show": "Downdetector logged over 34,000 US Instagram reports at peak before services recovered.",
+   "part": 7
+  },
+  {
+   "start": 217.278,
+   "end": 229.103,
+   "show": "Separately, a Microsoft Azure Storage bug—not a cyberattack—forced India's biggest airline IndiGo to cancel nearly 300 flights, affecting 51,000 passengers.",
+   "part": 7
+  },
+  {
+   "start": 230.153,
+   "end": 239.428,
+   "show": "Anthropic CEO Dario Amodei told 60 Minutes on Sunday that engineers still do not know how advanced AI models work internally.",
+   "part": 8
+  },
+  {
+   "start": 239.678,
+   "end": 247.346,
+   "show": "He compared training models to growing a plant rather than designing a bridge, while putting existential risk well below 10%.",
+   "part": 8
+  },
+  {
+   "start": 247.596,
+   "end": 259.0,
+   "show": "Meanwhile, India ordered WhatsApp, Telegram, and Signal to enforce active SIM binding starting January 1, aiming to curb $2.5 billion in fraud.",
+   "part": 8
+  },
+  {
+   "start": 260.05,
+   "end": 269.673,
+   "show": "Former Canadian Prime Minister Paul Martin died Sunday evening at age 88, prompting tributes from Prime Minister Mark Carney for his fiscal legacy.",
+   "part": 9
+  },
+  {
+   "start": 269.923,
+   "end": 280.647,
+   "show": "On the economy, Statistics Canada releases November consumer inflation later today, forecast at 2.6% after the Bank of Canada hiked rates last week.",
+   "part": 9
+  },
+  {
+   "start": 280.897,
+   "end": 289.661,
+   "show": "Meanwhile, trade talks with Washington remain stalled on autos, steel, and aluminum, and Toronto faces a heavy-rain flood notice.",
+   "part": 9
+  },
+  {
+   "start": 290.711,
+   "end": 300.313,
+   "show": "In Washington, Democrats are pressuring the White House after the House passed a narrow non-binding resolution Thursday seeking to curb the 10-month Iran war.",
+   "part": 10
+  },
+  {
+   "start": 300.563,
+   "end": 308.48,
+   "show": "On Sunday, the Democratic National Committee selected Philadelphia to host its 2028 nominating convention.",
+   "part": 10
+  },
+  {
+   "start": 308.73,
+   "end": 321.447,
+   "show": "Meanwhile, federal officials severed unemployment data links to states after hacks hit 17 states, and 116-year-old Naomi Whitehead of Pennsylvania became the world's oldest person.",
+   "part": 10
+  },
+  {
+   "start": 322.497,
+   "end": 334.759,
+   "show": "Japan's Upper House enacted Prime Minister Sanae Takaichi's flagship bill Monday, cutting the food sales tax from 8% to 1% for two years starting April 2027.",
+   "part": 11
+  },
+  {
+   "start": 335.009,
+   "end": 346.026,
+   "show": "The 10 trillion yen measure passed despite a committee rejection Friday, even as the BoJ's Tankan manufacturer survey hit its highest level since 1991.",
+   "part": 11
+  },
+  {
+   "start": 346.276,
+   "end": 352.947,
+   "show": "Locally, the ruling LDP lost 14 seats in Sunday's Ibaraki assembly election.",
+   "part": 11
+  },
+  {
+   "start": 353.997,
+   "end": 363.904,
+   "show": "Ryanair and Jet2 disclosed a data breach affecting 575,000 passengers through third-party payment processor Apexx Global.",
+   "part": 12
+  },
+  {
+   "start": 364.154,
+   "end": 374.488,
+   "show": "Separately, British retailers reported cyber disruptions, and authorities are probing an unverified leak of passport images tied to royals and former prime ministers.",
+   "part": 12
+  },
+  {
+   "start": 374.738,
+   "end": 382.828,
+   "show": "On the economy, the Bank of England is widely expected to raise rates by a quarter point to 4.25% on Thursday.",
+   "part": 12
+  },
+  {
+   "start": 383.878,
+   "end": 393.139,
+   "show": "Beyond earthquake relief at home, Chinese President Xi Jinping is in Miami seeking trade truce stability ahead of Tuesday's talks with Donald Trump.",
+   "part": 13
+  },
+  {
+   "start": 393.389,
+   "end": 404.28,
+   "show": "Investors also await Chinese retail and industrial figures this week alongside a report alleging $4.6 billion in Nvidia chip diversions.",
+   "part": 13
+  },
+  {
+   "start": 404.53,
+   "end": 412.519,
+   "show": "Meanwhile, ongoing friction with Tokyo has prompted cancellations of Japanese cultural events in Shanghai and Hong Kong.",
+   "part": 13
+  },
+  {
+   "start": 413.569,
+   "end": 422.367,
+   "show": "In Western Europe, Belgium's King Philippe accepted Prime Minister Bart De Wever's resignation Saturday after coalition budget talks collapsed.",
+   "part": 14
+  },
+  {
+   "start": 422.617,
+   "end": 432.025,
+   "show": "In the Balkans, the death toll from Saturday's explosives factory blast near Belgrade rose to 14 with more than 1,700 injured.",
+   "part": 14
+  },
+  {
+   "start": 432.275,
+   "end": 441.896,
+   "show": "Across Central and Southern Europe, mass protests followed the far-right AfD taking power in a German state, while explosions in Rome stoke turf-war fears.",
+   "part": 14
+  },
+  {
+   "start": 442.946,
+   "end": 455.305,
+   "show": "In the Levant, Gaza emergency officials reported Israeli strikes killed at least four people, while Jordan's foreign minister held a first wartime call with new Israeli counterpart Yair Lapid.",
+   "part": 15
+  },
+  {
+   "start": 455.555,
+   "end": 465.604,
+   "show": "Meanwhile, the interim head of the UN Palestinian refugee agency UNRWA is fighting to keep operations running under severe funding strain.",
+   "part": 15
+  },
+  {
+   "start": 465.854,
+   "end": 475.179,
+   "show": "In the Gulf and Yemen, Iran is rationing winter electricity, and a drone attack blamed on Houthi forces killed four at Aden's Coast Guard headquarters.",
+   "part": 15
+  },
+  {
+   "start": 476.229,
+   "end": 489.02,
+   "show": "Sudan's civilian coalition Somoud confirmed it will join humanitarian ceasefire talks in Kigali starting Tuesday, as the UN warns fighting is spilling into Chad and the CAR.",
+   "part": 16
+  },
+  {
+   "start": 489.27,
+   "end": 498.597,
+   "show": "In the Horn of Africa, hunger monitors are warning of renewed famine risk across parts of South Sudan and neighboring areas in 2027.",
+   "part": 16
+  },
+  {
+   "start": 498.847,
+   "end": 508.106,
+   "show": "And in Southern Africa, South Africa is absent from today's Miami G20 summit after Washington excluded Pretoria from this year's meetings.",
+   "part": 16
+  },
+  {
+   "start": 509.156,
+   "end": 519.488,
+   "show": "Rescuers in eastern India are racing to reach roughly 50 workers trapped underground after a coal mine explosion in West Bengal killed at least two people.",
+   "part": 17
+  },
+  {
+   "start": 519.738,
+   "end": 529.943,
+   "show": "The Indian Air Force flew in specialist rescue teams as toxic gas hindered efforts, while BBC examined growing depositor scrutiny of Indian banks.",
+   "part": 17
+  },
+  {
+   "start": 530.193,
+   "end": 537.687,
+   "show": "In Central Asia, both Kazakhstan and Uzbekistan joined today's G20 summit in Miami as invited guests.",
+   "part": 17
+  },
+  {
+   "start": 538.737,
+   "end": 546.237,
+   "show": "Australia marked the first anniversary of the Bondi Beach Hanukkah shooting Monday with flags at half-mast and a minute's silence.",
+   "part": 18
+  },
+  {
+   "start": 546.487,
+   "end": 558.066,
+   "show": "From Miami, Prime Minister Anthony Albanese urged OpenAI, Anthropic, and Alphabet chiefs to guard against AI cyberattacks after breaches hit Woolworths and major banks.",
+   "part": 18
+  },
+  {
+   "start": 558.316,
+   "end": 568.253,
+   "show": "In Southeast Asia, President Trump is expected to sign a Vietnam trade deal, and BBC examined the renewed hunt for flight MH370.",
+   "part": 18
+  },
+  {
+   "start": 569.303,
+   "end": 582.085,
+   "show": "Brazilian President Lula da Silva is meeting China's Xi Jinping and Canada and Mexico's leaders in Miami today, with stacked US tariffs pushing American export share below 10%.",
+   "part": 19
+  },
+  {
+   "start": 582.335,
+   "end": 594.769,
+   "show": "In the Andes, Venezuela cleared its Inter-American Development Bank arrears using a US Treasury bridge loan, while Colombia's Ecopetrol agreed to explore 10 Venezuelan oil fields.",
+   "part": 19
+  },
+  {
+   "start": 595.019,
+   "end": 603.062,
+   "show": "In the Caribbean, NPR profiled a cultural return to Haiti's historic Hotel Oloffson amid ongoing gang violence.",
+   "part": 19
+  },
+  {
+   "start": 604.112,
+   "end": 616.484,
+   "show": "Now to part two: war and conflict. Early Monday, Iran's Revolutionary Guard claimed missile and drone strikes hit a US drone command center at Kuwait's Ali Al Salem Air Base.",
+   "part": 20
+  },
+  {
+   "start": 616.734,
+   "end": 627.855,
+   "show": "Kuwait confirmed air defenses intercepted hostile drone threats and condemned Iranian attacks, though neither Kuwait nor US Central Command confirmed damage at the base.",
+   "part": 20
+  },
+  {
+   "start": 628.105,
+   "end": 638.588,
+   "show": "US Central Command also disputed Iranian claims that five tankers struck mines in the Strait of Hormuz, while Yemen's Houthis claimed strikes on Saudi targets.",
+   "part": 20
+  },
+  {
+   "start": 639.638,
+   "end": 652.007,
+   "show": "Russia's defense ministry claimed Monday it intercepted 248 Ukrainian drones overnight, while Rostov officials reported industrial fires in Taganrog with no casualties.",
+   "part": 21
+  },
+  {
+   "start": 652.257,
+   "end": 663.965,
+   "show": "Meanwhile, declassified British intelligence reports Russian ballistic missile attacks on Ukraine rose 42% this year, alongside 120 Zircon hypersonic launches.",
+   "part": 21
+  },
+  {
+   "start": 664.215,
+   "end": 674.482,
+   "show": "Separately, Mediazona and BBC Russian updated their verified toll of named Russian military deaths to 291,929.",
+   "part": 21
+  },
+  {
+   "start": 675.532,
+   "end": 686.645,
+   "show": "Conflict monitor ACLED ranked Nigeria on Monday as the world's second-deadliest war zone after Ukraine, recording over 15,400 fatalities in 12 months.",
+   "part": 22
+  },
+  {
+   "start": 686.895,
+   "end": 696.991,
+   "show": "In Haiti, authorities evacuated thousands by boat from Carrefour over the weekend as Haitian police and Salvadoran troops battled gangs for a key southern highway.",
+   "part": 22
+  },
+  {
+   "start": 697.241,
+   "end": 705.718,
+   "show": "And Reuters reports Myanmar's military government is drafting a dual-track plan offering rebel dialogue while continuing offensives.",
+   "part": 22
+  },
+  {
+   "start": 706.768,
+   "end": 716.355,
+   "show": "Britain formally blamed Russia's FSB Centre 16 on Monday for a June cyberattack on the UK energy sector, its first such attribution.",
+   "part": 23
+  },
+  {
+   "start": 716.605,
+   "end": 725.923,
+   "show": "London sanctioned the unit and linked it to a December 2025 attack on Poland's power grid, though UK energy supplies were never threatened.",
+   "part": 23
+  },
+  {
+   "start": 726.173,
+   "end": 735.436,
+   "show": "Separately, researchers exposed a China-linked hacking campaign using flood lures to target more than 200 Tibetan and Nepalese organizations.",
+   "part": 23
+  },
+  {
+   "start": 736.486,
+   "end": 747.387,
+   "show": "The US Social Security Administration temporarily severed data links to state unemployment programs after unattributed cyberattacks hit at least 17 states.",
+   "part": 24
+  },
+  {
+   "start": 747.637,
+   "end": 757.313,
+   "show": "In software threats, hackers are exploiting a critical Vite flaw to plant backdoors targeting Claude Code, OpenAI Codex, and Gemini coding credentials.",
+   "part": 24
+  },
+  {
+   "start": 757.563,
+   "end": 767.474,
+   "show": "Blockchain explorer Etherscan also disclosed server breaches via Microsoft web flaws, while HashiCorp confirmed customer impact from its cloud breach.",
+   "part": 24
+  },
+  {
+   "start": 768.524,
+   "end": 779.974,
+   "show": "Britain's defense chief Sir Richard Knighton warned Monday in a declassified assessment that Russia will likely intensify sub-threshold activity against NATO states next year.",
+   "part": 25
+  },
+  {
+   "start": 780.224,
+   "end": 789.607,
+   "show": "Officials said Moscow seeks to divide allies without triggering open war, using sabotage, arson, cyberattacks, and information manipulation.",
+   "part": 25
+  },
+  {
+   "start": 789.857,
+   "end": 799.353,
+   "show": "The warning follows 13 explosions and fires at European defense facilities this year, including Saturday's unattributed factory blast in Serbia.",
+   "part": 25
+  },
+  {
+   "start": 800.403,
+   "end": 811.32,
+   "show": "In Beirut, pro-Hezbollah protesters entered a 14th day of demonstrations Monday, blocking roads near Lebanon's central bank over an explosives-smuggling prosecution.",
+   "part": 26
+  },
+  {
+   "start": 811.57,
+   "end": 822.287,
+   "show": "Meanwhile, an Al Jazeera investigation mapped 54 overseas deals by Israeli arms firms since 2023 aimed at skirting boycotts and sanctions.",
+   "part": 26
+  },
+  {
+   "start": 822.537,
+   "end": 830.538,
+   "show": "And Human Rights Watch warned warring parties in Yemen, especially the Houthis, are threatening journalists to silence strike reporting.",
+   "part": 26
+  },
+  {
+   "start": 831.588,
+   "end": 841.569,
+   "show": "For our deep dive, look at the strategic geometry linking Iran's claimed strike on Kuwait's airbase, Hormuz mine claims, and Houthi attacks in Saudi Arabia.",
+   "part": 27
+  },
+  {
+   "start": 841.819,
+   "end": 850.355,
+   "show": "Experts note Tehran is targeting US drone command infrastructure in Kuwait to blind surveillance protecting Gulf shipping lanes.",
+   "part": 27
+  },
+  {
+   "start": 850.605,
+   "end": 861.636,
+   "show": "At the same time, Houthi claims targeting Jeddah port and Saudi Arabia's East-West oil pipeline strike the exact overland bypass corridor used to avoid Hormuz.",
+   "part": 27
+  },
+  {
+   "start": 861.886,
+   "end": 870.878,
+   "show": "This dual-chokepoint pressure demonstrates how asymmetric drones, mines, and proxy strikes can raise global risk premiums at low cost.",
+   "part": 27
+  },
+  {
+   "start": 871.128,
+   "end": 880.508,
+   "show": "The escalation landed just after Brent crude fell 6% Friday on hopes that Israel's political shift and a US House vote might ease tensions.",
+   "part": 27
+  },
+  {
+   "start": 880.758,
+   "end": 889.962,
+   "show": "In the coming days, watch war-risk shipping insurance rates, whether Kuwait confirms any base damage, and Iran's threatened January 1 transit ban.",
+   "part": 27
+  },
+  {
+   "start": 891.012,
+   "end": 901.761,
+   "show": "For our story worth reading in depth, revisit Anthropic CEO Dario Amodei's candid interview admitting engineers still do not know how AI models work.",
+   "part": 28
+  },
+  {
+   "start": 902.011,
+   "end": 913.672,
+   "show": "As governments warn of AI-accelerated hacks and leaders debate oversight at the G20, his plant-growing analogy explains why interpretability has become an urgent security issue.",
+   "part": 28
+  },
+  {
+   "start": 913.922,
+   "end": 916.29,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 19.377
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 19.377,
+   "end": 45.457
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 45.457,
+   "end": 68.47
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 68.47,
+   "end": 96.129
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 96.129,
+   "end": 143.003
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 143.003,
+   "end": 170.883
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 170.883,
+   "end": 202.231
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 202.231,
+   "end": 230.153
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 230.153,
+   "end": 260.05
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 260.05,
+   "end": 290.711
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 290.711,
+   "end": 322.497
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 322.497,
+   "end": 353.997
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 353.997,
+   "end": 383.878
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 383.878,
+   "end": 413.569
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 413.569,
+   "end": 442.946
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 442.946,
+   "end": 476.229
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 476.229,
+   "end": 509.156
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 509.156,
+   "end": 538.737
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 538.737,
+   "end": 569.303
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 569.303,
+   "end": 604.112
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 604.112,
+   "end": 639.638
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 639.638,
+   "end": 675.532
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 675.532,
+   "end": 706.768
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 706.768,
+   "end": 736.486
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 736.486,
+   "end": 768.524
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 768.524,
+   "end": 800.403
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 800.403,
+   "end": 831.588
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 831.588,
+   "end": 891.012
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 891.012,
+   "end": 916.29
+  }
+ ],
+ "made_at": "2026-12-14T11:12:44"
+}
