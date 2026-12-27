@@ -1,0 +1,1951 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Israel kills Hezbollah chief; Russia hits Kyiv",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It is Sunday, December twenty seventh.",
+   "show": "Good morning, this is Axoim Radio. It's Sunday, December 27."
+  },
+  {
+   "say": "In part one, we cover world, business, and technology headlines plus regional briefs. In part two, our daily war and conflict intelligence update.",
+   "show": "In part one, we cover world, business, and technology headlines plus regional briefs. In part two, our daily war and conflict intelligence update."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Israel kills Hezbollah chief near Beirut",
+   "points": [
+    "Israeli strike kills Bilal Abu Issa",
+    "Closest Beirut strike since June truce",
+    "Airport protests pause for funeral"
+   ],
+   "details": [
+    "Lebanon's Health Ministry reported three killed and two injured in Saturday's airstrike on an apartment building in Dawhat al-Hoss south of Beirut.",
+    "Hezbollah confirmed the death of its chief of staff, known as Hajj Abu Issa, marking the highest-profile assassination under new Israeli Prime Minister Gadi Eisenkot.",
+    "Hezbollah supporters suspended roadblocks that halted Beirut airport flights for six hours Sunday morning so mourners could attend the funeral."
+   ],
+   "lines": [
+    {
+     "say": "An Israeli airstrike south of Beirut late Saturday killed Hezbollah chief of staff Bilal Abu Issa, also known as Hajj Abu Issa.",
+     "show": "An Israeli airstrike south of Beirut late Saturday killed Hezbollah chief of staff Bilal Abu Issa, also known as Hajj Abu Issa."
+    },
+    {
+     "say": "Lebanon's Health Ministry says three people died in the Dawhat al Hoss strike, the closest attack to Beirut since June's ceasefire.",
+     "show": "Lebanon's Health Ministry says three people died in the Dawhat al-Hoss strike, the closest attack to Beirut since June's ceasefire."
+    },
+    {
+     "say": "On Sunday, Hezbollah suspended roadblocks that had halted Beirut airport flights for six hours so supporters could attend his funeral.",
+     "show": "On Sunday, Hezbollah suspended roadblocks that had halted Beirut airport flights for six hours so supporters could attend his funeral."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "title": "Beirut flights to resume after street protests stopped air travel",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "site": "BBC News",
+    "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Russia hits Kyiv after truce ends",
+   "points": [
+    "Eleven missiles, fifty-seven drones hit Ukraine",
+    "Three thousand Kyiv blocks lose heat",
+    "Zelensky warns of massive new barrage"
+   ],
+   "details": [
+    "Hours after a forty-eight-hour Christmas truce expired early Saturday, Russia targeted Kyiv and regional infrastructure, killing at least one person in the capital and injuring thirteen.",
+    "Ukrainian authorities said strikes damaged power and water networks, leaving at least three thousand apartment buildings without heating in freezing weather.",
+    "President Volodymyr Zelensky warned Saturday evening that intelligence points to a large Russian strike before the New Year's ceasefire."
+   ],
+   "lines": [
+    {
+     "say": "Russia launched eleven ballistic missiles and fifty seven drones at Ukraine early Saturday, hours after a forty eight hour Christmas truce expired.",
+     "show": "Russia launched 11 ballistic missiles and 57 drones at Ukraine early Saturday, hours after a 48-hour Christmas truce expired."
+    },
+    {
+     "say": "Ukrainian officials report at least one person killed and thirteen injured in Kyiv, with three thousand apartment buildings losing heating.",
+     "show": "Ukrainian officials report at least one person killed and 13 injured in Kyiv, with 3,000 apartment buildings losing heating."
+    },
+    {
+     "say": "President Volodymyr Zelensky warned Saturday that Russia is preparing another massive attack before the New Year truce begins.",
+     "show": "President Volodymyr Zelensky warned Saturday that Russia is preparing another massive attack before the New Year truce begins."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "site": "BBC News",
+    "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UN names temporary caretaker chief",
+   "points": [
+    "Guyana's Catherine Pollard tapped",
+    "First woman to lead the U.N.",
+    "Mandate runs until February 28"
+   ],
+   "details": [
+    "With the Security Council deadlocked on a permanent successor to António Guterres, members selected veteran U.N. official Catherine Pollard of Guyana.",
+    "Pollard becomes the first woman in U.N. history to hold the top leadership post, under an unprecedented caretaker title.",
+    "Her interim term runs through February 28, 2027, giving Security Council members two months to break their stalemate."
+   ],
+   "lines": [
+    {
+     "say": "The United Nations Security Council has appointed Catherine Pollard of Guyana as an unprecedented temporary caretaker Secretary General for early twenty twenty seven.",
+     "show": "The United Nations Security Council has appointed Catherine Pollard of Guyana as an unprecedented temporary caretaker Secretary-General for early 2027."
+    },
+    {
+     "say": "With council members deadlocked on replacing Antonio Guterres, Pollard becomes the first woman to lead the U N, with an interim term ending February twenty eighth.",
+     "show": "With council members deadlocked on replacing António Guterres, Pollard becomes the first woman to lead the U.N., with an interim term ending February 28."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+    "site": "NPR",
+    "description": "The UN names its first female Secretary-General — but only for two months.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Holiday closes and FX rates",
+   "points": [
+    "S&P 500 closed at 7,430.93 Dec 24",
+    "Nikkei and Shanghai slipped Friday",
+    "Brent at $88.22; ten-year yield 5.03%"
+   ],
+   "details": [
+    "In shortened December 24 trading, the S&P 500 rose 0.71%, the Dow gained 0.86% to 50,539.15, the Nasdaq added 0.63%, Toronto's TSX rose 0.53% to 35,460.25, and London's FTSE 100 gained 0.36%.",
+    "In Friday December 25 Asian trading while Western exchanges were shut, Tokyo's Nikkei 225 fell 0.6% to 60,245.04, Shanghai lost 0.8% to 3,557.74, and Tel Aviv's TA-35 dipped 0.82%.",
+    "Brent crude settled December 24 at $88.22, WTI at $80.23, U.S. ten-year yields at 5.03%, spot gold near $3,638 Saturday, with USD/CAD at 1.4341, USD/JPY at 161.91, GBP/USD at 1.2797, and USD/CNY at 6.6809."
+   ],
+   "lines": [
+    {
+     "say": "With Western markets shut for the holiday weekend, the latest December twenty fourth close saw the S and P five hundred up zero point seven one percent at seven thousand four hundred thirty.",
+     "show": "With Western markets shut for the holiday weekend, the latest December 24 close saw the S&P 500 up 0.71% at 7,430.93."
+    },
+    {
+     "say": "Toronto's T S X rose zero point five three percent and London's FTSE one hundred added zero point three six percent on Christmas Eve, while Tokyo's Nikkei dipped zero point six percent Friday.",
+     "show": "Toronto's TSX rose 0.53% and London's FTSE 100 added 0.36% on Christmas Eve, while Tokyo's Nikkei dipped 0.6% Friday."
+    },
+    {
+     "say": "Brent crude settled December twenty fourth at eighty eight dollars twenty two cents, U S ten year yields stood at five point zero three percent, and gold traded near three thousand six hundred thirty eight dollars.",
+     "show": "Brent crude settled December 24 at $88.22, U.S. 10-year yields stood at 5.03%, and gold traded near $3,638."
+    },
+    {
+     "say": "In currency rates on December twenty fifth and twenty sixth, the U S dollar bought one point four three four one Canadian dollars, one hundred sixty one point nine one yen, and six point six eight zero nine yuan.",
+     "show": "In currency rates on December 25 and 26, USD/CAD stood at 1.4341, USD/JPY at 161.91, GBP/USD at 1.2797, and USD/CNY at 6.6809."
+    }
+   ],
+   "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+     "title": "Stock market today: Christmas Eve updates",
+     "site": "CNBC"
+    },
+    {
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains",
+     "title": "Wall Street ends higher on Christmas Eve",
+     "site": "Reuters via Kitco"
+    }
+   ],
+   "link": {
+    "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023",
+    "title": null,
+    "site": "apnews.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "US and China extend trade truce",
+   "points": [
+    "Busan truce extended six months",
+    "New deadline set for July 10, 2027",
+    "Tariff caps and rare-earth pause hold"
+   ],
+   "details": [
+    "Washington and Beijing agreed to extend their October 2025 Busan trade agreement ahead of a January 10 expiration.",
+    "The six-month extension runs to July 10, 2027, keeping current tariff ceilings in place while talks continue.",
+    "China's pause on sweeping rare-earth export curbs remains active, though formal U.S. notices extending related entity-list pauses are still pending."
+   ],
+   "lines": [
+    {
+     "say": "The United States and China have agreed to extend their Busan trade truce by six months, pushing the expiration date from January tenth to July tenth, twenty twenty seven.",
+     "show": "The United States and China have agreed to extend their Busan trade truce by six months, pushing the expiration date from January 10 to July 10, 2027."
+    },
+    {
+     "say": "Confirmed by Beijing on Christmas Eve, the extension keeps current tariff caps and China's rare earth export pause in place while formal U S regulatory notices remain pending.",
+     "show": "Confirmed by Beijing on Christmas Eve, the extension keeps current tariff caps and China's rare-earth export pause in place while formal U.S. regulatory notices remain pending."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "title": "US and China agree to extend trade truce by six months",
+    "site": "BBC News",
+    "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Imperial Brands £30B takeover bid",
+   "points": [
+    "Altria and Japan Tobacco bid 3,800p",
+    "Tobacco group set to leave LSE",
+    "U.S. retailers brace for 18.6% returns"
+   ],
+   "details": [
+    "Imperial Brands is set to delist from the London Stock Exchange after a £30 billion consortium offer from Altria Group and Japan Tobacco.",
+    "The bid marks the third proposal for the maker of Golden Virginia and Rizla, valuing shares at 3,800 pence each.",
+    "Separately, a National Retail Federation survey estimates U.S. shoppers will return 18.6% of holiday purchases, up from 16.8% last year."
+   ],
+   "lines": [
+    {
+     "say": "British tobacco giant Imperial Brands is set to leave the London Stock Exchange in a thirty billion pound takeover by Altria and Japan Tobacco.",
+     "show": "British tobacco giant Imperial Brands is set to leave the London Stock Exchange in a £30 billion takeover by Altria and Japan Tobacco."
+    },
+    {
+     "say": "Elsewhere in retail, a National Retail Federation survey estimates eighteen point six percent of U S holiday sales will be returned, up from sixteen point eight percent last year.",
+     "show": "Elsewhere in retail, a National Retail Federation survey estimates 18.6% of U.S. holiday sales will be returned, up from 16.8% last year."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "title": "Imperial Brands: Tobacco firm to leave UK stock market after £30bn takeover offer",
+    "site": "BBC News",
+    "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "SK hynix starts HBM4E production",
+   "points": [
+    "Early output of 8-layer 32GB chips",
+    "Speeds exceed 16 Gbps per pin",
+    "Rivalry sharpens with Samsung"
+   ],
+   "details": [
+    "SK hynix announced Sunday it completed development and began early mass production of seventh-generation HBM4E high-bandwidth memory ahead of its 2027 schedule.",
+    "Built on a 1c DRAM process, the chips deliver over 16 gigabits per second per pin and more than 20% better power efficiency than HBM4.",
+    "Volume shipments will depend on next-generation AI accelerators such as Nvidia's Rubin Ultra as Samsung ramps up competing memory lines."
+   ],
+   "lines": [
+    {
+     "say": "South Korea's S K hynix announced Sunday it has begun early mass production of eight layer, thirty two gigabyte H B M four E memory chips for A I accelerators.",
+     "show": "South Korea's SK hynix announced Sunday it has begun early mass production of 8-layer, 32GB HBM4E memory chips for AI accelerators."
+    },
+    {
+     "say": "The company says the new chips reach speeds above sixteen gigabits per second per pin with over twenty percent better power efficiency, sharpening rivalry with Samsung.",
+     "show": "The company says the new chips reach speeds above 16 gigabits per second per pin with over 20% better power efficiency, sharpening rivalry with Samsung."
+    }
+   ],
+   "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+   "sources": [
+    {
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+     "title": "SK hynix completes development and begins early mass production of HBM4E",
+     "site": "SK hynix"
+    },
+    {
+     "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+     "title": "SK hynix starts early mass production of HBM4E chips",
+     "site": "Yonhap"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "US chip law sparks enforcement doubts",
+   "points": [
+    "Export bill awaits Trump's signature",
+    "China warns of global economic chaos",
+    "Netherlands bans Meta smart glasses"
+   ],
+   "details": [
+    "Congress passed the Export Controls Modernization Act unanimously in the Senate and 331–0 in the House, targeting remote cloud compute and chip anti-smuggling tools.",
+    "Beijing warned Friday of global economic chaos over the bill, while BBC analysis says waiver loopholes and global supply chains make the rules nearly impossible to enforce.",
+    "In European tech news, a Dutch court banned sales of Meta smart glasses, and German voice actors warned AI dubbing threatens their industry."
+   ],
+   "lines": [
+    {
+     "say": "A bipartisan U S export control bill tightening curbs on advanced A I chips and cloud compute is awaiting President Trump's signature after clearing Congress.",
+     "show": "A bipartisan U.S. export control bill tightening curbs on advanced AI chips and cloud compute is awaiting President Trump's signature after clearing Congress."
+    },
+    {
+     "say": "China warned of global economic chaos over the law, yet a B B C analysis notes broad waiver clauses and supply chain workarounds may make it nearly impossible to enforce.",
+     "show": "China warned of global economic chaos over the law, yet a BBC analysis notes broad waiver clauses and supply-chain workarounds may make it nearly impossible to enforce."
+    },
+    {
+     "say": "Meanwhile, a Dutch court banned the sale of Meta smart glasses in the Netherlands, and German voice actors warned A I dubbing could erase their profession.",
+     "show": "Meanwhile, a Dutch court banned the sale of Meta smart glasses in the Netherlands, and German voice actors warned AI dubbing could erase their profession."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "title": "China warns of global economic chaos over US chip law",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "title": "German voice actors who fear being dubbed out of existence by AI",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+    "title": "Why new US chip controls will be all but impossible to enforce",
+    "site": "BBC News",
+    "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Cash demand and Rogers breach",
+   "points": [
+    "Banknote demand jumps on cyber alerts",
+    "Rogers discloses Dec 20 data breach",
+    "Carney condemns Russia-Finland incursion"
+   ],
+   "details": [
+    "Cash withdrawals jumped across Canada after federal officials and the Bank of Canada warned of potential cyberattacks against financial institutions.",
+    "Rogers Communications notified internet and TV subscribers in Ontario, New Brunswick, and Newfoundland and Labrador Saturday that hackers accessed an internal system, exposing contact and account numbers.",
+    "Prime Minister Mark Carney condemned Russia's missile incursion into Finnish airspace as a fresh security provocation, while Canadian EV rebate claims topped $460 million."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, demand for physical banknotes has jumped following federal warnings of cyberattack risks targeting banking infrastructure.",
+     "show": "In Canada, demand for physical banknotes has jumped following federal warnings of cyberattack risks targeting banking infrastructure."
+    },
+    {
+     "say": "Separately, Rogers Communications warned internet and television customers across Ontario and Atlantic Canada Saturday of a December twentieth data breach exposing account and contact details.",
+     "show": "Separately, Rogers Communications warned internet and TV customers across Ontario and Atlantic Canada Saturday of a December 20 data breach exposing account and contact details."
+    },
+    {
+     "say": "On foreign policy, Prime Minister Mark Carney condemned Russia's cruise missile incursion into Finnish airspace as a continued threat to allied security.",
+     "show": "On foreign policy, Prime Minister Mark Carney condemned Russia's cruise missile incursion into Finnish airspace as a continued threat to allied security."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://globalnews.ca/video/12207423/rogers-says-customer-data-at-risk-after-cyberattack/",
+     "title": "Rogers says customer data at risk after cyberattack",
+     "site": "Global News"
+    },
+    {
+     "url": "https://globalnews.ca/news/12200462/canada-cybersecurity-warnings-reaction/",
+     "title": "Canadians react to federal cybersecurity warnings",
+     "site": "Global News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "site": "BBC News",
+    "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Cuba buildup and coastal storm",
+   "points": [
+    "Ambassador Waltz calls Havana shaky",
+    "Nor'easter puts 62 million on flood alert",
+    "Musk plans more SpaceX child shares"
+   ],
+   "details": [
+    "U.S. Ambassador Mike Waltz called Cuba's government shaky and isolated Saturday as a Navy ship operated near Cuba and 22 Air Force tankers deployed to Florida.",
+    "Forecasters warn a coastal nor'easter will bring heavy rain, strong winds, and interior snow from Sunday night into Tuesday, following over 4,500 U.S. flight delays Saturday.",
+    "Elon Musk said SpaceX plans to transfer two additional shares to claimed U.S. children's investment accounts created under federal tax law."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, U N Ambassador Mike Waltz called Cuba's government shaky and isolated Saturday as American warships and twenty two refueling tankers staged near Florida.",
+     "show": "In the United States, U.N. Ambassador Mike Waltz called Cuba's government shaky and isolated Saturday as American warships and 22 refueling tankers staged near Florida."
+    },
+    {
+     "say": "At home, a powerful East Coast storm threatens heavy rain and snow from Sunday night into Tuesday, placing sixty two million people under flood alerts.",
+     "show": "At home, a powerful East Coast storm threatens heavy rain and snow from Sunday night into Tuesday, placing 62 million people under flood alerts."
+    },
+    {
+     "say": "And Elon Musk says SpaceX plans to transfer two more shares into claimed federal children's investment accounts after a two point eight billion dollar initial rollout.",
+     "show": "And Elon Musk says SpaceX plans to transfer two more shares into claimed federal children's investment accounts after a $2.8 billion initial rollout."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "site": "BBC News",
+    "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: ¥160T plan and record bonuses",
+   "points": [
+    "Cabinet approves 5-year growth blueprint",
+    "Minamitori rare-earth budget ¥370B",
+    "Winter bonuses hit record ¥1.05 million"
+   ],
+   "details": [
+    "Japan's Cabinet approved a five-year growth plan targeting 160 trillion yen in public-private investment across 17 strategic sectors, led by 39.4 trillion yen for semiconductors.",
+    "Tokyo also earmarked 370 billion yen over five years to extract deep-sea rare-earth mud near Minamitori Island for commercial output by fiscal 2031.",
+    "A Keidanren survey released Saturday showed average winter bonuses at major Japanese firms rose 4.49% to a record 1,049,991 yen."
+   ],
+   "lines": [
+    {
+     "say": "Japan's Cabinet has approved a five year growth plan targeting one hundred sixty trillion yen in public and private investment across seventeen sectors, led by semiconductors and A I.",
+     "show": "Japan's Cabinet has approved a five-year growth plan targeting ¥160 trillion in public and private investment across 17 sectors, led by semiconductors and AI."
+    },
+    {
+     "say": "Tokyo also plans three hundred seventy billion yen over five years to develop deep sea rare earth deposits near Minamitori Island to curb reliance on China.",
+     "show": "Tokyo also plans ¥370 billion over five years to develop deep-sea rare-earth deposits near Minamitori Island to curb reliance on China."
+    },
+    {
+     "say": "Meanwhile, a Keidanren survey released Saturday shows winter bonuses at major Japanese firms rose four point four nine percent to a record one point zero five million yen.",
+     "show": "Meanwhile, a Keidanren survey released Saturday shows winter bonuses at major Japanese firms rose 4.49% to a record ¥1,049,991."
+    }
+   ],
+   "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/",
+   "sources": [
+    {
+     "url": "https://www.nippon.com/en/articles/-/59506",
+     "title": "Japan Adopts 160-T.-Yen 5-Year Investment Plan",
+     "site": "Nippon.com"
+    },
+    {
+     "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf",
+     "title": "Japan Growth Strategy Execution Plan",
+     "site": "Cabinet Secretariat of Japan"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Boxing Day footfall and floods",
+   "points": [
+    "Retail footfall drops 11% year on year",
+    "Flood alerts issued across UK",
+    "Airlines log 2,355 GPS spoofing cases"
+   ],
+   "details": [
+    "MRI Software figures showed U.K. Boxing Day retail footfall fell 11% year on year by 5 p.m., including a 15.5% slump on high streets as shoppers shifted online.",
+    "Heavy post-Christmas rain triggered four Environment Agency flood warnings and 23 alerts in England alongside yellow rain warnings across 19 Scottish council areas.",
+    "A Telegraph report Sunday found six major British airlines recorded 2,355 suspected Russian GPS spoofing incidents over the past 12 months."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, Boxing Day retail footfall dropped eleven percent year on year, with high streets falling fifteen point five percent as Barclays forecast lower holiday spending.",
+     "show": "In the U.K., Boxing Day retail footfall dropped 11% year on year, with high streets falling 15.5% as Barclays forecast lower holiday spending."
+    },
+    {
+     "say": "Weather forecasters issued flood warnings across England and yellow rain alerts across nineteen Scottish council areas after one of Britain's mildest Christmas Days on record.",
+     "show": "Weather forecasters issued flood warnings across England and yellow rain alerts across 19 Scottish council areas after one of Britain's mildest Christmas Days on record."
+    },
+    {
+     "say": "And a Telegraph investigation Sunday revealed six major British airlines logged two thousand three hundred fifty five suspected Russian G P S spoofing incidents over the past year.",
+     "show": "And a Telegraph investigation Sunday revealed six major British airlines logged 2,355 suspected Russian GPS spoofing incidents over the past year."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "title": "Boxing Day sales footfall down 11% year on year",
+    "site": "BBC News",
+    "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Profit slowdown and AI hack",
+   "points": [
+    "Nov industrial profits slow to 4.9%",
+    "AI hackers hit 50+ payment firms",
+    "PBOC injects 200B yuan in liquidity"
+   ],
+   "details": [
+    "Official data Sunday showed Chinese industrial profits rose 4.9% year on year in November, down sharply from 20.1% in October, though 11-month profits gained 14.8% led by electronics.",
+    "Caixin reported Saturday that AI-assisted hackers breached settlement accounts at more than 50 third-party payment firms on December 24 via Kingdee and Yonyou enterprise software.",
+    "Separately, China's central bank injected 200 billion yuan through one-year lending facilities Friday as high-tech foreign direct investment rose 26.5% through November."
+   ],
+   "lines": [
+    {
+     "say": "Official figures Sunday show China's industrial profit growth slowed to four point nine percent in November from twenty point one percent in October, led down by autos and furniture.",
+     "show": "Official figures Sunday show China's industrial profit growth slowed to 4.9% in November from 20.1% in October, led down by autos and furniture."
+    },
+    {
+     "say": "Meanwhile, Caixin reports A I assisted hackers breached settlement accounts at over fifty Chinese payment firms on Christmas Eve through enterprise software flaws, prompting central bank alerts.",
+     "show": "Meanwhile, Caixin reports AI-assisted hackers breached settlement accounts at over 50 Chinese payment firms on Christmas Eve through enterprise software flaws, prompting central bank alerts."
+    },
+    {
+     "say": "China's central bank also injected two hundred billion yuan into markets Friday as eleven month high tech foreign direct investment jumped twenty six point five percent.",
+     "show": "China's central bank also injected 200 billion yuan into markets Friday as 11-month high-tech foreign direct investment jumped 26.5%."
+    }
+   ],
+   "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+   "sources": [
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1882974-20261227.htm",
+     "title": "China industrial profit growth slows to 4.9% in November",
+     "site": "RTHK"
+    },
+    {
+     "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+     "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+     "title": "AI-powered cyberattack targets Chinese third-party payment firms",
+     "site": "Caixin"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Serbia vote and Baltic flights",
+   "points": [
+    "Balkans: Serbia holds election Sunday",
+    "Nordics: Finland accuses Russia again",
+    "Eastern flank: Drone crashes in Poland"
+   ],
+   "details": [
+    "Serbians vote in a presidential election Sunday dominated by anger over December 12 blasts at the Prva Iskra explosives plant that killed 20 and injured over 1,700.",
+    "Finland accused a Russian An-124 military cargo plane of violating its Gulf of Finland airspace on December 25, days after Finnish jets downed a suspected cruise missile.",
+    "In Poland, authorities confirmed a Russian drone diverted by Ukrainian electronic warfare crashed south of Hrubieszow Saturday evening."
+   ],
+   "lines": [
+    {
+     "say": "In Europe, Serbians are voting Sunday in a presidential election overshadowed by deadly December twelfth explosives factory blasts that Western intelligence suspects involved sabotage.",
+     "show": "In Europe, Serbians are voting Sunday in a presidential election overshadowed by deadly December 12 explosives factory blasts that Western intelligence suspects involved sabotage."
+    },
+    {
+     "say": "In the Nordics, Finland accused a Russian military transport plane of violating its airspace Thursday, days after Finnish jets shot down a suspected cruise missile.",
+     "show": "In the Nordics, Finland accused a Russian military transport plane of violating its airspace Thursday, days after Finnish jets shot down a suspected cruise missile."
+    },
+    {
+     "say": "And in Poland, officials say a Russian drone diverted by Ukrainian electronic warfare crashed in eastern Poland Saturday evening without causing injuries.",
+     "show": "And in Poland, officials say a Russian drone diverted by Ukrainian electronic warfare crashed in eastern Poland Saturday evening without causing injuries."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "site": "NPR",
+    "description": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic followin...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x4296+0+398/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Unrest",
+   "points": [
+    "Israel: Tel Aviv protests injure dozens",
+    "Gaza: Strikes kill at least four",
+    "Gulf & Iraq: Riyadh debris, Baghdad alert"
+   ],
+   "details": [
+    "Pro-Netanyahu demonstrators clashed with police on Tel Aviv's Ayalon Highway Saturday night, injuring at least 74 people including over 30 officers and prompting Sunday emergency talks.",
+    "Gaza health officials reported at least four Palestinians killed by Israeli gunfire Saturday in Beit Lahiya and al-Shati refugee camp, while Civil Defence put the toll at eight.",
+    "Intercepted Houthi missile debris killed two women in Riyadh Saturday, and Baghdad tightened security after Kataib Hezbollah warned civilians away from the U.S. Embassy."
+   ],
+   "lines": [
+    {
+     "say": "Across the Middle East, violent clashes in Tel Aviv late Saturday between pro Netanyahu protesters and police left scores injured ahead of emergency security talks Sunday.",
+     "show": "Across the Middle East, violent clashes in Tel Aviv late Saturday between pro-Netanyahu protesters and police left scores injured ahead of emergency security talks Sunday."
+    },
+    {
+     "say": "In Gaza, health officials say Israeli fire killed at least four Palestinians Saturday, while Civil Defence reported eight deaths.",
+     "show": "In Gaza, health officials say Israeli fire killed at least four Palestinians Saturday, while Civil Defence reported eight deaths."
+    },
+    {
+     "say": "In the Gulf and Iraq, intercepted Houthi missile debris killed two women in Riyadh Saturday, and Baghdad raised security after militia warnings near the U S Embassy.",
+     "show": "In the Gulf and Iraq, intercepted Houthi missile debris killed two women in Riyadh Saturday, and Baghdad raised security after militia warnings near the U.S. Embassy."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+     "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US Embassy",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "site": "BBC News",
+    "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Crushes and Chad",
+   "points": [
+    "West Africa: Nigerian stampedes kill 39+",
+    "Central Africa: Cameroon crush kills 9",
+    "Lake Chad: Ambush kills 56 soldiers"
+   ],
+   "details": [
+    "Separate Christmas charity food-distribution crushes killed 19 people in Calabar and at least 20 women in Bauchi, Nigeria, amid soaring living costs.",
+    "Nine young women were killed in a crowd crush outside a military stadium in Yaounde, Cameroon, before a Saturday concert by French rapper Tiakola.",
+    "Chad confirmed 56 soldiers killed and 145 wounded in a Boko Haram patrol ambush near the Niger border."
+   ],
+   "lines": [
+    {
+     "say": "In West Africa, back to back Christmas charity food distribution stampedes in Nigeria's Calabar and Bauchi killed at least thirty nine people.",
+     "show": "In West Africa, back-to-back Christmas charity food-distribution stampedes in Nigeria's Calabar and Bauchi killed at least 39 people."
+    },
+    {
+     "say": "In Cameroon, at least nine young women died in a Saturday crowd crush outside a Yaounde stadium before a concert by French rapper Tiakola.",
+     "show": "In Cameroon, at least nine young women died in a Saturday crowd crush outside a Yaoundé stadium before a concert by French rapper Tiakola."
+    },
+    {
+     "say": "And in the Lake Chad basin, Chad's military confirmed fifty six soldiers killed and one hundred forty five wounded in a Boko Haram ambush near Niger.",
+     "show": "And in the Lake Chad basin, Chad's military confirmed 56 soldiers killed and 145 wounded in a Boko Haram ambush near Niger."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+    "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+    "site": "Al Jazeera",
+    "description": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798360562.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Border tension",
+   "points": [
+    "Bangladesh: Unrest halts border trade",
+    "Kashmir: Snow and avalanches kill 7+",
+    "Pakistan: Afghan closures cost $1.5B"
+   ],
+   "details": [
+    "Security forces deployed drones and halted trade at Bangladesh's Benapole border crossing Sunday ahead of ousted premier Sheikh Hasina's planned return from India Monday.",
+    "Heavy snowfall and avalanches killed at least seven people across Jammu and Kashmir and Ladakh Saturday, canceling 16 flights at Srinagar Airport Sunday.",
+    "Officials told Pakistan's Senate that prolonged closures at the Torkham and Chaman Afghan crossings have cost $1.5 billion in lost trade."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, unrest grew in Bangladesh's Benapole border town ahead of ousted leader Sheikh Hasina's planned return from India on Monday, halting cross border trade Sunday.",
+     "show": "In South Asia, unrest grew in Bangladesh's Benapole border town ahead of ousted leader Sheikh Hasina's planned return from India on Monday, halting cross-border trade Sunday."
+    },
+    {
+     "say": "In northern India, heavy snowfall and avalanches killed at least seven people in Kashmir and Ladakh, canceling sixteen flights at Srinagar Airport Sunday.",
+     "show": "In northern India, heavy snowfall and avalanches killed at least seven people in Kashmir and Ladakh, canceling 16 flights at Srinagar Airport Sunday."
+    },
+    {
+     "say": "Meanwhile, Pakistani officials told lawmakers that prolonged border closures with Afghanistan have cost roughly one point five billion dollars in lost exports and transit trade.",
+     "show": "Meanwhile, Pakistani officials told lawmakers that prolonged border closures with Afghanistan have cost roughly $1.5 billion in lost exports and transit trade."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "site": "BBC News",
+    "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Storms and Seoul ruling",
+   "points": [
+    "South Korea: $700M divorce finalized",
+    "Australia: Bushfire and cyclone alerts",
+    "Southeast Asia: Tsunami memorial, Mekong"
+   ],
+   "details": [
+    "A South Korean court finalized a $700 million divorce settlement ending the country's highest-profile corporate split, as Seoul began building its first nuclear-powered submarine.",
+    "Australia declared catastrophic fire danger in parts of Victoria and South Australia for Tuesday while Queensland prepared for developing Tropical Cyclone Owen.",
+    "Indonesia's Aceh marked 22 years since the 2004 Indian Ocean tsunami as Southeast Asian leaders convened for the Mekong-Lancang Cooperation summit."
+   ],
+   "lines": [
+    {
+     "say": "Across the Asia Pacific, a South Korean court finalized a seven hundred million dollar divorce settlement as Seoul separately began building its first nuclear powered submarine.",
+     "show": "Across the Asia-Pacific, a South Korean court finalized a $700 million divorce settlement as Seoul separately began building its first nuclear-powered submarine."
+    },
+    {
+     "say": "In Australia, forecasters issued catastrophic fire danger warnings in Victoria and South Australia for Tuesday while Queensland prepared for developing Tropical Cyclone Owen.",
+     "show": "In Australia, forecasters issued catastrophic fire danger warnings in Victoria and South Australia for Tuesday while Queensland prepared for developing Tropical Cyclone Owen."
+    },
+    {
+     "say": "In Southeast Asia, Aceh marked twenty two years since the two thousand four tsunami while Vietnam's prime minister joined Mekong Lancang leaders for talks.",
+     "show": "In Southeast Asia, Aceh marked 22 years since the 2004 tsunami while Vietnam's prime minister joined Mekong-Lancang leaders for talks."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "site": "BBC News",
+    "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Brazil fire",
+   "points": [
+    "Brazil: Care home blaze kills 14+",
+    "Cuba: Homegrown Alzheimer's drug cleared",
+    "Andes: Ecuador landslides kill 17+"
+   ],
+   "details": [
+    "A Christmas Day fire at a retirement home in Porto Belo, southern Brazil, killed at least 14 residents, prompting President Lula to order nationwide safety inspections.",
+    "Cuban health regulators approved a locally developed Alzheimer's treatment Sunday even as the island faces U.S. military and energy pressure.",
+    "Heavy rains triggered deadly landslides across Ecuador over the weekend, leaving at least 17 people dead."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America, a fire at a retirement home in southern Brazil killed at least fourteen residents, prompting President Lula to urge nationwide care facility inspections.",
+     "show": "In Latin America, a fire at a retirement home in southern Brazil killed at least 14 residents, prompting President Lula to urge nationwide care-facility inspections."
+    },
+    {
+     "say": "In the Caribbean, Cuba's regulators approved a homegrown Alzheimer's drug Sunday amid heightened U S diplomatic and economic pressure.",
+     "show": "In the Caribbean, Cuba's regulators approved a homegrown Alzheimer's drug Sunday amid heightened U.S. diplomatic and economic pressure."
+    },
+    {
+     "say": "And in the Andes, heavy rains triggered deadly landslides across Ecuador, killing at least seventeen people.",
+     "show": "And in the Andes, heavy rains triggered deadly landslides across Ecuador, killing at least 17 people."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+     "title": "Cuba approves homegrown Alzheimer’s drug",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+    "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+    "site": "Al Jazeera",
+    "description": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798367588.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Kyiv strikes after truce",
+   "points": [
+    "Moscow claims CHP-4 power plant hit",
+    "Kyiv alleges North Korean missiles used",
+    "Ukrainian strikes injure 4 in Bryansk"
+   ],
+   "details": [
+    "Russia's Defense Ministry said its post-truce salvo targeted Ukrainian military energy sites including Kyiv's CHP-4 plant and claimed Ukraine violated the truce 5,924 times.",
+    "Ukraine alleged over 7,380 mostly drone truce violations and said Russia fired North Korean ballistic missiles alongside 1,750 drones over the past week; both claims remain unverified.",
+    "Russian authorities in Bryansk region reported four civilians injured by Ukrainian attacks Sunday, while Ukrainian outlets said an electronics factory was targeted."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Russia and Ukraine traded mutual truce violation claims Saturday after Moscow's post ceasefire missile and drone barrage.",
+     "show": "Now to part two: war and conflict. Russia and Ukraine traded mutual truce-violation claims Saturday after Moscow's post-ceasefire missile and drone barrage."
+    },
+    {
+     "say": "Moscow claimed strikes hit Kyiv's power infrastructure, while Ukraine alleged over seven thousand three hundred Russian violations and said North Korean ballistic missiles were used.",
+     "show": "Moscow claimed strikes hit Kyiv's power infrastructure, while Ukraine alleged over 7,380 Russian violations and said North Korean ballistic missiles were used."
+    },
+    {
+     "say": "Inside Russia, officials in the Bryansk border region reported four people injured in Ukrainian strikes Sunday, with Ukrainian media saying an electronics plant was targeted.",
+     "show": "Inside Russia, officials in the Bryansk border region reported four people injured in Ukrainian strikes Sunday, with Ukrainian media saying an electronics plant was targeted."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "site": "NPR",
+    "description": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x4860+0+450/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Beirut and Gaza strikes",
+   "points": [
+    "IDF targets Hezbollah and Hamas chiefs",
+    "Lebanese officials confirm 3 killed",
+    "Gaza casualties disputed by both sides"
+   ],
+   "details": [
+    "Israel's military said its strike near Beirut eliminated Bilal Abu Issa and separately reported killing a senior Hamas commander in Gaza.",
+    "Lebanon's Health Ministry confirmed three dead and two wounded in Dawhat al-Hoss, marking the most senior strike near the capital since the June truce.",
+    "In Gaza, Palestinian health officials reported four dead Saturday and Civil Defence cited eight, while Israel's military said it fired on armed militants."
+   ],
+   "lines": [
+    {
+     "say": "Israeli forces struck senior militant leadership on two fronts Saturday, killing Hezbollah's top commander south of Beirut and reporting the death of a senior Hamas figure in Gaza.",
+     "show": "Israeli forces struck senior militant leadership on two fronts Saturday, killing Hezbollah's top commander south of Beirut and reporting the death of a senior Hamas figure in Gaza."
+    },
+    {
+     "say": "Lebanese authorities confirmed three dead and two wounded near Beirut, while conflicting Gaza casualty figures put Saturday's Palestinian toll between four and eight.",
+     "show": "Lebanese authorities confirmed three dead and two wounded near Beirut, while conflicting Gaza casualty figures put Saturday's Palestinian toll between four and eight."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+    "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+    "site": "Al Jazeera",
+    "description": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Yemen raids and Chad ambush",
+   "points": [
+    "Yemen forces bomb Taiz and Lahij",
+    "Saudi defenses down two Houthi drones",
+    "Chad claims 200+ militants killed"
+   ],
+   "details": [
+    "Yemen's government and coalition aircraft bombed Houthi sites in Taiz and Lahij Sunday after officials blamed a Houthi drone strike for killing seven civilians at a displaced school.",
+    "Saudi air defenses intercepted two Houthi drones Sunday after missile debris killed two women in Riyadh Saturday; Houthi claims of 197 coalition raids remain unverified.",
+    "Following the Lake Chad ambush that killed 56 soldiers, Chad's military claimed over 200 Boko Haram fighters killed in cross-border pursuit, an unverified figure."
+   ],
+   "lines": [
+    {
+     "say": "Yemeni government forces and the Saudi led coalition launched airstrikes on Houthi positions in Taiz and Lahij Sunday after accusing rebels of hitting a displaced persons school.",
+     "show": "Yemeni government forces and the Saudi-led coalition launched airstrikes on Houthi positions in Taiz and Lahij Sunday after accusing rebels of hitting a displaced-persons school."
+    },
+    {
+     "say": "Saudi defenses downed two drones Sunday after Riyadh debris killed two women Saturday, while Houthi claims of nearly two hundred coalition raids remain unverified.",
+     "show": "Saudi defenses downed two drones Sunday after Riyadh debris killed two women Saturday, while Houthi claims of nearly 200 coalition raids remain unverified."
+    },
+    {
+     "say": "And in West Africa, Chad's army claimed over two hundred Boko Haram fighters were killed in pursuit after fifty six soldiers died, a figure not independently verified.",
+     "show": "And in West Africa, Chad's army claimed over 200 Boko Haram fighters were killed in pursuit after 56 soldiers died, a figure not independently verified."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+    "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+    "site": "Al Jazeera",
+    "description": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: AI bank hacks and Lazarus",
+   "points": [
+    "AI hackers breach 50+ Chinese firms",
+    "Lazarus rewrites BLINDINGCAN malware",
+    "INTERPOL fraud sweep seizes $142M"
+   ],
+   "details": [
+    "Hackers used AI tools to alter code inside Kingdee and Yonyou enterprise systems on December 24, stealing millions of yuan across Chinese payment firms.",
+    "Threat researchers report North Korea's Lazarus Group rewrote its BLINDINGCAN backdoor to extract encrypted passwords from Chrome and Edge browsers.",
+    "INTERPOL's Operation HAECHI-VII seized $142 million and identified 5,760 suspects, while Italy's Nexi and Coinbase disclosed fresh breaches."
+   ],
+   "lines": [
+    {
+     "say": "Cybersecurity analysts say A I assisted hackers breached over fifty Chinese payment firms on December twenty fourth through enterprise software flaws, stealing millions of yuan.",
+     "show": "Cybersecurity analysts say AI-assisted hackers breached over 50 Chinese payment firms on December 24 through enterprise software flaws, stealing millions of yuan."
+    },
+    {
+     "say": "Threat researchers also warn North Korea's Lazarus Group has deployed a rewritten version of its BLINDINGCAN malware capable of decrypting saved Chrome and Edge passwords.",
+     "show": "Threat researchers also warn North Korea's Lazarus Group has deployed a rewritten version of its BLINDINGCAN malware capable of decrypting saved Chrome and Edge passwords."
+    },
+    {
+     "say": "In enforcement, INTERPOL seized one hundred forty two million dollars in a global fraud sweep, while Nexi and Coinbase disclosed separate breaches.",
+     "show": "In enforcement, INTERPOL seized $142 million in a global fraud sweep, while Nexi and Coinbase disclosed separate breaches."
+    }
+   ],
+   "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+   "sources": [
+    {
+     "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+     "title": "AI-powered cyberattack hits Chinese payment firms",
+     "site": "Caixin"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: GPS spoofing and Starlink caps",
+   "points": [
+    "SpaceX defends Ukraine speed limits",
+    "UK airlines log 2,355 GPS spoofs",
+    "EW diverts Russian drone into Poland"
+   ],
+   "details": [
+    "SpaceX disclosed it imposed an 80-mile-per-hour cap on Starlink terminals in Ukraine over unauthorized drone use before limiting the restriction to occupied areas; Kyiv disputed the claim.",
+    "SkAI Data Services reported six British carriers experienced 2,355 suspected Russian GPS spoofing incidents over the past year, displacing flight positions up to 500 miles.",
+    "Polish defense officials said Ukrainian electronic warfare likely diverted a Russian drone 20 kilometers into Poland Saturday before it crashed."
+   ],
+   "lines": [
+    {
+     "say": "In space and electronic warfare, SpaceX disclosed it restricted Starlink satellite speeds in Ukraine over unauthorized drone warfare, a characterization Kyiv disputed.",
+     "show": "In space and electronic warfare, SpaceX disclosed it restricted Starlink satellite speeds in Ukraine over unauthorized drone warfare, a characterization Kyiv disputed."
+    },
+    {
+     "say": "Meanwhile, data cited by the Telegraph shows British airlines recorded two thousand three hundred fifty five suspected Russian G P S spoofing incidents over the past year.",
+     "show": "Meanwhile, data cited by the Telegraph shows British airlines recorded 2,355 suspected Russian GPS spoofing incidents over the past year."
+    },
+    {
+     "say": "And Polish officials say Ukrainian electronic warfare likely diverted a Russian drone into eastern Poland on Saturday before it crashed.",
+     "show": "And Polish officials say Ukrainian electronic warfare likely diverted a Russian drone into eastern Poland on Saturday before it crashed."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "site": "BBC News",
+    "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: NATO airspace and blasts",
+   "points": [
+    "Finland probes An-124 incursion",
+    "Sabotage suspected in Serbia blasts",
+    "Moscow denies both allegations"
+   ],
+   "details": [
+    "Finland's Border Guard opened talks with Russian counterparts after reporting a Russian military transport aircraft entered Gulf of Finland airspace days after a cruise-missile shootdown.",
+    "U.S. and allied intelligence reportedly suspect Russian sabotage behind December 12 blasts at Serbia's Prva Iskra TNT plant that killed 20 and slowed European ammunition output.",
+    "Moscow dismissed the Serbian sabotage allegations as empty accusations and denied responsibility for the suspected cruise missile downed by Finland."
+   ],
+   "lines": [
+    {
+     "say": "Finland is investigating a suspected two minute airspace incursion by a Russian military cargo plane on Thursday, days after downing a suspected Russian cruise missile.",
+     "show": "Finland is investigating a suspected two-minute airspace incursion by a Russian military cargo plane on Thursday, days after downing a suspected Russian cruise missile."
+    },
+    {
+     "say": "In the Balkans, Western intelligence agencies reportedly suspect Russian sabotage behind December twelfth explosions at Serbia's Prva Iskra explosives factory that hurt European shell output.",
+     "show": "In the Balkans, Western intelligence agencies reportedly suspect Russian sabotage behind December 12 explosions at Serbia's Prva Iskra explosives factory that hurt European shell output."
+    },
+    {
+     "say": "Moscow denied responsibility for the missile downed over Finland and dismissed the Serbian sabotage allegations as empty accusations.",
+     "show": "Moscow denied responsibility for the missile downed over Finland and dismissed the Serbian sabotage allegations as empty accusations."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "site": "BBC News",
+    "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Proxies and Cuba pressure",
+   "points": [
+    "Hezbollah blocks Beirut airport roads",
+    "Kataib Hezbollah warns near embassy",
+    "Havana decries U.S. psy-ops campaign"
+   ],
+   "details": [
+    "Hezbollah protesters temporarily blocked Beirut airport access with burning tires to oppose Lebanese government disarmament efforts before halting the sit-in Sunday.",
+    "Baghdad boosted security Saturday after Iran-backed Kataib Hezbollah warned civilians away from the U.S. Embassy following raids on militia members.",
+    "Cuban President Miguel Díaz-Canel accused Washington of psychological warfare and an energy blockade as U.S. officials said Caribbean deployments aim to keep Havana guessing."
+   ],
+   "lines": [
+    {
+     "say": "Iran aligned groups escalated domestic pressure across the Middle East, with Hezbollah protesters briefly shutting down Beirut's airport roads to oppose government disarmament plans.",
+     "show": "Iran-aligned groups escalated domestic pressure across the Middle East, with Hezbollah protesters briefly shutting down Beirut's airport roads to oppose government disarmament plans."
+    },
+    {
+     "say": "In Iraq, Baghdad heightened security around the U S Embassy Saturday after Kataib Hezbollah issued warnings to civilians following security raids against its fighters.",
+     "show": "In Iraq, Baghdad heightened security around the U.S. Embassy Saturday after Kataib Hezbollah issued warnings to civilians following security raids against its fighters."
+    },
+    {
+     "say": "In the Western Hemisphere, Cuba's president condemned U S military drills near the island as psychological warfare while American officials say deployments aim to keep Havana off balance.",
+     "show": "In the Western Hemisphere, Cuba's president condemned U.S. military drills near the island as psychological warfare while American officials say deployments aim to keep Havana off balance."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "title": "Beirut flights to resume after street protests stopped air travel",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+    "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+    "site": "Al Jazeera",
+    "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Truces and grid coercion",
+   "points": [
+    "Short truces create strike windows",
+    "DPRK missiles offset interceptor gaps",
+    "Commercial satellite limits hurt defense",
+    "Watch pre-New Year strike and NATO edge"
+   ],
+   "details": [
+    "Brief 48-hour holiday ceasefires in Ukraine appear to give Russia operational pauses to assemble concentrated missile and drone salvos against winter heating and power networks.",
+    "Kyiv alleges North Korean ballistic missiles are supplementing Russian stockpiles while Ukraine faces acute shortages of Western air-defense interceptors.",
+    "SpaceX's disclosure of October speed caps on Starlink terminals illustrates how commercial infrastructure rules can constrain Ukrainian interceptor drones.",
+    "Observers are watching whether Russia launches a large pre-New Year barrage before December 31 and how NATO manages electronic-warfare spillovers in Finland and Poland."
+   ],
+   "lines": [
+    {
+     "say": "For our deep dive, we examine how brief, staggered holiday ceasefires in Ukraine are interacting with asymmetric missile supply chains and winter grid coercion.",
+     "show": "For our deep dive, we examine how brief, staggered holiday ceasefires in Ukraine are interacting with asymmetric missile supply chains and winter grid coercion."
+    },
+    {
+     "say": "Within hours of the forty eight hour Christmas truce expiring Saturday, Russia launched ballistic missiles and drones that cut heating to three thousand Kyiv apartment blocks.",
+     "show": "Within hours of the 48-hour Christmas truce expiring Saturday, Russia launched ballistic missiles and drones that cut heating to 3,000 Kyiv apartment blocks."
+    },
+    {
+     "say": "Military analysts note that isolated two day truces allow Russian forces to pause high cost strikes only long enough to assemble larger, synchronized winter barrages.",
+     "show": "Military analysts note that isolated two-day truces allow Russian forces to pause high-cost strikes only long enough to assemble larger, synchronized winter barrages."
+    },
+    {
+     "say": "On the supply side, Kyiv says North Korean ballistic missiles bolster Moscow's salvos while Ukraine contends with scarce interceptors and SpaceX satellite speed restrictions on drone operations.",
+     "show": "On the supply side, Kyiv says North Korean ballistic missiles bolster Moscow's salvos while Ukraine contends with scarce interceptors and SpaceX satellite speed restrictions on drone operations."
+    },
+    {
+     "say": "Looking ahead, watch whether Moscow conducts another large strike before the New Year truce begins, and whether NATO tightens air policing after recent spillovers in Finland and Poland.",
+     "show": "Looking ahead, watch whether Moscow conducts another large strike before the New Year truce begins, and whether NATO tightens air policing after recent spillovers in Finland and Poland."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "site": "BBC News",
+    "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is the B B C's report on why new U S chip export controls may prove almost impossible to enforce.",
+   "show": "Before we go, today's story worth reading in depth is the BBC's report on why new U.S. chip export controls may prove almost impossible to enforce."
+  },
+  {
+   "say": "Even as Washington and Beijing extend their tariff truce, tracking hardware and cloud compute across global supply chains highlights the practical limits of semiconductor diplomacy.",
+   "show": "Even as Washington and Beijing extend their tariff truce, tracking hardware and cloud compute across global supply chains highlights the practical limits of semiconductor diplomacy."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 7,
+ "date": "2026-12-27",
+ "lang": "en",
+ "seconds": 910.98,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.188,
+   "show": "Good morning, this is Axoim Radio. It's Sunday, December 27.",
+   "part": 0
+  },
+  {
+   "start": 5.438,
+   "end": 14.937,
+   "show": "In part one, we cover world, business, and technology headlines plus regional briefs. In part two, our daily war and conflict intelligence update.",
+   "part": 0
+  },
+  {
+   "start": 15.987,
+   "end": 24.413,
+   "show": "An Israeli airstrike south of Beirut late Saturday killed Hezbollah chief of staff Bilal Abu Issa, also known as Hajj Abu Issa.",
+   "part": 1
+  },
+  {
+   "start": 24.663,
+   "end": 32.87,
+   "show": "Lebanon's Health Ministry says three people died in the Dawhat al-Hoss strike, the closest attack to Beirut since June's ceasefire.",
+   "part": 1
+  },
+  {
+   "start": 33.12,
+   "end": 41.238,
+   "show": "On Sunday, Hezbollah suspended roadblocks that had halted Beirut airport flights for six hours so supporters could attend his funeral.",
+   "part": 1
+  },
+  {
+   "start": 42.288,
+   "end": 51.296,
+   "show": "Russia launched 11 ballistic missiles and 57 drones at Ukraine early Saturday, hours after a 48-hour Christmas truce expired.",
+   "part": 2
+  },
+  {
+   "start": 51.546,
+   "end": 59.776,
+   "show": "Ukrainian officials report at least one person killed and 13 injured in Kyiv, with 3,000 apartment buildings losing heating.",
+   "part": 2
+  },
+  {
+   "start": 60.026,
+   "end": 67.701,
+   "show": "President Volodymyr Zelensky warned Saturday that Russia is preparing another massive attack before the New Year truce begins.",
+   "part": 2
+  },
+  {
+   "start": 68.751,
+   "end": 79.263,
+   "show": "The United Nations Security Council has appointed Catherine Pollard of Guyana as an unprecedented temporary caretaker Secretary-General for early 2027.",
+   "part": 3
+  },
+  {
+   "start": 79.513,
+   "end": 89.651,
+   "show": "With council members deadlocked on replacing António Guterres, Pollard becomes the first woman to lead the U.N., with an interim term ending February 28.",
+   "part": 3
+  },
+  {
+   "start": 90.701,
+   "end": 102.54,
+   "show": "With Western markets shut for the holiday weekend, the latest December 24 close saw the S&P 500 up 0.71% at 7,430.93.",
+   "part": 4
+  },
+  {
+   "start": 102.79,
+   "end": 116.06,
+   "show": "Toronto's TSX rose 0.53% and London's FTSE 100 added 0.36% on Christmas Eve, while Tokyo's Nikkei dipped 0.6% Friday.",
+   "part": 4
+  },
+  {
+   "start": 116.31,
+   "end": 128.719,
+   "show": "Brent crude settled December 24 at $88.22, U.S. 10-year yields stood at 5.03%, and gold traded near $3,638.",
+   "part": 4
+  },
+  {
+   "start": 128.969,
+   "end": 142.33,
+   "show": "In currency rates on December 25 and 26, USD/CAD stood at 1.4341, USD/JPY at 161.91, GBP/USD at 1.2797, and USD/CNY at 6.6809.",
+   "part": 4
+  },
+  {
+   "start": 143.38,
+   "end": 154.144,
+   "show": "The United States and China have agreed to extend their Busan trade truce by six months, pushing the expiration date from January 10 to July 10, 2027.",
+   "part": 5
+  },
+  {
+   "start": 154.394,
+   "end": 165.892,
+   "show": "Confirmed by Beijing on Christmas Eve, the extension keeps current tariff caps and China's rare-earth export pause in place while formal U.S. regulatory notices remain pending.",
+   "part": 5
+  },
+  {
+   "start": 166.942,
+   "end": 176.529,
+   "show": "British tobacco giant Imperial Brands is set to leave the London Stock Exchange in a £30 billion takeover by Altria and Japan Tobacco.",
+   "part": 6
+  },
+  {
+   "start": 176.779,
+   "end": 188.168,
+   "show": "Elsewhere in retail, a National Retail Federation survey estimates 18.6% of U.S. holiday sales will be returned, up from 16.8% last year.",
+   "part": 6
+  },
+  {
+   "start": 189.218,
+   "end": 200.45,
+   "show": "South Korea's SK hynix announced Sunday it has begun early mass production of 8-layer, 32GB HBM4E memory chips for AI accelerators.",
+   "part": 7
+  },
+  {
+   "start": 200.7,
+   "end": 210.726,
+   "show": "The company says the new chips reach speeds above 16 gigabits per second per pin with over 20% better power efficiency, sharpening rivalry with Samsung.",
+   "part": 7
+  },
+  {
+   "start": 211.776,
+   "end": 222.083,
+   "show": "A bipartisan U.S. export control bill tightening curbs on advanced AI chips and cloud compute is awaiting President Trump's signature after clearing Congress.",
+   "part": 8
+  },
+  {
+   "start": 222.333,
+   "end": 234.091,
+   "show": "China warned of global economic chaos over the law, yet a BBC analysis notes broad waiver clauses and supply-chain workarounds may make it nearly impossible to enforce.",
+   "part": 8
+  },
+  {
+   "start": 234.341,
+   "end": 243.1,
+   "show": "Meanwhile, a Dutch court banned the sale of Meta smart glasses in the Netherlands, and German voice actors warned AI dubbing could erase their profession.",
+   "part": 8
+  },
+  {
+   "start": 244.15,
+   "end": 252.287,
+   "show": "In Canada, demand for physical banknotes has jumped following federal warnings of cyberattack risks targeting banking infrastructure.",
+   "part": 9
+  },
+  {
+   "start": 252.537,
+   "end": 265.656,
+   "show": "Separately, Rogers Communications warned internet and TV customers across Ontario and Atlantic Canada Saturday of a December 20 data breach exposing account and contact details.",
+   "part": 9
+  },
+  {
+   "start": 265.906,
+   "end": 275.427,
+   "show": "On foreign policy, Prime Minister Mark Carney condemned Russia's cruise missile incursion into Finnish airspace as a continued threat to allied security.",
+   "part": 9
+  },
+  {
+   "start": 276.477,
+   "end": 288.044,
+   "show": "In the United States, U.N. Ambassador Mike Waltz called Cuba's government shaky and isolated Saturday as American warships and 22 refueling tankers staged near Florida.",
+   "part": 10
+  },
+  {
+   "start": 288.294,
+   "end": 297.569,
+   "show": "At home, a powerful East Coast storm threatens heavy rain and snow from Sunday night into Tuesday, placing 62 million people under flood alerts.",
+   "part": 10
+  },
+  {
+   "start": 297.819,
+   "end": 308.644,
+   "show": "And Elon Musk says SpaceX plans to transfer two more shares into claimed federal children's investment accounts after a $2.8 billion initial rollout.",
+   "part": 10
+  },
+  {
+   "start": 309.694,
+   "end": 321.331,
+   "show": "Japan's Cabinet has approved a five-year growth plan targeting ¥160 trillion in public and private investment across 17 sectors, led by semiconductors and AI.",
+   "part": 11
+  },
+  {
+   "start": 321.581,
+   "end": 332.261,
+   "show": "Tokyo also plans ¥370 billion over five years to develop deep-sea rare-earth deposits near Minamitori Island to curb reliance on China.",
+   "part": 11
+  },
+  {
+   "start": 332.511,
+   "end": 344.247,
+   "show": "Meanwhile, a Keidanren survey released Saturday shows winter bonuses at major Japanese firms rose 4.49% to a record ¥1,049,991.",
+   "part": 11
+  },
+  {
+   "start": 345.297,
+   "end": 356.329,
+   "show": "In the U.K., Boxing Day retail footfall dropped 11% year on year, with high streets falling 15.5% as Barclays forecast lower holiday spending.",
+   "part": 12
+  },
+  {
+   "start": 356.579,
+   "end": 367.705,
+   "show": "Weather forecasters issued flood warnings across England and yellow rain alerts across 19 Scottish council areas after one of Britain's mildest Christmas Days on record.",
+   "part": 12
+  },
+  {
+   "start": 367.955,
+   "end": 379.636,
+   "show": "And a Telegraph investigation Sunday revealed six major British airlines logged 2,355 suspected Russian GPS spoofing incidents over the past year.",
+   "part": 12
+  },
+  {
+   "start": 380.686,
+   "end": 392.287,
+   "show": "Official figures Sunday show China's industrial profit growth slowed to 4.9% in November from 20.1% in October, led down by autos and furniture.",
+   "part": 13
+  },
+  {
+   "start": 392.537,
+   "end": 404.744,
+   "show": "Meanwhile, Caixin reports AI-assisted hackers breached settlement accounts at over 50 Chinese payment firms on Christmas Eve through enterprise software flaws, prompting central bank alerts.",
+   "part": 13
+  },
+  {
+   "start": 404.994,
+   "end": 416.074,
+   "show": "China's central bank also injected 200 billion yuan into markets Friday as 11-month high-tech foreign direct investment jumped 26.5%.",
+   "part": 13
+  },
+  {
+   "start": 417.124,
+   "end": 429.115,
+   "show": "In Europe, Serbians are voting Sunday in a presidential election overshadowed by deadly December 12 explosives factory blasts that Western intelligence suspects involved sabotage.",
+   "part": 14
+  },
+  {
+   "start": 429.365,
+   "end": 439.429,
+   "show": "In the Nordics, Finland accused a Russian military transport plane of violating its airspace Thursday, days after Finnish jets shot down a suspected cruise missile.",
+   "part": 14
+  },
+  {
+   "start": 439.679,
+   "end": 449.659,
+   "show": "And in Poland, officials say a Russian drone diverted by Ukrainian electronic warfare crashed in eastern Poland Saturday evening without causing injuries.",
+   "part": 14
+  },
+  {
+   "start": 450.709,
+   "end": 461.85,
+   "show": "Across the Middle East, violent clashes in Tel Aviv late Saturday between pro-Netanyahu protesters and police left scores injured ahead of emergency security talks Sunday.",
+   "part": 15
+  },
+  {
+   "start": 462.1,
+   "end": 470.075,
+   "show": "In Gaza, health officials say Israeli fire killed at least four Palestinians Saturday, while Civil Defence reported eight deaths.",
+   "part": 15
+  },
+  {
+   "start": 470.325,
+   "end": 480.564,
+   "show": "In the Gulf and Iraq, intercepted Houthi missile debris killed two women in Riyadh Saturday, and Baghdad raised security after militia warnings near the U.S. Embassy.",
+   "part": 15
+  },
+  {
+   "start": 481.614,
+   "end": 490.712,
+   "show": "In West Africa, back-to-back Christmas charity food-distribution stampedes in Nigeria's Calabar and Bauchi killed at least 39 people.",
+   "part": 16
+  },
+  {
+   "start": 490.962,
+   "end": 499.753,
+   "show": "In Cameroon, at least nine young women died in a Saturday crowd crush outside a Yaoundé stadium before a concert by French rapper Tiakola.",
+   "part": 16
+  },
+  {
+   "start": 500.003,
+   "end": 509.289,
+   "show": "And in the Lake Chad basin, Chad's military confirmed 56 soldiers killed and 145 wounded in a Boko Haram ambush near Niger.",
+   "part": 16
+  },
+  {
+   "start": 510.339,
+   "end": 521.477,
+   "show": "In South Asia, unrest grew in Bangladesh's Benapole border town ahead of ousted leader Sheikh Hasina's planned return from India on Monday, halting cross-border trade Sunday.",
+   "part": 17
+  },
+  {
+   "start": 521.727,
+   "end": 531.197,
+   "show": "In northern India, heavy snowfall and avalanches killed at least seven people in Kashmir and Ladakh, canceling 16 flights at Srinagar Airport Sunday.",
+   "part": 17
+  },
+  {
+   "start": 531.447,
+   "end": 543.075,
+   "show": "Meanwhile, Pakistani officials told lawmakers that prolonged border closures with Afghanistan have cost roughly $1.5 billion in lost exports and transit trade.",
+   "part": 17
+  },
+  {
+   "start": 544.125,
+   "end": 555.003,
+   "show": "Across the Asia-Pacific, a South Korean court finalized a $700 million divorce settlement as Seoul separately began building its first nuclear-powered submarine.",
+   "part": 18
+  },
+  {
+   "start": 555.253,
+   "end": 566.761,
+   "show": "In Australia, forecasters issued catastrophic fire danger warnings in Victoria and South Australia for Tuesday while Queensland prepared for developing Tropical Cyclone Owen.",
+   "part": 18
+  },
+  {
+   "start": 567.011,
+   "end": 576.665,
+   "show": "In Southeast Asia, Aceh marked 22 years since the 2004 tsunami while Vietnam's prime minister joined Mekong-Lancang leaders for talks.",
+   "part": 18
+  },
+  {
+   "start": 577.715,
+   "end": 588.604,
+   "show": "In Latin America, a fire at a retirement home in southern Brazil killed at least 14 residents, prompting President Lula to urge nationwide care-facility inspections.",
+   "part": 19
+  },
+  {
+   "start": 588.854,
+   "end": 597.593,
+   "show": "In the Caribbean, Cuba's regulators approved a homegrown Alzheimer's drug Sunday amid heightened U.S. diplomatic and economic pressure.",
+   "part": 19
+  },
+  {
+   "start": 597.843,
+   "end": 604.16,
+   "show": "And in the Andes, heavy rains triggered deadly landslides across Ecuador, killing at least 17 people.",
+   "part": 19
+  },
+  {
+   "start": 605.21,
+   "end": 615.99,
+   "show": "Now to part two: war and conflict. Russia and Ukraine traded mutual truce-violation claims Saturday after Moscow's post-ceasefire missile and drone barrage.",
+   "part": 20
+  },
+  {
+   "start": 616.24,
+   "end": 627.041,
+   "show": "Moscow claimed strikes hit Kyiv's power infrastructure, while Ukraine alleged over 7,380 Russian violations and said North Korean ballistic missiles were used.",
+   "part": 20
+  },
+  {
+   "start": 627.291,
+   "end": 638.139,
+   "show": "Inside Russia, officials in the Bryansk border region reported four people injured in Ukrainian strikes Sunday, with Ukrainian media saying an electronics plant was targeted.",
+   "part": 20
+  },
+  {
+   "start": 639.189,
+   "end": 650.251,
+   "show": "Israeli forces struck senior militant leadership on two fronts Saturday, killing Hezbollah's top commander south of Beirut and reporting the death of a senior Hamas figure in Gaza.",
+   "part": 21
+  },
+  {
+   "start": 650.501,
+   "end": 660.86,
+   "show": "Lebanese authorities confirmed three dead and two wounded near Beirut, while conflicting Gaza casualty figures put Saturday's Palestinian toll between four and eight.",
+   "part": 21
+  },
+  {
+   "start": 661.91,
+   "end": 673.088,
+   "show": "Yemeni government forces and the Saudi-led coalition launched airstrikes on Houthi positions in Taiz and Lahij Sunday after accusing rebels of hitting a displaced-persons school.",
+   "part": 22
+  },
+  {
+   "start": 673.338,
+   "end": 683.651,
+   "show": "Saudi defenses downed two drones Sunday after Riyadh debris killed two women Saturday, while Houthi claims of nearly 200 coalition raids remain unverified.",
+   "part": 22
+  },
+  {
+   "start": 683.901,
+   "end": 694.892,
+   "show": "And in West Africa, Chad's army claimed over 200 Boko Haram fighters were killed in pursuit after 56 soldiers died, a figure not independently verified.",
+   "part": 22
+  },
+  {
+   "start": 695.942,
+   "end": 707.344,
+   "show": "Cybersecurity analysts say AI-assisted hackers breached over 50 Chinese payment firms on December 24 through enterprise software flaws, stealing millions of yuan.",
+   "part": 23
+  },
+  {
+   "start": 707.594,
+   "end": 718.128,
+   "show": "Threat researchers also warn North Korea's Lazarus Group has deployed a rewritten version of its BLINDINGCAN malware capable of decrypting saved Chrome and Edge passwords.",
+   "part": 23
+  },
+  {
+   "start": 718.378,
+   "end": 727.274,
+   "show": "In enforcement, INTERPOL seized $142 million in a global fraud sweep, while Nexi and Coinbase disclosed separate breaches.",
+   "part": 23
+  },
+  {
+   "start": 728.324,
+   "end": 739.717,
+   "show": "In space and electronic warfare, SpaceX disclosed it restricted Starlink satellite speeds in Ukraine over unauthorized drone warfare, a characterization Kyiv disputed.",
+   "part": 24
+  },
+  {
+   "start": 739.967,
+   "end": 750.863,
+   "show": "Meanwhile, data cited by the Telegraph shows British airlines recorded 2,355 suspected Russian GPS spoofing incidents over the past year.",
+   "part": 24
+  },
+  {
+   "start": 751.113,
+   "end": 759.782,
+   "show": "And Polish officials say Ukrainian electronic warfare likely diverted a Russian drone into eastern Poland on Saturday before it crashed.",
+   "part": 24
+  },
+  {
+   "start": 760.832,
+   "end": 771.357,
+   "show": "Finland is investigating a suspected two-minute airspace incursion by a Russian military cargo plane on Thursday, days after downing a suspected Russian cruise missile.",
+   "part": 25
+  },
+  {
+   "start": 771.607,
+   "end": 784.952,
+   "show": "In the Balkans, Western intelligence agencies reportedly suspect Russian sabotage behind December 12 explosions at Serbia's Prva Iskra explosives factory that hurt European shell output.",
+   "part": 25
+  },
+  {
+   "start": 785.202,
+   "end": 793.839,
+   "show": "Moscow denied responsibility for the missile downed over Finland and dismissed the Serbian sabotage allegations as empty accusations.",
+   "part": 25
+  },
+  {
+   "start": 794.889,
+   "end": 806.206,
+   "show": "Iran-aligned groups escalated domestic pressure across the Middle East, with Hezbollah protesters briefly shutting down Beirut's airport roads to oppose government disarmament plans.",
+   "part": 26
+  },
+  {
+   "start": 806.456,
+   "end": 816.798,
+   "show": "In Iraq, Baghdad heightened security around the U.S. Embassy Saturday after Kataib Hezbollah issued warnings to civilians following security raids against its fighters.",
+   "part": 26
+  },
+  {
+   "start": 817.048,
+   "end": 828.945,
+   "show": "In the Western Hemisphere, Cuba's president condemned U.S. military drills near the island as psychological warfare while American officials say deployments aim to keep Havana off balance.",
+   "part": 26
+  },
+  {
+   "start": 829.995,
+   "end": 839.98,
+   "show": "For our deep dive, we examine how brief, staggered holiday ceasefires in Ukraine are interacting with asymmetric missile supply chains and winter grid coercion.",
+   "part": 27
+  },
+  {
+   "start": 840.23,
+   "end": 850.645,
+   "show": "Within hours of the 48-hour Christmas truce expiring Saturday, Russia launched ballistic missiles and drones that cut heating to 3,000 Kyiv apartment blocks.",
+   "part": 27
+  },
+  {
+   "start": 850.895,
+   "end": 862.021,
+   "show": "Military analysts note that isolated two-day truces allow Russian forces to pause high-cost strikes only long enough to assemble larger, synchronized winter barrages.",
+   "part": 27
+  },
+  {
+   "start": 862.271,
+   "end": 874.85,
+   "show": "On the supply side, Kyiv says North Korean ballistic missiles bolster Moscow's salvos while Ukraine contends with scarce interceptors and SpaceX satellite speed restrictions on drone operations.",
+   "part": 27
+  },
+  {
+   "start": 875.1,
+   "end": 885.781,
+   "show": "Looking ahead, watch whether Moscow conducts another large strike before the New Year truce begins, and whether NATO tightens air policing after recent spillovers in Finland and Poland.",
+   "part": 27
+  },
+  {
+   "start": 886.831,
+   "end": 896.858,
+   "show": "Before we go, today's story worth reading in depth is the BBC's report on why new U.S. chip export controls may prove almost impossible to enforce.",
+   "part": 28
+  },
+  {
+   "start": 897.108,
+   "end": 908.357,
+   "show": "Even as Washington and Beijing extend their tariff truce, tracking hardware and cloud compute across global supply chains highlights the practical limits of semiconductor diplomacy.",
+   "part": 28
+  },
+  {
+   "start": 908.607,
+   "end": 910.976,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.987
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.987,
+   "end": 42.288
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 42.288,
+   "end": 68.751
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 68.751,
+   "end": 90.701
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 90.701,
+   "end": 143.38
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 143.38,
+   "end": 166.942
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 166.942,
+   "end": 189.218
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 189.218,
+   "end": 211.776
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 211.776,
+   "end": 244.15
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 244.15,
+   "end": 276.477
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 276.477,
+   "end": 309.694
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 309.694,
+   "end": 345.297
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 345.297,
+   "end": 380.686
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 380.686,
+   "end": 417.124
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 417.124,
+   "end": 450.709
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 450.709,
+   "end": 481.614
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 481.614,
+   "end": 510.339
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 510.339,
+   "end": 544.125
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 544.125,
+   "end": 577.715
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 577.715,
+   "end": 605.21
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 605.21,
+   "end": 639.189
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 639.189,
+   "end": 661.91
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 661.91,
+   "end": 695.942
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 695.942,
+   "end": 728.324
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 728.324,
+   "end": 760.832
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 760.832,
+   "end": 794.889
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 794.889,
+   "end": 829.995
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 829.995,
+   "end": 886.831
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 886.831,
+   "end": 910.976
+  }
+ ],
+ "made_at": "2026-12-27T11:12:11"
+}
