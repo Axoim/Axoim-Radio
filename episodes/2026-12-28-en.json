@@ -1,0 +1,1755 @@
+{
+ "format": "monoradio/news-1",
+ "title": "US Strikes Cuba as Trump Lets China AI Chip Curbs Advance",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Monday, December twenty eighth.",
+   "show": "Good morning, this is Axoim Radio. It's Monday, December 28."
+  },
+  {
+   "say": "In part one, we cover top world headlines, overnight markets, business, tech, country focuses, and regional news.",
+   "show": "In part one, we cover top world headlines, overnight markets, business, tech, country focuses, and regional news."
+  },
+  {
+   "say": "In part two, we turn to war and conflict, with kinetic, cyber, irregular warfare, and a deep dive on Ukraine.",
+   "show": "In part two, we turn to war and conflict, with kinetic, cyber, irregular warfare, and a deep dive on Ukraine."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "US Strikes Cuba Port Facility",
+   "points": [
+    "US F-35s strike Havana port early Monday",
+    "Trump claims 32 bombs hit drone site",
+    "Casualties and damage remain unverified"
+   ],
+   "details": [
+    "U.S. President Donald Trump announced around 2:00 a.m. Eastern that U.S. Southern Command hit a military facility and naval shipyard in Havana Harbor.",
+    "Defense Secretary Pete Hegseth said F-35 jets targeted aerial and maritime attack drones, while Trump told Fox News no return fire was encountered.",
+    "Havana residents reported explosions and smoke over the port, as Cuban officials condemned the strike without confirming damage or casualties."
+   ],
+   "lines": [
+    {
+     "say": "Early Monday around two A M Eastern, U S forces launched what President Donald Trump called a precision strike on Havana Harbor.",
+     "show": "Early Monday around 2:00 a.m. Eastern, U.S. forces launched what President Donald Trump called a precision strike on Havana Harbor."
+    },
+    {
+     "say": "Trump and Defense Secretary Pete Hegseth claimed F thirty five jets dropped thirty two bombs to destroy a Cuban drone and missile facility.",
+     "show": "Trump and Defense Secretary Pete Hegseth claimed F-35 jets dropped 32 bombs to destroy a Cuban drone and missile facility."
+    },
+    {
+     "say": "Havana residents reported explosions and smoke, while Cuban officials condemned an illegal act of aggression as damage and casualties remain unverified.",
+     "show": "Havana residents reported explosions and smoke, while Cuban officials condemned an illegal act of aggression as damage and casualties remain unverified."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+     "title": "Trump says US military launched 'precision strike' against Cuba",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+     "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "title": "Trump says U.S. launched 'precision strike' against Cuba",
+    "site": "NPR",
+    "description": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Trump Lets China Chip Curbs Advance",
+   "points": [
+    "Trump withholds signature on chip export bill",
+    "Bill becomes law Jan 1 without veto",
+    "Taiwan rejects Trump's China remark"
+   ],
+   "details": [
+    "Trump reversed his earlier pledge and declined to sign the Export Controls Modernization Act of 2026, calling it damaging to U.S.–China ties.",
+    "Because Congress passed the Nvidia Blackwell and chipmaking curb bill unanimously and Trump will not veto it, it takes effect automatically on January 1.",
+    "Taiwan's Foreign Ministry rejected Trump's weekend post referring to Taiwan as part of China, while Beijing vowed resolute countermeasures."
+   ],
+   "lines": [
+    {
+     "say": "President Donald Trump said Sunday he will not sign Congress's bipartisan A I chip export bill, but will let it become law without a veto on January first.",
+     "show": "President Donald Trump said Sunday he will not sign Congress's bipartisan AI chip export bill, but will let it become law without a veto on January 1."
+    },
+    {
+     "say": "Trump reportedly warned Republican lawmakers the curbs could trigger a crisis over Taiwan, and drew a sharp rebuke from Taipei today after calling Taiwan part of China.",
+     "show": "Trump reportedly warned Republican lawmakers the curbs could trigger a crisis over Taiwan, and drew a sharp rebuke from Taipei today after calling Taiwan part of China."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-calls-it-part-of-china?traffic_source=rss",
+     "title": "Taiwan rejects 'erroneous remarks' after Trump calls it part of China",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan inevitable",
+     "site": "TechCrunch"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "site": "BBC News",
+    "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Serbia Student Candidate Wins Vote",
+   "points": [
+    "Radomir Saicic wins 84.7% of presidential vote",
+    "Turnout drops to 33.2% amid SNS boycott",
+    "Victory cements end of 14-year SNS rule"
+   ],
+   "details": [
+    "Early official results Monday gave university professor Radomir Saicic, backed by the Student List movement, 84.7% over Ivica Dacic's 8.5% to 9%.",
+    "Former president Aleksandar Vucic's Serbian Progressive Party boycotted Sunday's election, driving turnout down to about one-third of eligible voters.",
+    "The result follows the Student List's October parliamentary victory of 140 seats and comes two weeks after deadly blasts at the Prva Iskra explosives plant."
+   ],
+   "lines": [
+    {
+     "say": "Early official results Monday show Serbia's student backed candidate Radomir Saicic won Sunday's presidential election with eighty four point seven percent of the vote.",
+     "show": "Early official results Monday show Serbia's student-backed candidate Radomir Saicic won Sunday's presidential election with 84.7% of the vote."
+    },
+    {
+     "say": "Turnout fell to about thirty three percent after Aleksandar Vucic's ruling party boycotted the race, cementing the end of its fourteen year dominance.",
+     "show": "Turnout fell to about 33% after Aleksandar Vucic's ruling party boycotted the race, cementing the end of its 14-year dominance."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "site": "BBC News",
+    "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets Overnight: Asia, FX, Oil",
+   "points": [
+    "Nikkei falls 0.49%; KOSPI drops 2.05%",
+    "US futures dip; STOXX 600 edges up 0.09%",
+    "USD/JPY tops 162.80; Brent near $90.59"
+   ],
+   "details": [
+    "Tokyo's Nikkei 225 closed Monday at 59,947.27 and South Korea's KOSPI slid to 5,139.09 as chip stocks fell; Hong Kong dropped 1% and Shanghai dipped 0.1%.",
+    "Early Monday, S&P 500 futures slipped 0.3% and Nasdaq-100 futures fell 1.12% after Thursday's higher Wall Street close, while London's FTSE 100 was shut for a holiday.",
+    "The dollar index rose 0.25% to 106.4 with USD/JPY above 162.80 and USD/CAD above 1.4360, as Brent slipped to $90.59, gold fell over 1% to $3,592.51, and 10-year yields held near 5.02%."
+   ],
+   "lines": [
+    {
+     "say": "In overnight markets Monday, Tokyo's Nikkei fell zero point four nine percent to fifty nine thousand nine hundred forty seven, while Seoul's Kospi dropped two point zero five percent.",
+     "show": "In overnight markets Monday, Tokyo's Nikkei fell 0.49% to 59,947, while Seoul's KOSPI dropped 2.05%."
+    },
+    {
+     "say": "Europe's Stoxx six hundred edged up zero point zero nine percent with London closed, while S and P five hundred futures dipped zero point three percent.",
+     "show": "Europe's STOXX 600 edged up 0.09% with London closed, while S&P 500 futures dipped 0.3%."
+    },
+    {
+     "say": "The dollar rose above one hundred sixty two point eight zero yen and one point four three six zero Canadian, while pound sterling traded near one point two seven five eight dollars.",
+     "show": "The dollar rose above 162.80 yen and 1.4360 Canadian, while pound sterling traded near $1.2758."
+    },
+    {
+     "say": "Brent crude slipped zero point two percent to ninety dollars fifty nine cents, gold fell to three thousand five hundred ninety two dollars, and ten year yields held near five point zero two percent.",
+     "show": "Brent crude slipped 0.2% to $90.59, gold fell to $3,592, and 10-year yields held near 5.02%."
+    }
+   ],
+   "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+     "title": "Trump says US military launched 'precision strike' against Cuba",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: China Trade Probes & Vanke",
+   "points": [
+    "Beijing completes US trade barrier probes",
+    "China Vanke wins 30-day debt grace period",
+    "11-month industrial profits climb 14.8%"
+   ],
+   "details": [
+    "China's Commerce Ministry announced Sunday it finished two reciprocal trade-barrier probes into U.S. measures but withheld findings for release in due course.",
+    "Bondholders granted Vanke a 30-working-day grace period on 2.22 billion yuan in notes due December 28 after rejecting a three-year deferral.",
+    "Official data showed Chinese industrial profits rose 14.8% in January through November, even as automotive profits dropped 28.5%."
+   ],
+   "lines": [
+    {
+     "say": "China's Commerce Ministry announced Sunday it completed two reciprocal trade barrier investigations into U S practices, but withheld its final findings for release later.",
+     "show": "China's Commerce Ministry announced Sunday it completed two reciprocal trade-barrier investigations into U.S. practices, but withheld its final findings for release later."
+    },
+    {
+     "say": "Separately, China Vanke bondholders approved a thirty working day grace period on two point two two billion yuan in notes due Monday, while industrial profits rose fourteen point eight percent through November.",
+     "show": "Separately, China Vanke bondholders approved a 30-working-day grace period on 2.22 billion yuan in notes due Monday, while industrial profits rose 14.8% through November."
+    }
+   ],
+   "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+   "sources": [
+    {
+     "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+     "title": "MOFCOM spokesperson remarks on US trade barrier probes",
+     "site": "MOFCOM"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Paris BHV Closes & M&A",
+   "points": [
+    "Paris flagship BHV closes after 170 years",
+    "Prysmian buys TKH fiber unit for €225M",
+    "Virtus secures $475M for DRC mines"
+   ],
+   "details": [
+    "BHV Marais and its Parly 2 branch shut permanently Sunday evening after failing to find a buyer during restructuring, affecting roughly 650 employees.",
+    "Italy's Prysmian announced an all-cash 225-million-euro deal Monday to acquire TKH Group's optical fiber business, expected to close in early 2027.",
+    "U.S.-based Virtus obtained $475 million in financing for its Chemaf copper and cobalt mines in the Democratic Republic of Congo."
+   ],
+   "lines": [
+    {
+     "say": "Historic Paris department store B H V Marais closed permanently Sunday after one hundred seventy years in business, affecting roughly six hundred fifty employees after no buyer emerged.",
+     "show": "Historic Paris department store BHV Marais closed permanently Sunday after 170 years in business, affecting roughly 650 employees after no buyer emerged."
+    },
+    {
+     "say": "In dealmaking, Italy's Prysmian agreed to buy T K H Group's optical fiber unit for two hundred twenty five million euros, while Virtus secured four hundred seventy five million dollars for Congo mines.",
+     "show": "In dealmaking, Italy's Prysmian agreed to buy TKH Group's optical fiber unit for 225 million euros, while Virtus secured $475 million for Congo mines."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "title": "Historic Paris BHV department store closes after 170 years",
+    "site": "BBC News",
+    "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Singapore Charges Megaspeed",
+   "points": [
+    "First country to charge firm in Nvidia case",
+    "576 H800 servers worth ~$161.8M transferred",
+    "Case returns to Singapore court Feb 22"
+   ],
+   "details": [
+    "Singapore charged cloud firm Megaspeed on Monday under serious-crime confiscation laws as part of a sweep involving five people and seven firms.",
+    "Prosecutors allege Megaspeed conspired in 2024 to ship 512 Dell and 64 Asustek servers carrying Nvidia H800 AI chips to Superphi.",
+    "The prosecution follows U.S. scrutiny of chip diversion to China and a February 22 court date has been set."
+   ],
+   "lines": [
+    {
+     "say": "Singapore on Monday became the first country to file criminal charges against cloud firm Megaspeed over alleged illegal transfers of Nvidia A I chips.",
+     "show": "Singapore on Monday became the first country to file criminal charges against cloud firm Megaspeed over alleged illegal transfers of Nvidia AI chips."
+    },
+    {
+     "say": "Prosecutors allege Megaspeed conspired in twenty twenty four to transfer five hundred seventy six servers worth about one hundred sixty one point eight million dollars.",
+     "show": "Prosecutors allege Megaspeed conspired in 2024 to transfer 576 servers worth about $161.8 million."
+    },
+    {
+     "say": "The case returns to court February twenty second amid rising U S scrutiny over advanced chip smuggling.",
+     "show": "The case returns to court February 22 amid rising U.S. scrutiny over advanced chip smuggling."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+    "site": "BBC News",
+    "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: DeepMind Guardrails & Court AI",
+   "points": [
+    "DeepMind adds cryptanalysis curbs to Gemini",
+    "Policy bans using models to break encryption",
+    "Indian courts test AI for 50M+ backlog"
+   ],
+   "details": [
+    "Google DeepMind announced Sunday it is rolling out cryptanalysis safeguards on Gemini 4 Carbon and Neon to prevent misuse against widely used encryption.",
+    "While defensive post-quantum migration assistance remains allowed, DeepMind updated its terms to ban offensive code-breaking workflows.",
+    "Separately, BBC Tech reported Monday that Indian courts facing more than 50 million pending cases are piloting AI tools like Adalat AI and Nyaay AI."
+   ],
+   "lines": [
+    {
+     "say": "Google DeepMind announced Sunday it is adding dedicated cryptanalysis safeguards to its Gemini four Carbon and Neon models, barring their use to break encryption.",
+     "show": "Google DeepMind announced Sunday it is adding dedicated cryptanalysis safeguards to its Gemini 4 Carbon and Neon models, barring their use to break encryption."
+    },
+    {
+     "say": "Separately, BBC Tech reports Indian courts burdened by more than fifty million pending cases are piloting local A I tools to speed up case management.",
+     "show": "Separately, BBC Tech reports Indian courts burdened by more than 50 million pending cases are piloting local AI tools to speed up case management."
+    }
+   ],
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+     "title": "Indian courts have more than 50 million pending cases - can AI help?",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "title": "Dedicated cryptanalysis safeguards for Gemini — Google DeepMind",
+    "site": "deepmind.google",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Rogers Breach & Cuba Warning",
+   "points": [
+    "Rogers confirms data breach in 3 provinces",
+    "Anand urges Cuba diplomacy, travel caution",
+    "Ontario care homes hit by Dec 25 outage"
+   ],
+   "details": [
+    "Rogers said Saturday an unauthorized party accessed internal systems December 20, exposing customer contact and account numbers in Ontario, New Brunswick, and Newfoundland and Labrador without financial or password data.",
+    "Foreign Affairs Minister Anita Anand urged diplomacy respecting sovereignty ahead of the U.S. strike and reiterated warnings against non-essential Cuba travel.",
+    "Separately, a Christmas Day cybersecurity incident disrupted electronic health record software across multiple Ontario long-term care homes, while federal EV rebates topped $460 million through November."
+   ],
+   "lines": [
+    {
+     "say": "Rogers Communications confirmed Saturday that a December twentieth cyber intrusion exposed contact and account details for some customers in Ontario, New Brunswick, and Newfoundland and Labrador.",
+     "show": "Rogers Communications confirmed Saturday that a December 20 cyber intrusion exposed contact and account details for some customers in Ontario, New Brunswick, and Newfoundland and Labrador."
+    },
+    {
+     "say": "Ottawa urged diplomatic restraint on Cuba and repeated warnings against non essential travel, while a Christmas Day cyber incident hit software at Ontario long term care homes.",
+     "show": "Ottawa urged diplomatic restraint on Cuba and repeated warnings against non-essential travel, while a Christmas Day cyber incident hit software at Ontario long-term care homes."
+    }
+   ],
+   "url": "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/",
+   "sources": [
+    {
+     "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+     "title": "Rogers confirms customer data accessed in cyberattack",
+     "site": "Global News"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Cuba War Powers & Fed Tension",
+   "points": [
+    "Lawmakers warn Trump on Cuba war powers",
+    "Trump attacks Fed ahead of FOMC minutes",
+    "Nor'easter threatens 14 US states"
+   ],
+   "details": [
+    "Bipartisan lawmakers had warned Trump against striking Cuba without Congressional approval, six days before Democrats assume control of both chambers on January 3.",
+    "Trump called the Federal Reserve the nation's biggest enemy while demanding rate cuts, with markets pricing 85% odds of another hike in January after December's rise to 4.00% to 4.25%.",
+    "Forecasters warned a winter nor'easter could disrupt travel and power across 14 states early this week."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, bipartisan lawmakers had warned President Trump against unilateral strikes on Cuba days before Democrats take control of Congress on January third.",
+     "show": "In the United States, bipartisan lawmakers had warned President Trump against unilateral strikes on Cuba days before Democrats take control of Congress on January 3."
+    },
+    {
+     "say": "Meanwhile, Trump called the Federal Reserve the country's biggest enemy ahead of Wednesday's minutes, with traders pricing eighty five percent odds of a January rate hike.",
+     "show": "Meanwhile, Trump called the Federal Reserve the country's biggest enemy ahead of Wednesday's minutes, with traders pricing 85% odds of a January rate hike."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "site": "NPR",
+    "description": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increase...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x4424+0+75/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Execution & Soft Factory Data",
+   "points": [
+    "Satoshi Uematsu executed for 2016 attack",
+    "Nov output and retail sales miss forecasts",
+    "BOJ minutes flag weak yen inflation risks"
+   ],
+   "details": [
+    "Japan executed two inmates Monday, including Satoshi Uematsu, convicted of murdering 19 disabled residents at a Sagamihara care home in 2016.",
+    "November industrial output rose just 0.2% month-on-month and retail sales climbed 2.2% year-on-year, both missing economists' forecasts.",
+    "Bank of Japan December minutes showed concern that yen weakness past 162.80 per dollar is fueling inflation, while heavy snow stranded 3,900 travelers at a Hokkaido airport."
+   ],
+   "lines": [
+    {
+     "say": "Japan executed two death row inmates Monday, including Satoshi Uematsu, convicted of killing nineteen people in a twenty sixteen Sagamihara care home stabbing.",
+     "show": "Japan executed two death row inmates Monday, including Satoshi Uematsu, convicted of killing 19 people in a 2016 Sagamihara care home stabbing."
+    },
+    {
+     "say": "Economically, November industrial output grew just zero point two percent, retail sales missed forecasts, and Bank of Japan minutes flagged inflation risks from the weak yen.",
+     "show": "Economically, November industrial output grew just 0.2%, retail sales missed forecasts, and Bank of Japan minutes flagged inflation risks from the weak yen."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "title": "Japan executes man who stabbed 19 people in a care home",
+    "site": "BBC News",
+    "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Rail Disruption & Retail Slump",
+   "points": [
+    "Northern England and Scotland rail warnings",
+    "Boxing Day retail footfall down 11% y/y",
+    "Record 12,156 Q3 no-fault eviction claims"
+   ],
+   "details": [
+    "Rail operators urged passengers across northern England and into Scotland not to travel Sunday amid severe disruption and overcrowding, with TransPennine Express facing strike schedules through December 31.",
+    "MRI Software reported Boxing Day retail footfall fell 11% year-on-year, led by a 15.5% drop on high streets as major chains kept stores closed.",
+    "Ministry of Justice figures analyzed by the BBC showed accelerated landlord possession claims jumped 68% year-on-year in Q3 ahead of the end of Section 21 no-fault evictions."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, rail operators urged passengers in northern England and Scotland not to travel Sunday amid severe disruption and overcrowded trains.",
+     "show": "In the U.K., rail operators urged passengers in northern England and Scotland not to travel Sunday amid severe disruption and overcrowded trains."
+    },
+    {
+     "say": "Retail figures showed Boxing Day shopper footfall dropped eleven percent year on year, while landlords filed a record twelve thousand one hundred fifty six eviction claims in the third quarter.",
+     "show": "Retail figures showed Boxing Day shopper footfall dropped 11% year-on-year, while landlords filed a record 12,156 eviction claims in the third quarter."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+     "title": "Boxing Day sales footfall down 11% year on year",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+     "title": "Record rush to court before no-fault evictions ended",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "title": "LNER: Do not travel warning as 'extremely busy' services expected",
+    "site": "BBC News",
+    "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: AI Payment Hack & Chip Warning",
+   "points": [
+    "AI-aided breach hits 50+ payment firms",
+    "Beijing vows countermeasures on chip bill",
+    "Rare-earth export curbs weighed in response"
+   ],
+   "details": [
+    "Caixin reported that hackers using AI breached settlement accounts at over 50 Chinese third-party payment firms, altering internal software to trigger fraudulent transfers totaling millions of yuan.",
+    "China's Foreign Ministry vowed resolute countermeasures after Trump declined to veto U.S. chip export restrictions.",
+    "Reuters reported Beijing is considering broader export limits on rare-earth metals if the technology curbs take effect."
+   ],
+   "lines": [
+    {
+     "say": "In China, Caixin reports hackers using A I tools breached settlement accounts at more than fifty payment firms by altering internal management software to steal millions of yuan.",
+     "show": "In China, Caixin reports hackers using AI tools breached settlement accounts at more than 50 payment firms by altering internal management software to steal millions of yuan."
+    },
+    {
+     "say": "Meanwhile, Beijing vowed resolute countermeasures against Washington's looming chip export law, with rare earth restrictions reportedly under consideration.",
+     "show": "Meanwhile, Beijing vowed resolute countermeasures against Washington's looming chip export law, with rare-earth restrictions reportedly under consideration."
+    }
+   ],
+   "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "title": "China warns of global economic chaos over US chip law",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Eastern Flank Airspace Alerts",
+   "points": [
+    "Russian drone crashes in eastern Poland",
+    "Moldova and Finland flag aerial intrusions",
+    "Kremlin threatens suits over frozen assets"
+   ],
+   "details": [
+    "Poland confirmed a Russian drone entered its airspace December 26 for 2.5 minutes before crashing near Hrubieszow, likely a Geran-5 diverted by Ukrainian jamming.",
+    "Moldova detected two unidentified objects entering from Ukraine on Sunday, days after Finland said a downed object was likely a Russian cruise missile.",
+    "Separately, Kremlin spokesman Dmitry Peskov warned Russia will sue any state or entity involved in using frozen Russian assets for new Ukraine loans."
+   ],
+   "lines": [
+    {
+     "say": "Across Europe, NATO's eastern flank remained on alert after Poland confirmed a Russian drone crashed on its territory Saturday and Moldova detected two aerial objects Sunday.",
+     "show": "Across Europe, NATO's eastern flank remained on alert after Poland confirmed a Russian drone crashed on its territory Saturday and Moldova detected two aerial objects Sunday."
+    },
+    {
+     "say": "Separately, the Kremlin warned it will pursue legal action against any government or company using frozen Russian assets to back new loans for Ukraine.",
+     "show": "Separately, the Kremlin warned it will pursue legal action against any government or company using frozen Russian assets to back new loans for Ukraine."
+    }
+   ],
+   "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+     "title": "Poland says Russian drone crashed on its territory",
+     "site": "BBC"
+    },
+    {
+     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+     "title": "Russian drone violates Polish airspace, officials say",
+     "site": "Kyiv Independent"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Yemen & Gulf",
+   "points": [
+    "Yemen war squeezes household spending",
+    "Projectile hits tanker near Khasab, Oman",
+    "Syria says shelling cut water to 15,000"
+   ],
+   "details": [
+    "Al Jazeera reported Monday that escalating war in Yemen is forcing consumers to cut basic spending and pushing local businesses into distress.",
+    "In the Strait of Hormuz, UKMTO said a commercial tanker was struck by an unknown projectile 18 nautical miles northeast of Khasab, Oman, as U.S. officials reportedly proposed direct talks with Iran.",
+    "In southern Syria, authorities said Israeli shelling Sunday damaged a pumping station in Quneitra province, cutting water to about 15,000 residents."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East, Al Jazeera reports escalating conflict in Yemen is forcing consumers to slash spending and leaving local businesses struggling to survive.",
+     "show": "In the Middle East, Al Jazeera reports escalating conflict in Yemen is forcing consumers to slash spending and leaving local businesses struggling to survive."
+    },
+    {
+     "say": "Near the Strait of Hormuz, maritime monitors reported a tanker was struck off Oman with crew safe, amid reports U S officials offered Tehran direct talks.",
+     "show": "Near the Strait of Hormuz, maritime monitors reported a tanker was struck off Oman with crew safe, amid reports U.S. officials offered Tehran direct talks."
+    }
+   ],
+   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+    "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+    "site": "Al Jazeera",
+    "description": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26281599040977-1798439195.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: DRC Ebola & Sudan",
+   "points": [
+    "DRC Ebola hits 14,001 cases, 7,066 dead",
+    "Sudan recalls envoy to Ethiopia over RSF",
+    "Cameroon, Nigeria crowd crushes kill 41+"
+   ],
+   "details": [
+    "Congo's Health Ministry said Sunday confirmed cases of the Bundibugyo Ebola strain have reached 14,001 across eight provinces since May, hindered by rebel violence and attacks on clinics.",
+    "Sudan recalled its ambassador to Ethiopia Sunday and sought an emergency UN Security Council meeting, accusing Addis Ababa of backing RSF fighters, which Ethiopia denies.",
+    "In Central and West Africa, authorities in Cameroon detained organizers after 21 died at a Yaounde concert crush, while a Christmas crowd crush in Nigeria's Bauchi state killed at least 20."
+   ],
+   "lines": [
+    {
+     "say": "In Sub Saharan Africa, Congo's government says confirmed Ebola cases have topped fourteen thousand with more than seven thousand deaths across eight provinces since May.",
+     "show": "In Sub-Saharan Africa, Congo's government says confirmed Ebola cases have topped 14,000 with more than 7,000 deaths across eight provinces since May."
+    },
+    {
+     "say": "Elsewhere, Sudan recalled its ambassador to Ethiopia over alleged rebel support, while separate crowd crushes in Cameroon and Nigeria killed at least forty one people.",
+     "show": "Elsewhere, Sudan recalled its ambassador to Ethiopia over alleged rebel support, while separate crowd crushes in Cameroon and Nigeria killed at least 41 people."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+     "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "site": "NPR",
+    "description": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+269/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Bangladesh Unrest",
+   "points": [
+    "Ousted PM Hasina denied entry at border",
+    "Pakistan shuts Al Jazeera Islamabad bureau",
+    "Heavy Kashmir snow shuts Srinagar airport"
+   ],
+   "details": [
+    "Former Bangladesh leader Sheikh Hasina appeared at the India-Bangladesh border Monday after two years in exile, but was turned back amid fresh unrest that killed at least one person.",
+    "Pakistan closed Al Jazeera's Islamabad office citing expired 2016 permits after disputes over Balochistan militant coverage, drawing press-freedom condemnation.",
+    "In India, heavy winter snowfall suspended flights at Srinagar International Airport in Kashmir on Sunday, cancelling 18 Monday departures."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, ousted Bangladeshi leader Sheikh Hasina was denied entry at the Indian border Monday amid fresh political unrest that left at least one person dead.",
+     "show": "In South Asia, ousted Bangladeshi leader Sheikh Hasina was denied entry at the Indian border Monday amid fresh political unrest that left at least one person dead."
+    },
+    {
+     "say": "Elsewhere, Pakistan shut down Al Jazeera's Islamabad bureau over expired permit claims, and heavy snow suspended flights at Kashmir's Srinagar airport.",
+     "show": "Elsewhere, Pakistan shut down Al Jazeera's Islamabad bureau over expired permit claims, and heavy snow suspended flights at Kashmir's Srinagar airport."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece",
+     "title": "Former Bangladesh PM Sheikh Hasina homecoming updates",
+     "site": "The Hindu"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+    "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+    "site": "Al Jazeera",
+    "description": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: South Korea AI Fixes",
+   "points": [
+    "Seoul rushes fixes for AI for All rollout",
+    "Taiwan rejects Trump's China remark",
+    "Vietnam PM visits China; Queensland cyclone"
+   ],
+   "details": [
+    "South Korea's presidential office launched an urgent fix effort Monday after errors hit the government-backed AI for All service led by Kakao, SK Telecom, and KT.",
+    "Taiwan's Foreign Ministry insisted made in Taiwan means made in Taiwan after Trump grouped it with China over chip manufacturing.",
+    "In Southeast Asia and Oceania, Vietnam's prime minister arrived in China for Lancang-Mekong talks, while a tropical cyclone formed off Queensland."
+   ],
+   "lines": [
+    {
+     "say": "In Asia Pacific, South Korea's presidential office launched urgent repairs Monday after glitches hit its free nationwide A I for All platform.",
+     "show": "In Asia-Pacific, South Korea's presidential office launched urgent repairs Monday after glitches hit its free nationwide AI for All platform."
+    },
+    {
+     "say": "Taiwan firmly rejected U S remarks linking it to China over chipmaking, while Vietnam's prime minister arrived in China and a cyclone brewed off Queensland.",
+     "show": "Taiwan firmly rejected U.S. remarks linking it to China over chipmaking, while Vietnam's prime minister arrived in China and a cyclone brewed off Queensland."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-calls-it-part-of-china?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-calls-it-part-of-china?traffic_source=rss",
+    "title": null,
+    "site": "www.aljazeera.com",
+    "description": null,
+    "image": null,
+    "icon": null,
+    "status": 404
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Extremes",
+   "points": [
+    "El Nino heat kills 13 in southern Bolivia",
+    "Floods kill 9 in La Paz and 17 in Ecuador",
+    "Dominican Republic seizes Cuba-bound fuel"
+   ],
+   "details": [
+    "Bolivian President Rodrigo Paz said extreme El Nino heat reaching 42 degrees Celsius killed 13 people in Tarija, while La Paz flooding killed nine and displaced 2,000 families.",
+    "In neighboring Ecuador, El Nino floods and landslides killed at least 17 people and contributed to a deadly coastal boat capsizing.",
+    "In the Caribbean, Dominican authorities seized 265,000 litres of diesel Saturday from a vessel bound for Cuba."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America, El Nino weather extremes killed thirteen people during a fierce heatwave in southern Bolivia, alongside nine flood deaths in La Paz and seventeen in Ecuador.",
+     "show": "In Latin America, El Niño weather extremes killed 13 people during a fierce heatwave in southern Bolivia, alongside nine flood deaths in La Paz and 17 in Ecuador."
+    },
+    {
+     "say": "In the Caribbean, the Dominican Republic seized two hundred sixty five thousand litres of diesel from a Cuba bound ship Saturday amid Washington's fuel blockade.",
+     "show": "In the Caribbean, the Dominican Republic seized 265,000 litres of diesel from a Cuba-bound ship Saturday amid Washington's fuel blockade."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "site": "BBC News",
+    "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: US F-35s Strike Havana Harbor",
+   "points": [
+    "US Southcom strikes Havana naval shipyard",
+    "Trump claims 32 bombs, no return fire",
+    "Damage and casualties remain unverified"
+   ],
+   "details": [
+    "U.S. F-35 fighter jets struck military warehouses and a naval shipyard in the Port of Havana around 2:00 a.m. Eastern Monday.",
+    "Trump and Defense Secretary Pete Hegseth said the raid eliminated an offensive drone and missile program without encountering anti-aircraft fire.",
+    "Residents heard explosions and saw smoke, while Cuba's government condemned the attack; casualty figures and site damage remain independently unverified."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Early Monday, U S F thirty five fighter jets bombed a naval shipyard and military facility in Havana Harbor.",
+     "show": "Now to part two: war and conflict. Early Monday, U.S. F-35 fighter jets bombed a naval shipyard and military facility in Havana Harbor."
+    },
+    {
+     "say": "Washington claims thirty two bombs destroyed a drone and missile program without return fire, and says no further strikes are planned unless Cuba retaliates.",
+     "show": "Washington claims 32 bombs destroyed a drone and missile program without return fire, and says no further strikes are planned unless Cuba retaliates."
+    },
+    {
+     "say": "Smoke and explosions were observed over the port, though battle damage assessments and casualties have not been independently verified.",
+     "show": "Smoke and explosions were observed over the port, though battle damage assessments and casualties have not been independently verified."
+    }
+   ],
+   "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+     "title": "Smoke rises and explosions heard above Cuba after US strikes",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine All-Domestic Strike",
+   "points": [
+    "Ukraine hits Bryansk plant with own missiles",
+    "Zelensky warns of Russian New Year barrage",
+    "Russian weekend strikes cut Kyiv heating"
+   ],
+   "details": [
+    "President Volodymyr Zelensky said Sunday Ukraine hit Russia's Karachev Elektrodetal electronics plant using solely domestic FP-7, Sapsan, Flamingo, and Neptune missiles.",
+    "Russia claimed air defenses downed four Flamingo cruise missiles and hundreds of drones, as unverified reports cited new Monday strikes near Smolensk.",
+    "Earlier weekend Russian ballistic missile and drone attacks killed one in Kyiv, wounded 13, and knocked out heat to over 3,000 apartment buildings."
+   ],
+   "lines": [
+    {
+     "say": "Ukraine says it struck Russia's Elektrodetal plant in Bryansk on Sunday using only domestically made ballistic and cruise missiles for the first time.",
+     "show": "Ukraine says it struck Russia's Elektrodetal plant in Bryansk on Sunday using only domestically made ballistic and cruise missiles for the first time."
+    },
+    {
+     "say": "Russia claimed its defenses downed four Flamingo missiles and hundreds of drones, while Ukrainian intelligence warns Moscow may launch massive strikes before New Year's Eve.",
+     "show": "Russia claimed its defenses downed four Flamingo missiles and hundreds of drones, while Ukrainian intelligence warns Moscow may launch massive strikes before New Year's Eve."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "title": "Ukraine war briefing: Zelenskyy warns Russia planning massive attacks",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "site": "BBC News",
+    "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hezbollah Chief Killed Near Beirut",
+   "points": [
+    "Israel kills Hezbollah chief Abu Issa",
+    "Closest strike to Beirut since June truce",
+    "Tanker hit off Oman; Taiz claims unverified"
+   ],
+   "details": [
+    "Hezbollah confirmed Sunday an Israeli airstrike in Dohet al-Hoss south of Beirut killed military chief of staff Mohammed Ali Sharaf, known as Abu Issa.",
+    "Israel said Sharaf led Hezbollah's rearmament and followed up with strikes in the Bekaa Valley, marking its closest Beirut strike since June's ceasefire.",
+    "Elsewhere, a tanker was struck by a projectile off Khasab, Oman, while Houthi media claimed a Saudi strike in Taiz killed 11 people without independent verification."
+   ],
+   "lines": [
+    {
+     "say": "In Lebanon, Hezbollah confirmed an Israeli airstrike south of Beirut killed its military chief of staff Abu Issa, the closest strike to the capital since June's truce.",
+     "show": "In Lebanon, Hezbollah confirmed an Israeli airstrike south of Beirut killed its military chief of staff Abu Issa, the closest strike to the capital since June's truce."
+    },
+    {
+     "say": "Israel also struck targets in the Bekaa Valley, while maritime monitors reported a tanker hit off Oman and unverified Houthi claims alleged a deadly strike in Yemen's Taiz.",
+     "show": "Israel also struck targets in the Bekaa Valley, while maritime monitors reported a tanker hit off Oman and unverified Houthi claims alleged a deadly strike in Yemen's Taiz."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "site": "NPR",
+    "description": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+512/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Mistral AI Breach & China Hack",
+   "points": [
+    "Intruder breached Mistral Vibe sandboxes",
+    "Source code and API secrets potentially exposed",
+    "AI-aided attack hits 50+ Chinese payment firms"
+   ],
+   "details": [
+    "French AI firm Mistral confirmed Sunday an intruder accessed cloud sandboxes for its Vibe coding assistant created November 3 and 4, containing GitHub code and credentials.",
+    "Mistral revoked stolen system secrets and contained the breach within hours, but could not verify what customer data was exfiltrated.",
+    "In China, Caixin reported an AI-assisted intrusion hit over 50 payment firms by tampering with internal settlement software."
+   ],
+   "lines": [
+    {
+     "say": "French developer Mistral A I disclosed Sunday that an intruder breached cloud sandboxes for its Vibe assistant in November, potentially exposing customer source code and credentials.",
+     "show": "French developer Mistral AI disclosed Sunday that an intruder breached cloud sandboxes for its Vibe assistant in November, potentially exposing customer source code and credentials."
+    },
+    {
+     "say": "Mistral says it contained the breach and revoked system secrets, though investigators have not yet determined exactly what files were copied.",
+     "show": "Mistral says it contained the breach and revoked system secrets, though investigators have not yet determined exactly what files were copied."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+     "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "site": "The Hacker News",
+    "description": "Mistral AI says an intruder accessed some Vibe sandboxes that may have held customer source code, uploaded files and session histories.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: HaloPSA Outage & Infra Flaws",
+   "points": [
+    "HaloPSA shuts hosted platform over zero-day",
+    "ActiveMQ and Cacti critical flaws flagged",
+    "Pentagon cyber strategy prioritizes China"
+   ],
+   "details": [
+    "Halo Service Solutions took its hosted HaloPSA platform offline globally Sunday after public release of the Halo2Shell zero-day exploit affecting managed service providers.",
+    "Security advisories Monday also flagged critical unauthenticated flaws in Apache ActiveMQ WebSockets and Cacti running on some Nginx servers.",
+    "Separately, the U.S. Department of War released a 2026 Cyber Strategy summary prioritizing deterrence against China and defense of the first island chain."
+   ],
+   "lines": [
+    {
+     "say": "Halo Service Solutions shut down its entire hosted Halo P S A platform globally Sunday after a zero day exploit gave attackers unauthenticated system level access.",
+     "show": "Halo Service Solutions shut down its entire hosted HaloPSA platform globally Sunday after a zero-day exploit gave attackers unauthenticated system-level access."
+    },
+    {
+     "say": "Security advisories also flagged critical flaws in Apache Active M Q and Cacti, while the Pentagon's new cyber strategy summary focuses heavily on deterring China.",
+     "show": "Security advisories also flagged critical flaws in Apache ActiveMQ and Cacti, while the Pentagon's new cyber strategy summary focuses heavily on deterring China."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+     "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+     "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "site": "The Hacker News",
+    "description": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Cuba Blockade & Beirut Siege",
+   "points": [
+    "US pairs Cuba strike with regime messaging",
+    "Hezbollah sit-in shuts Beirut airport 6 hrs",
+    "53+ flights cancelled before funeral pause"
+   ],
+   "details": [
+    "Washington paired Monday's Havana strike with a year-long fuel blockade, a December 4 leaflet drop, and open calls for Cubans to overthrow their government.",
+    "In Lebanon, Hezbollah supporters blocked Beirut's airport road for 18 hours, forcing a six-hour flight suspension and 53 cancellations Sunday morning.",
+    "Hezbollah lifted the roadblock to hold Abu Issa's funeral, demonstrating leverage over critical civilian infrastructure."
+   ],
+   "lines": [
+    {
+     "say": "Washington paired Monday's Cuba strike with regime change messaging, building on a year long fuel blockade and December fourth leaflet drops over Havana.",
+     "show": "Washington paired Monday's Cuba strike with regime-change messaging, building on a year-long fuel blockade and December 4 leaflet drops over Havana."
+    },
+    {
+     "say": "In Lebanon, an eighteen hour Hezbollah roadblock halted all flights at Beirut's international airport for six hours Sunday before easing for Abu Issa's funeral.",
+     "show": "In Lebanon, an 18-hour Hezbollah roadblock halted all flights at Beirut's international airport for six hours Sunday before easing for Abu Issa's funeral."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+    "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+    "site": "Al Jazeera",
+    "description": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b323609-1798452745.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: EW Spillovers & Sabotage",
+   "points": [
+    "Polish probe links drone crash to EW jamming",
+    "US intel ties Serbia factory blast to GRU",
+    "Moscow denies claim; Sudan-Ethiopia row"
+   ],
+   "details": [
+    "Polish officials said the Russian Geran-5 drone that crashed near Hrubieszow Saturday was likely knocked off course by Ukrainian electronic warfare jamming.",
+    "Serbia's Sunday vote followed unverified U.S. intelligence assessments reported by the New York Times blaming Russia's GRU for a deadly December 12 explosives plant blast, which Moscow denies.",
+    "In the Horn of Africa, Sudan accused Ethiopia of cross-border support for RSF rebels, while Pakistan barred Al Jazeera's Islamabad office over Balochistan reporting."
+   ],
+   "lines": [
+    {
+     "say": "Polish investigators assess Saturday's Russian Geran five drone crash near Hrubieszow was likely caused by Ukrainian electronic warfare jamming diverting it across the border.",
+     "show": "Polish investigators assess Saturday's Russian Geran-5 drone crash near Hrubieszów was likely caused by Ukrainian electronic warfare jamming diverting it across the border."
+    },
+    {
+     "say": "Meanwhile, Serbia voted two weeks after a deadly munitions plant blast that unverified U S intelligence reports linked to Russia's G R U, a claim Moscow denies.",
+     "show": "Meanwhile, Serbia voted two weeks after a deadly munitions plant blast that unverified U.S. intelligence reports linked to Russia's GRU, a claim Moscow denies."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+     "title": "Poland says Russian drone crashed on its territory",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+     "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "site": "NPR",
+    "description": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic followin...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x4296+0+398/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Ukraine Domestic Missiles",
+   "points": [
+    "First strike using solely Ukrainian missiles",
+    "Removes Western targeting limits inside Russia",
+    "Targets upstream components to aid defense",
+    "Watch Smolensk claims and New Year truce"
+   ],
+   "details": [
+    "Kyiv paired new FP-7 and Sapsan ballistic missiles with FP-5 Flamingo and Neptune cruise missiles to hit Bryansk's Elektrodetal connector plant Sunday.",
+    "Using sovereign long-range missiles frees Ukraine from foreign donor targeting approvals and supply bottlenecks when striking Russian territory.",
+    "Military analysts note disrupting upstream missile electronics helps offset Ukraine's shortage of Western air-defense interceptors.",
+    "Observers are watching unverified reports of Monday strikes in Smolensk, Russian airlift tempo to Kaliningrad, and whether Moscow retaliates before the December 31 truce."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, Ukraine's first all domestic missile salvo inside Russia marks a major strategic shift in long range strike autonomy.",
+     "show": "For today's deep dive, Ukraine's first all-domestic missile salvo inside Russia marks a major strategic shift in long-range strike autonomy."
+    },
+    {
+     "say": "Sunday's strike on Bryansk's Elektrodetal plant combined domestic F P seven and Sapsan ballistic missiles with Flamingo and Neptune cruise missiles.",
+     "show": "Sunday's strike on Bryansk's Elektrodetal plant combined domestic FP-7 and Sapsan ballistic missiles with Flamingo and Neptune cruise missiles."
+    },
+    {
+     "say": "Elektrodetal supplies connectors for Russian Iskander missiles and combat aircraft, making it a critical choke point in Moscow's defense supply chain.",
+     "show": "Elektrodetal supplies connectors for Russian Iskander missiles and combat aircraft, making it a critical choke point in Moscow's defense supply chain."
+    },
+    {
+     "say": "Maturing domestic ballistic missiles allows Kyiv to strike deep inside Russia without relying on foreign donor permissions or Western weapon stockpiles.",
+     "show": "Maturing domestic ballistic missiles allows Kyiv to strike deep inside Russia without relying on foreign donor permissions or Western weapon stockpiles."
+    },
+    {
+     "say": "Analysts say hitting upstream production also helps Ukraine offset its shortage of air defense interceptors by slowing Russia's missile output at the source.",
+     "show": "Analysts say hitting upstream production also helps Ukraine offset its shortage of air-defense interceptors by slowing Russia's missile output at the source."
+    },
+    {
+     "say": "Next to watch are unverified strike reports in Smolensk, heavy Russian airlifts to Kaliningrad, and potential retaliation before the December thirty first truce.",
+     "show": "Next to watch are unverified strike reports in Smolensk, heavy Russian airlifts to Kaliningrad, and potential retaliation before the December 31 truce."
+    }
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+    "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+    "site": "the Guardian",
+    "description": "President calls on Ukrainians to be vigilant after strikes on Kyiv and says some of the missiles used were from North Korea. What we know on day 1,768",
+    "image": "https://i.guim.co.uk/img/media/e9c6f0218bfed1d53b21fe6882cc6ef5d1d0cf04/737_0_4645_3716/master/4645.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=120432a60c149d18e6ec6fb2a1d9d221",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is Singapore charging cloud firm Megaspeed over alleged transfers of Nvidia H eight hundred servers.",
+   "show": "Before we go, today's story worth reading in depth is Singapore charging cloud firm Megaspeed over alleged transfers of Nvidia H800 servers."
+  },
+  {
+   "say": "As Washington's new chip export law prepares to take effect automatically on January first, this prosecution reveals how hard it is to police global hardware middlemen.",
+   "show": "As Washington's new chip export law prepares to take effect automatically on January 1, this prosecution reveals how hard it is to police global hardware middlemen."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 6,
+ "date": "2026-12-28",
+ "lang": "en",
+ "seconds": 732.83,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.863,
+   "show": "Good morning, this is Axoim Radio. It's Monday, December 28.",
+   "part": 0
+  },
+  {
+   "start": 5.113,
+   "end": 11.805,
+   "show": "In part one, we cover top world headlines, overnight markets, business, tech, country focuses, and regional news.",
+   "part": 0
+  },
+  {
+   "start": 12.055,
+   "end": 18.785,
+   "show": "In part two, we turn to war and conflict, with kinetic, cyber, irregular warfare, and a deep dive on Ukraine.",
+   "part": 0
+  },
+  {
+   "start": 19.835,
+   "end": 27.875,
+   "show": "Early Monday around 2:00 a.m. Eastern, U.S. forces launched what President Donald Trump called a precision strike on Havana Harbor.",
+   "part": 1
+  },
+  {
+   "start": 28.125,
+   "end": 36.878,
+   "show": "Trump and Defense Secretary Pete Hegseth claimed F-35 jets dropped 32 bombs to destroy a Cuban drone and missile facility.",
+   "part": 1
+  },
+  {
+   "start": 37.128,
+   "end": 46.735,
+   "show": "Havana residents reported explosions and smoke, while Cuban officials condemned an illegal act of aggression as damage and casualties remain unverified.",
+   "part": 1
+  },
+  {
+   "start": 47.785,
+   "end": 57.699,
+   "show": "President Donald Trump said Sunday he will not sign Congress's bipartisan AI chip export bill, but will let it become law without a veto on January 1.",
+   "part": 2
+  },
+  {
+   "start": 57.949,
+   "end": 68.694,
+   "show": "Trump reportedly warned Republican lawmakers the curbs could trigger a crisis over Taiwan, and drew a sharp rebuke from Taipei today after calling Taiwan part of China.",
+   "part": 2
+  },
+  {
+   "start": 69.744,
+   "end": 80.407,
+   "show": "Early official results Monday show Serbia's student-backed candidate Radomir Saicic won Sunday's presidential election with 84.7% of the vote.",
+   "part": 3
+  },
+  {
+   "start": 80.657,
+   "end": 89.813,
+   "show": "Turnout fell to about 33% after Aleksandar Vucic's ruling party boycotted the race, cementing the end of its 14-year dominance.",
+   "part": 3
+  },
+  {
+   "start": 90.863,
+   "end": 102.316,
+   "show": "In overnight markets Monday, Tokyo's Nikkei fell 0.49% to 59,947, while Seoul's KOSPI dropped 2.05%.",
+   "part": 4
+  },
+  {
+   "start": 102.566,
+   "end": 112.472,
+   "show": "Europe's STOXX 600 edged up 0.09% with London closed, while S&P 500 futures dipped 0.3%.",
+   "part": 4
+  },
+  {
+   "start": 112.722,
+   "end": 124.218,
+   "show": "The dollar rose above 162.80 yen and 1.4360 Canadian, while pound sterling traded near $1.2758.",
+   "part": 4
+  },
+  {
+   "start": 124.468,
+   "end": 136.207,
+   "show": "Brent crude slipped 0.2% to $90.59, gold fell to $3,592, and 10-year yields held near 5.02%.",
+   "part": 4
+  },
+  {
+   "start": 137.257,
+   "end": 148.13,
+   "show": "China's Commerce Ministry announced Sunday it completed two reciprocal trade-barrier investigations into U.S. practices, but withheld its final findings for release later.",
+   "part": 5
+  },
+  {
+   "start": 148.38,
+   "end": 161.284,
+   "show": "Separately, China Vanke bondholders approved a 30-working-day grace period on 2.22 billion yuan in notes due Monday, while industrial profits rose 14.8% through November.",
+   "part": 5
+  },
+  {
+   "start": 162.334,
+   "end": 174.745,
+   "show": "Historic Paris department store BHV Marais closed permanently Sunday after 170 years in business, affecting roughly 650 employees after no buyer emerged.",
+   "part": 6
+  },
+  {
+   "start": 174.995,
+   "end": 187.743,
+   "show": "In dealmaking, Italy's Prysmian agreed to buy TKH Group's optical fiber unit for 225 million euros, while Virtus secured $475 million for Congo mines.",
+   "part": 6
+  },
+  {
+   "start": 188.793,
+   "end": 199.09,
+   "show": "Singapore on Monday became the first country to file criminal charges against cloud firm Megaspeed over alleged illegal transfers of Nvidia AI chips.",
+   "part": 7
+  },
+  {
+   "start": 199.34,
+   "end": 209.586,
+   "show": "Prosecutors allege Megaspeed conspired in 2024 to transfer 576 servers worth about $161.8 million.",
+   "part": 7
+  },
+  {
+   "start": 209.836,
+   "end": 216.123,
+   "show": "The case returns to court February 22 amid rising U.S. scrutiny over advanced chip smuggling.",
+   "part": 7
+  },
+  {
+   "start": 217.173,
+   "end": 227.76,
+   "show": "Google DeepMind announced Sunday it is adding dedicated cryptanalysis safeguards to its Gemini 4 Carbon and Neon models, barring their use to break encryption.",
+   "part": 8
+  },
+  {
+   "start": 228.01,
+   "end": 238.163,
+   "show": "Separately, BBC Tech reports Indian courts burdened by more than 50 million pending cases are piloting local AI tools to speed up case management.",
+   "part": 8
+  },
+  {
+   "start": 239.213,
+   "end": 251.848,
+   "show": "Rogers Communications confirmed Saturday that a December 20 cyber intrusion exposed contact and account details for some customers in Ontario, New Brunswick, and Newfoundland and Labrador.",
+   "part": 9
+  },
+  {
+   "start": 252.098,
+   "end": 263.803,
+   "show": "Ottawa urged diplomatic restraint on Cuba and repeated warnings against non-essential travel, while a Christmas Day cyber incident hit software at Ontario long-term care homes.",
+   "part": 9
+  },
+  {
+   "start": 264.853,
+   "end": 275.391,
+   "show": "In the United States, bipartisan lawmakers had warned President Trump against unilateral strikes on Cuba days before Democrats take control of Congress on January 3.",
+   "part": 10
+  },
+  {
+   "start": 275.641,
+   "end": 285.48,
+   "show": "Meanwhile, Trump called the Federal Reserve the country's biggest enemy ahead of Wednesday's minutes, with traders pricing 85% odds of a January rate hike.",
+   "part": 10
+  },
+  {
+   "start": 286.53,
+   "end": 296.898,
+   "show": "Japan executed two death row inmates Monday, including Satoshi Uematsu, convicted of killing 19 people in a 2016 Sagamihara care home stabbing.",
+   "part": 11
+  },
+  {
+   "start": 297.148,
+   "end": 308.419,
+   "show": "Economically, November industrial output grew just 0.2%, retail sales missed forecasts, and Bank of Japan minutes flagged inflation risks from the weak yen.",
+   "part": 11
+  },
+  {
+   "start": 309.469,
+   "end": 318.899,
+   "show": "In the U.K., rail operators urged passengers in northern England and Scotland not to travel Sunday amid severe disruption and overcrowded trains.",
+   "part": 12
+  },
+  {
+   "start": 319.149,
+   "end": 330.623,
+   "show": "Retail figures showed Boxing Day shopper footfall dropped 11% year-on-year, while landlords filed a record 12,156 eviction claims in the third quarter.",
+   "part": 12
+  },
+  {
+   "start": 331.673,
+   "end": 342.867,
+   "show": "In China, Caixin reports hackers using AI tools breached settlement accounts at more than 50 payment firms by altering internal management software to steal millions of yuan.",
+   "part": 13
+  },
+  {
+   "start": 343.117,
+   "end": 352.905,
+   "show": "Meanwhile, Beijing vowed resolute countermeasures against Washington's looming chip export law, with rare-earth restrictions reportedly under consideration.",
+   "part": 13
+  },
+  {
+   "start": 353.955,
+   "end": 365.247,
+   "show": "Across Europe, NATO's eastern flank remained on alert after Poland confirmed a Russian drone crashed on its territory Saturday and Moldova detected two aerial objects Sunday.",
+   "part": 14
+  },
+  {
+   "start": 365.497,
+   "end": 374.596,
+   "show": "Separately, the Kremlin warned it will pursue legal action against any government or company using frozen Russian assets to back new loans for Ukraine.",
+   "part": 14
+  },
+  {
+   "start": 375.646,
+   "end": 385.673,
+   "show": "In the Middle East, Al Jazeera reports escalating conflict in Yemen is forcing consumers to slash spending and leaving local businesses struggling to survive.",
+   "part": 15
+  },
+  {
+   "start": 385.923,
+   "end": 395.934,
+   "show": "Near the Strait of Hormuz, maritime monitors reported a tanker was struck off Oman with crew safe, amid reports U.S. officials offered Tehran direct talks.",
+   "part": 15
+  },
+  {
+   "start": 396.984,
+   "end": 407.821,
+   "show": "In Sub-Saharan Africa, Congo's government says confirmed Ebola cases have topped 14,000 with more than 7,000 deaths across eight provinces since May.",
+   "part": 16
+  },
+  {
+   "start": 408.071,
+   "end": 418.552,
+   "show": "Elsewhere, Sudan recalled its ambassador to Ethiopia over alleged rebel support, while separate crowd crushes in Cameroon and Nigeria killed at least 41 people.",
+   "part": 16
+  },
+  {
+   "start": 419.602,
+   "end": 430.363,
+   "show": "In South Asia, ousted Bangladeshi leader Sheikh Hasina was denied entry at the Indian border Monday amid fresh political unrest that left at least one person dead.",
+   "part": 17
+  },
+  {
+   "start": 430.613,
+   "end": 440.634,
+   "show": "Elsewhere, Pakistan shut down Al Jazeera's Islamabad bureau over expired permit claims, and heavy snow suspended flights at Kashmir's Srinagar airport.",
+   "part": 17
+  },
+  {
+   "start": 441.684,
+   "end": 451.021,
+   "show": "In Asia-Pacific, South Korea's presidential office launched urgent repairs Monday after glitches hit its free nationwide AI for All platform.",
+   "part": 18
+  },
+  {
+   "start": 451.271,
+   "end": 461.734,
+   "show": "Taiwan firmly rejected U.S. remarks linking it to China over chipmaking, while Vietnam's prime minister arrived in China and a cyclone brewed off Queensland.",
+   "part": 18
+  },
+  {
+   "start": 462.784,
+   "end": 474.07,
+   "show": "In Latin America, El Niño weather extremes killed 13 people during a fierce heatwave in southern Bolivia, alongside nine flood deaths in La Paz and 17 in Ecuador.",
+   "part": 19
+  },
+  {
+   "start": 474.32,
+   "end": 484.361,
+   "show": "In the Caribbean, the Dominican Republic seized 265,000 litres of diesel from a Cuba-bound ship Saturday amid Washington's fuel blockade.",
+   "part": 19
+  },
+  {
+   "start": 485.411,
+   "end": 495.396,
+   "show": "Now to part two: war and conflict. Early Monday, U.S. F-35 fighter jets bombed a naval shipyard and military facility in Havana Harbor.",
+   "part": 20
+  },
+  {
+   "start": 495.646,
+   "end": 505.286,
+   "show": "Washington claims 32 bombs destroyed a drone and missile program without return fire, and says no further strikes are planned unless Cuba retaliates.",
+   "part": 20
+  },
+  {
+   "start": 505.536,
+   "end": 513.441,
+   "show": "Smoke and explosions were observed over the port, though battle damage assessments and casualties have not been independently verified.",
+   "part": 20
+  },
+  {
+   "start": 514.491,
+   "end": 523.613,
+   "show": "Ukraine says it struck Russia's Elektrodetal plant in Bryansk on Sunday using only domestically made ballistic and cruise missiles for the first time.",
+   "part": 21
+  },
+  {
+   "start": 523.863,
+   "end": 534.696,
+   "show": "Russia claimed its defenses downed four Flamingo missiles and hundreds of drones, while Ukrainian intelligence warns Moscow may launch massive strikes before New Year's Eve.",
+   "part": 21
+  },
+  {
+   "start": 535.746,
+   "end": 546.246,
+   "show": "In Lebanon, Hezbollah confirmed an Israeli airstrike south of Beirut killed its military chief of staff Abu Issa, the closest strike to the capital since June's truce.",
+   "part": 22
+  },
+  {
+   "start": 546.496,
+   "end": 557.691,
+   "show": "Israel also struck targets in the Bekaa Valley, while maritime monitors reported a tanker hit off Oman and unverified Houthi claims alleged a deadly strike in Yemen's Taiz.",
+   "part": 22
+  },
+  {
+   "start": 558.741,
+   "end": 570.361,
+   "show": "French developer Mistral AI disclosed Sunday that an intruder breached cloud sandboxes for its Vibe assistant in November, potentially exposing customer source code and credentials.",
+   "part": 23
+  },
+  {
+   "start": 570.611,
+   "end": 579.006,
+   "show": "Mistral says it contained the breach and revoked system secrets, though investigators have not yet determined exactly what files were copied.",
+   "part": 23
+  },
+  {
+   "start": 580.056,
+   "end": 591.841,
+   "show": "Halo Service Solutions shut down its entire hosted HaloPSA platform globally Sunday after a zero-day exploit gave attackers unauthenticated system-level access.",
+   "part": 24
+  },
+  {
+   "start": 592.091,
+   "end": 603.433,
+   "show": "Security advisories also flagged critical flaws in Apache ActiveMQ and Cacti, while the Pentagon's new cyber strategy summary focuses heavily on deterring China.",
+   "part": 24
+  },
+  {
+   "start": 604.483,
+   "end": 613.858,
+   "show": "Washington paired Monday's Cuba strike with regime-change messaging, building on a year-long fuel blockade and December 4 leaflet drops over Havana.",
+   "part": 25
+  },
+  {
+   "start": 614.108,
+   "end": 624.12,
+   "show": "In Lebanon, an 18-hour Hezbollah roadblock halted all flights at Beirut's international airport for six hours Sunday before easing for Abu Issa's funeral.",
+   "part": 25
+  },
+  {
+   "start": 625.17,
+   "end": 636.975,
+   "show": "Polish investigators assess Saturday's Russian Geran-5 drone crash near Hrubieszów was likely caused by Ukrainian electronic warfare jamming diverting it across the border.",
+   "part": 26
+  },
+  {
+   "start": 637.225,
+   "end": 648.429,
+   "show": "Meanwhile, Serbia voted two weeks after a deadly munitions plant blast that unverified U.S. intelligence reports linked to Russia's GRU, a claim Moscow denies.",
+   "part": 26
+  },
+  {
+   "start": 649.479,
+   "end": 658.778,
+   "show": "For today's deep dive, Ukraine's first all-domestic missile salvo inside Russia marks a major strategic shift in long-range strike autonomy.",
+   "part": 27
+  },
+  {
+   "start": 659.028,
+   "end": 668.611,
+   "show": "Sunday's strike on Bryansk's Elektrodetal plant combined domestic FP-7 and Sapsan ballistic missiles with Flamingo and Neptune cruise missiles.",
+   "part": 27
+  },
+  {
+   "start": 668.861,
+   "end": 677.894,
+   "show": "Elektrodetal supplies connectors for Russian Iskander missiles and combat aircraft, making it a critical choke point in Moscow's defense supply chain.",
+   "part": 27
+  },
+  {
+   "start": 678.144,
+   "end": 688.036,
+   "show": "Maturing domestic ballistic missiles allows Kyiv to strike deep inside Russia without relying on foreign donor permissions or Western weapon stockpiles.",
+   "part": 27
+  },
+  {
+   "start": 688.286,
+   "end": 697.511,
+   "show": "Analysts say hitting upstream production also helps Ukraine offset its shortage of air-defense interceptors by slowing Russia's missile output at the source.",
+   "part": 27
+  },
+  {
+   "start": 697.761,
+   "end": 708.084,
+   "show": "Next to watch are unverified strike reports in Smolensk, heavy Russian airlifts to Kaliningrad, and potential retaliation before the December 31 truce.",
+   "part": 27
+  },
+  {
+   "start": 709.134,
+   "end": 719.122,
+   "show": "Before we go, today's story worth reading in depth is Singapore charging cloud firm Megaspeed over alleged transfers of Nvidia H800 servers.",
+   "part": 28
+  },
+  {
+   "start": 719.372,
+   "end": 730.215,
+   "show": "As Washington's new chip export law prepares to take effect automatically on January 1, this prosecution reveals how hard it is to police global hardware middlemen.",
+   "part": 28
+  },
+  {
+   "start": 730.465,
+   "end": 732.834,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 19.835
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 19.835,
+   "end": 47.785
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 47.785,
+   "end": 69.744
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 69.744,
+   "end": 90.863
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 90.863,
+   "end": 137.257
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 137.257,
+   "end": 162.334
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 162.334,
+   "end": 188.793
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 188.793,
+   "end": 217.173
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 217.173,
+   "end": 239.213
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 239.213,
+   "end": 264.853
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 264.853,
+   "end": 286.53
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 286.53,
+   "end": 309.469
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 309.469,
+   "end": 331.673
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 331.673,
+   "end": 353.955
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 353.955,
+   "end": 375.646
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 375.646,
+   "end": 396.984
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 396.984,
+   "end": 419.602
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 419.602,
+   "end": 441.684
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 441.684,
+   "end": 462.784
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 462.784,
+   "end": 485.411
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 485.411,
+   "end": 514.491
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 514.491,
+   "end": 535.746
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 535.746,
+   "end": 558.741
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 558.741,
+   "end": 580.056
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 580.056,
+   "end": 604.483
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 604.483,
+   "end": 625.17
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 625.17,
+   "end": 649.479
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 649.479,
+   "end": 709.134
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 709.134,
+   "end": 732.834
+  }
+ ],
+ "made_at": "2026-12-28T11:11:35"
+}
