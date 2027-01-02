@@ -1,0 +1,1458 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Israel protests turn violent; Romania blames Russia for ship strikes",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Sunday, December twentieth.",
+   "show": "Good morning, this is Axoim Radio. It's Sunday, December 20."
+  },
+  {
+   "say": "In part one today, world, business, and tech headlines, plus country and regional briefs. In part two, war, cyber, and irregular conflict updates, ending with a deep dive.",
+   "show": "In part one today: world, business, and tech headlines, plus country and regional briefs. In part two: war, cyber, and irregular conflict updates, ending with a deep dive."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Israel protests turn violent",
+   "points": [
+    "Thousands rally in Tel Aviv against Eisenkot",
+    "Highways blocked; clashes injure police",
+    "PM says government will not surrender"
+   ],
+   "details": [
+    "Saturday night's demonstration was the largest since Prime Minister Gadi Eisenkot took office with support from Arab lawmakers.",
+    "Protesters blocked major roads and clashed with police using stun grenades and water cannons, leaving officers injured and dozens arrested.",
+    "On Sunday morning, Eisenkot told his cabinet the government will not surrender to violence and urged opposition leaders to act responsibly."
+   ],
+   "lines": [
+    {
+     "say": "Thousands of demonstrators rallied in Tel Aviv on Saturday night in the largest protest since Prime Minister Gadi Eisenkot took office.",
+     "show": "Thousands of demonstrators rallied in Tel Aviv on Saturday night in the largest protest since Prime Minister Gadi Eisenkot took office."
+    },
+    {
+     "say": "Protesters blocked highways and clashed with police, injuring officers and prompting dozens of arrests.",
+     "show": "Protesters blocked highways and clashed with police, injuring officers and prompting dozens of arrests."
+    },
+    {
+     "say": "Speaking on Sunday morning, Eisenkot said his coalition will not surrender to violence and called on opposition leaders to act responsibly.",
+     "show": "Speaking on Sunday morning, Eisenkot said his coalition will not surrender to violence and called on opposition leaders to act responsibly."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "site": "BBC News",
+    "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Romania blames Russia for ship hits",
+   "points": [
+    "Three commercial ships struck near NATO waters",
+    "Bucharest blames Russian drones from Crimea",
+    "Moscow denies targeting merchant shipping"
+   ],
+   "details": [
+    "Three cargo vessels operating in or near Romanian waters were struck Friday evening near the Sulina Canal, sparking shipboard fires.",
+    "Romania's president said there is no doubt Russia launched the drones, while Romanian fighter jets downed another drone Saturday.",
+    "Moscow denies targeting commercial ships or bordering states, as European officials condemned the strikes near NATO territory."
+   ],
+   "lines": [
+    {
+     "say": "Romania has accused Russia of attacking three commercial cargo ships in or near Romanian waters on Friday evening.",
+     "show": "Romania has accused Russia of attacking three commercial cargo ships in or near Romanian waters on Friday evening."
+    },
+    {
+     "say": "Bucharest says Russian drones launched from occupied Crimea struck the vessels, and Romanian jets shot down another drone on Saturday.",
+     "show": "Bucharest says Russian drones launched from occupied Crimea struck the vessels, and Romanian jets shot down another drone on Saturday."
+    },
+    {
+     "say": "Moscow denies targeting merchant shipping or neighboring states.",
+     "show": "Moscow denies targeting merchant shipping or neighboring states."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "site": "BBC News",
+    "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UN chief bids troubled farewell",
+   "points": [
+    "Guterres departs deeply troubled by crises",
+    "Ten-year term ends December 31",
+    "Security Council deadlocked on successor"
+   ],
+   "details": [
+    "Outgoing Secretary-General Antonio Guterres warned in farewell remarks that the world faces overlapping conflicts and weakened cooperation.",
+    "His second five-year mandate concludes on December 31, leaving the United Nations facing an unprecedented leadership transition.",
+    "Eleven Security Council straw polls have failed to produce a consensus successor, pushing members toward an interim caretaker option."
+   ],
+   "lines": [
+    {
+     "say": "Outgoing United Nations Secretary General Antonio Guterres is bidding farewell, saying he leaves deeply troubled by the state of the world.",
+     "show": "Outgoing U.N. Secretary-General Antonio Guterres is bidding farewell, saying he leaves deeply troubled by the state of the world."
+    },
+    {
+     "say": "His ten year term ends on December thirty first, with Security Council members still deadlocked after eleven straw polls on a permanent successor.",
+     "show": "His 10-year term ends on Dec. 31, with Security Council members still deadlocked after 11 straw polls on a permanent successor."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+    "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+    "site": "NPR",
+    "description": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x4219+0+391/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: UK probes building cartel",
+   "points": [
+    "Regulator alleges bid rigging on public works",
+    "Schools and hospitals allegedly overcharged",
+    "Firms face potential turnover-based fines"
+   ],
+   "details": [
+    "Britain's Competition and Markets Authority provisionally found a group of construction firms colluded across public-sector tenders.",
+    "The regulator said illegal cover pricing inflated costs on taxpayer-funded projects including schools and hospitals.",
+    "Contractors involved could face heavy financial penalties if the provisional findings are confirmed."
+   ],
+   "lines": [
+    {
+     "say": "In business news, the United Kingdom competition regulator says a cartel of building firms overcharged taxpayers for schools and hospitals.",
+     "show": "In business news, the U.K. competition regulator says a cartel of building firms overcharged taxpayers for schools and hospitals."
+    },
+    {
+     "say": "The Competition and Markets Authority provisionally found firms colluded on public tenders, exposing contractors to potential fines.",
+     "show": "The Competition and Markets Authority provisionally found firms colluded on public tenders, exposing contractors to potential fines."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "site": "BBC News",
+    "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Meta loses Ofcom appeal",
+   "points": [
+    "High Court rejects Online Safety Act suit",
+    "Ofcom keeps global revenue fine powers",
+    "Tech platforms face tougher UK oversight"
+   ],
+   "details": [
+    "London's High Court dismissed Meta's legal challenge against Britain's media and online safety regulator on Friday.",
+    "The ruling upholds Ofcom's authority to calculate penalties against major platforms based on global qualifying revenue.",
+    "Analysts say the decision strengthens British enforcement leverage over social media companies entering 2027."
+   ],
+   "lines": [
+    {
+     "say": "Meanwhile, Meta has lost a United Kingdom High Court challenge against media regulator Ofcom over Online Safety Act fines.",
+     "show": "Meanwhile, Meta has lost a U.K. High Court challenge against media regulator Ofcom over Online Safety Act fines."
+    },
+    {
+     "say": "Friday's ruling preserves Ofcom's authority to levy penalties tied to global qualifying revenue.",
+     "show": "Friday's ruling preserves Ofcom's authority to levy penalties tied to global qualifying revenue."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "site": "BBC News",
+    "description": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Anthropic bio AI discoveries",
+   "points": [
+    "Claude agents scan public genomic datasets",
+    "Hundreds of biological leads published",
+    "Voice AI bots also tested on phone calls"
+   ],
+   "details": [
+    "Anthropic deployed thousands of Claude software agents over two months to analyze open genomic databases and flag anomalies.",
+    "The company released hundreds of unverified biological hypotheses for outside scientists to test in laboratories.",
+    "Separately, BBC reporting on Sunday examined the real-world limits of letting conversational AI bots place everyday phone calls."
+   ],
+   "lines": [
+    {
+     "say": "In technology, Anthropic has unveiled hundreds of potential biological discoveries generated by artificial intelligence agents analyzing public genomic data.",
+     "show": "In technology, Anthropic has unveiled hundreds of potential biological discoveries generated by AI agents analyzing public genomic data."
+    },
+    {
+     "say": "The company published the leads openly so independent researchers can test whether the proposals hold up in laboratory experiments.",
+     "show": "The company published the leads openly so independent researchers can test whether the proposals hold up in laboratory experiments."
+    },
+    {
+     "say": "Separately, new reporting this Sunday highlights both the promise and awkward friction of using automated voice bots for everyday phone calls.",
+     "show": "Separately, new reporting this Sunday highlights both the promise and awkward friction of using automated voice bots for everyday phone calls."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+     "title": "I asked an AI bot to make my phone calls. Here's what happened",
+     "site": "BBC Tech"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "title": "Anthropic offers $100m in grants to test AI-generated biology",
+    "site": "BBC News",
+    "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Crypto thefts top $9 billion",
+   "points": [
+    "Annual thefts double to $9 billion-$10 billion",
+    "Record Binance breach drives surge",
+    "North Korea blamed for majority of value"
+   ],
+   "details": [
+    "Blockchain analytics firms TRM Labs and Chainalysis report cryptocurrency thefts jumped to a record $9 billion to $10 billion in 2026.",
+    "The total was heavily driven by a massive October heist targeting major exchange Binance.",
+    "Researchers attribute the bulk of stolen funds this year to state-backed hacking groups linked to North Korea."
+   ],
+   "lines": [
+    {
+     "say": "Cryptocurrency thefts more than doubled in twenty twenty six to a record nine billion to ten billion dollars, according to blockchain researchers.",
+     "show": "Cryptocurrency thefts more than doubled in 2026 to a record $9 billion to $10 billion, according to blockchain researchers."
+    },
+    {
+     "say": "Analysts say a massive October breach at Binance and dozens of attacks blamed on North Korea accounted for most of the stolen funds.",
+     "show": "Analysts say a massive October breach at Binance and dozens of attacks blamed on North Korea accounted for most of the stolen funds."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17/",
+     "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "site": "BBC News",
+    "description": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: $6B Israel arms, Vance, storm",
+   "points": [
+    "$6B Israel arms plan sparks pushback",
+    "Vance heckled at Arizona conference",
+    "East Coast storm threatens holiday travel"
+   ],
+   "details": [
+    "Top Democrats condemned a Trump administration plan to ship roughly $6 billion in weapons to Israel despite congressional objections.",
+    "Vice President JD Vance confronted hecklers on Saturday after being booed during a conservative conference speech in Arizona.",
+    "Meanwhile, First Lady Melania Trump called a Republican lawmaker's Epstein claims lies, as a major winter storm threatens pre-Christmas East Coast travel."
+   ],
+   "lines": [
+    {
+     "say": "Turning to country focus. In the United States, senior Democrats say they are outraged by a plan to ship six billion dollars in arms to Israel.",
+     "show": "Turning to country focus. In the United States, senior Democrats say they are outraged by a plan to ship $6 billion in arms to Israel."
+    },
+    {
+     "say": "In Arizona, Vice President J D Vance called out hecklers on Saturday after being booed at a conservative conference.",
+     "show": "In Arizona, Vice President JD Vance called out hecklers on Saturday after being booed at a conservative conference."
+    },
+    {
+     "say": "First Lady Melania Trump also rejected a Republican lawmaker's Epstein allegations as lies, while forecasters warn a major storm threatens East Coast holiday travel.",
+     "show": "First Lady Melania Trump also rejected a Republican lawmaker's Epstein allegations as lies, while forecasters warn a major storm threatens East Coast holiday travel."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "title": "Vance calls out hecklers as he's booed at conservative conference",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+     "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "site": "BBC News",
+    "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: BOJ hits 31-year rate high",
+   "points": [
+    "Policy rate lifted to 1.50 percent Friday",
+    "Third hike marks most tightening since 1989",
+    "Central bank cites inflation and energy costs"
+   ],
+   "details": [
+    "The Bank of Japan raised its short-term policy rate by a quarter-point on Friday to 1.50 percent, the highest level since 1995.",
+    "It was Japan's third rate increase of 2026, making this the central bank's busiest tightening year since 1989.",
+    "Policymakers cited persistent inflation pressures and elevated energy costs while leaving the door open to future adjustments."
+   ],
+   "lines": [
+    {
+     "say": "In Japan, the Bank of Japan ended the week by lifting its benchmark interest rate on Friday to one point five zero percent, a thirty one year high.",
+     "show": "In Japan, the Bank of Japan ended the week by lifting its benchmark interest rate on Friday to 1.50%, a 31-year high."
+    },
+    {
+     "say": "It was the central bank's third hike of twenty twenty six, its most in a single year since nineteen eighty nine, driven by stubborn inflation.",
+     "show": "It was the central bank's third hike of 2026, its most in a single year since 1989, driven by stubborn inflation."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+     "title": "BOJ raises interest rates to 31-year high",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+     "title": "Statement on Monetary Policy",
+     "site": "Bank of Japan"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "title": "Japan: BOJ lifts interest rate again, ending the year with most hikes since 1989",
+    "site": "BBC News",
+    "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Plan to abolish House of Lords",
+   "points": [
+    "Prime Minister proposes abolishing Lords",
+    "Push targets unelected upper chamber",
+    "Constitutional reform faces long debate"
+   ],
+   "details": [
+    "Britain's prime minister has proposed sweeping constitutional legislation to abolish the unelected House of Lords.",
+    "Supporters argue an elected upper chamber would strengthen democratic accountability and regional representation.",
+    "The proposal faces complex parliamentary scrutiny and questions over constitutional checks and balances."
+   ],
+   "lines": [
+    {
+     "say": "In the United Kingdom, the prime minister has proposed abolishing the unelected House of Lords and replacing it with an elected chamber.",
+     "show": "In the United Kingdom, the prime minister has proposed abolishing the unelected House of Lords and replacing it with an elected chamber."
+    },
+    {
+     "say": "The sweeping constitutional proposal is already sparking intense debate in Westminster over parliamentary checks and balances.",
+     "show": "The sweeping constitutional proposal is already sparking intense debate in Westminster over parliamentary checks and balances."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+    "site": "NPR",
+    "description": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x1969+0+182/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: US blacklists 47 entities",
+   "points": [
+    "Commerce rule adds 47 entities to list",
+    "Targets chip diversion and cloud access",
+    "Tightens export controls on China"
+   ],
+   "details": [
+    "The United States Commerce Department published an Entity List expansion on Friday adding 47 organizations across multiple jurisdictions.",
+    "The rule aims to block illicit semiconductor diversion and unauthorized remote compute access benefiting Chinese developers.",
+    "Listed entities face strict licensing requirements before receiving regulated United States technology or components."
+   ],
+   "lines": [
+    {
+     "say": "Turning to China, the United States Commerce Department added forty seven entities to its trade blacklist on Friday to curb advanced chip smuggling.",
+     "show": "Turning to China, the U.S. Commerce Department added 47 entities to its trade blacklist on Friday to curb advanced chip smuggling."
+    },
+    {
+     "say": "Officials say the restrictions aim to close third country diversion routes and block unauthorized remote computing access linked to Chinese firms.",
+     "show": "Officials say the restrictions aim to close third-country diversion routes and block unauthorized remote computing access linked to Chinese firms."
+    }
+   ],
+   "url": "https://www.federalregister.gov/d/2026-26009",
+   "sources": null,
+   "link": {
+    "url": "https://www.federalregister.gov/d/2026-26009",
+    "title": "Federal Register :: Request Access",
+    "site": "www.federalregister.gov",
+    "description": null,
+    "image": null,
+    "icon": "https://unblock.federalregister.gov/assets/fr-favicon-95da23c0.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Belgian, Italian protests",
+   "points": [
+    "Belgian students rally over tuition, police",
+    "Italian youth push back on rearming",
+    "Social friction grows across Europe"
+   ],
+   "details": [
+    "Students in Belgium took to the streets this weekend protesting university tuition hikes and alleged police brutality.",
+    "In Italy, a new generation of peace activists is mobilizing against rising European defense budgets and military buildup.",
+    "The twin movements highlight domestic resistance as European governments balance fiscal pressure with security spending."
+   ],
+   "lines": [
+    {
+     "say": "Moving to our regional sweep. In Europe, Belgian students marched against university tuition fees and alleged police brutality.",
+     "show": "Moving to our regional sweep. In Europe, Belgian students marched against university tuition fees and alleged police brutality."
+    },
+    {
+     "say": "Further south in Italy, young peace activists are organizing opposition as European governments expand defense spending and rearmament.",
+     "show": "Further south in Italy, young peace activists are organizing opposition as European governments expand defense spending and rearmament."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+     "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+    "title": "Belgian students protest police brutality and tuition fees",
+    "site": "Al Jazeera",
+    "description": "Belgian students protest police brutality and tuition fees",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/belgium-protests-horizontal-thumb-1797758342.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East: Yemen, Gaza, and Iran",
+   "points": [
+    "Yemen crisis endangers pregnant women",
+    "Gaza rebuild urgent; Sheikh Jarrah fights",
+    "Iran bans GTA 6 over violence"
+   ],
+   "details": [
+    "Al Jazeera reports years of war and economic collapse in Yemen are putting pregnant women's lives at severe risk amid clinic shortages.",
+    "Aid chef Jose Andres warned Gaza reconstruction cannot wait, while Palestinians in East Jerusalem's Sheikh Jarrah fight ongoing eviction threats.",
+    "In Iran, authorities banned sales of Grand Theft Auto Six, citing violent content and nudity."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East and North Africa, prolonged war and poverty are putting pregnant women's lives at severe risk across Yemen.",
+     "show": "In the Middle East and North Africa, prolonged war and poverty are putting pregnant women's lives at severe risk across Yemen."
+    },
+    {
+     "say": "Aid founder Jose Andres warned Gaza reconstruction cannot wait, while Palestinian families in Sheikh Jarrah continue legal battles against eviction.",
+     "show": "Aid founder Jose Andres warned Gaza reconstruction cannot wait, while Palestinian families in Sheikh Jarrah continue legal battles against eviction."
+    },
+    {
+     "say": "Meanwhile, Iran has banned sales of the video game Grand Theft Auto Six over violence and nudity.",
+     "show": "Meanwhile, Iran has banned sales of the video game Grand Theft Auto VI over violence and nudity."
+    }
+   ],
+   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+     "title": "After a rare glimpse inside Gaza, Jose Andres says reconstruction 'cannot wait'",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+     "title": "In Sheikh Jarrah, the Palestinians' uphill battle to stay is never over",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+     "title": "Iran bans sale of GTA 6 over violence and nudity",
+     "site": "BBC World"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+    "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+    "site": "Al Jazeera",
+    "description": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ac518f3d9326-1791301875.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Kenya widows",
+   "points": [
+    "Kenyan widows fight property seizure",
+    "Customary disputes undermine legal rights",
+    "Advocates urge stronger enforcement"
+   ],
+   "details": [
+    "Reporting from Kenya highlights how widows frequently lose homes and land to their late husbands' relatives.",
+    "Despite statutory inheritance protections, women often face social pressure and costly local court hurdles.",
+    "Community legal advocates are pushing for faster enforcement to protect families from sudden dispossession."
+   ],
+   "lines": [
+    {
+     "say": "In Sub Saharan Africa, new reporting from Kenya examines how widows face property dispossession by in laws despite legal inheritance protections.",
+     "show": "In Sub-Saharan Africa, new reporting from Kenya examines how widows face property dispossession by in-laws despite legal inheritance protections."
+    },
+    {
+     "say": "Advocates say weak local enforcement often leaves families without housing or land before they even have time to mourn.",
+     "show": "Advocates say weak local enforcement often leaves families without housing or land before they even have time to mourn."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "title": "As in-laws take their property, these widows have no time to mourn",
+    "site": "NPR",
+    "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x3510+0+325/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South Asia: India-Pakistan spat",
+   "points": [
+    "Rivals summon diplomats on Sunday",
+    "Dispute follows deadly border shooting",
+    "Both capitals offer conflicting accounts"
+   ],
+   "details": [
+    "India and Pakistan summoned each other's senior diplomats on Sunday following a shooting along their shared border.",
+    "Islamabad protested the death of a citizen it described as an unarmed farmer, while New Delhi alleged an armed cross-border intrusion.",
+    "The diplomatic exchanges reflect fragile border communications during dense winter fog."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, Pakistan and India summoned each other's diplomats on Sunday over a deadly shooting incident along their border.",
+     "show": "In South Asia, Pakistan and India summoned each other's diplomats on Sunday over a deadly shooting incident along their border."
+    },
+    {
+     "say": "Both governments traded conflicting accounts, with Islamabad alleging an unprovoked killing and New Delhi citing an armed border intrusion.",
+     "show": "Both governments traded conflicting accounts, with Islamabad alleging an unprovoked killing and New Delhi citing an armed border intrusion."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+    "title": "Pakistan and India summon diplomats over border incident",
+    "site": "Al Jazeera",
+    "description": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Australia cyber hit",
+   "points": [
+    "Home Affairs department hit by attack",
+    "Latest incident in December breach wave",
+    "Authorities assess digital impact"
+   ],
+   "details": [
+    "Australia's Department of Home Affairs confirmed on Sunday it was hit in the latest wave of cyberattacks targeting Australian institutions.",
+    "Officials took affected online portals offline as technicians moved to contain the disruption.",
+    "The breach follows weeks of elevated cyber pressure against major Australian retail and logistics networks."
+   ],
+   "lines": [
+    {
+     "say": "In Asia Pacific, Australia's Department of Home Affairs has been hit in the country's latest wave of cyberattacks.",
+     "show": "In Asia-Pacific, Australia's Department of Home Affairs has been hit in the country's latest wave of cyberattacks."
+    },
+    {
+     "say": "Officials confirmed the incident on Sunday as authorities work to assess the disruption and secure affected online portals.",
+     "show": "Officials confirmed the incident on Sunday as authorities work to assess the disruption and secure affected online portals."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "title": "Australia: Home Affairs department hacked in wave of cyberattacks",
+    "site": "BBC News",
+    "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America: Brazil tech energy",
+   "points": [
+    "Data centers expand rapidly in Brazil",
+    "Natural gas incentives spark climate row",
+    "Big tech demand strains power debate"
+   ],
+   "details": [
+    "Major United States technology companies are driving a construction boom in energy-hungry data centers across Brazil.",
+    "Environmental groups are pushing back against proposals that would reward facilities powered by fossil natural gas.",
+    "The dispute pits digital investment ambitions against Brazil's clean-energy reputation."
+   ],
+   "lines": [
+    {
+     "say": "And in Latin America, a data center boom driven by United States tech firms is sparking a climate debate in Brazil.",
+     "show": "And in Latin America, a data-center boom driven by U.S. tech firms is sparking a climate debate in Brazil."
+    },
+    {
+     "say": "Environmental advocates are opposing incentives for natural gas powered facilities as computing demand accelerates.",
+     "show": "Environmental advocates are opposing incentives for natural-gas-powered facilities as computing demand accelerates."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+    "title": "Data centers are booming in Brazil. A climate fight is brewing",
+    "site": "NPR",
+    "description": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country bac...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+157/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Houthi drone hits Jeddah",
+   "points": [
+    "Coalition says drone struck gas facility",
+    "Jeddah site hit in Sunday incident",
+    "No immediate Houthi claim of attack"
+   ],
+   "details": [
+    "The Saudi-led coalition reported Sunday that a Houthi drone struck a gas facility in the Red Sea port city of Jeddah.",
+    "Authorities did not immediately detail full damage or casualty figures from the strike.",
+    "Yemen's Houthi movement had not issued an immediate public claim of responsibility."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. The Saudi led coalition says a Houthi drone struck a gas facility in Jeddah on Sunday.",
+     "show": "Now to part two: war and conflict. The Saudi-led coalition says a Houthi drone struck a gas facility in Jeddah on Sunday."
+    },
+    {
+     "say": "Casualty and damage details remain unclear, and Yemen's Houthi movement has not immediately claimed responsibility for the reported strike.",
+     "show": "Casualty and damage details remain unclear, and Yemen's Houthi movement has not immediately claimed responsibility for the reported strike."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+    "site": "Al Jazeera",
+    "description": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Darfur war grips civilians",
+   "points": [
+    "Rare reporting from inside Darfur",
+    "Fighting and air strikes isolate towns",
+    "Humanitarian needs escalate sharply"
+   ],
+   "details": [
+    "Dispatches from inside Sudan's Darfur region document severe civilian hardship as fighting between rival military factions drags on.",
+    "Shelling, drone strikes, and supply cutoffs have left displaced families struggling for food and medical care.",
+    "Independent verification of front-line tolls remains difficult across restricted conflict zones."
+   ],
+   "lines": [
+    {
+     "say": "In Sudan, rare reporting from inside the Darfur region highlights worsening civilian hardship as the country's civil war grinds on.",
+     "show": "In Sudan, rare reporting from inside the Darfur region highlights worsening civilian hardship as the country's civil war grinds on."
+    },
+    {
+     "say": "Ongoing strikes and disrupted aid routes have isolated communities, while front line casualty figures remain difficult to verify independently.",
+     "show": "Ongoing strikes and disrupted aid routes have isolated communities, while front-line casualty figures remain difficult to verify independently."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+    "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+    "site": "NPR",
+    "description": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Mitel, LiteLLM, global surge",
+   "points": [
+    "Experts warn of record attack surge",
+    "Hackers exploit eight Mitel flaws",
+    "LiteLLM and SUOMIRAT risks flagged"
+   ],
+   "details": [
+    "Cybersecurity analysts warn organizations are facing unprecedented attack volumes driven by automated exploitation and credential theft.",
+    "Enterprise vendor Mitel confirmed active exploitation of eight vulnerabilities, including critical remote code execution flaws.",
+    "Researchers also warned of critical takeover bugs in AI gateway LiteLLM and a new Rust-based worming backdoor called SUOMIRAT."
+   ],
+   "lines": [
+    {
+     "say": "In cyber operations, security researchers say organizations are facing an unprecedented wave of intrusions as attackers accelerate exploitation.",
+     "show": "In cyber operations, security researchers say organizations are facing an unprecedented wave of intrusions as attackers accelerate exploitation."
+    },
+    {
+     "say": "Mitel confirmed active attacks against eight software flaws, while critical vulnerabilities were disclosed in the Lite L L M artificial intelligence proxy.",
+     "show": "Mitel confirmed active attacks against eight software flaws, while critical vulnerabilities were disclosed in the LiteLLM AI proxy."
+    },
+    {
+     "say": "Defenders also flagged a new Rust based worming backdoor called SUOMIRAT spreading through deceptive user prompts.",
+     "show": "Defenders also flagged a new Rust-based worming backdoor called SUOMIRAT spreading through deceptive user prompts."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "title": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+    "site": "BBC News",
+    "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Iran-linked site spoofing",
+   "points": [
+    "Suspected Iranian actors spoof outlets",
+    "Fake CBS and Atlantic Council sites",
+    "Lures deliver cross-platform backdoors"
+   ],
+   "details": [
+    "Researchers say suspected Iranian hackers built convincing lookalike websites impersonating CBS News and the Atlantic Council.",
+    "Targets were invited to fake guest interviews or policy meetings designed to trick them into installing malicious software.",
+    "Security analysts assess the campaign delivers custom backdoors targeting both Windows and Mac systems, though attribution remains contested."
+   ],
+   "lines": [
+    {
+     "say": "Meanwhile, cybersecurity researchers say suspected Iranian hackers have used fake C B S News and Atlantic Council websites to target policy figures.",
+     "show": "Meanwhile, cybersecurity researchers say suspected Iranian hackers have used fake CBS News and Atlantic Council websites to target policy figures."
+    },
+    {
+     "say": "The deceptive invitations aim to trick analysts and former officials into installing backdoors on their computers.",
+     "show": "The deceptive invitations aim to trick analysts and former officials into installing backdoors on their computers."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "sources": null,
+   "link": {
+    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "site": "The Hacker News",
+    "description": "Suspected Iranian hackers use fake Atlantic Council and CBS News sites to host macOS and Windows backdoors capable of remote command execution.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Serbia factory blast",
+   "points": [
+    "Belgrade seeks outside probe support",
+    "Deadly explosives plant blast investigated",
+    "Sabotage claims remain unconfirmed"
+   ],
+   "details": [
+    "Serbia announced Sunday it is requesting international investigators to help determine the cause of a deadly explosives factory blast.",
+    "Belgrade has not confirmed outside sabotage, though officials say technical and security reviews remain active.",
+    "The inquiry comes amid heightened European vigilance over potential covert attacks on defense-linked industrial sites."
+   ],
+   "lines": [
+    {
+     "say": "In irregular warfare and sabotage monitoring, Serbia says it is seeking international assistance to investigate a deadly factory explosion.",
+     "show": "In irregular warfare and sabotage monitoring, Serbia says it is seeking international assistance to investigate a deadly factory explosion."
+    },
+    {
+     "say": "Authorities have not confirmed foreign involvement, as outside experts prepare to examine the explosives plant blast.",
+     "show": "Authorities have not confirmed foreign involvement, as outside experts prepare to examine the explosives plant blast."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "title": "Serbia seek help to investigate factory explosion near Belgrade",
+    "site": "BBC News",
+    "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Maritime gray-zone risk",
+   "points": [
+    "Black Sea and Red Sea corridors targeted",
+    "Drones test NATO and Gulf defenses",
+    "Shipping insurance and inflation affected",
+    "Watch EU rescue aid and escalation"
+   ],
+   "details": [
+    "Commercial vessels near Romania and energy infrastructure in Jeddah were struck within days, highlighting parallel pressure on vital sea lanes.",
+    "Uncrewed drones and deniable strikes allow state and proxy actors to impose disruption while stopping short of formal war declarations.",
+    "Repeated maritime threats raise freight insurance, complicate energy transit, and reinforce inflation pressures facing central banks.",
+    "Key indicators ahead include European maritime security deployments in the Black Sea and whether Red Sea strikes widen."
+   ],
+   "lines": [
+    {
+     "say": "Now for today's deep dive into asymmetric maritime warfare and gray zone pressure on global shipping.",
+     "show": "Now for today's deep dive into asymmetric maritime warfare and gray-zone pressure on global shipping."
+    },
+    {
+     "say": "Within days, three merchant ships were struck near Romanian waters in the Black Sea, while a reported drone hit a gas facility in Jeddah.",
+     "show": "Within days, three merchant ships were struck near Romanian waters in the Black Sea, while a reported drone hit a gas facility in Jeddah."
+    },
+    {
+     "say": "These incidents show how low cost drones let state and proxy forces pressure vital corridors while maintaining deniability below formal war.",
+     "show": "These incidents show how low-cost drones let state and proxy forces pressure vital corridors while maintaining deniability below formal war."
+    },
+    {
+     "say": "Even without closing a strait, strikes near NATO waters and Red Sea ports lift shipping costs and complicate global inflation for central banks.",
+     "show": "Even without closing a strait, strikes near NATO waters and Red Sea ports lift shipping costs and complicate global inflation for central banks."
+    },
+    {
+     "say": "In the days ahead, watch how European states reinforce Black Sea defenses and whether Red Sea retaliation widens commercial maritime risks.",
+     "show": "In the days ahead, watch how European states reinforce Black Sea defenses and whether Red Sea retaliation widens commercial maritime risks."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+     "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "site": "BBC News",
+    "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our story worth reading in depth today is the report on Anthropic's biological discovery project.",
+   "show": "Our story worth reading in depth today is the report on Anthropic's biological discovery project."
+  },
+  {
+   "say": "It explores whether autonomous software agents scanning public genomic data can generate genuinely useful science, or simply flood labs with unverified leads.",
+   "show": "It explores whether autonomous software agents scanning public genomic data can generate genuinely useful science, or simply flood labs with unverified leads."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 5,
+ "date": "2026-12-20",
+ "lang": "en",
+ "seconds": 524.6,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.68,
+   "show": "Good morning, this is Axoim Radio. It's Sunday, December 20.",
+   "part": 0
+  },
+  {
+   "start": 4.93,
+   "end": 15.888,
+   "show": "In part one today: world, business, and tech headlines, plus country and regional briefs. In part two: war, cyber, and irregular conflict updates, ending with a deep dive.",
+   "part": 0
+  },
+  {
+   "start": 16.938,
+   "end": 25.583,
+   "show": "Thousands of demonstrators rallied in Tel Aviv on Saturday night in the largest protest since Prime Minister Gadi Eisenkot took office.",
+   "part": 1
+  },
+  {
+   "start": 25.833,
+   "end": 31.882,
+   "show": "Protesters blocked highways and clashed with police, injuring officers and prompting dozens of arrests.",
+   "part": 1
+  },
+  {
+   "start": 32.132,
+   "end": 40.545,
+   "show": "Speaking on Sunday morning, Eisenkot said his coalition will not surrender to violence and called on opposition leaders to act responsibly.",
+   "part": 1
+  },
+  {
+   "start": 41.595,
+   "end": 49.142,
+   "show": "Romania has accused Russia of attacking three commercial cargo ships in or near Romanian waters on Friday evening.",
+   "part": 2
+  },
+  {
+   "start": 49.392,
+   "end": 58.124,
+   "show": "Bucharest says Russian drones launched from occupied Crimea struck the vessels, and Romanian jets shot down another drone on Saturday.",
+   "part": 2
+  },
+  {
+   "start": 58.374,
+   "end": 61.89,
+   "show": "Moscow denies targeting merchant shipping or neighboring states.",
+   "part": 2
+  },
+  {
+   "start": 62.94,
+   "end": 71.754,
+   "show": "Outgoing U.N. Secretary-General Antonio Guterres is bidding farewell, saying he leaves deeply troubled by the state of the world.",
+   "part": 3
+  },
+  {
+   "start": 72.004,
+   "end": 80.894,
+   "show": "His 10-year term ends on Dec. 31, with Security Council members still deadlocked after 11 straw polls on a permanent successor.",
+   "part": 3
+  },
+  {
+   "start": 81.944,
+   "end": 90.757,
+   "show": "In business news, the U.K. competition regulator says a cartel of building firms overcharged taxpayers for schools and hospitals.",
+   "part": 4
+  },
+  {
+   "start": 91.007,
+   "end": 99.258,
+   "show": "The Competition and Markets Authority provisionally found firms colluded on public tenders, exposing contractors to potential fines.",
+   "part": 4
+  },
+  {
+   "start": 100.308,
+   "end": 108.587,
+   "show": "Meanwhile, Meta has lost a U.K. High Court challenge against media regulator Ofcom over Online Safety Act fines.",
+   "part": 5
+  },
+  {
+   "start": 108.837,
+   "end": 115.095,
+   "show": "Friday's ruling preserves Ofcom's authority to levy penalties tied to global qualifying revenue.",
+   "part": 5
+  },
+  {
+   "start": 116.145,
+   "end": 127.104,
+   "show": "In technology, Anthropic has unveiled hundreds of potential biological discoveries generated by AI agents analyzing public genomic data.",
+   "part": 6
+  },
+  {
+   "start": 127.354,
+   "end": 135.416,
+   "show": "The company published the leads openly so independent researchers can test whether the proposals hold up in laboratory experiments.",
+   "part": 6
+  },
+  {
+   "start": 135.666,
+   "end": 144.108,
+   "show": "Separately, new reporting this Sunday highlights both the promise and awkward friction of using automated voice bots for everyday phone calls.",
+   "part": 6
+  },
+  {
+   "start": 145.158,
+   "end": 154.065,
+   "show": "Cryptocurrency thefts more than doubled in 2026 to a record $9 billion to $10 billion, according to blockchain researchers.",
+   "part": 7
+  },
+  {
+   "start": 154.315,
+   "end": 162.672,
+   "show": "Analysts say a massive October breach at Binance and dozens of attacks blamed on North Korea accounted for most of the stolen funds.",
+   "part": 7
+  },
+  {
+   "start": 163.722,
+   "end": 172.74,
+   "show": "Turning to country focus. In the United States, senior Democrats say they are outraged by a plan to ship $6 billion in arms to Israel.",
+   "part": 8
+  },
+  {
+   "start": 172.99,
+   "end": 180.446,
+   "show": "In Arizona, Vice President JD Vance called out hecklers on Saturday after being booed at a conservative conference.",
+   "part": 8
+  },
+  {
+   "start": 180.696,
+   "end": 192.146,
+   "show": "First Lady Melania Trump also rejected a Republican lawmaker's Epstein allegations as lies, while forecasters warn a major storm threatens East Coast holiday travel.",
+   "part": 8
+  },
+  {
+   "start": 193.196,
+   "end": 202.758,
+   "show": "In Japan, the Bank of Japan ended the week by lifting its benchmark interest rate on Friday to 1.50%, a 31-year high.",
+   "part": 9
+  },
+  {
+   "start": 203.008,
+   "end": 211.234,
+   "show": "It was the central bank's third hike of 2026, its most in a single year since 1989, driven by stubborn inflation.",
+   "part": 9
+  },
+  {
+   "start": 212.284,
+   "end": 220.104,
+   "show": "In the United Kingdom, the prime minister has proposed abolishing the unelected House of Lords and replacing it with an elected chamber.",
+   "part": 10
+  },
+  {
+   "start": 220.354,
+   "end": 228.25,
+   "show": "The sweeping constitutional proposal is already sparking intense debate in Westminster over parliamentary checks and balances.",
+   "part": 10
+  },
+  {
+   "start": 229.3,
+   "end": 238.75,
+   "show": "Turning to China, the U.S. Commerce Department added 47 entities to its trade blacklist on Friday to curb advanced chip smuggling.",
+   "part": 11
+  },
+  {
+   "start": 239.0,
+   "end": 248.383,
+   "show": "Officials say the restrictions aim to close third-country diversion routes and block unauthorized remote computing access linked to Chinese firms.",
+   "part": 11
+  },
+  {
+   "start": 249.433,
+   "end": 257.3,
+   "show": "Moving to our regional sweep. In Europe, Belgian students marched against university tuition fees and alleged police brutality.",
+   "part": 12
+  },
+  {
+   "start": 257.55,
+   "end": 266.233,
+   "show": "Further south in Italy, young peace activists are organizing opposition as European governments expand defense spending and rearmament.",
+   "part": 12
+  },
+  {
+   "start": 267.284,
+   "end": 274.765,
+   "show": "In the Middle East and North Africa, prolonged war and poverty are putting pregnant women's lives at severe risk across Yemen.",
+   "part": 13
+  },
+  {
+   "start": 275.015,
+   "end": 284.972,
+   "show": "Aid founder Jose Andres warned Gaza reconstruction cannot wait, while Palestinian families in Sheikh Jarrah continue legal battles against eviction.",
+   "part": 13
+  },
+  {
+   "start": 285.222,
+   "end": 291.305,
+   "show": "Meanwhile, Iran has banned sales of the video game Grand Theft Auto VI over violence and nudity.",
+   "part": 13
+  },
+  {
+   "start": 292.355,
+   "end": 302.168,
+   "show": "In Sub-Saharan Africa, new reporting from Kenya examines how widows face property dispossession by in-laws despite legal inheritance protections.",
+   "part": 14
+  },
+  {
+   "start": 302.418,
+   "end": 309.904,
+   "show": "Advocates say weak local enforcement often leaves families without housing or land before they even have time to mourn.",
+   "part": 14
+  },
+  {
+   "start": 310.954,
+   "end": 318.711,
+   "show": "In South Asia, Pakistan and India summoned each other's diplomats on Sunday over a deadly shooting incident along their border.",
+   "part": 15
+  },
+  {
+   "start": 318.961,
+   "end": 327.399,
+   "show": "Both governments traded conflicting accounts, with Islamabad alleging an unprovoked killing and New Delhi citing an armed border intrusion.",
+   "part": 15
+  },
+  {
+   "start": 328.449,
+   "end": 335.573,
+   "show": "In Asia-Pacific, Australia's Department of Home Affairs has been hit in the country's latest wave of cyberattacks.",
+   "part": 16
+  },
+  {
+   "start": 335.823,
+   "end": 343.316,
+   "show": "Officials confirmed the incident on Sunday as authorities work to assess the disruption and secure affected online portals.",
+   "part": 16
+  },
+  {
+   "start": 344.366,
+   "end": 351.819,
+   "show": "And in Latin America, a data-center boom driven by U.S. tech firms is sparking a climate debate in Brazil.",
+   "part": 17
+  },
+  {
+   "start": 352.069,
+   "end": 359.642,
+   "show": "Environmental advocates are opposing incentives for natural-gas-powered facilities as computing demand accelerates.",
+   "part": 17
+  },
+  {
+   "start": 360.692,
+   "end": 368.913,
+   "show": "Now to part two: war and conflict. The Saudi-led coalition says a Houthi drone struck a gas facility in Jeddah on Sunday.",
+   "part": 18
+  },
+  {
+   "start": 369.163,
+   "end": 377.858,
+   "show": "Casualty and damage details remain unclear, and Yemen's Houthi movement has not immediately claimed responsibility for the reported strike.",
+   "part": 18
+  },
+  {
+   "start": 378.908,
+   "end": 387.169,
+   "show": "In Sudan, rare reporting from inside the Darfur region highlights worsening civilian hardship as the country's civil war grinds on.",
+   "part": 19
+  },
+  {
+   "start": 387.419,
+   "end": 396.633,
+   "show": "Ongoing strikes and disrupted aid routes have isolated communities, while front-line casualty figures remain difficult to verify independently.",
+   "part": 19
+  },
+  {
+   "start": 397.683,
+   "end": 407.57,
+   "show": "In cyber operations, security researchers say organizations are facing an unprecedented wave of intrusions as attackers accelerate exploitation.",
+   "part": 20
+  },
+  {
+   "start": 407.82,
+   "end": 417.564,
+   "show": "Mitel confirmed active attacks against eight software flaws, while critical vulnerabilities were disclosed in the LiteLLM AI proxy.",
+   "part": 20
+  },
+  {
+   "start": 417.814,
+   "end": 424.573,
+   "show": "Defenders also flagged a new Rust-based worming backdoor called SUOMIRAT spreading through deceptive user prompts.",
+   "part": 20
+  },
+  {
+   "start": 425.623,
+   "end": 435.767,
+   "show": "Meanwhile, cybersecurity researchers say suspected Iranian hackers have used fake CBS News and Atlantic Council websites to target policy figures.",
+   "part": 21
+  },
+  {
+   "start": 436.017,
+   "end": 442.996,
+   "show": "The deceptive invitations aim to trick analysts and former officials into installing backdoors on their computers.",
+   "part": 21
+  },
+  {
+   "start": 444.046,
+   "end": 452.757,
+   "show": "In irregular warfare and sabotage monitoring, Serbia says it is seeking international assistance to investigate a deadly factory explosion.",
+   "part": 22
+  },
+  {
+   "start": 453.007,
+   "end": 460.043,
+   "show": "Authorities have not confirmed foreign involvement, as outside experts prepare to examine the explosives plant blast.",
+   "part": 22
+  },
+  {
+   "start": 461.093,
+   "end": 467.638,
+   "show": "Now for today's deep dive into asymmetric maritime warfare and gray-zone pressure on global shipping.",
+   "part": 23
+  },
+  {
+   "start": 467.888,
+   "end": 475.886,
+   "show": "Within days, three merchant ships were struck near Romanian waters in the Black Sea, while a reported drone hit a gas facility in Jeddah.",
+   "part": 23
+  },
+  {
+   "start": 476.136,
+   "end": 485.387,
+   "show": "These incidents show how low-cost drones let state and proxy forces pressure vital corridors while maintaining deniability below formal war.",
+   "part": 23
+  },
+  {
+   "start": 485.637,
+   "end": 494.623,
+   "show": "Even without closing a strait, strikes near NATO waters and Red Sea ports lift shipping costs and complicate global inflation for central banks.",
+   "part": 23
+  },
+  {
+   "start": 494.873,
+   "end": 503.945,
+   "show": "In the days ahead, watch how European states reinforce Black Sea defenses and whether Red Sea retaliation widens commercial maritime risks.",
+   "part": 23
+  },
+  {
+   "start": 504.995,
+   "end": 511.178,
+   "show": "Our story worth reading in depth today is the report on Anthropic's biological discovery project.",
+   "part": 24
+  },
+  {
+   "start": 511.428,
+   "end": 521.983,
+   "show": "It explores whether autonomous software agents scanning public genomic data can generate genuinely useful science, or simply flood labs with unverified leads.",
+   "part": 24
+  },
+  {
+   "start": 522.233,
+   "end": 524.602,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 24
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.938
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.938,
+   "end": 41.595
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 41.595,
+   "end": 62.94
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 62.94,
+   "end": 81.944
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 81.944,
+   "end": 100.308
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 100.308,
+   "end": 116.145
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 116.145,
+   "end": 145.158
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 145.158,
+   "end": 163.722
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 163.722,
+   "end": 193.196
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 193.196,
+   "end": 212.284
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 212.284,
+   "end": 229.3
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 229.3,
+   "end": 249.433
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 249.433,
+   "end": 267.284
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 267.284,
+   "end": 292.355
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 292.355,
+   "end": 310.954
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 310.954,
+   "end": 328.449
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 328.449,
+   "end": 344.366
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 344.366,
+   "end": 360.692
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 360.692,
+   "end": 378.908
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 378.908,
+   "end": 397.683
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 397.683,
+   "end": 425.623
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 425.623,
+   "end": 444.046
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 444.046,
+   "end": 461.093
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 461.093,
+   "end": 504.995
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 504.995,
+   "end": 524.602
+  }
+ ],
+ "made_at": "2026-12-20T11:08:23"
+}

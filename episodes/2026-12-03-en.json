@@ -1,0 +1,1603 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Tech Giants Urge Encryption Upgrade as El Niño Breaks 2°C",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Thursday, December third.",
+   "show": "Good morning, this is Axoim Radio. It's Thursday, December 3."
+  },
+  {
+   "say": "In part one, world, business, and tech news, including an urgent A I encryption warning and a record temperature milestone.",
+   "show": "In part one: world, business, and tech news, including an urgent AI encryption warning and a record temperature milestone."
+  },
+  {
+   "say": "In part two, our daily intelligence brief on war and conflict.",
+   "show": "In part two: our daily intelligence brief on war and conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "AI encryption warning",
+   "points": [
+    "Eight tech giants urge post-quantum shift",
+    "Follows NSA warning on AI math breakthroughs",
+    "No immediate threat to everyday encryption"
+   ],
+   "details": [
+    "OpenAI, Anthropic, Microsoft, Google, Amazon, Apple, Cloudflare, and Oracle issued a joint statement late Wednesday urging organizations to upgrade encryption.",
+    "The U.S. National Security Agency warned on Dec 2 that frontier AI models solved previously unsolved math problems tied to cryptographic security.",
+    "U.S. and U.K. cyber agencies stressed everyday web and banking encryption remains intact, though national security systems must migrate immediately."
+   ],
+   "lines": [
+    {
+     "say": "Eight major technology companies, including OpenAI, Microsoft, Google, and Apple, are urging organizations to upgrade to post-quantum encryption as soon as possible.",
+     "show": "Eight major tech firms—including OpenAI, Microsoft, Google, and Apple—are urging organizations to upgrade to post-quantum encryption as soon as possible."
+    },
+    {
+     "say": "Their warning follows an advisory from the U S National Security Agency that frontier A I models solved math problems affecting cryptographic security.",
+     "show": "Their warning follows a U.S. NSA advisory that frontier AI models solved math problems affecting cryptographic security."
+    },
+    {
+     "say": "Officials say there is no immediate threat to everyday web encryption today, though Cloudflare warned the shift is urgent.",
+     "show": "Officials say there is no immediate threat to everyday web encryption today, though Cloudflare warned the shift is urgent."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "site": "BBC News",
+    "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "El Niño breaks 2°C mark",
+   "points": [
+    "November passes 2.05°C above pre-industrial levels",
+    "Warmth beats previous monthly anomaly by 0.25°C",
+    "WMO calls El Niño strongest since 1950"
+   ],
+   "details": [
+    "Provisional Copernicus data shows November 2026 became the first calendar month ever to cross two degrees Celsius above late-1800s averages.",
+    "Climate scientists said the global temperature spike reached levels many models did not project until the 2030s.",
+    "The World Meteorological Organization expects the current El Niño to persist through at least March 2027, fueling severe weather."
+   ],
+   "lines": [
+    {
+     "say": "Provisional Copernicus climate data shows November became the first calendar month ever to average more than two point zero five degrees Celsius above pre-industrial levels.",
+     "show": "Provisional Copernicus data shows November became the first month ever to average more than 2.05°C above pre-industrial levels."
+    },
+    {
+     "say": "Scientists say the spike beat the previous monthly record by more than zero point two five degrees, hitting levels not expected until the twenty thirties.",
+     "show": "Scientists say the spike beat the previous monthly record by more than 0.25°C, hitting levels not expected until the 2030s."
+    },
+    {
+     "say": "The World Meteorological Organization says the current El Niño is the strongest since nineteen fifty and will likely last through March.",
+     "show": "The World Meteorological Organization says the current El Niño is the strongest since 1950 and will likely last through March."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+     "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+    "title": "Record-breaking El Niño pushes global temperatures to new heights",
+    "site": "BBC News",
+    "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Kyiv shopping mall strike",
+   "points": [
+    "Daytime strike hits Obolon shopping centre",
+    "Three-day civilian death toll reaches at least 33",
+    "German and British diplomatic sites damaged"
+   ],
+   "details": [
+    "Kyiv officials reported at least four people killed and seven wounded after a Russian strike hit a mall in the Obolon district Thursday morning.",
+    "That followed twenty-four civilian deaths across Ukraine on Wednesday, including at Kyiv's National Opera House and a Kharkiv bus station.",
+    "Britain and Germany summoned Russian diplomats after earlier strikes damaged the German Embassy and the British Ambassador's residence."
+   ],
+   "lines": [
+    {
+     "say": "A third straight day of daytime Russian strikes hit a shopping centre in Kyiv's Obolon district on Thursday morning, killing at least four people.",
+     "show": "A third straight day of daytime Russian strikes hit a shopping centre in Kyiv's Obolon district on Thursday morning, killing at least four people."
+    },
+    {
+     "say": "The attack follows twenty-four civilian deaths across Ukraine on Wednesday, including strikes near Kyiv's National Opera House.",
+     "show": "The attack follows 24 civilian deaths across Ukraine on Wednesday, including strikes near Kyiv's National Opera House."
+    },
+    {
+     "say": "Germany and the U K have summoned Russian diplomats after earlier strikes damaged the German embassy and the British ambassador's residence.",
+     "show": "Germany and the UK have summoned Russian diplomats after earlier strikes damaged the German embassy and the British ambassador's residence."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+     "title": "Russia strikes shopping center in Kyiv, at least 4 dead",
+     "site": "Kyiv Independent"
+    },
+    {
+     "url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+     "title": "Statement: FCDO summons Russian Chargé d'Affaires",
+     "site": "UK Government"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "site": "BBC News",
+    "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Alstom £1.7bn UK rail deal",
+   "points": [
+    "149 electric trains ordered for Southeastern",
+    "Largest UK mainline order by train count",
+    "120 new jobs created at Derby plant"
+   ],
+   "details": [
+    "Alstom signed contracts worth one point seven billion pounds to build and maintain five hundred eighty-one carriages for Great British Railways.",
+    "The Adessia Stream trains will add capacity for thirty-one thousand more peak-time passengers across Southeastern Metro routes.",
+    "The order secures four hundred existing roles in Derby and supports ten thousand U.K. supply-chain jobs."
+   ],
+   "lines": [
+    {
+     "say": "In business, trainmaker Alstom has won a one point seven billion pound contract to build one hundred forty-nine electric trains in Derby.",
+     "show": "In business, trainmaker Alstom has won a £1.7 billion contract to build 149 electric trains in Derby."
+    },
+    {
+     "say": "Officials say it is Britain's largest mainline order by number of trains, adding capacity for thirty-one thousand peak-time passengers on Southeastern.",
+     "show": "Officials say it is Britain's largest mainline order by number of trains, adding capacity for 31,000 peak-time passengers on Southeastern."
+    },
+    {
+     "say": "The deal creates one hundred twenty new jobs in Derby and supports more than ten thousand U K supply-chain positions.",
+     "show": "The deal creates 120 new jobs in Derby and supports more than 10,000 UK supply-chain positions."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+    "title": "'Christmas arrives' for Alstom with £1.7bn rail fleet deal",
+    "site": "BBC News",
+    "description": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Young defence start-ups boom",
+   "points": [
+    "Ukraine war shifts young founders toward defence",
+    "Private capital flows into dual-use hardware",
+    "Founders cite European security deterrence"
+   ],
+   "details": [
+    "BBC Business reports a surge of young tech entrepreneurs launching military and security start-ups after previously avoiding the sector.",
+    "Venture investors and engineers say Russia's invasion of Ukraine lowered longtime corporate stigma around defence contracting.",
+    "Many start-ups are building autonomous drones, battlefield software, and low-cost surveillance systems."
+   ],
+   "lines": [
+    {
+     "say": "Meanwhile, B B C Business reports a surge of young technology entrepreneurs building defence start-ups across Europe and North America.",
+     "show": "Meanwhile, BBC Business reports a surge of young tech entrepreneurs building defence start-ups across Europe and North America."
+    },
+    {
+     "say": "Founders say Russia's war in Ukraine shifted attitudes that once kept Silicon Valley style engineers out of military contracting.",
+     "show": "Founders say Russia's war in Ukraine shifted attitudes that once kept Silicon Valley-style engineers out of military contracting."
+    },
+    {
+     "say": "Investors are backing dual-use software, sensors, and drone systems aimed at faster battlefield procurement.",
+     "show": "Investors are backing dual-use software, sensors, and drone systems aimed at faster battlefield procurement."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+    "title": "'It used to be against my morals': The young defence entrepreneurs",
+    "site": "BBC News",
+    "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Nvidia CEO Senate grilling",
+   "points": [
+    "Jensen Huang faces public Senate hearing today",
+    "Lawmaker says suspected spy sought Nvidia job",
+    "Women tech leaders criticize reinstatement"
+   ],
+   "details": [
+    "Reinstated Nvidia CEO Jensen Huang testifies before the U.S. Senate Banking Committee at ten a.m. Eastern over China chip export controls.",
+    "Representative Gregory Meeks disclosed alleged Chinese spy Alice Huang had asked Jensen Huang for a job at Nvidia, while Republicans accused him of willful blindness.",
+    "Women tech leaders told the BBC that Huang's November reinstatement after workplace misconduct probes sends a troubling message."
+   ],
+   "lines": [
+    {
+     "say": "Turning to tech, Nvidia C E O Jensen Huang faces the U S Senate Banking Committee today over chip smuggling to China.",
+     "show": "Turning to tech, Nvidia CEO Jensen Huang faces the U.S. Senate Banking Committee today over chip smuggling to China."
+    },
+    {
+     "say": "Ahead of the hearing, lawmaker Gregory Meeks revealed suspected Chinese spy Alice Huang had asked Jensen Huang for a job at Nvidia.",
+     "show": "Ahead of the hearing, lawmaker Gregory Meeks revealed suspected Chinese spy Alice Huang had asked Jensen Huang for a job at Nvidia."
+    },
+    {
+     "say": "In prepared remarks, Huang denied knowing of any espionage and said he did not clearly see Nvidia's geopolitical role until recently.",
+     "show": "In prepared remarks, Huang denied knowing of any espionage and said he did not clearly see Nvidia's geopolitical role until recently."
+    },
+    {
+     "say": "Separately, women tech leaders told the B B C his November reinstatement sends a troubling message about accountability.",
+     "show": "Separately, women tech leaders told the BBC his November reinstatement sends a troubling message about accountability."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+     "title": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+    "site": "BBC News",
+    "description": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Autonomous AI hacker stopped",
+   "points": [
+    "Perplexity blocks LLM agent firing 48,000 probes",
+    "Attacker breached two other unnamed firms",
+    "HPE and JetBrains patch critical server flaws"
+   ],
+   "details": [
+    "Perplexity disclosed it thwarted a two-week campaign by an autonomous AI agent built on the open-source Cairn framework trying to steal Bedrock tokens.",
+    "Investigators located the attacker's exposed server and found two other companies had already suffered workspace takeovers or persistent access.",
+    "Separately, HPE patched two maximum-severity flaws and JetBrains warned of an unauthenticated TeamCity build-agent hijack bug."
+   ],
+   "lines": [
+    {
+     "say": "A I search firm Perplexity says it stopped a two-week intrusion by an autonomous hacking agent built on the open-source Cairn harness.",
+     "show": "AI search firm Perplexity says it stopped a two-week intrusion by an autonomous hacking agent built on the open-source Cairn harness."
+    },
+    {
+     "say": "At its peak, the bot fired forty-eight thousand requests in thirteen minutes through hundreds of proxies, and breached two other companies.",
+     "show": "At its peak, the bot fired 48,000 requests in 13 minutes through hundreds of proxies, and breached two other companies."
+    },
+    {
+     "say": "In enterprise patching, H P E fixed two ten-point-zero rated flaws, while JetBrains warned of a critical TeamCity hijack bug.",
+     "show": "In enterprise patching, HPE fixed two 10.0-rated flaws, while JetBrains warned of a critical TeamCity hijack bug."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+     "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "site": "The Hacker News",
+    "description": "Perplexity blocked an autonomous AI agent seeking AWS credentials, while related attacks obtained cloud credentials at two other companies.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: AI cyber warning",
+   "points": [
+    "Ottawa warns public websites may go offline",
+    "AI tools linked to Global Affairs breach",
+    "Export controls portal recently restored"
+   ],
+   "details": [
+    "Canada's Office of the Chief Information Officer warned public-facing government webpages may be taken down as a precaution for security updates.",
+    "Officials say hackers using AI-enabled tools gained unauthorized access to Global Affairs Canada's New Export Controls permit system on Nov 25.",
+    "The portal was restored Nov 28, though federal authorities say ongoing protective reviews continue across departments."
+   ],
+   "lines": [
+    {
+     "say": "Now to our country focus, starting in Canada, where officials warn federal websites could go offline as a precaution against A I cyber threats.",
+     "show": "Now to our country focus, starting in Canada, where officials warn federal websites could go offline as a precaution against AI cyber threats."
+    },
+    {
+     "say": "Ottawa says hackers using A I enabled tools breached Global Affairs Canada's export controls permit portal on November twenty-fifth.",
+     "show": "Ottawa says hackers using AI-enabled tools breached Global Affairs Canada's export controls permit portal on November 25."
+    },
+    {
+     "say": "The portal was restored three days later, while government technology teams audit public-facing systems.",
+     "show": "The portal was restored three days later, while government technology teams audit public-facing systems."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+    "title": "Canada warns some public websites may go offline after AI cyber threats",
+    "site": "BBC News",
+    "description": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Ohio recount & storms",
+   "points": [
+    "Ohio recount puts Democrat 312 votes ahead",
+    "Southern California storms kill at least 3",
+    "U.S. Senate Democrats pick new leader"
+   ],
+   "details": [
+    "Al Jazeera reports missing ballots found during an Ohio congressional recount gave Democrat Fournier a 312-vote lead that could flip a House seat.",
+    "Heavy rainstorms across Southern California and Tijuana killed at least three people and flooded Los Angeles freeways.",
+    "On Capitol Hill, Senate Democrats met to select a new majority leader following recent leadership transitions."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, an Ohio congressional recount has put Democratic candidate Fournier ahead by three hundred twelve votes after missing ballots surfaced.",
+     "show": "In the United States, an Ohio congressional recount has put Democratic candidate Fournier ahead by 312 votes after missing ballots surfaced."
+    },
+    {
+     "say": "If the margin holds, Democrats could flip another House seat following November's elections.",
+     "show": "If the margin holds, Democrats could flip another House seat following November's elections."
+    },
+    {
+     "say": "Elsewhere, powerful storms flooded Los Angeles freeways and killed at least three people across Southern California and Tijuana.",
+     "show": "Elsewhere, powerful storms flooded Los Angeles freeways and killed at least three people across Southern California and Tijuana."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/3/how-ohios-missing-ballots-could-flip-a-seat-for-the-democrats?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+     "title": "Takeaways from Nvidia CEO's closed-door questioning, California storms, and Senate leadership",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/3/how-ohios-missing-ballots-could-flip-a-seat-for-the-democrats?traffic_source=rss",
+    "title": "How Ohio’s missing ballots could flip a seat for the Democrats",
+    "site": "Al Jazeera",
+    "description": "Democrat Fournier takes 312-vote lead in recount of US election; poised to flip another Ohio House seat for Democrats.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26307683069418-1793736479.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Petrol drop & ransom ban",
+   "points": [
+    "Petrol falls 16p in record monthly drop",
+    "Public bodies to be banned from paying ransoms",
+    "Universal Credit restored after six-day outage"
+   ],
+   "details": [
+    "RAC data published Dec 3 shows average UK petrol prices dropped sixteen pence per litre in November to one hundred fifty-five point six nine pence.",
+    "Ministers unveiled plans to legally ban hospitals, schools, councils, and power plants from paying hacker ransoms under threat of fines.",
+    "The Department for Work and Pensions restored Universal Credit online access Dec 2, six days after a cyberattack disrupted benefits portals."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, R A C figures show average petrol prices fell a record sixteen pence per litre in November to one hundred fifty-five point seven pence.",
+     "show": "In the UK, RAC figures show average petrol prices fell a record 16p per litre in November to 155.7p."
+    },
+    {
+     "say": "Meanwhile, ministers unveiled plans to ban hospitals, schools, councils, and power plants from paying ransomware demands to hackers.",
+     "show": "Meanwhile, ministers unveiled plans to ban hospitals, schools, councils, and power plants from paying ransomware demands to hackers."
+    },
+    {
+     "say": "That follows a six-day cyber outage at the Department for Work and Pensions, which restored Universal Credit online access on Wednesday.",
+     "show": "That follows a six-day cyber outage at the Department for Work and Pensions, which restored Universal Credit online access on Wednesday."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+     "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+     "title": "Universal Credit back online six days after cyber attack hit DWP",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "site": "BBC News",
+    "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Microdramas & Kim visit",
+   "points": [
+    "Regulators purge 'bossy CEO' microdramas",
+    "Industry serves over 850 million viewers",
+    "Xi and Kim Jong Un pledge deeper ties"
+   ],
+   "details": [
+    "China's broadcast regulator ordered platforms to pull hundreds of thousands of short-form mobile dramas featuring bossy CEOs and time-travel tropes.",
+    "The crackdown targets an industry serving over eight hundred fifty million viewers, days after President Xi Jinping urged tighter internet governance.",
+    "Separately, Xi and North Korean leader Kim Jong Un agreed during talks in Beijing to expand cross-border economic and infrastructure cooperation."
+   ],
+   "lines": [
+    {
+     "say": "In China, broadcast regulators are cracking down on mobile microdramas, ordering platforms to purge formulaic bossy C E O and time-travel series.",
+     "show": "In China, broadcast regulators are cracking down on mobile microdramas, ordering platforms to purge formulaic 'bossy CEO' and time-travel series."
+    },
+    {
+     "say": "The booming vertical-video sector reaches more than eight hundred fifty million viewers across China.",
+     "show": "The booming vertical-video sector reaches more than 850 million viewers across China."
+    },
+    {
+     "say": "Diplomatically, President Xi Jinping and North Korean leader Kim Jong Un agreed in Beijing to deepen economic and infrastructure cooperation.",
+     "show": "Diplomatically, President Xi Jinping and North Korean leader Kim Jong Un agreed in Beijing to deepen economic and infrastructure cooperation."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+    "title": "China cracks down on popular microdrama tropes as industry booms",
+    "site": "BBC News",
+    "description": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Norway ousts Nobel chair",
+   "points": [
+    "Nordics: Labour drops Frydnes from committee",
+    "First chair ousted in 125-year history",
+    "Decision comes days before Dec 10 ceremony"
+   ],
+   "details": [
+    "Norway's ruling Labour Party declined to reappoint Nobel Peace Prize Committee chair Jørgen Watne Frydnes for another term.",
+    "He is the first committee chair to be dropped in the prize's 125-year history, with theologian Sturla Johan Stålsett nominated instead.",
+    "The move drew criticism days before this year's Dec 10 Peace Prize ceremony honoring former UN human rights chief Navi Pillay."
+   ],
+   "lines": [
+    {
+     "say": "Across the regions, starting in Europe, Norway's ruling Labour Party has ousted Nobel Peace Prize Committee chair Jorgen Watne Frydnes.",
+     "show": "Across the regions, starting in Europe: Norway's ruling Labour Party has ousted Nobel Peace Prize Committee chair Jørgen Watne Frydnes."
+    },
+    {
+     "say": "He is the first chair dropped in the prize's one hundred twenty-five year history, days before the December tenth ceremony.",
+     "show": "He is the first chair dropped in the prize's 125-year history, days before the December 10 ceremony."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+    "title": "Norway ousts Nobel Peace Prize chair in rare move",
+    "site": "BBC News",
+    "description": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: ECO & Gaza",
+   "points": [
+    "Gulf & Iran: Tehran looks to ECO trade bloc",
+    "Levant: Winter flood kills 5-year-old in Gaza",
+    "Over 20,000 displaced tents flooded"
+   ],
+   "details": [
+    "Iran is looking to the ten-member Economic Cooperation Organization regional bloc to sustain trade under the U.S. economic and naval blockade.",
+    "In Gaza, a five-year-old boy drowned as heavy winter storms inundated tents sheltering more than twenty thousand displaced families.",
+    "Aid agencies warned severe fuel shortages are blocking water pumping and hospital generators across the enclave."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East and North Africa, Iran is turning to the regional E C O trade bloc to counter the U S economic blockade.",
+     "show": "In the Middle East and North Africa, Iran is turning to the regional ECO trade bloc to counter the U.S. economic blockade."
+    },
+    {
+     "say": "In the Levant, a five-year-old boy drowned in Gaza as winter storms flooded tents sheltering over twenty thousand displaced families.",
+     "show": "In the Levant, a five-year-old boy drowned in Gaza as winter storms flooded tents sheltering over 20,000 displaced families."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+     "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
+    "title": "Can Iran break the US economic blockade using the regional ECO group?",
+    "site": "Al Jazeera",
+    "description": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b0f2c498e90-1796156489.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Senegal tragedy",
+   "points": [
+    "West Africa: Over 100 feared dead off Mauritania",
+    "Pirogue from Bargny carried roughly 314 people",
+    "Canary Islands arrivals hit monthly record"
+   ],
+   "details": [
+    "More than one hundred migrants are dead or missing after a wooden boat carrying about three hundred fourteen people from Senegal capsized.",
+    "Survivors told the BBC the vessel departed Bargny secretly at night aiming for Spain's Canary Islands before sinking off Mauritania.",
+    "Spanish figures show a record fifteen thousand seven hundred fifty-four migrant arrivals in the Canary Islands by boat in November."
+   ],
+   "lines": [
+    {
+     "say": "In Sub-Saharan Africa, more than one hundred migrants are dead or missing after a wooden boat from Senegal capsized off Mauritania.",
+     "show": "In Sub-Saharan Africa, more than 100 migrants are dead or missing after a wooden boat from Senegal capsized off Mauritania."
+    },
+    {
+     "say": "The vessel carried roughly three hundred fourteen people toward Spain's Canary Islands, where arrivals hit a monthly record in November.",
+     "show": "The vessel carried roughly 314 people toward Spain's Canary Islands, where arrivals hit a monthly record in November."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+    "title": "Senegalese town of Bargny mourns as more than 100 feared dead on migrant boat",
+    "site": "BBC News",
+    "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Nepal & India",
+   "points": [
+    "Nepal: 3,915 August flood missing declared dead",
+    "India: Parliament backs 850-seat expansion",
+    "Pakistan: HRW highlights farm labor abuse"
+   ],
+   "details": [
+    "Nepal's disaster agency formally declared 3,915 people missing from August's glacial collapse dead, lifting its death toll to 5,366.",
+    "India's parliament moved forward with a constitutional plan to expand the lower house from 543 to 850 seats and reserve a third for women.",
+    "In Pakistan, Human Rights Watch documented widespread wage and legal exclusions facing millions of agricultural workers."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, Nepal formally declared three thousand nine hundred fifteen people missing from August's glacial floods dead, lifting its toll above five thousand three hundred.",
+     "show": "In South Asia, Nepal formally declared 3,915 people missing from August's glacial floods dead, lifting its toll above 5,300."
+    },
+    {
+     "say": "In India, lawmakers advanced a plan to expand parliament's lower house to eight hundred fifty seats, sparking opposition warnings over redrawn districts.",
+     "show": "In India, lawmakers advanced a plan to expand parliament's lower house to 850 seats, sparking opposition warnings over redrawn districts."
+    },
+    {
+     "say": "And in Pakistan, a new report highlights the lack of basic labor protections for millions of farm workers.",
+     "show": "And in Pakistan, a new report highlights the lack of basic labor protections for millions of farm workers."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+     "title": "Nepal declares dead thousands of people missing after August floods",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss",
+     "title": "India's electoral overhaul: Will Muslims, marginalised groups lose out?",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+     "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss",
+     "title": "'Where do you go?': Pakistan's farm workers hold economy up without rights",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+    "title": "Nepal confirms thousands more deaths from August floods",
+    "site": "BBC News",
+    "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Cuba ship",
+   "points": [
+    "Caribbean: Cubans scavenge sunken cargo ship",
+    "Halima sank Nov 26 near port of Mariel",
+    "Residents salvage food, tires, and appliances"
+   ],
+   "details": [
+    "Cubans have waded into waters at Playa La Herradura for days after the container ship Halima sank on November 26 near Mariel.",
+    "Amid severe shortages of food and electricity, residents collected packaged chicken, clothing, tires, and appliances washing ashore.",
+    "Military trucks were seen hauling away salvaged refrigerators and goods from the coastline."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America and the Caribbean, Cubans have been wading into the sea near Mariel to scavenge goods from a sunken cargo ship.",
+     "show": "In Latin America and the Caribbean, Cubans have been wading into the sea near Mariel to scavenge goods from a sunken cargo ship."
+    },
+    {
+     "say": "Amid severe shortages, residents collected food, tires, and clothing washing ashore from the vessel Halima, while military trucks removed appliances.",
+     "show": "Amid severe shortages, residents collected food, tires, and clothing washing ashore from the vessel Halima, while military trucks removed appliances."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+   "link": {
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+    "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+    "site": "NPR",
+    "description": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5568x3132+0+290/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F35%2Fbe07ccc74d8692c8b26d94855dbd%2Fap26336854908035.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Kyiv, Kharkiv & drones",
+   "points": [
+    "Russian daytime missile and drone wave hits cities",
+    "Power outages reported in six Ukrainian regions",
+    "Russia claims 918 Ukrainian drones intercepted"
+   ],
+   "details": [
+    "Ukrainian officials said Russian strikes hit Kyiv, a Kharkiv bus station, Zaporizhzhia, and a key bridge earlier this week, disrupting power in six regions.",
+    "Kyiv Independent reported at least four dead and twelve injured in Thursday's Obolon strike, though final casualty figures remain fluid.",
+    "Russia's Defense Ministry claimed air defenses downed 918 Ukrainian drones overnight across multiple regions, an unverified figure."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Russian daytime strikes on Ukrainian cities continued Thursday with a fatal hit on Kyiv's Obolon district.",
+     "show": "Now to part two: war and conflict. Russian daytime strikes on Ukrainian cities continued Thursday with a fatal hit on Kyiv's Obolon district."
+    },
+    {
+     "say": "Ukrainian authorities say earlier attacks hit a Kharkiv bus station, a key bridge, and power infrastructure, cutting electricity across six regions.",
+     "show": "Ukrainian authorities say earlier attacks hit a Kharkiv bus station, a key bridge, and power infrastructure, cutting electricity across six regions."
+    },
+    {
+     "say": "Meanwhile, Russia's defense ministry claimed its air defenses shot down nine hundred eighteen Ukrainian drones overnight, a figure that remains unverified.",
+     "show": "Meanwhile, Russia's defense ministry claimed its air defenses shot down 918 Ukrainian drones overnight, a figure that remains unverified."
+    }
+   ],
+   "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+    "title": "Russia strikes shopping center in morning attack on Kyiv, killing at least 4 in second day of terror",
+    "site": "The Kyiv Independent",
+    "description": "Kyiv Independent reporters in the district said the shopping mall hit is located directly above the Heroiv Dnipra metro station. The Kyiv City Military Administration closed the metro station after...",
+    "image": "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-03-at-10_24_29_20261203-082437.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hormuz tanker mine fire",
+   "points": [
+    "Iran claims tanker hit sea mine in Hormuz",
+    "Vessel allegedly lacked Iranian transit permission",
+    "Independent damage details remain unverified"
+   ],
+   "details": [
+    "Iranian state media cited by Reuters said a tanker caught fire on Dec 2 after striking a sea mine in the Strait of Hormuz.",
+    "Tehran claimed the vessel was attempting to transit the waterway without authorization from Iranian forces.",
+    "Independent maritime confirmation of the vessel's identity, damage, and crew status was not immediately available."
+   ],
+   "lines": [
+    {
+     "say": "In the Strait of Hormuz, Iranian state media reported an oil tanker caught fire after hitting a sea mine on Wednesday.",
+     "show": "In the Strait of Hormuz, Iranian state media reported an oil tanker caught fire after hitting a sea mine on Wednesday."
+    },
+    {
+     "say": "According to Reuters, Tehran claimed the ship had been attempting to cross the strategic waterway without Iranian permission.",
+     "show": "According to Reuters, Tehran claimed the ship had been attempting to cross the strategic waterway without Iranian permission."
+    },
+    {
+     "say": "Independent confirmation of the vessel's identity and the extent of the damage has not yet been verified.",
+     "show": "Independent confirmation of the vessel's identity and the extent of the damage has not yet been verified."
+    }
+   ],
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz",
+   "link": {
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz",
+    "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
+    "site": "Internazionale",
+    "description": "DUBAI, Dec 2 (Reuters) - A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its iden… Leggi",
+    "image": "https://media.internazionale.it/images/2026/12/02/365304-hd.jpeg",
+    "icon": "https://static.internazionale.it/assets/img/apple-icon-57x57-precomposed.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Iran targets water & energy",
+   "points": [
+    "Cluster TGR-STA-1128 escalates ICS targeting",
+    "U.S. and U.K. water and energy systems probed",
+    "CISA issues defense coordination guide"
+   ],
+   "details": [
+    "Threat researchers report an Iran-linked state cluster tracked as TGR-STA-1128 expanded from defacements into multi-vendor industrial control attacks.",
+    "The campaign targets internet-exposed operational technology at water, wastewater, and energy facilities in the United States and Britain.",
+    "Separately, CISA released a Dec 2 guide to help defense and critical infrastructure partners coordinate against operational disruptions."
+   ],
+   "lines": [
+    {
+     "say": "In cyber operations, researchers say Iran-linked hackers have escalated a coordinated campaign against U S and U K water and energy systems.",
+     "show": "In cyber operations, researchers say Iran-linked hackers have escalated a coordinated campaign against U.S. and UK water and energy systems."
+    },
+    {
+     "say": "The Hacker News reports the group shifted from website defacements to probing exposed industrial control gear across multiple equipment vendors.",
+     "show": "The Hacker News reports the group shifted from website defacements to probing exposed industrial control gear across multiple equipment vendors."
+    },
+    {
+     "say": "Separately, U S cyber agency C I S A published new guidance this week for defending critical defense infrastructure.",
+     "show": "Separately, U.S. cyber agency CISA published new guidance this week for defending critical defense infrastructure."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "sources": [
+    {
+     "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+     "title": "Defense Critical Infrastructure Community Coordination Guide",
+     "site": "CISA"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "site": "The Hacker News",
+    "description": "Iran-linked hackers are targeting exposed industrial control systems in the U.S. and U.K., expanding from single-vendor to multi-vendor operations.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Agentic AI & quantum alert",
+   "points": [
+    "CISA warns on malicious agentic AI frameworks",
+    "NSA orders National Security System migration",
+    "State actors collect encrypted traffic now"
+   ],
+   "details": [
+    "CISA issued an alert on defending networks against malicious use of agentic offensive frameworks that automate reconnaissance and exploitation.",
+    "Following undisclosed AI cryptographic findings, the NSA urged immediate transition to CNSA 2.0 post-quantum algorithms for national security systems.",
+    "Intelligence officials warn foreign adversaries harvest encrypted data today intending to decrypt it once quantum or AI advances mature."
+   ],
+   "lines": [
+    {
+     "say": "On the digital defense front, C I S A has warned organizations to prepare for malicious autonomous A I hacking frameworks.",
+     "show": "On the digital defense front, CISA has warned organizations to prepare for malicious autonomous AI hacking frameworks."
+    },
+    {
+     "say": "Meanwhile, the N S A ordered immediate post-quantum migration for national security networks after A I discoveries challenged existing cryptographic math.",
+     "show": "Meanwhile, the NSA ordered immediate post-quantum migration for national security networks after AI discoveries challenged existing cryptographic math."
+    },
+    {
+     "say": "Officials note state adversaries already intercept encrypted traffic today in hopes of cracking it in the future.",
+     "show": "Officials note state adversaries already intercept encrypted traffic today in hopes of cracking it in the future."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "sources": [
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+     "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+     "site": "CISA"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "site": "The Hacker News",
+    "description": "NSA urges faster post-quantum migration for national security systems after private AI disclosures raised concerns over existing cryptography.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: DPRK laptop farm raid",
+   "points": [
+    "RCMP raids suspected B.C. laptop farm",
+    "Remote IT scheme linked to North Korea",
+    "Canadian firms targeted for illicit revenue"
+   ],
+   "details": [
+    "CBC News revealed Royal Canadian Mounted Police raided a home in Surrey, British Columbia suspected of hosting a North Korean laptop farm.",
+    "Such operations use local proxies to route company laptops so disguised North Korean IT workers appear to work inside North America.",
+    "The scheme allegedly targeted multiple Canadian firms, including Telus, to generate covert foreign currency for Pyongyang."
+   ],
+   "lines": [
+    {
+     "say": "In irregular warfare, C B C News reports the R C M P raided a British Columbia home suspected of hosting a North Korean laptop farm.",
+     "show": "In irregular warfare, CBC News reports the RCMP raided a British Columbia home suspected of hosting a North Korean laptop farm."
+    },
+    {
+     "say": "Investigators say local facilitators help overseas North Korean tech workers pose as domestic remote staff at Canadian firms, including Telus.",
+     "show": "Investigators say local facilitators help overseas North Korean tech workers pose as domestic remote staff at Canadian firms, including Telus."
+    },
+    {
+     "say": "Western intelligence agencies say Pyongyang uses these covert remote-work networks to evade sanctions and fund weapons programs.",
+     "show": "Western intelligence agencies say Pyongyang uses these covert remote-work networks to evade sanctions and fund weapons programs."
+    }
+   ],
+   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "link": {
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "title": "B.C. home suspected of facilitating remote North Korean IT workers | CBC News",
+    "site": "CBC",
+    "description": "For more than a year, CBC's the fifth estate has investigated the presence of North Korean IT workers in Canada, including specific operators who created fraudulent Canadian companies and worked in...",
+    "image": "https://i.cbc.ca/ais/5fd0a8b5-b8c4-4ef8-8269-d4819dea5c44,1795800316913/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+    "icon": "https://www.cbc.ca/a/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: AI cyber & quantum shock",
+   "points": [
+    "AI accelerates both intrusions and cryptanalysis",
+    "Machine-speed agents outpace human defenders",
+    "Harvest-now traffic faces compressed timelines",
+    "Watch disclosure details and ransom bans"
+   ],
+   "details": [
+    "In 48 hours, autonomous LLM agents probed corporate APIs at machine speed while frontier AI math advances triggered urgent post-quantum warnings.",
+    "Agentic harnesses allow small teams or state proxies to launch continuous intrusions across hundreds of proxies simultaneously.",
+    "AI-aided cryptanalysis compresses the assumed window before intercepted state and corporate secrets can be decrypted.",
+    "Key indicators ahead include whether governments declassify the AI math findings and how ransom bans shift attacker behavior."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, we examine how artificial intelligence is compressing both cyber offense and encryption timelines at once.",
+     "show": "For today's deep dive, we examine how artificial intelligence is compressing both cyber offense and encryption timelines at once."
+    },
+    {
+     "say": "Over forty-eight hours, Perplexity documented an autonomous hacking agent firing tens of thousands of probes, while Canada and Britain flagged A I linked intrusions.",
+     "show": "Over 48 hours, Perplexity documented an autonomous hacking agent firing tens of thousands of probes, while Canada and Britain flagged AI-linked intrusions."
+    },
+    {
+     "say": "At the same time, undisclosed A I cryptography breakthroughs prompted an emergency N S A migration order and an unprecedented warning from eight tech giants.",
+     "show": "At the same time, undisclosed AI cryptography breakthroughs prompted an emergency NSA migration order and an unprecedented warning from eight tech giants."
+    },
+    {
+     "say": "Strategically, this creates two asymmetric pressures. First, agentic frameworks lower the skill barrier, letting a single operator run nonstop adaptive attacks.",
+     "show": "Strategically, this creates two asymmetric pressures. First, agentic frameworks lower the skill barrier, letting a single operator run nonstop adaptive attacks."
+    },
+    {
+     "say": "That tempo risks overwhelming human defenders just as state-backed clusters probe Western water and power grids.",
+     "show": "That tempo risks overwhelming human defenders just as state-backed clusters probe Western water and power grids."
+    },
+    {
+     "say": "Second, faster A I math erodes confidence in how long today's encrypted secrets will stay safe from harvest-now, decrypt-later collection.",
+     "show": "Second, faster AI math erodes confidence in how long today's encrypted secrets will stay safe from harvest-now, decrypt-later collection."
+    },
+    {
+     "say": "Going forward, watch whether officials declassify those mathematical findings and how fast defenders deploy counter-agents to match machine-speed threats.",
+     "show": "Going forward, watch whether officials declassify those mathematical findings and how fast defenders deploy counter-agents to match machine-speed threats."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "site": "BBC News",
+    "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is Jensen Huang's Senate Banking Committee hearing over Nvidia's China chip controls.",
+   "show": "Before we go, today's story worth reading in depth is Jensen Huang's Senate Banking Committee hearing over Nvidia's China chip controls."
+  },
+  {
+   "say": "From alleged espionage ties to export-control loopholes and leadership backlash, the testimony could reshape semiconductor policy heading into next year.",
+   "show": "From alleged espionage ties to export-control loopholes and leadership backlash, the testimony could reshape semiconductor policy heading into next year."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 5,
+ "date": "2026-12-03",
+ "lang": "en",
+ "seconds": 642.48,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.637,
+   "show": "Good morning, this is Axoim Radio. It's Thursday, December 3.",
+   "part": 0
+  },
+  {
+   "start": 4.887,
+   "end": 12.438,
+   "show": "In part one: world, business, and tech news, including an urgent AI encryption warning and a record temperature milestone.",
+   "part": 0
+  },
+  {
+   "start": 12.688,
+   "end": 16.514,
+   "show": "In part two: our daily intelligence brief on war and conflict.",
+   "part": 0
+  },
+  {
+   "start": 17.564,
+   "end": 28.765,
+   "show": "Eight major tech firms—including OpenAI, Microsoft, Google, and Apple—are urging organizations to upgrade to post-quantum encryption as soon as possible.",
+   "part": 1
+  },
+  {
+   "start": 29.015,
+   "end": 39.079,
+   "show": "Their warning follows a U.S. NSA advisory that frontier AI models solved math problems affecting cryptographic security.",
+   "part": 1
+  },
+  {
+   "start": 39.329,
+   "end": 46.075,
+   "show": "Officials say there is no immediate threat to everyday web encryption today, though Cloudflare warned the shift is urgent.",
+   "part": 1
+  },
+  {
+   "start": 47.124,
+   "end": 58.039,
+   "show": "Provisional Copernicus data shows November became the first month ever to average more than 2.05°C above pre-industrial levels.",
+   "part": 2
+  },
+  {
+   "start": 58.289,
+   "end": 67.884,
+   "show": "Scientists say the spike beat the previous monthly record by more than 0.25°C, hitting levels not expected until the 2030s.",
+   "part": 2
+  },
+  {
+   "start": 68.134,
+   "end": 76.37,
+   "show": "The World Meteorological Organization says the current El Niño is the strongest since 1950 and will likely last through March.",
+   "part": 2
+  },
+  {
+   "start": 77.42,
+   "end": 85.639,
+   "show": "A third straight day of daytime Russian strikes hit a shopping centre in Kyiv's Obolon district on Thursday morning, killing at least four people.",
+   "part": 3
+  },
+  {
+   "start": 85.889,
+   "end": 93.236,
+   "show": "The attack follows 24 civilian deaths across Ukraine on Wednesday, including strikes near Kyiv's National Opera House.",
+   "part": 3
+  },
+  {
+   "start": 93.486,
+   "end": 102.103,
+   "show": "Germany and the UK have summoned Russian diplomats after earlier strikes damaged the German embassy and the British ambassador's residence.",
+   "part": 3
+  },
+  {
+   "start": 103.153,
+   "end": 112.081,
+   "show": "In business, trainmaker Alstom has won a £1.7 billion contract to build 149 electric trains in Derby.",
+   "part": 4
+  },
+  {
+   "start": 112.331,
+   "end": 122.118,
+   "show": "Officials say it is Britain's largest mainline order by number of trains, adding capacity for 31,000 peak-time passengers on Southeastern.",
+   "part": 4
+  },
+  {
+   "start": 122.368,
+   "end": 129.35,
+   "show": "The deal creates 120 new jobs in Derby and supports more than 10,000 UK supply-chain positions.",
+   "part": 4
+  },
+  {
+   "start": 130.4,
+   "end": 139.013,
+   "show": "Meanwhile, BBC Business reports a surge of young tech entrepreneurs building defence start-ups across Europe and North America.",
+   "part": 5
+  },
+  {
+   "start": 139.263,
+   "end": 147.284,
+   "show": "Founders say Russia's war in Ukraine shifted attitudes that once kept Silicon Valley-style engineers out of military contracting.",
+   "part": 5
+  },
+  {
+   "start": 147.534,
+   "end": 154.191,
+   "show": "Investors are backing dual-use software, sensors, and drone systems aimed at faster battlefield procurement.",
+   "part": 5
+  },
+  {
+   "start": 155.241,
+   "end": 163.35,
+   "show": "Turning to tech, Nvidia CEO Jensen Huang faces the U.S. Senate Banking Committee today over chip smuggling to China.",
+   "part": 6
+  },
+  {
+   "start": 163.6,
+   "end": 172.197,
+   "show": "Ahead of the hearing, lawmaker Gregory Meeks revealed suspected Chinese spy Alice Huang had asked Jensen Huang for a job at Nvidia.",
+   "part": 6
+  },
+  {
+   "start": 172.447,
+   "end": 180.682,
+   "show": "In prepared remarks, Huang denied knowing of any espionage and said he did not clearly see Nvidia's geopolitical role until recently.",
+   "part": 6
+  },
+  {
+   "start": 180.932,
+   "end": 188.405,
+   "show": "Separately, women tech leaders told the BBC his November reinstatement sends a troubling message about accountability.",
+   "part": 6
+  },
+  {
+   "start": 189.455,
+   "end": 197.605,
+   "show": "AI search firm Perplexity says it stopped a two-week intrusion by an autonomous hacking agent built on the open-source Cairn harness.",
+   "part": 7
+  },
+  {
+   "start": 197.855,
+   "end": 205.483,
+   "show": "At its peak, the bot fired 48,000 requests in 13 minutes through hundreds of proxies, and breached two other companies.",
+   "part": 7
+  },
+  {
+   "start": 205.733,
+   "end": 214.313,
+   "show": "In enterprise patching, HPE fixed two 10.0-rated flaws, while JetBrains warned of a critical TeamCity hijack bug.",
+   "part": 7
+  },
+  {
+   "start": 215.363,
+   "end": 224.374,
+   "show": "Now to our country focus, starting in Canada, where officials warn federal websites could go offline as a precaution against AI cyber threats.",
+   "part": 8
+  },
+  {
+   "start": 224.624,
+   "end": 233.479,
+   "show": "Ottawa says hackers using AI-enabled tools breached Global Affairs Canada's export controls permit portal on November 25.",
+   "part": 8
+  },
+  {
+   "start": 233.729,
+   "end": 239.696,
+   "show": "The portal was restored three days later, while government technology teams audit public-facing systems.",
+   "part": 8
+  },
+  {
+   "start": 240.746,
+   "end": 250.44,
+   "show": "In the United States, an Ohio congressional recount has put Democratic candidate Fournier ahead by 312 votes after missing ballots surfaced.",
+   "part": 9
+  },
+  {
+   "start": 250.69,
+   "end": 255.796,
+   "show": "If the margin holds, Democrats could flip another House seat following November's elections.",
+   "part": 9
+  },
+  {
+   "start": 256.046,
+   "end": 263.645,
+   "show": "Elsewhere, powerful storms flooded Los Angeles freeways and killed at least three people across Southern California and Tijuana.",
+   "part": 9
+  },
+  {
+   "start": 264.695,
+   "end": 274.447,
+   "show": "In the UK, RAC figures show average petrol prices fell a record 16p per litre in November to 155.7p.",
+   "part": 10
+  },
+  {
+   "start": 274.697,
+   "end": 283.047,
+   "show": "Meanwhile, ministers unveiled plans to ban hospitals, schools, councils, and power plants from paying ransomware demands to hackers.",
+   "part": 10
+  },
+  {
+   "start": 283.297,
+   "end": 291.441,
+   "show": "That follows a six-day cyber outage at the Department for Work and Pensions, which restored Universal Credit online access on Wednesday.",
+   "part": 10
+  },
+  {
+   "start": 292.491,
+   "end": 303.046,
+   "show": "In China, broadcast regulators are cracking down on mobile microdramas, ordering platforms to purge formulaic 'bossy CEO' and time-travel series.",
+   "part": 11
+  },
+  {
+   "start": 303.296,
+   "end": 308.89,
+   "show": "The booming vertical-video sector reaches more than 850 million viewers across China.",
+   "part": 11
+  },
+  {
+   "start": 309.14,
+   "end": 318.47,
+   "show": "Diplomatically, President Xi Jinping and North Korean leader Kim Jong Un agreed in Beijing to deepen economic and infrastructure cooperation.",
+   "part": 11
+  },
+  {
+   "start": 319.52,
+   "end": 328.126,
+   "show": "Across the regions, starting in Europe: Norway's ruling Labour Party has ousted Nobel Peace Prize Committee chair Jørgen Watne Frydnes.",
+   "part": 12
+  },
+  {
+   "start": 328.376,
+   "end": 335.126,
+   "show": "He is the first chair dropped in the prize's 125-year history, days before the December 10 ceremony.",
+   "part": 12
+  },
+  {
+   "start": 336.176,
+   "end": 344.437,
+   "show": "In the Middle East and North Africa, Iran is turning to the regional ECO trade bloc to counter the U.S. economic blockade.",
+   "part": 13
+  },
+  {
+   "start": 344.687,
+   "end": 353.159,
+   "show": "In the Levant, a five-year-old boy drowned in Gaza as winter storms flooded tents sheltering over 20,000 displaced families.",
+   "part": 13
+  },
+  {
+   "start": 354.209,
+   "end": 362.688,
+   "show": "In Sub-Saharan Africa, more than 100 migrants are dead or missing after a wooden boat from Senegal capsized off Mauritania.",
+   "part": 14
+  },
+  {
+   "start": 362.938,
+   "end": 370.802,
+   "show": "The vessel carried roughly 314 people toward Spain's Canary Islands, where arrivals hit a monthly record in November.",
+   "part": 14
+  },
+  {
+   "start": 371.852,
+   "end": 382.234,
+   "show": "In South Asia, Nepal formally declared 3,915 people missing from August's glacial floods dead, lifting its toll above 5,300.",
+   "part": 15
+  },
+  {
+   "start": 382.484,
+   "end": 392.189,
+   "show": "In India, lawmakers advanced a plan to expand parliament's lower house to 850 seats, sparking opposition warnings over redrawn districts.",
+   "part": 15
+  },
+  {
+   "start": 392.439,
+   "end": 399.043,
+   "show": "And in Pakistan, a new report highlights the lack of basic labor protections for millions of farm workers.",
+   "part": 15
+  },
+  {
+   "start": 400.093,
+   "end": 407.753,
+   "show": "In Latin America and the Caribbean, Cubans have been wading into the sea near Mariel to scavenge goods from a sunken cargo ship.",
+   "part": 16
+  },
+  {
+   "start": 408.003,
+   "end": 417.098,
+   "show": "Amid severe shortages, residents collected food, tires, and clothing washing ashore from the vessel Halima, while military trucks removed appliances.",
+   "part": 16
+  },
+  {
+   "start": 418.148,
+   "end": 427.518,
+   "show": "Now to part two: war and conflict. Russian daytime strikes on Ukrainian cities continued Thursday with a fatal hit on Kyiv's Obolon district.",
+   "part": 17
+  },
+  {
+   "start": 427.768,
+   "end": 437.049,
+   "show": "Ukrainian authorities say earlier attacks hit a Kharkiv bus station, a key bridge, and power infrastructure, cutting electricity across six regions.",
+   "part": 17
+  },
+  {
+   "start": 437.299,
+   "end": 447.419,
+   "show": "Meanwhile, Russia's defense ministry claimed its air defenses shot down 918 Ukrainian drones overnight, a figure that remains unverified.",
+   "part": 17
+  },
+  {
+   "start": 448.469,
+   "end": 455.666,
+   "show": "In the Strait of Hormuz, Iranian state media reported an oil tanker caught fire after hitting a sea mine on Wednesday.",
+   "part": 18
+  },
+  {
+   "start": 455.916,
+   "end": 462.748,
+   "show": "According to Reuters, Tehran claimed the ship had been attempting to cross the strategic waterway without Iranian permission.",
+   "part": 18
+  },
+  {
+   "start": 462.998,
+   "end": 469.121,
+   "show": "Independent confirmation of the vessel's identity and the extent of the damage has not yet been verified.",
+   "part": 18
+  },
+  {
+   "start": 470.171,
+   "end": 480.0,
+   "show": "In cyber operations, researchers say Iran-linked hackers have escalated a coordinated campaign against U.S. and UK water and energy systems.",
+   "part": 19
+  },
+  {
+   "start": 480.25,
+   "end": 488.846,
+   "show": "The Hacker News reports the group shifted from website defacements to probing exposed industrial control gear across multiple equipment vendors.",
+   "part": 19
+  },
+  {
+   "start": 489.096,
+   "end": 496.951,
+   "show": "Separately, U.S. cyber agency CISA published new guidance this week for defending critical defense infrastructure.",
+   "part": 19
+  },
+  {
+   "start": 498.001,
+   "end": 505.925,
+   "show": "On the digital defense front, CISA has warned organizations to prepare for malicious autonomous AI hacking frameworks.",
+   "part": 20
+  },
+  {
+   "start": 506.175,
+   "end": 516.334,
+   "show": "Meanwhile, the NSA ordered immediate post-quantum migration for national security networks after AI discoveries challenged existing cryptographic math.",
+   "part": 20
+  },
+  {
+   "start": 516.584,
+   "end": 523.271,
+   "show": "Officials note state adversaries already intercept encrypted traffic today in hopes of cracking it in the future.",
+   "part": 20
+  },
+  {
+   "start": 524.321,
+   "end": 533.994,
+   "show": "In irregular warfare, CBC News reports the RCMP raided a British Columbia home suspected of hosting a North Korean laptop farm.",
+   "part": 21
+  },
+  {
+   "start": 534.244,
+   "end": 544.002,
+   "show": "Investigators say local facilitators help overseas North Korean tech workers pose as domestic remote staff at Canadian firms, including Telus.",
+   "part": 21
+  },
+  {
+   "start": 544.252,
+   "end": 552.791,
+   "show": "Western intelligence agencies say Pyongyang uses these covert remote-work networks to evade sanctions and fund weapons programs.",
+   "part": 21
+  },
+  {
+   "start": 553.841,
+   "end": 562.117,
+   "show": "For today's deep dive, we examine how artificial intelligence is compressing both cyber offense and encryption timelines at once.",
+   "part": 22
+  },
+  {
+   "start": 562.367,
+   "end": 572.842,
+   "show": "Over 48 hours, Perplexity documented an autonomous hacking agent firing tens of thousands of probes, while Canada and Britain flagged AI-linked intrusions.",
+   "part": 22
+  },
+  {
+   "start": 573.092,
+   "end": 583.343,
+   "show": "At the same time, undisclosed AI cryptography breakthroughs prompted an emergency NSA migration order and an unprecedented warning from eight tech giants.",
+   "part": 22
+  },
+  {
+   "start": 583.593,
+   "end": 594.188,
+   "show": "Strategically, this creates two asymmetric pressures. First, agentic frameworks lower the skill barrier, letting a single operator run nonstop adaptive attacks.",
+   "part": 22
+  },
+  {
+   "start": 594.438,
+   "end": 601.541,
+   "show": "That tempo risks overwhelming human defenders just as state-backed clusters probe Western water and power grids.",
+   "part": 22
+  },
+  {
+   "start": 601.791,
+   "end": 610.843,
+   "show": "Second, faster AI math erodes confidence in how long today's encrypted secrets will stay safe from harvest-now, decrypt-later collection.",
+   "part": 22
+  },
+  {
+   "start": 611.093,
+   "end": 620.64,
+   "show": "Going forward, watch whether officials declassify those mathematical findings and how fast defenders deploy counter-agents to match machine-speed threats.",
+   "part": 22
+  },
+  {
+   "start": 621.69,
+   "end": 630.131,
+   "show": "Before we go, today's story worth reading in depth is Jensen Huang's Senate Banking Committee hearing over Nvidia's China chip controls.",
+   "part": 23
+  },
+  {
+   "start": 630.381,
+   "end": 639.86,
+   "show": "From alleged espionage ties to export-control loopholes and leadership backlash, the testimony could reshape semiconductor policy heading into next year.",
+   "part": 23
+  },
+  {
+   "start": 640.11,
+   "end": 642.478,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 23
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 17.564
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 17.564,
+   "end": 47.124
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 47.124,
+   "end": 77.42
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 77.42,
+   "end": 103.153
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 103.153,
+   "end": 130.4
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 130.4,
+   "end": 155.241
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 155.241,
+   "end": 189.455
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 189.455,
+   "end": 215.363
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 215.363,
+   "end": 240.746
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 240.746,
+   "end": 264.695
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 264.695,
+   "end": 292.491
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 292.491,
+   "end": 319.52
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 319.52,
+   "end": 336.176
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 336.176,
+   "end": 354.209
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 354.209,
+   "end": 371.852
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 371.852,
+   "end": 400.093
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 400.093,
+   "end": 418.148
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 418.148,
+   "end": 448.469
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 448.469,
+   "end": 470.171
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 470.171,
+   "end": 498.001
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 498.001,
+   "end": 524.321
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 524.321,
+   "end": 553.841
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 553.841,
+   "end": 621.69
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 621.69,
+   "end": 642.478
+  }
+ ],
+ "made_at": "2026-12-03T11:10:10"
+}

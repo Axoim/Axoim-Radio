@@ -1,0 +1,134 @@
+name: Daily Brief (Axoim Radio)
+
+on:
+  # Triggered daily via external cron (workflow_dispatch) for reliable 6:00 AM America/Toronto runs.
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Regenerate even if today already has a voiced episode'
+        type: boolean
+        default: false
+      model:
+        description: 'Gemini model ID'
+        type: string
+        default: 'gemini-4-hydrogen'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+
+jobs:
+  broadcast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Determine episode date (America/Toronto)
+        id: ep
+        run: |
+          DATE=$(TZ="America/Toronto" date +%Y-%m-%d)
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "Episode date: $DATE"
+          EP="episodes/${DATE}-en.json"
+          if [ "${{ inputs.force }}" != "true" ] && [ -f "$EP" ] && grep -q '"lines_timed"' "$EP"; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "$EP is already voiced; skipping backup run."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python 3.13
+        if: steps.ep.outputs.skip != 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+          cache-dependency-path: |
+            tools/requirements-tts.txt
+            tools/requirements-gen.txt
+
+      - name: Install Python dependencies
+        if: steps.ep.outputs.skip != 'true'
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r tools/requirements-tts.txt -r tools/requirements-gen.txt
+
+      - name: Cache Kokoro TTS models
+        id: kokoro-cache
+        if: steps.ep.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: .tts/models
+          key: kokoro-onnx-v1.0
+
+      - name: Download Kokoro TTS models
+        if: steps.ep.outputs.skip != 'true' && steps.kokoro-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p .tts/models
+          curl -fsSL -o .tts/models/kokoro-v1.0.onnx \
+            https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -fsSL -o .tts/models/voices-v1.0.bin \
+            https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Generate episode script with Gemini API
+        if: steps.ep.outputs.skip != 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-4-hydrogen' }}
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.force }}" = "true" ]; then EXTRA="--force"; fi
+          python tools/generate_episode.py --date "${{ steps.ep.outputs.date }}" $EXTRA
+
+      - name: Voice episode with Kokoro and update episodes.json
+        if: steps.ep.outputs.skip != 'true'
+        run: |
+          EP="episodes/${{ steps.ep.outputs.date }}-en.json"
+          python tools/make_episode.py "$EP"
+
+      - name: Restore recent audio from gh-pages
+        if: steps.ep.outputs.skip != 'true'
+        run: |
+          mkdir -p audio
+          if git fetch origin gh-pages --depth=1 2>/dev/null; then
+            for f in $(git ls-tree -r --name-only origin/gh-pages -- audio/ 2>/dev/null || true); do
+              if [ ! -e "$f" ]; then
+                git show "origin/gh-pages:$f" > "$f"
+              fi
+            done
+          fi
+          ls -lh audio/
+
+      - name: Commit episode script to main
+        if: steps.ep.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "episodes/${{ steps.ep.outputs.date }}-en.json" episodes.json
+          if ! git diff --cached --quiet; then
+            TITLE=$(python -c "import json; print(json.load(open('episodes/${{ steps.ep.outputs.date }}-en.json'))['title'])")
+            git commit -m "${{ steps.ep.outputs.date }}: ${TITLE}"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "No script changes to commit."
+          fi
+
+      - name: Publish gh-pages (with audio & share cards)
+        if: steps.ep.outputs.skip != 'true'
+        env:
+          SHARE_PYTHON: python
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          export SHARE_FONT=$(find /usr/share/fonts -name 'DejaVuSans-Bold.ttf' -o -name 'LiberationSans-Bold.ttf' | head -n 1)
+          echo "Using SHARE_FONT=$SHARE_FONT"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          bash tools/publish.sh

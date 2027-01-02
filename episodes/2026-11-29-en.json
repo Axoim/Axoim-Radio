@@ -1,0 +1,1723 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Pakistan Deploys Troops to Saudi Arabia; Hormuz Tankers Hit Mines",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It is Sunday, November twenty-ninth.",
+   "show": "Good morning, this is Axoim Radio. It's Sunday, November 29."
+  },
+  {
+   "say": "In part one today, world headlines, markets, business and tech. Then in part two, our daily brief on war and conflict.",
+   "show": "In part one today: world headlines, markets, business, and tech. Then in part two: our daily brief on war and conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Pakistan sends troops to Saudi Arabia",
+   "points": [
+    "Troop deployment to bolster Saudi defences",
+    "Follows August trilateral defence pact",
+    "Troop count and duration undisclosed"
+   ],
+   "details": [
+    "Pakistan's military announced Sunday it is deploying troops to protect Saudi territory against Houthi missile and drone attacks.",
+    "The move follows Friday talks in Islamabad under the August 2026 Joint Mecca Defense Agreement with Turkey and Saudi Arabia.",
+    "Defence Minister Khawaja Asif attended a Saturday send-off ceremony, though officials did not disclose troop numbers or deployment length."
+   ],
+   "lines": [
+    {
+     "say": "Pakistan announced Sunday it is sending troops to Saudi Arabia to help defend the kingdom against Houthi missile and drone attacks.",
+     "show": "Pakistan announced Sunday it is sending troops to Saudi Arabia to help defend the kingdom against Houthi missile and drone attacks."
+    },
+    {
+     "say": "Officials did not disclose troop numbers, though the deployment follows talks under August's mutual defence pact with Saudi Arabia and Turkey.",
+     "show": "Officials did not disclose troop numbers, though the deployment follows talks under August's mutual defence pact with Saudi Arabia and Turkey."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZRfdQRcPcHhUw-8wsDK4ycRlqOK3JuAeBqxfiVvkoJAs7m8SaRf21YFJ-EyhjLWky3u_j-0qINWuuOX1gVSddtldqUirpQYhOdsZ0N8y7TT-R2j6px-Fiz38d_bdIgyEithHLL_PoqRgMZzIygsML0_0AILvZXdsYGzAL9DtLSAMlwv3cRWNzGV3MYiFlJFP4h8EkEy1L-gwUZ15LW__NgS3sYX7rZw==",
+     "title": "Pakistan to send troops to Saudi Arabia under mutual defence pact",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "site": "NPR",
+    "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x2702+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Israel unity talks hit deadlock",
+   "points": [
+    "Eisenkot and Netanyahu meet two hours",
+    "Rotating premiership offer rebuffed",
+    "December sixth mandate deadline looms"
+   ],
+   "details": [
+    "Prime Minister-designate Gadi Eisenkot and caretaker Premier Benjamin Netanyahu met Sunday in Tel Aviv for their first talks since October's inconclusive election.",
+    "Sources briefed on the talks said Eisenkot rejected Netanyahu's rotating unity proposal over deep policy gaps, including an October seventh state inquiry.",
+    "With Netanyahu's bloc at fifty-three seats and Eisenkot's at forty-eight, Eisenkot's coalition mandate expires December sixth without extension."
+   ],
+   "lines": [
+    {
+     "say": "In Israel, prime minister designate Gadi Eisenkot and caretaker leader Benjamin Netanyahu held two hours of unity government talks on Sunday.",
+     "show": "In Israel, Prime Minister-designate Gadi Eisenkot and caretaker leader Benjamin Netanyahu held two hours of unity government talks on Sunday."
+    },
+    {
+     "say": "Both sides cited substantial differences, with sources saying Eisenkot rebuffed a rotating premiership offer ahead of a December sixth mandate deadline.",
+     "show": "Both sides cited substantial differences, with sources saying Eisenkot rebuffed a rotating premiership offer ahead of a December 6 mandate deadline."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+     "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+    "site": "BBC News",
+    "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Spaniards vote in tight snap election",
+   "points": [
+    "Over thirty-eight million eligible voters",
+    "Conservatives and far-right Vox eye majority",
+    "Housing and corruption top voter concerns"
+   ],
+   "details": [
+    "More than thirty-eight point six million Spaniards began voting Sunday for all three hundred fifty seats in the Congress of Deputies.",
+    "Pre-election polls placed the conservative People's Party near thirty-two percent and Vox near seventeen percent, just ahead of Prime Minister Pedro Sanchez's Socialists.",
+    "Housing affordability, immigration, and corruption allegations around Sanchez's circle dominated the campaign after parliament rejected his housing package."
+   ],
+   "lines": [
+    {
+     "say": "More than thirty-eight million Spaniards are voting Sunday in a snap general election called by Socialist Prime Minister Pedro Sanchez.",
+     "show": "More than 38 million Spaniards are voting Sunday in a snap general election called by Socialist Prime Minister Pedro Sánchez."
+    },
+    {
+     "say": "Polls show the conservative People's Party and far right Vox could win enough seats to form a coalition after a campaign dominated by housing costs.",
+     "show": "Polls show the conservative People's Party and far-right Vox could win enough seats to form a coalition after a campaign dominated by housing costs."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "site": "NPR"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtjdw_wFutfUS_O5SpwlZDaDRIuseqgAzeGGUwqc1szuI0OejpLRq8o8bUM5BzXIoMIcLwXILH-206b1Cp-hFGjw23QR44Tozq31RwQ85tdfskohNapwzUKIwAuxT-J3ckLpsNXMDnHoLlAeeL8fzKsiL8tmEtK7jV_PzjXVBbdO0JjOBLZs_IaOtEqvPKcCqc9UwGhXU=",
+     "title": "Spain votes in tight election that could see far right join government",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+    "title": "Polls open in Spanish general election",
+    "site": "BBC News",
+    "description": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Friday rally, oil and gold rise",
+   "points": [
+    "Wall Street posts five point six percent week",
+    "Europe and Asia gain on Friday",
+    "Brent near ninety-six, gold rebounds"
+   ],
+   "details": [
+    "In Friday's shortened session, the S and P five hundred rose one point six percent to seven thousand two hundred ninety-seven, while the Dow and Nasdaq also jumped.",
+    "Europe's Stoxx six hundred gained one point one percent, Japan's Nikkei climbed two point one percent, and Chinese shares jumped over three percent on state support pledges.",
+    "Brent crude settled near ninety-six dollars, WTI stood at eighty-three dollars sixty-eight cents, spot gold hit three thousand six hundred fifty-three dollars, and U S ten-year yields reached four point nine three percent."
+   ],
+   "lines": [
+    {
+     "say": "Global markets enter the new week after a strong Friday close, with the S and P five hundred up one point six percent for its best week since April.",
+     "show": "Global markets enter the new week after a strong Friday close, with the S&P 500 up 1.6% for its best week since April."
+    },
+    {
+     "say": "Friday closes also saw the FTSE one hundred up zero point eight four percent, the Nikkei up two point one percent, and Chinese shares jumping over three percent.",
+     "show": "Friday closes also saw the FTSE 100 up 0.84%, the Nikkei up 2.1%, and Chinese shares jumping over 3%."
+    },
+    {
+     "say": "In currencies Friday, the U S dollar traded near one point four two Canadian dollars, one hundred fifty-nine point five yen, and six point seven one yuan, with the pound near one point three one dollars.",
+     "show": "In currencies Friday, the U.S. dollar traded near 1.42 Canadian dollars, 159.5 yen, and 6.71 yuan, with the pound near $1.31."
+    },
+    {
+     "say": "Brent crude held near ninety-six dollars, spot gold rebounded to three thousand six hundred fifty-three dollars, and the U S ten-year yield hit four point nine three percent.",
+     "show": "Brent crude held near $96, spot gold rebounded to $3,653, and the U.S. 10-year yield hit 4.93%."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNGwSDk7fAtOu1dnEhvMavg3FtLV7F6EjPRfjxbD5I1CTvYrrxUg-PC-DDY2IPajABhnKTlarj6hduBL1ZVPCOmiQV_qcSUC4AYU7E4PqrPMOVTVIMmgxO93WJK3JqpY3I88KBDl__UdLYFE3iRUPODl-YIbkGW6LOAKKtODwREDYq8tMoz64NJw4VnsJdD_0FPt8Yg-BHVTDig8rxydsdEbCmOIa5Zhei78wkov8=",
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNGwSDk7fAtOu1dnEhvMavg3FtLV7F6EjPRfjxbD5I1CTvYrrxUg-PC-DDY2IPajABhnKTlarj6hduBL1ZVPCOmiQV_qcSUC4AYU7E4PqrPMOVTVIMmgxO93WJK3JqpY3I88KBDl__UdLYFE3iRUPODl-YIbkGW6LOAKKtODwREDYq8tMoz64NJw4VnsJdD_0FPt8Yg-BHVTDig8rxydsdEbCmOIa5Zhei78wkov8=",
+    "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
+    "site": "Kitco News",
+    "description": "(Kitco NewsWire) - Spot gold and&nbsp;silver prices were sharply higher in late U.S. trading Friday, extending their recovery from recent lows as a technology-led equity rally, improved investor risk…",
+    "image": "https://images.kitco.com/img/extract_0_0_1024_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+    "icon": "https://www.kitco.com/favicons/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "OPEC+ meets as fuel costs sink Norse",
+   "points": [
+    "OPEC plus holds online quota talks Sunday",
+    "Alliance weighs steady Q1 output targets",
+    "Jet fuel spike forces Norse bankruptcy"
+   ],
+   "details": [
+    "OPEC plus ministers meet online Sunday to set twenty twenty-seven quotas, with Reuters citing sources saying the group favors keeping targets flat through the first quarter.",
+    "War damage and Houthi attacks on Saudi facilities have sidelined nearly ten million barrels per day of group capacity since February.",
+    "Meanwhile, Norwegian carrier Norse Atlantic filed for bankruptcy Friday and cancelled all flights, blaming a seventy-one percent surge in jet fuel costs."
+   ],
+   "lines": [
+    {
+     "say": "OPEC plus oil ministers meet online Sunday to review twenty twenty-seven production quotas, with Reuters reporting a preliminary deal to hold targets steady through the first quarter.",
+     "show": "OPEC+ oil ministers meet online Sunday to review 2027 production quotas, with Reuters reporting a preliminary deal to hold targets steady through Q1."
+    },
+    {
+     "say": "Energy disruption also hit aviation Friday, as Norwegian long-haul carrier Norse Atlantic filed for bankruptcy after a seventy-one percent yearly jump in jet fuel costs.",
+     "show": "Energy disruption also hit aviation Friday, as Norwegian long-haul carrier Norse Atlantic filed for bankruptcy after a 71% yearly jump in jet fuel costs."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEugapEr47OQzcZviyyZ0IITOi_u-JHYOJ0hC2R8nvGkc-_nwbSLLBzMF5T-TeU97mltHX2BenPqCUc2L7a5f5jrrblpgkd_gIuRZFoN0rFsLKXO_g0bOGKsfH38Pa",
+     "title": "OPEC+ meets amid Iran war, production disputes and Hormuz disruption",
+     "site": "Iran International"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
+    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+    "site": "Al Jazeera",
+    "description": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T084023Z_1981778991_RC2KVS9E178Z_RTRMADP_3_NORSE-ATLANTIC-LIQUIDITY-1795868147_9dd6c1-1795868228.jpg?resize=1200%2C630&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "IEA warns winter could lift energy costs",
+   "points": [
+    "Birol links prices to Hormuz closure",
+    "U K household bills jump twenty-six percent",
+    "Energy cyberattacks surge four hundred percent"
+   ],
+   "details": [
+    "International Energy Agency chief Fatih Birol told the BBC Sunday a harsh European winter could push prices higher unless the Strait of Hormuz reopens reliably.",
+    "In Britain, regulator Ofgem announced typical household energy bills will jump twenty-six percent from January first to two thousand one hundred sixty-six pounds annually.",
+    "Birol added the global energy system cannot simply return to pre-war conditions, noting a four hundred percent surge in energy-sector cyberattacks."
+   ],
+   "lines": [
+    {
+     "say": "International Energy Agency chief Fatih Birol warned Sunday that a harsh European winter could drive energy prices even higher while the Strait of Hormuz remains disrupted.",
+     "show": "International Energy Agency chief Fatih Birol warned Sunday that a harsh European winter could drive energy prices even higher while the Strait of Hormuz remains disrupted."
+    },
+    {
+     "say": "His warning comes as British regulator Ofgem announced typical household energy bills will jump twenty-six percent on January first to two thousand one hundred sixty-six pounds.",
+     "show": "His warning comes as British regulator Ofgem announced typical household energy bills will jump 26% on January 1 to £2,166."
+    },
+    {
+     "say": "Birol also noted a four hundred percent rise in cyberattacks targeting energy infrastructure and said markets cannot return to their pre-war baseline.",
+     "show": "Birol also noted a 400% rise in cyberattacks targeting energy infrastructure and said markets cannot return to their pre-war baseline."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "site": "BBC News",
+    "description": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "OpenAI counter-sues Apple over devices",
+   "points": [
+    "San Jose federal filing escalates battle",
+    "Alleges theft of A I hardware secrets",
+    "Claims Apple pressured shared suppliers"
+   ],
+   "details": [
+    "OpenAI filed counterclaims against Apple on Friday in San Jose federal court, turning Apple's earlier lawsuit into a two-way legal fight.",
+    "OpenAI alleges Apple misappropriated trade secrets tied to upcoming consumer A I hardware via a former employee.",
+    "The filing also accuses Apple of pressuring shared suppliers not to partner with OpenAI and using employment contracts to trap staff."
+   ],
+   "lines": [
+    {
+     "say": "OpenAI has counter-sued Apple in federal court in California, escalating a legal clash over upcoming artificial intelligence consumer devices.",
+     "show": "OpenAI has counter-sued Apple in federal court in California, escalating a legal clash over upcoming AI consumer devices."
+    },
+    {
+     "say": "In Friday's filing, OpenAI accused Apple of misappropriating hardware trade secrets through a former employee and pressuring shared suppliers.",
+     "show": "In Friday's filing, OpenAI accused Apple of misappropriating hardware trade secrets through a former employee and pressuring shared suppliers."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "site": "BBC News",
+    "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Google halts Belgian AI data centre",
+   "points": [
+    "Wallonia halts Farciennes site over permits",
+    "River Sambre water-cooling request rejected",
+    "Three hundred workers affected by stop order"
+   ],
+   "details": [
+    "Google confirmed it paused construction of an artificial intelligence data centre in Farciennes, Belgium after regional authorities intervened.",
+    "Wallonia officials had approved air cooling but rejected Google's revised plan to draw water from the River Sambre, calling unpermitted work a major offence.",
+    "Around three hundred workers were affected while Google appeals the stop-work order ahead of an expected court ruling early next year."
+   ],
+   "lines": [
+    {
+     "say": "Google has halted construction on a planned artificial intelligence data centre in southern Belgium after regional authorities said work proceeded without required permits.",
+     "show": "Google has halted construction on a planned AI data centre in southern Belgium after regional authorities said work proceeded without required permits."
+    },
+    {
+     "say": "Wallonia officials rejected Google's revised plan to draw cooling water from the River Sambre, affecting about three hundred workers while Google appeals.",
+     "show": "Wallonia officials rejected Google's revised plan to draw cooling water from the River Sambre, affecting about 300 workers while Google appeals."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7YSW3_0oq5T7DlrA2Elv8ZZDlgKqKhdaEP64Llo9j8TlwM6vQUx69hKYxUyg9gPi9HorpPoZ8xpSjrVe9c75z7cL_ulyhx1UKt5jAXLIih7rXGFuIGOprbxa9McjBQYf9d1b4WJbQeig_u5d_Y8bRkMu0M6P37oUjVbXgXZBZjzJmU6gLf6WqpD3GoniZV5-RIGfVxGEmwNwAr3-96h9Z",
+     "title": "Reinstated Nvidia CEO Jensen Huang faces US Congress scrutiny over chip leaks",
+     "site": "AFP"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+    "title": "Google halts 'illegal construction' of Belgian AI data centre",
+    "site": "BBC News",
+    "description": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Smith slate sweeps UCP board",
+   "points": [
+    "Unity slate wins all eight board seats",
+    "Premier clarifies abortion review stance",
+    "Montreal rally protests oath to the King"
+   ],
+   "details": [
+    "At a record eight-thousand-member Calgary convention Saturday, candidates backed by Alberta Premier Danielle Smith swept all eight open provincial board seats, sidelining separatist factions.",
+    "Smith also clarified her government is not reviewing general abortion access, saying officials are only examining concerns over third-trimester procedures.",
+    "Meanwhile in Montreal, hundreds rallied Saturday against the mandatory Oath to the King after the Supreme Court largely upheld Quebec's Bill twenty-one."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, candidates backed by Alberta Premier Danielle Smith swept all eight open U C P board seats Saturday, sidelining separatist factions weeks after the unity referendum.",
+     "show": "In Canada, candidates backed by Alberta Premier Danielle Smith swept all eight open UCP board seats Saturday, sidelining separatist factions weeks after the unity referendum."
+    },
+    {
+     "say": "Smith also clarified Alberta is not reviewing general abortion access, while hundreds rallied in Montreal against the Oath to the King following Friday's Bill twenty-one ruling.",
+     "show": "Smith also clarified Alberta is not reviewing general abortion access, while hundreds rallied in Montreal against the Oath to the King following Friday's Bill 21 ruling."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcCD_nt_tTTYf4iNpr4kf-7aALQ1wEc4JMfyytTbTCkQ6zgHEDfoRp4dOyc2ydCAaNA5sPM7jXGSwwqJhjdvB_MDZ4SrxFRtnpGN2m9C-Lneo4zr8=",
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcCD_nt_tTTYf4iNpr4kf-7aALQ1wEc4JMfyytTbTCkQ6zgHEDfoRp4dOyc2ydCAaNA5sPM7jXGSwwqJhjdvB_MDZ4SrxFRtnpGN2m9C-Lneo4zr8=",
+    "title": "Canada - CBC News",
+    "site": "CBC",
+    "description": "The latest news from across Canada.",
+    "image": "https://i.cbc.ca/ais/1.470050,1779228420409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+    "icon": "https://www.cbc.ca/a/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: 100th Macy's parade after delay",
+   "points": [
+    "Manhattan parade runs after storm delay",
+    "Trump backs S I label at the S E C",
+    "White House probes Air Force cloud breach"
+   ],
+   "details": [
+    "Macy's one hundredth Thanksgiving Day Parade marched down Manhattan on Saturday after severe storms caused the first postponement in the event's century-long history.",
+    "President Donald Trump said Saturday that Securities and Exchange Commission Chair Paul Atkins will mandate using Super Intelligence instead of A I.",
+    "Meanwhile, White House security councils are investigating an early-twenty-twenty-six intrusion into the U S Air Force's Cloud One system, described as non-mission-critical."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, the one hundredth Macy's Thanksgiving Day Parade marched through Manhattan on Saturday after severe storms forced its first postponement in a century.",
+     "show": "In the United States, the 100th Macy's Thanksgiving Day Parade marched through Manhattan on Saturday after severe storms forced its first postponement in a century."
+    },
+    {
+     "say": "Elsewhere, President Donald Trump said regulators will mandate the term Super Intelligence over A I, while the White House probes an earlier Air Force cloud breach.",
+     "show": "Elsewhere, President Donald Trump said regulators will mandate the term Super Intelligence over AI, while the White House probes an earlier Air Force cloud breach."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+     "title": "Hackers breach US Air Force's flagship Cloud One computing platform",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year, days after postponement",
+    "site": "BBC News",
+    "description": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: First H1 birth rise in 11 years",
+   "points": [
+    "Births to nationals rise by one thousand three hundred",
+    "L D P eyes raising elderly age threshold",
+    "Tokyo core inflation hits two point nine percent"
+   ],
+   "details": [
+    "Preliminary Health Ministry figures showed babies born to Japanese nationals in the first half of twenty twenty-six rose by one thousand three hundred seventy-nine to three hundred twenty thousand four hundred fifty-eight.",
+    "As Japan's governing party considers redefining elderly status above sixty-five, regional governors urged Prime Minister Sanae Takaichi to close tax-revenue gaps with Tokyo.",
+    "Meanwhile, Tokyo's core inflation reached a sixteen-month high of two point nine percent in November, strengthening expectations for a Bank of Japan rate hike on December eighteenth."
+   ],
+   "lines": [
+    {
+     "say": "In Japan, preliminary data showed births to Japanese nationals in the first half of twenty twenty-six rose for the first time in eleven years, reaching over three hundred twenty thousand.",
+     "show": "In Japan, preliminary data showed births to Japanese nationals in H1 2026 rose for the first time in 11 years, reaching over 320,400."
+    },
+    {
+     "say": "Meanwhile, Tokyo core inflation hit two point nine percent in November, fueling market bets on a Bank of Japan interest rate hike in December.",
+     "show": "Meanwhile, Tokyo core inflation hit 2.9% in November, fueling market bets on a Bank of Japan interest rate hike in December."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2W_bJkuEQVDcTFjZCeVRsjpnty4tnRpi203dc1dtFd-ssUinLLMKnWt1i6t1iW-vZd9GlDbDeJYsxlyA1-M5CkNGwfsVS7PpQ7di5ie_LlSY6wrFB88RzS-LuUEjQMMpDuN78xRPOChp1PZdyC-ORtpCiBlkTTVsfAonZLCwFGbIJGA==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3wJdW11UyFpKKurWo74L-EzB0p1aTaTQHGigE2RdZSTD1GjQR9mpjiV3k83AgvQXK3z7b5ywGUexZ2bDmnA3QSuAtBe6TEAaIfKb8gFIUMz91rYfwJ8gGtEQGZWnWqv1PHM9gaU1PVwSEb-xQehGe0Ith8RqNR-g_-Js24FaFLmly",
+     "title": "Fed and BOJ diverge as Tokyo inflation hits 2.9%",
+     "site": "Japan Times"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2W_bJkuEQVDcTFjZCeVRsjpnty4tnRpi203dc1dtFd-ssUinLLMKnWt1i6t1iW-vZd9GlDbDeJYsxlyA1-M5CkNGwfsVS7PpQ7di5ie_LlSY6wrFB88RzS-LuUEjQMMpDuN78xRPOChp1PZdyC-ORtpCiBlkTTVsfAonZLCwFGbIJGA==",
+    "title": "Number of births in Japan rises for the first time in 11 years",
+    "site": "The Japan Times",
+    "description": "The rise may have reflected an increase in the number of marriages in 2024 after years of decline during the COVID-19 pandemic.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576447.jpg?v=3.1",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Cyberattack hits benefits portals",
+   "points": [
+    "D W P takes online services offline",
+    "Regular benefit payments unaffected",
+    "Labour lobbies ahead of Burnham plan"
+   ],
+   "details": [
+    "The Department for Work and Pensions took online pension, Universal Credit, and disability portals offline after detecting an attempted intrusion Thursday night.",
+    "Officials said benefit payments continue normally and no data theft has been found while Britain's National Cyber Security Centre investigates.",
+    "Politically, Labour lawmakers are lobbying ahead of Prime Minister Andy Burnham's ten-year national plan due in two weeks following the U K-E U reset summit."
+   ],
+   "lines": [
+    {
+     "say": "In the United Kingdom, online state pension and Universal Credit portals remain offline after the government confirmed a serious cyber incident late Thursday.",
+     "show": "In the United Kingdom, online state pension and Universal Credit portals remain offline after the government confirmed a serious cyber incident late Thursday."
+    },
+    {
+     "say": "Officials say regular benefit payments continue unaffected and no data theft has been found, as Labour lawmakers lobby ahead of Prime Minister Andy Burnham's ten-year plan.",
+     "show": "Officials say regular benefit payments continue unaffected and no data theft has been found, as Labour lawmakers lobby ahead of Prime Minister Andy Burnham's 10-year plan."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+     "title": "Temporary disruption to some DWP online services",
+     "site": "GOV.UK"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC56zMfcDUzB1ttpzfK6hUoS5z51-iGFtn0h0Hs8H4z3ysxb3Qhvm7_4dOvFHJCQTH7jqJKwHy6vgdGGQf3EQ47jC4ch0C28crNjEQ3ECZl79JLgW1a0jH_jfD06NHv0ArttvgfYTYUzzasqe1d6AXZ4y105oBJrBopIyFCSDKPMCNznIq1JJ-KP1xLlPI7DVALc2dH2mK7kpzdLG8cMT28FZ7SQYN7Eo=",
+     "title": "Labour MPs lobby ahead of Andy Burnham's 10-year plan",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+    "title": "DWP pensions and benefits services still down after 'cyber incident'",
+    "site": "BBC News",
+    "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: Market pledge & Taiwan warning",
+   "points": [
+    "Beijing says Taiwan vote cannot stop unity",
+    "National team backing lifts Chinese stocks",
+    "Manila protests Chinese research vessel"
+   ],
+   "details": [
+    "China's Taiwan Affairs Office said Sunday that local election shifts cannot halt reunification after Taiwan's ruling party doubled its municipal seats.",
+    "On the economic front, Premier Li Qiang urged state-backed Central Huijin to expand stock market stabilization, driving Friday's three percent equity jump.",
+    "Separately, the Philippine Coast Guard accused a Chinese deep-sea vessel Sunday of unauthorized research inside Manila's exclusive economic zone."
+   ],
+   "lines": [
+    {
+     "say": "In China, Beijing's Taiwan Affairs Office warned Sunday that local election outcomes on the island cannot stop what it called inevitable reunification.",
+     "show": "In China, Beijing's Taiwan Affairs Office warned Sunday that local election outcomes on the island cannot stop what it called inevitable reunification."
+    },
+    {
+     "say": "Meanwhile, Premier Li Qiang pledged expanded state-backed stock market support, and Manila accused a Chinese research vessel of unauthorized operations inside its maritime zone.",
+     "show": "Meanwhile, Premier Li Qiang pledged expanded state-backed stock market support, and Manila accused a Chinese research vessel of unauthorized operations inside its maritime zone."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl3s0VqC1zqpYVDz_sZlbvaxWVxAqs9eRltI_JJq4iT6KbLAHL9TpMIS0ovc9rl_B0yezBxVTMER9zsJ_vUJoqir0bPwimcn6soXEUS91UIX5vF3FSHSKn1IK3615QUKum8_0YcL9Ug_7emtZT-aEXHPSb-O7r99GIdvxylXA9wXzEB_BpycX4YOsVVbgm5_FTeIiWIovxg1W01Z0iarMKxNVvOU3sTg==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeVLKltljFwAgNXqNk9sJFTTyKw-jb009YWRIvLYkkxOzxlhRmZVbXUvDcsSbOnG3CCw5jBLNbVSU2TgAg7sBuAt6miqnrT1IYxl7S-Z2FsaiVrsDlePI2s1j3nQuJ4plvU7m5BXGLgy7NoMIOP1uR9_SxdSvKmOA1sSble6h76MZ4ibf5MQ==",
+     "title": "China pledges expanded 'national team' stock market support",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4Ane-D_4v55Olw1vX71cy-2TK7L_3u9BcAKIfBtDpfIyx2MgE6lt0NNCRe15y5Elq29mr_3EwpSjGxxile8q_E1n1YTb9Dc1R6uLcRV81udjDcZAKk4LbHUlkjNkZ0j9TS_U9soZPVlX9oUJsLZxMbjd5c-BNClbY3h6qYHVNWyU54wUZG6tTTGeRO2_BrXLRdobzSSYkckgAhDfAZaz3UyiGHDOPxv4wQhmYqZaZk8tcHf7re6qeN75LjPXUifLzN2Gi6Ks=",
+     "title": "Philippines accuses Chinese vessel of illegal research in its EEZ",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl3s0VqC1zqpYVDz_sZlbvaxWVxAqs9eRltI_JJq4iT6KbLAHL9TpMIS0ovc9rl_B0yezBxVTMER9zsJ_vUJoqir0bPwimcn6soXEUS91UIX5vF3FSHSKn1IK3615QUKum8_0YcL9Ug_7emtZT-aEXHPSb-O7r99GIdvxylXA9wXzEB_BpycX4YOsVVbgm5_FTeIiWIovxg1W01Z0iarMKxNVvOU3sTg==",
+    "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+    "site": "Al Jazeera",
+    "description": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1920%2C1365",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Tirana protests turn violent",
+   "points": [
+    "Balkans: Forty-seven hurt in Tirana clashes",
+    "Nordics: Norway plans data centre rules",
+    "France: Depardieu ordered to stand trial"
+   ],
+   "details": [
+    "Student-led anti-government protests in Albania's capital Saturday saw protesters hurl stones and petrol bombs at government buildings, injuring up to forty-seven people including twenty police officers.",
+    "In the Nordics, Norway advanced strict licensing rules for data centre construction and operations amid electricity grid strain.",
+    "In France, actor Gerard Depardieu was ordered on Friday to stand trial on rape and sexual assault charges."
+   ],
+   "lines": [
+    {
+     "say": "In Europe, student-led anti-government protests in Albania's capital Tirana turned violent Saturday, injuring up to forty-seven people including twenty police officers.",
+     "show": "In Europe, student-led anti-government protests in Albania's capital Tirana turned violent Saturday, injuring up to 47 people including 20 police officers."
+    },
+    {
+     "say": "Elsewhere, Norway advanced strict licensing rules for power-hungry data centres, and French actor Gerard Depardieu was ordered to stand trial for rape.",
+     "show": "Elsewhere, Norway advanced strict licensing rules for power-hungry data centres, and French actor Gérard Depardieu was ordered to stand trial for rape."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmWx4UDcVWut4MDGmn96MWij5lB7QhQYYgW3xXxfnP8jJ0FzS9t22UsRLzOWShbSJAkineH-peDAH21cHqG5Y0KymhvMVk0wttPKQNCwF0KYRWImlVwvNkIOXFXuxWaI6zlf2k6LsYT_kD4ImY4wd2aia2pjdvfBeOYO3tsCbdrsKBWB0BjXyplYUWP7hb2E9-0F5gsypCMzB0BDv6C3U4FQ==",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
+     "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmWx4UDcVWut4MDGmn96MWij5lB7QhQYYgW3xXxfnP8jJ0FzS9t22UsRLzOWShbSJAkineH-peDAH21cHqG5Y0KymhvMVk0wttPKQNCwF0KYRWImlVwvNkIOXFXuxWaI6zlf2k6LsYT_kD4ImY4wd2aia2pjdvfBeOYO3tsCbdrsKBWB0BjXyplYUWP7hb2E9-0F5gsypCMzB0BDv6C3U4FQ==",
+    "title": "World News: Student-led protest against government turns violent in Albania",
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": "https://www.gdnonline.com/gdnimages/20261128\\20261128_220036_0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Iran rial",
+   "points": [
+    "Iran: Rial hits three million per dollar",
+    "Gulf: Saudi coalition urges Houthi peace",
+    "Maghreb: Algeria local election turnout low"
+   ],
+   "details": [
+    "Iran's currency fell to a record low of three million rials to the dollar Sunday as a nationwide truckers' strike entered an eighth day across thirty cities.",
+    "On the Arabian Peninsula, the Saudi-led coalition urged Houthi forces to join a U N peace plan even as Houthi advances threaten aid routes into Aden.",
+    "In North Africa, official figures showed thirty-four point five percent voter turnout in Saturday's Algerian municipal and provincial elections."
+   ],
+   "lines": [
+    {
+     "say": "Across the Middle East and North Africa, Iran's rial hit a record low of three million to the dollar Sunday as a truckers strike entered its eighth day.",
+     "show": "Across the Middle East and North Africa, Iran's rial hit a record low of 3 million to the dollar Sunday as a truckers' strike entered its eighth day."
+    },
+    {
+     "say": "Meanwhile, the Saudi-led coalition urged Yemen's Houthis to join a U N peace plan as fighting threatens aid into Aden, and Algeria reported thirty-four point five percent local turnout.",
+     "show": "Meanwhile, the Saudi-led coalition urged Yemen's Houthis to join a UN peace plan as fighting threatens aid into Aden, and Algeria reported 34.5% local turnout."
+    }
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+     "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+     "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+    "title": "Iran’s currency hits new grim milestone of 3 million rials to the dollar",
+    "site": "Al Jazeera",
+    "description": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2022/06/000_1AJ432.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Sudan & Sahel ties",
+   "points": [
+    "Horn: South Sudan lifts emergency rule",
+    "East Africa: Uganda starts m R N A Ebola trial",
+    "Sahel: U S courts juntas after Niger attack"
+   ],
+   "details": [
+    "Amid reporting on Sudan's thousands of missing civilians, neighboring South Sudan lifted its state of emergency Sunday ahead of February twenty twenty-seven elections.",
+    "In East Africa, Uganda launched the continent's first clinical trial of an m R N A vaccine targeting the Bundibugyo Ebola strain on Saturday.",
+    "In the Sahel, Al Jazeera detailed Washington's diplomatic push toward military-led Niger, Mali, and Burkina Faso after militants killed thirteen Nigerien troops."
+   ],
+   "lines": [
+    {
+     "say": "In Sub-Saharan Africa, South Sudan lifted its state of emergency Sunday ahead of February elections, while reports highlighted thousands of missing civilians in neighboring Sudan.",
+     "show": "In Sub-Saharan Africa, South Sudan lifted its state of emergency Sunday ahead of February elections, while reports highlighted thousands of missing civilians in neighboring Sudan."
+    },
+    {
+     "say": "Elsewhere, Uganda launched Africa's first m R N A Ebola vaccine trial, and Washington moved to rebuild Sahel diplomatic ties following a deadly attack in Niger.",
+     "show": "Elsewhere, Uganda launched Africa's first mRNA Ebola vaccine trial, and Washington moved to rebuild Sahel diplomatic ties following a deadly attack in Niger."
+    }
+   ],
+   "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD2hb7UejJAslzKBiCc8STtzEpJvpnick4ekuNIdfaS3CLugfArg0Iy1-YyMmx3BLpOzT2Y4vNEoHL4A0delXtzyIoVbPj4lebxZTaEI5BDg==",
+     "title": "South Sudan lifts state of emergency; Uganda starts Ebola vaccine trial",
+     "site": "Africanews"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBWl_sENLL0VR_o2X0EGpF6EXhGB4GUbeBh74Lna_hOu6i2oxoQdEwdaNfyRvsDCs1SF_K6NmPwtjAaDH-kC6OVpTEb0lcRBTeBrW1i-yOgO0WuX8O62EmyoemM2Amn2898Zoqy4-fwLS7x9F84sdVlcudZ2B7x6CEaf2OVGnKTqkEQcFV-14=",
+     "title": "US pushes to rebuild ties with Sahel military governments",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+    "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
+    "site": "Al Jazeera",
+    "description": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/4U0A1951-copy-1795935799.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Kunar blast",
+   "points": [
+    "Afghanistan: School blast kills ten",
+    "Bangladesh: Two die in rival party clashes",
+    "Hasina vows December return from exile"
+   ],
+   "details": [
+    "An explosion at a school near Asadabad in eastern Afghanistan's Kunar province Saturday killed ten people and wounded one hundred ten, mostly children, in an apparent mining-explosives accident.",
+    "In Bangladesh, at least two people died Sunday in clashes involving arson and machetes in Gopalganj between ruling B N P and banned Awami League supporters.",
+    "The violence erupted over ousted Prime Minister Sheikh Hasina's pledge to return to Bangladesh from exile in India next month."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, an explosion at a school in eastern Afghanistan's Kunar province Saturday killed ten people and wounded one hundred ten, mostly children.",
+     "show": "In South Asia, an explosion at a school in eastern Afghanistan's Kunar province Saturday killed 10 people and wounded 110, mostly children."
+    },
+    {
+     "say": "Taliban officials blamed an adjacent mining explosives depot, while in Bangladesh at least two people died Sunday in clashes over ousted leader Sheikh Hasina's planned return.",
+     "show": "Taliban officials blamed an adjacent mining explosives depot, while in Bangladesh at least two people died Sunday in clashes over ousted leader Sheikh Hasina's planned return."
+    }
+   ],
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI2tdLK3ApqPb7swYogfY9aigsatSLq3OacLvGVi-b_YqunCPmyxqnAqgj-w_YMjzg4rqi4aTdRkBQ3TV4Yl_vU4juQCVqJ2rv9RtP_meamZajQNXc_m0q0WUG6tCY854p_zCBP4s_hoiKRokVU5x3wVSF0v0-JkpMi33EKIdvLrRD6BoHbddLdGxPBi1X8evyGYyUSqiy_Y556vDN9KxlHFCSeHqutf8=",
+     "title": "Clashes in Bangladesh kill two ahead of Hasina return pledge",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "site": "NPR",
+    "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Taiwan polls & Duterte",
+   "points": [
+    "Taiwan: K M T keeps Taipei, D P P doubles",
+    "Voters back scrapping nuclear phase-out",
+    "Philippines: Duterte faces Monday trial"
+   ],
+   "details": [
+    "In Taiwan's Saturday local elections, opposition K M T Mayor Chiang Wan-an kept Taipei with fifty-three point seven percent, while the ruling D P P doubled its local total to ten of twenty-two.",
+    "Taiwanese voters also approved a K M T-backed referendum to abandon the island's nuclear-free homeland policy.",
+    "Elsewhere, former Philippine President Rodrigo Duterte faces Monday's opening of his International Criminal Court trial in The Hague over his drug war, while Seoul's spy agency denied offering China intelligence on Taiwan."
+   ],
+   "lines": [
+    {
+     "say": "In Asia-Pacific, Taiwan's opposition kept Taipei in Saturday's local polls and voters backed ending the nuclear phase-out, even as the ruling party doubled its local seats.",
+     "show": "In Asia-Pacific, Taiwan's opposition kept Taipei in Saturday's local polls and voters backed ending the nuclear phase-out, even as the ruling party doubled its local seats."
+    },
+    {
+     "say": "Meanwhile, former Philippine leader Rodrigo Duterte goes on trial at the I C C Monday, and South Korea's spy agency denied offering China Taiwan intelligence.",
+     "show": "Meanwhile, former Philippine leader Rodrigo Duterte goes on trial at the ICC Monday, and South Korea's spy agency denied offering China Taiwan intelligence."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+     "site": "BBC"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO6elMt6lgPlApRCzWjcSZ0k0_bbYpNAOqDoDPJ5pw2W253goPIkstmlzPeRnpQFpPQiAE8o1xuU9HL3TCeHiAt8LED8o1B3GVFyz9GLS9Bihk9AH3-RZglCPkTInKgjpor2Ec0zl3F4VnS-7Gq_I4cmOl28Eo97SiI91w_CoJYeWvtu-ey4ce86JCnQBtaFtIKy93q2ecG29WdZTkFkWi",
+     "title": "Taiwan voters back scrapping nuclear phase-out in local referendum",
+     "site": "AP"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "site": "BBC News",
+    "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Falklands",
+   "points": [
+    "Tribunal rejects Falklands drilling ban",
+    "Brazil markets rally on Trabuco pick",
+    "Costa Rica bars U N envoy Albanese"
+   ],
+   "details": [
+    "The International Tribunal for the Law of the Sea voted eighteen to three Saturday to reject Argentina's bid to suspend Britain's Sea Lion oil project near the Falklands.",
+    "In Brazil, the Bovespa jumped sharply and the real strengthened after President Lula da Silva tapped Bradesco Chair Luiz Carlos Trabuco as his next finance minister.",
+    "In Central America, U N rapporteur Francesca Albanese arrived in Mexico City after Costa Rica denied her entry over an undisclosed security alert."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America, a U N maritime tribunal voted eighteen to three Saturday to reject Argentina's bid to halt British oil drilling near the Falkland Islands.",
+     "show": "In Latin America, a UN maritime tribunal voted 18-3 Saturday to reject Argentina's bid to halt British oil drilling near the Falkland Islands."
+    },
+    {
+     "say": "Elsewhere, Brazilian markets rallied after President Lula named banker Luiz Carlos Trabuco as finance minister, and Costa Rica barred entry to U N rapporteur Francesca Albanese.",
+     "show": "Elsewhere, Brazilian markets rallied after President Lula named banker Luiz Carlos Trabuco as finance minister, and Costa Rica barred entry to UN rapporteur Francesca Albanese."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTPfvJVJJyrs2RmIGwfFlZh5xQhTDEIWJF88uaqoCJpE_Ma_KcJutL36pMa82ds1AORAM9wCHk2PCs_Zio5Tg5ISFc9W11oORSaRkV1-uSpzqUocW4bePjmE9n0oAJ9Y9op2YcnKY7XRTdyzS4y9JSn6gPPmEi_PU2Mw9nnDkSqzeBf9c0o5M-AEQIFja1P6CpbSW-LRWwsfFuuGk6ig==",
+     "title": "Brazil markets rally as Lula taps Trabuco for finance minister",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHNWgCytZeTj2uqqq8P3dCR1dTEheALcDPetCDX0gpJ3X2eEy6Wctz5lLmyicw1A3-wBLyqdvqZI-Jpf9Ga2uUqJcE5t0l2XektPxbi2CcV-K28GJXTByP8RfId0gp96oJQuCM0vRTvIRsaVjtWmrN5l9NZ7a25tkQv6nIXwTiJs6-HAuRfdQJMwE3AF2bPaUTQHvB3T6jn-Igx4AdtZoM_aucQD4yCWxLt61TPW4jG4uuV18SHK4J3AtgS4lLdSI=",
+     "title": "Costa Rica denies entry to UN rapporteur Francesca Albanese",
+     "site": "AP"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
+    "site": "BBC News",
+    "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine strikes & ceasefire",
+   "points": [
+    "Overnight strikes kill at least four",
+    "Both sides make unverified drone claims",
+    "Zelenskyy open to front-line ceasefire"
+   ],
+   "details": [
+    "Ukrainian officials said overnight attacks killed four people and injured over twenty across Odesa, Zaporizhzhia, Kharkiv, and Kremenchuk after Saturday strikes killed ten.",
+    "Kyiv said Russia launched one hundred forty drones overnight, while Moscow claimed to intercept one thousand seventeen Ukrainian drones; neither side's totals are independently verified.",
+    "In an Al Jazeera interview Sunday, Ukrainian President Volodymyr Zelenskyy said Kyiv is ready for a ceasefire along the current front line as Moscow awaits further Abu Dhabi talks."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Overnight strikes in Ukraine and Russia killed at least four people and wounded over twenty, following ten civilian deaths on Saturday.",
+     "show": "Now to part two: war and conflict. Overnight strikes in Ukraine and Russia killed at least four people and wounded over 20, following 10 civilian deaths on Saturday."
+    },
+    {
+     "say": "Ukraine reported one hundred forty incoming Russian drones while Moscow claimed to intercept one thousand seventeen Ukrainian drones, though neither side's interception claims are verified.",
+     "show": "Ukraine reported 140 incoming Russian drones while Moscow claimed to intercept 1,017 Ukrainian drones, though neither side's interception claims are verified."
+    },
+    {
+     "say": "Politically, President Volodymyr Zelenskyy told Al Jazeera Sunday that Kyiv accepts a ceasefire along the current front line, while the Kremlin said Abu Dhabi talks remain planned.",
+     "show": "Politically, President Volodymyr Zelenskyy told Al Jazeera Sunday that Kyiv accepts a ceasefire along the current front line, while the Kremlin said Abu Dhabi talks remain planned."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHm2PNw9A1ebbfU42aarAnnozgWWPJr9UGpNu_MV8H_n_p6Iov00T4dmfyBtK3Mwe5DX82B7PSY0nU_F2Qf_6BQE-IbmXqS85N-ZarST-pnIERDI9hLi1AzxwnMSx4QFNRF7wJN6NKY82ouoEYXFwq4_Vcn10QH8QoVcYXF4S_8FUXHMz1Y3d67-GDlXCol_JBPDMr4I9kr4pkFMy-cZQptI4AEKlbnok-YUfvs1VPgrQL2J_sXLtQi27XHUY=",
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHm2PNw9A1ebbfU42aarAnnozgWWPJr9UGpNu_MV8H_n_p6Iov00T4dmfyBtK3Mwe5DX82B7PSY0nU_F2Qf_6BQE-IbmXqS85N-ZarST-pnIERDI9hLi1AzxwnMSx4QFNRF7wJN6NKY82ouoEYXFwq4_Vcn10QH8QoVcYXF4S_8FUXHMz1Y3d67-GDlXCol_JBPDMr4I9kr4pkFMy-cZQptI4AEKlbnok-YUfvs1VPgrQL2J_sXLtQi27XHUY=",
+    "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
+    "site": "KSAT",
+    "description": "Attacks in Ukraine and Russia have killed at least four people and wounded more than 20.",
+    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/AMHUHAUF6FBTLBNCDGGCV6OL3U.jpg?api_key=ksat_9a37fc89631abedf",
+    "icon": "https://www.ksat.com/pf/resources/images/ksat/apple-touch-icon.png?d=1242"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hormuz mines & Ras Isa strike",
+   "points": [
+    "Iran reports two tankers hit mines",
+    "U K M T O logs Gulf of Aden boarding",
+    "Saudi coalition hits Yemen's Ras Isa"
+   ],
+   "details": [
+    "Iranian naval forces said early Sunday two oil tankers caught fire after striking mines in restricted Strait of Hormuz waters, though ship identities and casualties remain unconfirmed.",
+    "Separately, the U K maritime agency reported armed men briefly seized a ship in the Gulf of Aden Saturday, after U S forces disabled a blockade runner Friday.",
+    "In Yemen, Houthi media reported a Saudi coalition strike on Ras Isa port Sunday following evacuation warnings and Saturday missile interceptions."
+   ],
+   "lines": [
+    {
+     "say": "Iranian naval forces said Sunday that two oil tankers caught fire after hitting naval mines in restricted areas of the Strait of Hormuz, though details remain unconfirmed.",
+     "show": "Iranian naval forces said Sunday that two oil tankers caught fire after hitting naval mines in restricted areas of the Strait of Hormuz, though details remain unconfirmed."
+    },
+    {
+     "say": "Nearby, armed men briefly boarded a cargo ship in the Gulf of Aden Saturday, while Houthi media reported a Saudi-led strike on Yemen's Ras Isa port Sunday.",
+     "show": "Nearby, armed men briefly boarded a cargo ship in the Gulf of Aden Saturday, while Houthi media reported a Saudi-led strike on Yemen's Ras Isa port Sunday."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOooiZvn1TBo5bP_xwaLivyqZlgcqlz7RHKeC4BKeUjTrHEYKU-gXWXAxv1nJ4Jcw93v9W9PQs0f1ONTLAI0otnRkSFsOZj1Q8pLUrZan6FFCfNWnBUuq2jhTHwK_aXNrAG4bA6dolryt13B4dToNpkxBx9O1Sahq_RKaSS1a69mrGI7cVhYUnnql3TiAS57Y5ouw3kjqDSi5-FmmV4sCjXJHODbkrlNR2zummtCo=",
+     "title": "Oil tankers hit naval mines in Strait of Hormuz, Iran says",
+     "site": "Anadolu Agency"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdlEarh6yQDvbJ_TrKght38qG4nKmYTFntBZw63EAV5XjIa40WtqpFV5lnQSlryeSo1leGoXpuGZG-MruaVc9Qkp3rf5ab4u5ZxcoY0Vv3P4dZcdU-O5IojdvmLW0Y3NwDgdYXvFfMOtTr4LJEZ86_vISA73sAaJ8sbrXXPFEIB2afBeO_ET_bkj4s11Iw69Q=",
+     "title": "Cargo ship briefly seized in Gulf of Aden after US disables vessel near Iran",
+     "site": "AP"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+    "title": "Flames rise from burning ship near Strait of Hormuz",
+    "site": "Al Jazeera",
+    "description": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795956768.jpg?resize=1200%2C675",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Myanmar strikes hit civilians",
+   "points": [
+    "Wedding strike kills twenty-one on border",
+    "Rakhine strikes kill twenty-eight",
+    "Junta silent; tolls unverified"
+   ],
+   "details": [
+    "Rescuers and Karenni officials said a Myanmar military jet and drone strike hit a wedding gathering and camp on Saturday, killing twenty-one civilians.",
+    "Separately, the Arakan Army and aid workers said two airstrikes in Mrauk-U, Rakhine State killed around twenty-eight civilians, days after thirty died in a Magway school strike.",
+    "Myanmar's military did not comment on Saturday's strikes, and Reuters noted the casualty counts could not be independently verified."
+   ],
+   "lines": [
+    {
+     "say": "Opposition groups and rescuers report Myanmar military strikes on Saturday killed twenty-one civilians at a wedding gathering along the Shan-Kayah border and twenty-eight in Rakhine State.",
+     "show": "Opposition groups and rescuers report Myanmar military strikes on Saturday killed 21 civilians at a wedding gathering along the Shan-Kayah border and 28 in Rakhine State."
+    },
+    {
+     "say": "The attacks followed a Thursday strike on a school in Magway that opposition officials say killed thirty, though the military gave no comment and tolls remain unverified.",
+     "show": "The attacks followed a Thursday strike on a school in Magway that opposition officials say killed 30, though the military gave no comment and tolls remain unverified."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
+    "site": "BBC News",
+    "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Swiss AI breaches & pCloud hack",
+   "points": [
+    "A I agents breach four Swiss targets",
+    "pCloud Pass confirms email exposure",
+    "C I S A lists three exploited flaws"
+   ],
+   "details": [
+    "Switzerland's cybersecurity agency confirmed five cyberattacks conducted with autonomous A I agents, breaching four organizations including two critical infrastructure operators without major disruption.",
+    "Separately, Swiss firm pCloud confirmed a contained breach of its pCloud Pass password manager that exposed some user email addresses and triggered login alerts.",
+    "In Washington, C I S A added two GeoServer flaws and one Drupal Core flaw to its Known Exploited Vulnerabilities catalog."
+   ],
+   "lines": [
+    {
+     "say": "Switzerland's cyber agency confirmed five attacks carried out using artificial intelligence agents, breaching four organizations including two critical infrastructure operators.",
+     "show": "Switzerland's cyber agency confirmed five attacks carried out using AI agents, breaching four organizations including two critical infrastructure operators."
+    },
+    {
+     "say": "Separately, pCloud confirmed a contained attack on its password manager exposed some email addresses, while C I S A listed three newly exploited GeoServer and Drupal flaws.",
+     "show": "Separately, pCloud confirmed a contained attack on its password manager exposed some email addresses, while CISA listed three newly exploited GeoServer and Drupal flaws."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "site": "CISA"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "site": "The Hacker News",
+    "description": "Switzerland confirms its first five cyberattacks using AI agents, four of which succeeded, including two against critical infrastructure.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Iran Starlink claim & RedOps",
+   "points": [
+    "Report alleges Iran used Starlink",
+    "Pentagon says unaware of classified memo",
+    "Vietnam-linked group targets Southeast Asia"
+   ],
+   "details": [
+    "The Washington Post reported Saturday that Iran used SpaceX's Starlink without authorization for drone and military links in March, though the Pentagon said it is unaware of the cited report.",
+    "SpaceX and Iran's Foreign Ministry did not comment, though SpaceX later tightened terminal activation and identity controls.",
+    "Elsewhere, SOCRadar exposed WeaveLotus, a suspected Vietnam-linked group that stole thirty-one thousand files from Thailand and breached Philippine government targets."
+   ],
+   "lines": [
+    {
+     "say": "The Washington Post reported Saturday that Iran used SpaceX's Starlink network without authorization for military and drone links in March, though the Pentagon said it has no knowledge of the report.",
+     "show": "The Washington Post reported Saturday that Iran used SpaceX's Starlink network without authorization for military and drone links in March, though the Pentagon said it has no knowledge of the report."
+    },
+    {
+     "say": "Meanwhile, SOCRadar exposed a suspected Vietnam-linked espionage campaign that breached five military and government organizations in Thailand and the Philippines.",
+     "show": "Meanwhile, SOCRadar exposed a suspected Vietnam-linked espionage campaign that breached five military and government organizations in Thailand and the Philippines."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd72U2Wsflh8Z3CvHkEqxXxPLkOiilhh-5b7IQE6Qj0qLJl5in8wbiYEvOyWCJotsWnUgQBn6faH528slCuDng2UYRv86gVUUlZhFxFjjU-vT7Q0Ip3vQeJ83amIlJ3bownULuc9ha8q89baPOWur7fX2I5CzEKhpe7zCSJ_H2pgjNEW8--qIvnFmhMphO7MwSiL1rKT53G4xaBm59BuFru2O3zOQUYlDoRg==",
+     "title": "Report: Iran used Starlink in attacks on US forces",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "site": "The Hacker News",
+    "description": "Suspected Vietnam-linked WeaveLotus hackers compromised five Thai and Philippine targets and conducted reconnaissance against Indonesian agencies.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Bosnia expels Iranians",
+   "points": [
+    "Four nationals expelled over espionage",
+    "Three held Sarajevo embassy posts",
+    "Action followed intelligence findings"
+   ],
+   "details": [
+    "Bosnian Foreign Minister Elmedin Konakovic confirmed Sunday that Sarajevo expelled four Iranian nationals over suspected espionage.",
+    "Three of the expelled individuals held diplomatic accreditation as a third counsellor and two attachés at the Iranian embassy.",
+    "Konakovic said the expulsions followed findings from Bosnia's intelligence agency, and all four departed the country earlier in the week."
+   ],
+   "lines": [
+    {
+     "say": "Bosnia and Herzegovina expelled four Iranian nationals over suspected espionage, Foreign Minister Elmedin Konakovic confirmed Sunday.",
+     "show": "Bosnia and Herzegovina expelled four Iranian nationals over suspected espionage, Foreign Minister Elmedin Konakovic confirmed Sunday."
+    },
+    {
+     "say": "Three of the four served as diplomats at Tehran's embassy in Sarajevo, and all four left the country following findings by Bosnia's intelligence service.",
+     "show": "Three of the four served as diplomats at Tehran's embassy in Sarajevo, and all four left the country following findings by Bosnia's intelligence service."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+    "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+    "site": "Al Jazeera",
+    "description": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-07T153010Z_1919382556_RC2PXNAZ731W_RTRMADP_3_IRAN-CRISIS-1795956080.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Ukraine media ban & Taiwan",
+   "points": [
+    "Kyiv bans publishing infrastructure damage",
+    "Adviser notes anonymous Telegram hurdle",
+    "Beijing combined jets and media attacks"
+   ],
+   "details": [
+    "President Volodymyr Zelenskyy signed a decree Saturday ordering a ban on media reporting critical infrastructure damage, repair timelines, and protective measures.",
+    "Presidential adviser Dmytro Lytvyn said the rule aims to deny Russia targeting intelligence, while acknowledging anonymous Telegram channels complicate enforcement.",
+    "In East Asia, Beijing sent thirty-three military aircraft sorties near Taiwan ahead of Saturday's local vote while state media targeted D P P Taipei candidate Puma Shen."
+   ],
+   "lines": [
+    {
+     "say": "Ukrainian President Volodymyr Zelenskyy issued a decree Saturday banning media from publishing critical infrastructure damage and repair timelines, aiming to deny Russia targeting data.",
+     "show": "Ukrainian President Volodymyr Zelenskyy issued a decree Saturday banning media from publishing critical infrastructure damage and repair timelines, aiming to deny Russia targeting data."
+    },
+    {
+     "say": "Meanwhile, China paired thirty-three military aircraft sorties with state-media attacks against Taipei's ruling party candidate ahead of Saturday's local elections.",
+     "show": "Meanwhile, China paired 33 military aircraft sorties with state-media attacks against Taipei's ruling party candidate ahead of Saturday's local elections."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzeXxA_wT9m2sYqKndk_KPL1N8qjhHnkmDBRHHvje6sb0SwshRcSB488YaOlgzzudCNLxhnkMM__hG7cQK8XKBhncsBpX-aRfTY7pr4tXpZcOjwTRFZwBOIT25oLWASUOJX8TnAPG8AiyoNrEWjLQBlPhdLrl8V1dNujNFK_x_NeCFN9h-Abf706iKrNnmdCZlpVHlcvlsaWGFLYATAWL5ljsxTUR0wmUok9WVbPFzHdMfffw1E8aL2VzYrAzAvyW8Wu64XSBDCLahtVlU",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoIgXbDnrQM6FWbgQC5_-KfVz7SyxOwYVqC06oQHGvwxDWPyoxCELoWyyptQ6dERWLO7AY9yZscP6PDUb0OYvWQPiW6hiWb_OLQLXyiJPjjlQuCsZrFmmeFKUWpIr9YxsZD1pnNfiTEUmWdNUb04o8jSvBgQaLpCOzbiATlNUsUgTzqoOYx5TqZLc7ZbA900SY6YaMuC0A-rnOFmmk_FgZHNefDJAycfIOgk_gkzYpQQ==",
+     "title": "China pairs military patrols and media pressure around Taiwan local vote",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzeXxA_wT9m2sYqKndk_KPL1N8qjhHnkmDBRHHvje6sb0SwshRcSB488YaOlgzzudCNLxhnkMM__hG7cQK8XKBhncsBpX-aRfTY7pr4tXpZcOjwTRFZwBOIT25oLWASUOJX8TnAPG8AiyoNrEWjLQBlPhdLrl8V1dNujNFK_x_NeCFN9h-Abf706iKrNnmdCZlpVHlcvlsaWGFLYATAWL5ljsxTUR0wmUok9WVbPFzHdMfffw1E8aL2VzYrAzAvyW8Wu64XSBDCLahtVlU",
+    "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
+    "site": "the Guardian",
+    "description": "Zelenskyy’s decree also bans reporting about construction and condition of ‘protective structures’ at critical sites. What we know on day 1,740",
+    "image": "https://i.guim.co.uk/img/media/c0826ea1f9e9e73a8bb1fbd1a7a2d80cedb8ddd0/187_0_4244_3397/master/4244.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3796a41e73c3e1277037a7563c3e2152",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Sea drones off Libya",
+   "points": [
+    "Benghazi strike forces convoy turnaround",
+    "Sea drones hit corvette Merkury and Angara",
+    "Haftar forces install floating booms",
+    "Strike strains ties with Mediterranean states"
+   ],
+   "details": [
+    "Security sources told Reuters that a Russian military convoy escorted by the frigate Admiral Golovko turned back near Sicily after Ukraine's November twenty-second drone boat attack in Benghazi.",
+    "That strike, nearly two thousand kilometers from Ukraine, partially sank the corvette Merkury and damaged the cargo vessel Angara, prompting two Russian officer deaths.",
+    "Satellite imagery Saturday showed eastern Libyan forces deploying floating anti-drone barriers across Benghazi harbor while seeking compensation from Kyiv.",
+    "Italian Prime Minister Giorgia Meloni also cautioned Zelenskyy against spilling maritime conflict into Mediterranean shipping lanes without allied coordination."
+   ],
+   "lines": [
+    {
+     "say": "For our deep dive, Ukraine's long-range sea drone strike in eastern Libya is reshaping Russian naval logistics in the Mediterranean.",
+     "show": "For our deep dive, Ukraine's long-range sea drone strike in eastern Libya is reshaping Russian naval logistics in the Mediterranean."
+    },
+    {
+     "say": "Security sources told Reuters that a Russian military convoy escorted by a frigate turned around near Sicily after Ukrainian drone boats hit Benghazi port last week.",
+     "show": "Security sources told Reuters that a Russian military convoy escorted by a frigate turned around near Sicily after Ukrainian drone boats hit Benghazi port last week."
+    },
+    {
+     "say": "Satellite images Saturday showed eastern Libyan forces installing floating anti-drone barriers across Benghazi's harbor, mirroring Black Sea defences, while seeking compensation from Kyiv.",
+     "show": "Satellite images Saturday showed eastern Libyan forces installing floating anti-drone barriers across Benghazi's harbor, mirroring Black Sea defences, while seeking compensation from Kyiv."
+    },
+    {
+     "say": "Strategically, this matters because low-cost unmanned vessels have projected sea denial nearly two thousand kilometers from the Black Sea, disrupting Moscow's Africa Corps supply lines.",
+     "show": "Strategically, this matters because low-cost unmanned vessels have projected sea denial nearly 2,000 kilometers from the Black Sea, disrupting Moscow's Africa Corps supply lines."
+    },
+    {
+     "say": "At the same time, operating inside a third-party Mediterranean harbor creates diplomatic friction with N A T O coastal states such as Italy, which was not informed beforehand.",
+     "show": "At the same time, operating inside a third-party Mediterranean harbor creates diplomatic friction with NATO coastal states such as Italy, which was not informed beforehand."
+    },
+    {
+     "say": "Watch whether Russia shifts more African supplies to heavy cargo flights and whether anti-drone harbor barriers spread across other contested ports.",
+     "show": "Watch whether Russia shifts more African supplies to heavy cargo flights and whether anti-drone harbor barriers spread across other contested ports."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmR_Y8lBzQV31ozjJBdVqAxqWhzQRaIQNUCN6ngI7aOkpmx1SQS7Lf9V7klS7si9AB8jqQkYjZ_lbsu9TsRpDxUm8-I5ID7wETISdiGGUIRIwkr43eBytQa0EAWXBYAgQ5tuLAwds0Jmk555O9wPchD3IcgmrsoalC0rEwafmpBa_umJ1TY2ytOEIgvUidJczg-jruJmU=",
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmR_Y8lBzQV31ozjJBdVqAxqWhzQRaIQNUCN6ngI7aOkpmx1SQS7Lf9V7klS7si9AB8jqQkYjZ_lbsu9TsRpDxUm8-I5ID7wETISdiGGUIRIwkr43eBytQa0EAWXBYAgQ5tuLAwds0Jmk555O9wPchD3IcgmrsoalC0rEwafmpBa_umJ1TY2ytOEIgvUidJczg-jruJmU=",
+    "title": "Russian military flotilla bound for Libya turns around after sinking of warship",
+    "site": "The Japan Times",
+    "description": "A Ukrainian military intelligence official and a Middle East security official confirmed that the flotilla had turned from heading to Libya.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/576436.JPG?v=3.1",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "For a deeper read from part one, look at the International Energy Agency warning on winter energy prices.",
+   "show": "For a deeper read from part one, look at the International Energy Agency warning on winter energy prices."
+  },
+  {
+   "say": "It connects the Hormuz shipping crisis directly to January's twenty-six percent jump in British household bills, rising cyber risks, and lasting market shifts.",
+   "show": "It connects the Hormuz shipping crisis directly to January's 26% jump in British household bills, rising cyber risks, and lasting market shifts."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 5,
+ "date": "2026-11-29",
+ "lang": "en",
+ "seconds": 723.37,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.099,
+   "show": "Good morning, this is Axoim Radio. It's Sunday, November 29.",
+   "part": 0
+  },
+  {
+   "start": 5.349,
+   "end": 13.082,
+   "show": "In part one today: world headlines, markets, business, and tech. Then in part two: our daily brief on war and conflict.",
+   "part": 0
+  },
+  {
+   "start": 14.132,
+   "end": 22.053,
+   "show": "Pakistan announced Sunday it is sending troops to Saudi Arabia to help defend the kingdom against Houthi missile and drone attacks.",
+   "part": 1
+  },
+  {
+   "start": 22.303,
+   "end": 30.905,
+   "show": "Officials did not disclose troop numbers, though the deployment follows talks under August's mutual defence pact with Saudi Arabia and Turkey.",
+   "part": 1
+  },
+  {
+   "start": 31.955,
+   "end": 41.302,
+   "show": "In Israel, Prime Minister-designate Gadi Eisenkot and caretaker leader Benjamin Netanyahu held two hours of unity government talks on Sunday.",
+   "part": 2
+  },
+  {
+   "start": 41.552,
+   "end": 50.951,
+   "show": "Both sides cited substantial differences, with sources saying Eisenkot rebuffed a rotating premiership offer ahead of a December 6 mandate deadline.",
+   "part": 2
+  },
+  {
+   "start": 52.001,
+   "end": 60.548,
+   "show": "More than 38 million Spaniards are voting Sunday in a snap general election called by Socialist Prime Minister Pedro Sánchez.",
+   "part": 3
+  },
+  {
+   "start": 60.798,
+   "end": 70.504,
+   "show": "Polls show the conservative People's Party and far-right Vox could win enough seats to form a coalition after a campaign dominated by housing costs.",
+   "part": 3
+  },
+  {
+   "start": 71.554,
+   "end": 80.987,
+   "show": "Global markets enter the new week after a strong Friday close, with the S&P 500 up 1.6% for its best week since April.",
+   "part": 4
+  },
+  {
+   "start": 81.237,
+   "end": 91.219,
+   "show": "Friday closes also saw the FTSE 100 up 0.84%, the Nikkei up 2.1%, and Chinese shares jumping over 3%.",
+   "part": 4
+  },
+  {
+   "start": 91.469,
+   "end": 104.871,
+   "show": "In currencies Friday, the U.S. dollar traded near 1.42 Canadian dollars, 159.5 yen, and 6.71 yuan, with the pound near $1.31.",
+   "part": 4
+  },
+  {
+   "start": 105.121,
+   "end": 115.51,
+   "show": "Brent crude held near $96, spot gold rebounded to $3,653, and the U.S. 10-year yield hit 4.93%.",
+   "part": 4
+  },
+  {
+   "start": 116.56,
+   "end": 127.742,
+   "show": "OPEC+ oil ministers meet online Sunday to review 2027 production quotas, with Reuters reporting a preliminary deal to hold targets steady through Q1.",
+   "part": 5
+  },
+  {
+   "start": 127.992,
+   "end": 139.614,
+   "show": "Energy disruption also hit aviation Friday, as Norwegian long-haul carrier Norse Atlantic filed for bankruptcy after a 71% yearly jump in jet fuel costs.",
+   "part": 5
+  },
+  {
+   "start": 140.664,
+   "end": 151.863,
+   "show": "International Energy Agency chief Fatih Birol warned Sunday that a harsh European winter could drive energy prices even higher while the Strait of Hormuz remains disrupted.",
+   "part": 6
+  },
+  {
+   "start": 152.113,
+   "end": 163.251,
+   "show": "His warning comes as British regulator Ofgem announced typical household energy bills will jump 26% on January 1 to £2,166.",
+   "part": 6
+  },
+  {
+   "start": 163.501,
+   "end": 173.342,
+   "show": "Birol also noted a 400% rise in cyberattacks targeting energy infrastructure and said markets cannot return to their pre-war baseline.",
+   "part": 6
+  },
+  {
+   "start": 174.392,
+   "end": 184.215,
+   "show": "OpenAI has counter-sued Apple in federal court in California, escalating a legal clash over upcoming AI consumer devices.",
+   "part": 7
+  },
+  {
+   "start": 184.465,
+   "end": 193.612,
+   "show": "In Friday's filing, OpenAI accused Apple of misappropriating hardware trade secrets through a former employee and pressuring shared suppliers.",
+   "part": 7
+  },
+  {
+   "start": 194.662,
+   "end": 205.142,
+   "show": "Google has halted construction on a planned AI data centre in southern Belgium after regional authorities said work proceeded without required permits.",
+   "part": 8
+  },
+  {
+   "start": 205.392,
+   "end": 214.955,
+   "show": "Wallonia officials rejected Google's revised plan to draw cooling water from the River Sambre, affecting about 300 workers while Google appeals.",
+   "part": 8
+  },
+  {
+   "start": 216.005,
+   "end": 227.647,
+   "show": "In Canada, candidates backed by Alberta Premier Danielle Smith swept all eight open UCP board seats Saturday, sidelining separatist factions weeks after the unity referendum.",
+   "part": 9
+  },
+  {
+   "start": 227.897,
+   "end": 239.125,
+   "show": "Smith also clarified Alberta is not reviewing general abortion access, while hundreds rallied in Montreal against the Oath to the King following Friday's Bill 21 ruling.",
+   "part": 9
+  },
+  {
+   "start": 240.175,
+   "end": 250.177,
+   "show": "In the United States, the 100th Macy's Thanksgiving Day Parade marched through Manhattan on Saturday after severe storms forced its first postponement in a century.",
+   "part": 10
+  },
+  {
+   "start": 250.427,
+   "end": 260.403,
+   "show": "Elsewhere, President Donald Trump said regulators will mandate the term Super Intelligence over AI, while the White House probes an earlier Air Force cloud breach.",
+   "part": 10
+  },
+  {
+   "start": 261.453,
+   "end": 273.2,
+   "show": "In Japan, preliminary data showed births to Japanese nationals in H1 2026 rose for the first time in 11 years, reaching over 320,400.",
+   "part": 11
+  },
+  {
+   "start": 273.45,
+   "end": 282.274,
+   "show": "Meanwhile, Tokyo core inflation hit 2.9% in November, fueling market bets on a Bank of Japan interest rate hike in December.",
+   "part": 11
+  },
+  {
+   "start": 283.324,
+   "end": 293.124,
+   "show": "In the United Kingdom, online state pension and Universal Credit portals remain offline after the government confirmed a serious cyber incident late Thursday.",
+   "part": 12
+  },
+  {
+   "start": 293.374,
+   "end": 304.588,
+   "show": "Officials say regular benefit payments continue unaffected and no data theft has been found, as Labour lawmakers lobby ahead of Prime Minister Andy Burnham's 10-year plan.",
+   "part": 12
+  },
+  {
+   "start": 305.638,
+   "end": 315.428,
+   "show": "In China, Beijing's Taiwan Affairs Office warned Sunday that local election outcomes on the island cannot stop what it called inevitable reunification.",
+   "part": 13
+  },
+  {
+   "start": 315.678,
+   "end": 327.834,
+   "show": "Meanwhile, Premier Li Qiang pledged expanded state-backed stock market support, and Manila accused a Chinese research vessel of unauthorized operations inside its maritime zone.",
+   "part": 13
+  },
+  {
+   "start": 328.884,
+   "end": 339.559,
+   "show": "In Europe, student-led anti-government protests in Albania's capital Tirana turned violent Saturday, injuring up to 47 people including 20 police officers.",
+   "part": 14
+  },
+  {
+   "start": 339.809,
+   "end": 349.069,
+   "show": "Elsewhere, Norway advanced strict licensing rules for power-hungry data centres, and French actor Gérard Depardieu was ordered to stand trial for rape.",
+   "part": 14
+  },
+  {
+   "start": 350.119,
+   "end": 358.944,
+   "show": "Across the Middle East and North Africa, Iran's rial hit a record low of 3 million to the dollar Sunday as a truckers' strike entered its eighth day.",
+   "part": 15
+  },
+  {
+   "start": 359.194,
+   "end": 371.594,
+   "show": "Meanwhile, the Saudi-led coalition urged Yemen's Houthis to join a UN peace plan as fighting threatens aid into Aden, and Algeria reported 34.5% local turnout.",
+   "part": 15
+  },
+  {
+   "start": 372.644,
+   "end": 384.031,
+   "show": "In Sub-Saharan Africa, South Sudan lifted its state of emergency Sunday ahead of February elections, while reports highlighted thousands of missing civilians in neighboring Sudan.",
+   "part": 16
+  },
+  {
+   "start": 384.281,
+   "end": 395.136,
+   "show": "Elsewhere, Uganda launched Africa's first mRNA Ebola vaccine trial, and Washington moved to rebuild Sahel diplomatic ties following a deadly attack in Niger.",
+   "part": 16
+  },
+  {
+   "start": 396.186,
+   "end": 406.014,
+   "show": "In South Asia, an explosion at a school in eastern Afghanistan's Kunar province Saturday killed 10 people and wounded 110, mostly children.",
+   "part": 17
+  },
+  {
+   "start": 406.264,
+   "end": 417.191,
+   "show": "Taliban officials blamed an adjacent mining explosives depot, while in Bangladesh at least two people died Sunday in clashes over ousted leader Sheikh Hasina's planned return.",
+   "part": 17
+  },
+  {
+   "start": 418.241,
+   "end": 429.494,
+   "show": "In Asia-Pacific, Taiwan's opposition kept Taipei in Saturday's local polls and voters backed ending the nuclear phase-out, even as the ruling party doubled its local seats.",
+   "part": 18
+  },
+  {
+   "start": 429.744,
+   "end": 440.503,
+   "show": "Meanwhile, former Philippine leader Rodrigo Duterte goes on trial at the ICC Monday, and South Korea's spy agency denied offering China Taiwan intelligence.",
+   "part": 18
+  },
+  {
+   "start": 441.553,
+   "end": 451.924,
+   "show": "In Latin America, a UN maritime tribunal voted 18-3 Saturday to reject Argentina's bid to halt British oil drilling near the Falkland Islands.",
+   "part": 19
+  },
+  {
+   "start": 452.174,
+   "end": 464.576,
+   "show": "Elsewhere, Brazilian markets rallied after President Lula named banker Luiz Carlos Trabuco as finance minister, and Costa Rica barred entry to UN rapporteur Francesca Albanese.",
+   "part": 19
+  },
+  {
+   "start": 465.626,
+   "end": 476.624,
+   "show": "Now to part two: war and conflict. Overnight strikes in Ukraine and Russia killed at least four people and wounded over 20, following 10 civilian deaths on Saturday.",
+   "part": 20
+  },
+  {
+   "start": 476.874,
+   "end": 488.459,
+   "show": "Ukraine reported 140 incoming Russian drones while Moscow claimed to intercept 1,017 Ukrainian drones, though neither side's interception claims are verified.",
+   "part": 20
+  },
+  {
+   "start": 488.709,
+   "end": 499.864,
+   "show": "Politically, President Volodymyr Zelenskyy told Al Jazeera Sunday that Kyiv accepts a ceasefire along the current front line, while the Kremlin said Abu Dhabi talks remain planned.",
+   "part": 20
+  },
+  {
+   "start": 500.914,
+   "end": 511.987,
+   "show": "Iranian naval forces said Sunday that two oil tankers caught fire after hitting naval mines in restricted areas of the Strait of Hormuz, though details remain unconfirmed.",
+   "part": 21
+  },
+  {
+   "start": 512.237,
+   "end": 522.291,
+   "show": "Nearby, armed men briefly boarded a cargo ship in the Gulf of Aden Saturday, while Houthi media reported a Saudi-led strike on Yemen's Ras Isa port Sunday.",
+   "part": 21
+  },
+  {
+   "start": 523.341,
+   "end": 534.804,
+   "show": "Opposition groups and rescuers report Myanmar military strikes on Saturday killed 21 civilians at a wedding gathering along the Shan-Kayah border and 28 in Rakhine State.",
+   "part": 22
+  },
+  {
+   "start": 535.054,
+   "end": 545.267,
+   "show": "The attacks followed a Thursday strike on a school in Magway that opposition officials say killed 30, though the military gave no comment and tolls remain unverified.",
+   "part": 22
+  },
+  {
+   "start": 546.317,
+   "end": 557.615,
+   "show": "Switzerland's cyber agency confirmed five attacks carried out using AI agents, breaching four organizations including two critical infrastructure operators.",
+   "part": 23
+  },
+  {
+   "start": 557.865,
+   "end": 569.62,
+   "show": "Separately, pCloud confirmed a contained attack on its password manager exposed some email addresses, while CISA listed three newly exploited GeoServer and Drupal flaws.",
+   "part": 23
+  },
+  {
+   "start": 570.67,
+   "end": 583.295,
+   "show": "The Washington Post reported Saturday that Iran used SpaceX's Starlink network without authorization for military and drone links in March, though the Pentagon said it has no knowledge of the report.",
+   "part": 24
+  },
+  {
+   "start": 583.545,
+   "end": 594.467,
+   "show": "Meanwhile, SOCRadar exposed a suspected Vietnam-linked espionage campaign that breached five military and government organizations in Thailand and the Philippines.",
+   "part": 24
+  },
+  {
+   "start": 595.517,
+   "end": 604.845,
+   "show": "Bosnia and Herzegovina expelled four Iranian nationals over suspected espionage, Foreign Minister Elmedin Konakovic confirmed Sunday.",
+   "part": 25
+  },
+  {
+   "start": 605.095,
+   "end": 614.398,
+   "show": "Three of the four served as diplomats at Tehran's embassy in Sarajevo, and all four left the country following findings by Bosnia's intelligence service.",
+   "part": 25
+  },
+  {
+   "start": 615.448,
+   "end": 627.499,
+   "show": "Ukrainian President Volodymyr Zelenskyy issued a decree Saturday banning media from publishing critical infrastructure damage and repair timelines, aiming to deny Russia targeting data.",
+   "part": 26
+  },
+  {
+   "start": 627.749,
+   "end": 638.034,
+   "show": "Meanwhile, China paired 33 military aircraft sorties with state-media attacks against Taipei's ruling party candidate ahead of Saturday's local elections.",
+   "part": 26
+  },
+  {
+   "start": 639.084,
+   "end": 647.297,
+   "show": "For our deep dive, Ukraine's long-range sea drone strike in eastern Libya is reshaping Russian naval logistics in the Mediterranean.",
+   "part": 27
+  },
+  {
+   "start": 647.547,
+   "end": 658.06,
+   "show": "Security sources told Reuters that a Russian military convoy escorted by a frigate turned around near Sicily after Ukrainian drone boats hit Benghazi port last week.",
+   "part": 27
+  },
+  {
+   "start": 658.31,
+   "end": 670.474,
+   "show": "Satellite images Saturday showed eastern Libyan forces installing floating anti-drone barriers across Benghazi's harbor, mirroring Black Sea defences, while seeking compensation from Kyiv.",
+   "part": 27
+  },
+  {
+   "start": 670.724,
+   "end": 682.547,
+   "show": "Strategically, this matters because low-cost unmanned vessels have projected sea denial nearly 2,000 kilometers from the Black Sea, disrupting Moscow's Africa Corps supply lines.",
+   "part": 27
+  },
+  {
+   "start": 682.797,
+   "end": 694.279,
+   "show": "At the same time, operating inside a third-party Mediterranean harbor creates diplomatic friction with NATO coastal states such as Italy, which was not informed beforehand.",
+   "part": 27
+  },
+  {
+   "start": 694.529,
+   "end": 703.657,
+   "show": "Watch whether Russia shifts more African supplies to heavy cargo flights and whether anti-drone harbor barriers spread across other contested ports.",
+   "part": 27
+  },
+  {
+   "start": 704.707,
+   "end": 711.05,
+   "show": "For a deeper read from part one, look at the International Energy Agency warning on winter energy prices.",
+   "part": 28
+  },
+  {
+   "start": 711.3,
+   "end": 720.749,
+   "show": "It connects the Hormuz shipping crisis directly to January's 26% jump in British household bills, rising cyber risks, and lasting market shifts.",
+   "part": 28
+  },
+  {
+   "start": 720.999,
+   "end": 723.368,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.132
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.132,
+   "end": 31.955
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.955,
+   "end": 52.001
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.001,
+   "end": 71.554
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.554,
+   "end": 116.56
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 116.56,
+   "end": 140.664
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 140.664,
+   "end": 174.392
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 174.392,
+   "end": 194.662
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 194.662,
+   "end": 216.005
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 216.005,
+   "end": 240.175
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 240.175,
+   "end": 261.453
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 261.453,
+   "end": 283.324
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 283.324,
+   "end": 305.638
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 305.638,
+   "end": 328.884
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 328.884,
+   "end": 350.119
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 350.119,
+   "end": 372.644
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 372.644,
+   "end": 396.186
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 396.186,
+   "end": 418.241
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 418.241,
+   "end": 441.553
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 441.553,
+   "end": 465.626
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 465.626,
+   "end": 500.914
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 500.914,
+   "end": 523.341
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 523.341,
+   "end": 546.317
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 546.317,
+   "end": 570.67
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 570.67,
+   "end": 595.517
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 595.517,
+   "end": 615.448
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 615.448,
+   "end": 639.084
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 639.084,
+   "end": 704.707
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 704.707,
+   "end": 723.368
+  }
+ ],
+ "made_at": "2026-11-29T14:25:49"
+}

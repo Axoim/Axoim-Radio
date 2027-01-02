@@ -1,0 +1,1799 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Russia-Ukraine New Year truce holds as US bans Chinese cars",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Thursday, December thirty-first.",
+   "show": "Good morning, this is Axoim Radio. It's Thursday, December 31."
+  },
+  {
+   "say": "In part one, we cover world headlines, overnight markets, business, tech, and our global regional sweep. In part two, war, cyber, and irregular conflict.",
+   "show": "In part one, we cover world headlines, overnight markets, business, tech, and our global regional sweep. In part two, war, cyber, and irregular conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "World: Russia-Ukraine New Year truce",
+   "points": [
+    "48-hour ceasefire started Dec 30 at 21:01 GMT",
+    "Pre-truce strikes hit Kyiv, Lviv, and Kursk",
+    "350 POWs swapped each in Belarus"
+   ],
+   "details": [
+    "The U.S.-brokered New Year truce runs through Friday evening across all weapons, territory, and the Black Sea, with no major violations reported in early hours.",
+    "Hours earlier, Russian strikes cut power to over 400,000 Ukrainian households, while unverified Russian officials claimed a Ukrainian strike on Lgov killed 15 to 18 people.",
+    "Both sides exchanged 350 prisoners each in Belarus on December 30, with Ukrainian negotiators expecting another swap around January 7."
+   ],
+   "lines": [
+    {
+     "say": "A forty-eight-hour New Year ceasefire between Russia and Ukraine appears to be holding after taking effect late Wednesday evening.",
+     "show": "A 48-hour New Year ceasefire between Russia and Ukraine appears to be holding after taking effect late Wednesday evening."
+    },
+    {
+     "say": "The pause followed heavy pre-truce strikes on Ukrainian energy grids and an unverified Russian claim of fifteen to eighteen dead in Kursk, alongside a swap of three hundred fifty prisoners each.",
+     "show": "The pause followed heavy pre-truce strikes on Ukrainian energy grids and an unverified Russian claim of 15 to 18 dead in Kursk, alongside a swap of 350 POWs each."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "title": "Russia-Ukraine war: New year ceasefire between appears to hold",
+    "site": "BBC News",
+    "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "World: Cuba denies talks after strikes",
+   "points": [
+    "Havana rejects Trump claim of ongoing negotiations",
+    "CIA doubts Cuban drones could reach U.S.",
+    "Allies question strikes at UN Security Council"
+   ],
+   "details": [
+    "Cuba's deputy foreign minister told CNN early Thursday that no negotiations are underway, contradicting President Trump's claim of daily talks led by Marco Rubio.",
+    "CNN reported a classified CIA assessment found Cuba's homemade drones cannot reach the continental United States, challenging the White House's direct-threat justification.",
+    "Britain and France declined to endorse the December 28 Havana shipyard strikes at the U.N. Security Council, while China and Russia condemned them."
+   ],
+   "lines": [
+    {
+     "say": "Cuba's deputy foreign minister said early Thursday there are no negotiations with Washington, contradicting President Donald Trump's claim of daily talks after Monday's airstrikes in Havana.",
+     "show": "Cuba's deputy foreign minister said early Thursday there are no negotiations with Washington, contradicting President Donald Trump's claim of daily talks after Monday's airstrikes in Havana."
+    },
+    {
+     "say": "Meanwhile, C N N reports a C I A assessment concluded Cuba's drones cannot reach the U S mainland, as Britain and France questioned the strikes' legality at the United Nations.",
+     "show": "Meanwhile, CNN reports a CIA assessment concluded Cuba's drones cannot reach the U.S. mainland, as Britain and France questioned the strikes' legality at the U.N."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0hdalRet7DnqHoACop_Mq6y0p1gQNQbA7_mxb3rfXGqfRKJIiuuolJtNSQGbyzx40iOOGo9JuNw_vo5D6Ue2UsKByuYgX1IiNXIm59yEaL76QcMbpwedkZjzDYGcacVH_OQIJQ7gujDL8frR17xd82x0uwEZSp6fAbGcO1ySc",
+     "title": "Cuba denies US talks after Havana strikes as CIA doubts drone threat",
+     "site": "CNN"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "site": "BBC News",
+    "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "World: US bans Chinese cars until 2042",
+   "points": [
+    "Connected Vehicle Security Act signed Dec 30",
+    "15-year ban takes effect Jan 1, 2027",
+    "Beijing condemns move as trade weaponization"
+   ],
+   "details": [
+    "The bipartisan law prohibits imports, U.S. manufacturing, and sales of passenger vehicles and connected systems tied to China, Russia, Iran, or North Korea.",
+    "Initial rules begin January 1, 2027, lasting through at least 2042 with possible Commerce Department extensions, alongside truck and bus bans until 2032.",
+    "Chinese Foreign Ministry spokesperson Mao Ning criticized the law on Thursday for politicizing trade and vowed to defend Chinese corporate interests."
+   ],
+   "lines": [
+    {
+     "say": "President Trump signed legislation Wednesday banning Chinese connected cars from the U S market for at least fifteen years, with initial rules taking effect tomorrow.",
+     "show": "President Trump signed legislation Wednesday banning Chinese connected cars from the U.S. market for at least 15 years, with initial rules taking effect tomorrow."
+    },
+    {
+     "say": "The law also blocks Chinese-owned automakers from building vehicles inside the United States, prompting Beijing on Thursday to condemn the measure as weaponizing trade.",
+     "show": "The law also blocks Chinese-owned automakers from building vehicles inside the United States, prompting Beijing on Thursday to condemn the measure as weaponizing trade."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2fvYrTL5PGyqtIOodppwSyqt4ZXcyHAF3t5Eb-qXdXonFNe-eYn40BkM1qwGB48ivfZsYKKjStDkDYtkWtCkOH8PSxrsssUNo-JI_tI_8brQJ0VObPWO4vP6fevFPN62JlO38v_LahulKuRVRhhhe42oufpCZa4EsJf3B6nhbrO0w8i3pkDvFYJIQodUfbSp29QgyFjqhyKHegayJxy5eig==",
+     "title": "Trump signs 15-year ban on Chinese cars in US market",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "site": "BBC News",
+    "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Yields top 5.1% as oil surges",
+   "points": [
+    "S&P 500 fell 0.84% Wednesday on hawkish Fed",
+    "10-year yield hit 5.139%; Brent jumped 4.3% today",
+    "USD/JPY near 162.5; USD/CAD at 1.4428"
+   ],
+   "details": [
+    "At Wednesday's U.S. close, the S&P 500 fell 0.84% to 7,331.44, the Dow slipped 0.98% below 50,000, and the Nasdaq dropped 0.83%, while Europe's STOXX 600 opened 0.1% lower Thursday.",
+    "On Thursday morning London time, Brent crude surged 4.3% to $87.96 and U.S. 10-year Treasury yields hit 5.139%, while London copper jumped up to 9% and gold hovered near $3,520.",
+    "In Asia year-end closes Wednesday, the Nikkei 225 hit a record 61,060.46; on FX markets, the dollar held near 162.5 yen, 1.4428 Canadian dollars, 1.2698 per pound, and 6.67 yuan."
+   ],
+   "lines": [
+    {
+     "say": "Wall Street closed lower Wednesday after hawkish Federal Reserve minutes, with the S and P five hundred down zero point eight four percent to seven thousand three hundred thirty-one.",
+     "show": "Wall Street closed lower Wednesday after hawkish Fed minutes, with the S&P 500 down 0.84% to 7,331."
+    },
+    {
+     "say": "Thursday morning in London, Europe's STOXX six hundred dipped zero point one percent, U S ten-year Treasury yields hit five point one four percent, and Brent crude jumped four point three percent to eighty-seven dollars ninety-six cents.",
+     "show": "Thursday morning in London, Europe's STOXX 600 dipped 0.1%, U.S. 10-year Treasury yields hit 5.14%, and Brent crude jumped 4.3% to $87.96."
+    },
+    {
+     "say": "Gold held near three thousand five hundred twenty dollars an ounce, while the dollar traded near one hundred sixty-two point five yen, one point four four Canadian dollars, and six point six seven yuan.",
+     "show": "Gold held near $3,520/oz, while the dollar traded near 162.5 yen, 1.44 Canadian dollars, and 6.67 yuan."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ-QOhH_tG3NaO4I68IBQkchE2o0zyGd19pVg0HPuA2wxFHA9zZ83Cki1p1pbKyuRZyvQfkL7hTzCR44pEfADnjFg7EUdL4bTBHkQV28QtO7FMJjaEZ7ezADiNUKokX21ZdBErXJXQv9ORZp5LGVnYCZh_wFuNahtJG2AFp0zA7pe-VA8FeUMjClzHcJJmEKIy",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1Tg5hvUzXRUSZX7RKye6cUqtdyB_XI_wo0gycCrwOIjBjMJmudCXgd_RW6dkUhJLMiB1V0wimrCJQF8oD38cZ-vg-qhueivD2sXmiVSuwBsRTh9NghggN1PweznbEEvcYdG44ZuZZBebfjQdPWAFW8L7ydD9DNtxdR3-j3OkcFtOnyq5-gbnLlWX40kbX9W46Bp8hiZd1",
+     "title": "US stocks end down on Fed minutes; 10-year yield tops 5%",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcjbnUCxeFITsmIllFlKa2fRMBIK8dIQHM8TJUqKZ014e2OtvVQtQE5fyJzkRCLxVtcGS0XvdPsbwhCT7vCwlX6ciGHA-Jy7l83PBx3OTfM_si3iEPzq4AwuNyenS1wkFs-gamVaQZezd6GyEjFSYpZmiYjuHVPpgBiZ8LmqfpDcoIR1vNeA-qittieC2uOZio2g==",
+     "title": "Oil and Treasury yields surge on Dec 31 amid Middle East risks",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ-QOhH_tG3NaO4I68IBQkchE2o0zyGd19pVg0HPuA2wxFHA9zZ83Cki1p1pbKyuRZyvQfkL7hTzCR44pEfADnjFg7EUdL4bTBHkQV28QtO7FMJjaEZ7ezADiNUKokX21ZdBErXJXQv9ORZp5LGVnYCZh_wFuNahtJG2AFp0zA7pe-VA8FeUMjClzHcJJmEKIy",
+    "title": null,
+    "site": "vertexaisearch.cloud.google.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: US sets 15% copper tariff",
+   "points": [
+    "15% tariff on refined copper starts Jan 1",
+    "Rate scheduled to double to 30% in 2028",
+    "Copper futures surge in London, NY, and Shanghai"
+   ],
+   "details": [
+    "President Trump's December 30 Section 232 proclamation places a 15% duty on refined copper and alloys while sparing ores, concentrates, and scrap.",
+    "The tariff doubles to 30% on January 1, 2028, though exporters using metal smelted in eligible partner nations like Canada and the U.K. can claim duty refunds.",
+    "Following the order, Shanghai copper hit its 9% daily limit on Thursday while London futures briefly cleared $13,000 a tonne."
+   ],
+   "lines": [
+    {
+     "say": "The White House is imposing a fifteen percent tariff on refined copper imports starting tomorrow, rising to thirty percent in twenty twenty-eight.",
+     "show": "The White House is imposing a 15% tariff on refined copper imports starting tomorrow, rising to 30% in 2028."
+    },
+    {
+     "say": "Ores and scrap are exempt, and manufacturers using metal smelted in allied nations can claim refunds, yet the order sent copper futures soaring nine percent in London and Shanghai today.",
+     "show": "Ores and scrap are exempt, and manufacturers using metal smelted in allied nations can claim refunds, yet the order sent copper futures soaring 9% in London and Shanghai today."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaSHh5Igso0_PTX6FBSTdD6crkS5Z4MajfoK3YeHB9lveS9dTztRkeoJITw05zgL8iEfjiKJ00VequuiuO8d_DGtVkatmB3WwyZRc9-HMEjvVit8D8NCJt-Qrm0_thTJsojvFZFRGbgnoTywSTT6s_kQhiDOETscnn3PFzCDiyNMudHq5OhU7Qvqzo0RZ2AUxVb-HiEPytPT1gkZ0qwp5jc8HdYgv7jMyCQ-tHfURdcU5h2Tm08nMVdRZyk8DcXAEKwATborbx3BV0ePJmJBq9Prg5Sh2pMMgTSr-0q-zmcA==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbtic9RZaDFcaH_E3FdwGCmC0VYprVR3jrtcFld9MLYaejnVqyIh9QmygW5zBCfG0pZ9fIoGJDGbLz4N52DYPEf_QB4pC3OeramFlUsNeGSL1jpZ0SDC2wMFjC4K1S5BzZfaYC7ioulIzWmGnBLzh7hAj6Rrveg0-8uUOKX4_GKWrTFW09rV-BzMQx8J34dNdonjAkbgMReUc3WKU=",
+     "title": "Factbox: How Trump's 15% copper tariff works",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaSHh5Igso0_PTX6FBSTdD6crkS5Z4MajfoK3YeHB9lveS9dTztRkeoJITw05zgL8iEfjiKJ00VequuiuO8d_DGtVkatmB3WwyZRc9-HMEjvVit8D8NCJt-Qrm0_thTJsojvFZFRGbgnoTywSTT6s_kQhiDOETscnn3PFzCDiyNMudHq5OhU7Qvqzo0RZ2AUxVb-HiEPytPT1gkZ0qwp5jc8HdYgv7jMyCQ-tHfURdcU5h2Tm08nMVdRZyk8DcXAEKwATborbx3BV0ePJmJBq9Prg5Sh2pMMgTSr-0q-zmcA==",
+    "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+    "site": "The White House",
+    "description": "STRENGTHENING AMERICA’S COPPER REFINING INDUSTRY: Today, President Donald J. Trump signed a Proclamation pursuant to Section 232 of the Trade",
+    "image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Social-Share-Card.jpg",
+    "icon": "https://www.whitehouse.gov/wp-content/images/apple-touch-icon-152x152.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Fed signals hikes; Gucci sorry",
+   "points": [
+    "Almost all Fed officials expect 2027 hikes",
+    "Some open to half-point moves if inflation sticks",
+    "Kering CEO apologizes for Gucci client leak"
+   ],
+   "details": [
+    "Minutes from the December 8–9 FOMC meeting released Wednesday show unanimous backing for the hike to 4.00%–4.25% and broad expectations for two or three more hikes in 2027.",
+    "Policymakers cited stubborn inflation in core services, energy, tariffs, and AI data-center spending, with a couple open to 50-basis-point moves if needed.",
+    "Separately, Kering CEO Luca de Meo apologized Wednesday after leaked December 4 video showed him saying Gucci's top spenders get 'milked like cows,' knocking Kering shares down up to 4%."
+   ],
+   "lines": [
+    {
+     "say": "Minutes from the Federal Reserve's December meeting released Wednesday show almost all policymakers expect two or three more interest rate hikes in twenty twenty-seven to curb persistent inflation.",
+     "show": "Minutes from the Fed's December meeting released Wednesday show almost all policymakers expect two or three more rate hikes in 2027 to curb persistent inflation."
+    },
+    {
+     "say": "In corporate news, Gucci owner Kering saw shares drop up to four percent after chief executive Luca de Meo apologized for leaked remarks saying big spenders get milked like cows.",
+     "show": "In corporate news, Gucci owner Kering saw shares drop up to 4% after CEO Luca de Meo apologized for leaked remarks saying big spenders get 'milked like cows.'"
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxc7BVUqdIWDleXYkluYjgNz7truSQleBAvaQQFPqrkO2v_u27VNTrwxNLJyPYk1QturjuL64LHodmXHDR_y6oSkqlldvF3EGfzXfYZlCg3THWASziCSt41NvdG8YjiitYlrIMGGCNrI8D4HQbgKZdBak9eKFo-UZWu7U=",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHL0OgkEOxoqaC76dh_YVJnxhD8upVyWLoqqtCY6nOho-WwzWAopiZPT3eFS-Fp2upVJ_DnzIbFIn6ateQxkAuT-vkuiARpGj1aDs4v7xZWP8R-CDOsbqRVi8mHD56qFE_K11CusXuVH1zl_lwMz15HPcA8QLxhrSAqTzkiayrJfoSwOI3TBsO-KfFoNmvQvsO0A==",
+     "title": "Fed minutes point to further rate hikes in 2027",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxc7BVUqdIWDleXYkluYjgNz7truSQleBAvaQQFPqrkO2v_u27VNTrwxNLJyPYk1QturjuL64LHodmXHDR_y6oSkqlldvF3EGfzXfYZlCg3THWASziCSt41NvdG8YjiitYlrIMGGCNrI8D4HQbgKZdBak9eKFo-UZWu7U=",
+    "title": "FOMC Minutes, December 8-9, 2026",
+    "site": "Board of Governors of the Federal Reserve System",
+    "description": "The Federal Reserve Board of Governors in Washington DC.",
+    "image": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Google AI theft & Congress summons",
+   "points": [
+    "Google Gemini 4 test code stolen over Christmas",
+    "Anthropic blocked similar attack without theft",
+    "House summons 5 AI CEOs for Feb 9 hearing"
+   ],
+   "details": [
+    "Google disclosed Wednesday that hackers used a stolen employee credential on December 24–25 to take testing code for Gemini 4 Hydrogen and Carbon, though customer data and unreleased models were safe.",
+    "Anthropic confirmed it detected and blocked similar intrusion attempts around the same time with no loss of code, model weights, or Claude data, following a prior breach disclosed by Mistral.",
+    "Meanwhile, incoming House Energy and Commerce Chair Frank Pallone summoned the CEOs of OpenAI, Google, Meta, Anthropic, and xAI to testify February 9 on enforceable AI rules."
+   ],
+   "lines": [
+    {
+     "say": "Google disclosed Wednesday that hackers stole testing-environment code for its Gemini four Hydrogen and Carbon models over Christmas using a compromised employee credential.",
+     "show": "Google disclosed Wednesday that hackers stole testing-environment code for its Gemini 4 Hydrogen and Carbon models over Christmas using a compromised employee credential."
+    },
+    {
+     "say": "Anthropic said it blocked a similar attack with no data stolen, while incoming House Democrats summoned five major A I chief executives to testify February ninth on new guardrails.",
+     "show": "Anthropic said it blocked a similar attack with no data stolen, while incoming House Democrats summoned five major AI CEOs to testify February 9 on new guardrails."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google's Gemini 4 Code Theft",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8AVgnZG-3dzyeW2O0wqX7xnTO0sEqREQcV5V-ZFIhvjHo1KEGK2fFjwdPvtNKAXEP1eJQ7pgubYegH5aRq7xWwm-Rhsuve23SnJbRPts9vt5wh16nAe_iCUS-yspNjx_D5qxKB2q7PAu-M7O5lLw_uv8oQL-tsNyDzsogVw5fNTRgvPNGmixN_N759YbTYn-_OW78GvX4QTR6ejfmi4ISd2I=",
+     "title": "Incoming House Energy & Commerce Chair Pallone Announces Feb. 9 Hearing with 5 AI CEOs",
+     "site": "U.S. House Energy & Commerce"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "site": "BBC News",
+    "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Snap $500M deal; Meta AI apology",
+   "points": [
+    "Snap settles state child-safety suits for up to $500M",
+    "New teen safety controls due within 18 months",
+    "Meta AI chief apologizes for leaked audio remarks"
+   ],
+   "details": [
+    "Snap agreed Wednesday to pay an initial $350 million over eight years to 38 states and D.C., plus up to $150 million more if other suing states join, over addictive design claims.",
+    "Within 18 months of February 1, 2027, Snapchat must default-blur suspected nude images for teens and strengthen age checks and parental controls.",
+    "Elsewhere, Meta Chief AI Officer Alexandr Wang apologized after leaked retreat audio captured him using a slur and calling humans 'stupid' while predicting AI will replace human workers."
+   ],
+   "lines": [
+    {
+     "say": "Snapchat owner Snap agreed Wednesday to pay up to five hundred million dollars and add stronger teen safety defaults to settle U S state lawsuits over addictive design.",
+     "show": "Snapchat owner Snap agreed Wednesday to pay up to $500 million and add stronger teen safety defaults to settle U.S. state lawsuits over addictive design."
+    },
+    {
+     "say": "Separately, Meta's chief A I officer Alexandr Wang apologized after leaked audio caught him calling humans stupid and using a slur while predicting A I will replace human workers.",
+     "show": "Separately, Meta's chief AI officer Alexandr Wang apologized after leaked audio caught him calling humans 'stupid' and using a slur while predicting AI will replace human workers."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "site": "BBC News",
+    "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Auto tariff brink, TSX & blood",
+   "points": [
+    "Ottawa talks continue ahead of Jan 1 auto tariff threat",
+    "Weaker loonie flips TSX lead over S&P 500",
+    "Canadian Blood Services urges walk-ins after hack"
+   ],
+   "details": [
+    "Cautious optimism persists in Ottawa ahead of January 1, when Trump threatened to double auto and parts tariffs to 50%, a move parts makers warn would halt production within a week.",
+    "CBC reports the S&P/TSX gained 11.6% this year versus 7.2% for the S&P 500 through December 30, but the loonie near 1.44 per dollar lifts U.S. returns to 12.6% in Canadian terms.",
+    "Canadian Blood Services is urging walk-in donations, especially O-negative, as its online booking system remains offline following a December 21 cyber incident."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, officials remain cautiously optimistic in talks to avert a threatened fifty percent U S auto tariff tomorrow, which parts suppliers warn could shut North American plants within a week.",
+     "show": "In Canada, officials remain cautiously optimistic in talks to avert a threatened 50% U.S. auto tariff tomorrow, which parts suppliers warn could shut North American plants within a week."
+    },
+    {
+     "say": "Meanwhile, C B C notes a weaker loonie pushed Canadian-dollar returns on the S and P five hundred ahead of the T S X, and Canadian Blood Services is urging walk-in donations after a cyber outage.",
+     "show": "Meanwhile, CBC notes a weaker loonie pushed Canadian-dollar returns on the S&P 500 ahead of the TSX, and Canadian Blood Services is urging walk-in donations after a cyber outage."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyNr8iJ8Zryc9cjdOlJl77_IJPIDD-KXVWwzccL4m_cBZEOOBX2ZHeUM3DRRMvu6MqB9EbCgQPsHpA33-emMGonPTlZmfpihzcmbf3eaTF3QveqJ-VwW30wJPKQsNJvx4dPpJr9GTu7IZouJJjbq10Z0noY-dgc5izLer10uHpxKv_cQbBiG3xin_6MU3tFzBWd6GqOTKqSvLDYbQy-MaIG1R-GdC9OqtFs2azKcKdxnpAsAgKzqg=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe60nslX12AzRqJ1qRpc7E9FnIjMoeBanTXZVHLPieMeQIFPPlAZD-GhplRBA2V_cfRPW9LfZWlbUJim4h1mw1HYok7JkI1_HaN2F3ITkdFyXQ0iYSeuqZ22febqMQUPOi0KQDIIaxiEazvgHfIwCDmy-y0s1Jy-AywQ==",
+     "title": "Why the TSX's 11.6% gain still trails the S&P 500 in Canadian dollars",
+     "site": "CBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSq0b80J-w5GAKRhARtsiPWMqLhCtFzaDn-rbkPqva1DxOQhtiC1dYxCtoF1N3EhiMkQHPGX28qP-YjiJt_TYMsvmc8aZg5shvRX4kEfrzM19xr0YdrOXVOnjYrusFd299iOBuBJsuj1Goo2gNAR1Jfds9jCyqUfaOhiKB0j23CtHVeciS9bMRRTNlcpGmEeZcFS38V7cfxLhZM_ruLZfEp1QaHlfPp2SO",
+     "title": "Canadian Blood Services urges walk-in donations amid cyber booking outage",
+     "site": "CityNews"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyNr8iJ8Zryc9cjdOlJl77_IJPIDD-KXVWwzccL4m_cBZEOOBX2ZHeUM3DRRMvu6MqB9EbCgQPsHpA33-emMGonPTlZmfpihzcmbf3eaTF3QveqJ-VwW30wJPKQsNJvx4dPpJr9GTu7IZouJJjbq10Z0noY-dgc5izLer10uHpxKv_cQbBiG3xin_6MU3tFzBWd6GqOTKqSvLDYbQy-MaIG1R-GdC9OqtFs2azKcKdxnpAsAgKzqg=",
+    "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
+    "site": "CTVNews",
+    "description": "There is cautious optimism that Canada will avoid Donald Trump’s threatened tariff increase on Canadian vehicles and auto parts on Jan. 1, but the automotive industry is still bracing for what woul...",
+    "image": "https://www.ctvnews.ca/resizer/v2/Q5ALRWRHQJCLDBMFPGKT4WFKVU.jpg?smart=true&auth=75723d2d6a40e6dabe3250f2719dffe5820c22be0f56a649d5ba21d01e63d11b&width=1200&height=630",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Yields surge, Senate AI & Zorro",
+   "points": [
+    "10-year Treasury yield nears highest year-end since 2000",
+    "Incoming Senate panel calls 6 AI CEOs to testify",
+    "New Mexico probe alleges UK woman trafficked to Epstein ranch"
+   ],
+   "details": [
+    "Driven by hawkish Fed minutes, the U.S. 10-year yield jumped to 5.139% early Thursday, on track for its first year-end close above 5.1% since 2000 ahead of morning jobless claims.",
+    "Incoming Senate HELP Chair Bernie Sanders requested testimony from six AI CEOs, adding Microsoft's Satya Nadella alongside the five executives called by House Democrats.",
+    "A New Mexico investigation reported Thursday alleges a U.K. woman was trafficked to Jeffrey Epstein's Zorro Ranch and highlights missed warning signs."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, the ten-year Treasury yield touched five point one four percent early Thursday, poised for its highest year-end close since two thousand.",
+     "show": "In the United States, the 10-year Treasury yield touched 5.14% early Thursday, poised for its highest year-end close since 2000."
+    },
+    {
+     "say": "On Capitol Hill, incoming Senate committee chair Bernie Sanders invited six A I chief executives to testify on jobs, while a New Mexico probe alleges a British woman was trafficked to Jeffrey Epstein's ranch.",
+     "show": "On Capitol Hill, incoming Senate committee chair Bernie Sanders invited six AI CEOs to testify on jobs, while a New Mexico probe alleges a U.K. woman was trafficked to Jeffrey Epstein's ranch."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcjbnUCxeFITsmIllFlKa2fRMBIK8dIQHM8TJUqKZ014e2OtvVQtQE5fyJzkRCLxVtcGS0XvdPsbwhCT7vCwlX6ciGHA-Jy7l83PBx3OTfM_si3iEPzq4AwuNyenS1wkFs-gamVaQZezd6GyEjFSYpZmiYjuHVPpgBiZ8LmqfpDcoIR1vNeA-qittieC2uOZio2g==",
+     "title": "10-year Treasury yield hits 5.139% on final day of 2026",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNCdI9i18zrg3lFiyS7iOsARTmIm95njn1F0JC2lp-wft2GTe_TjOB_ecDK2Io-8wcTL0zzQ96NWMrrOensc2q9LMt-0EGg9VVhptfNrOtcPRxycYLAaWMP-4j7YUfwycLO0uNxK_zo1-rDUfNBDa1K2D-wRC93RI50sdrCdmeASDSxR4JLEEJc892NhiSdrAx5v97nhdJ6XUDt1Dnc7snKI7r9nqYr7lXMuJRKGy2czA7Jt-MQ8unPEmX",
+     "title": "Bernie Sanders calls 6 AI CEOs to testify before Senate panel",
+     "site": "The Hill"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "site": "BBC News",
+    "description": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Record Nikkei & defense tax fears",
+   "points": [
+    "Nikkei 225 closed 2026 at record 61,060.46",
+    "10-year JGB yield hits 2.775%, highest since 1995",
+    "Business warns on 66.3T-yen defense tax plan"
+   ],
+   "details": [
+    "Tokyo stocks ended 2026 on Wednesday up over 20% for the year, though 10-year government bond yields jumped over 70 basis points this year to 2.775% and the yen fell to 162.5 per dollar.",
+    "Japanese business lobbies are bracing for possible corporate tax increases after Prime Minister Sanae Takaichi's cabinet set five-year defense outlays from fiscal 2027 at 66.3 trillion yen.",
+    "Meanwhile, Tokyo's late-December growth blueprint targets 160 trillion yen in public-private investment over five years across 17 strategic fields, including chips and AI."
+   ],
+   "lines": [
+    {
+     "say": "Japan's Nikkei two twenty-five ended twenty twenty-six on Wednesday at a record sixty-one thousand sixty points, even as ten-year bond yields climbed to two point seven eight percent.",
+     "show": "Japan's Nikkei 225 ended 2026 on Wednesday at a record 61,060 points, even as 10-year bond yields climbed to 2.78%."
+    },
+    {
+     "say": "Japanese business groups are also warning of future corporate tax hikes after Tokyo approved a sixty-six point three trillion yen five-year defense plan alongside a one hundred sixty trillion yen growth blueprint.",
+     "show": "Japanese business groups are also warning of future corporate tax hikes after Tokyo approved a ¥66.3 trillion five-year defense plan alongside a ¥160 trillion growth blueprint."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGla0ziJhT602pgy5BySYpFmsMoqT8jpHNuiMAI5ZT7Hc0E6fhnPLrCk3a8PjMUFdnyYgEXg4cceZvi5RtcIlOip5nUFKQFVuT1sksf7F6Qt-E9HvEt9ecZpv4pT7Idqeq0QnI9vve-w38jDQKeFG9S78Zwgp6_a-qFgmPfO4f6qBuz21suLWZ8xMY2AXs_qL66f2P2VwvAsfnC3X6ZzfXuOLcHeeXA1cM5iATP4k5MTIz3LF0xTBE4KZE8XQ==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFhF9Y9X-VHtOnfdhOwb518TsMgFpGkbBi6o89kWEHUvbCOoxZ9yPuo4w8Slr5kTqwGQTlkRsTvFqJZoKEQF27fBcudxzQOWqrlnCKTlyMJiX9GgS3glC17XaiFtLFQQ0=",
+     "title": "Japan firms brace for corporate tax hikes under 66.3 trillion yen defense plan",
+     "site": "Nippon.com"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8xtwVMEO9Jz0NvFEJh5J-Afkb-bPJCkgOzre4-7jRoCogDlKvPc4Cxg4oDzRjI5datZkZbzKxV25PJP0NPa8wwoguTjmU2HTF_GRiyptJCd7qjbzSpbfUlMJZzd_M_vp-gTKwL_0PjsWUOsMNs-6hPhpoHDDap96uFVLXMEk0YV75OWbCa5FKsXIx",
+     "title": "Takaichi unveils 160 trillion yen strategic investment plan",
+     "site": "The Japan Times"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGla0ziJhT602pgy5BySYpFmsMoqT8jpHNuiMAI5ZT7Hc0E6fhnPLrCk3a8PjMUFdnyYgEXg4cceZvi5RtcIlOip5nUFKQFVuT1sksf7F6Qt-E9HvEt9ecZpv4pT7Idqeq0QnI9vve-w38jDQKeFG9S78Zwgp6_a-qFgmPfO4f6qBuz21suLWZ8xMY2AXs_qL66f2P2VwvAsfnC3X6ZzfXuOLcHeeXA1cM5iATP4k5MTIz3LF0xTBE4KZE8XQ==",
+    "title": "Japan’s Nikkei completes 20% annual surge as yen, JGBs tumble",
+    "site": "The Business Times",
+    "description": "The broader Topix climbed 0.63% to 3,981.45 points, capping an annual advance of 16.8% Read more at The Business Times.",
+    "image": "https://cassette.sphdigital.com.sg/image/businesstimes/78ade5b895e327bbb724ab07a0b14e73151d02112dc54d91a7c6aea5978766ea?t=og&f=webp&w=240",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: 26% energy jump, grid & Bet365 pay",
+   "points": [
+    "Ofgem cap jumps 26% to £2,166 on Jan 1",
+    "June heatwave power exports breached grid limits",
+    "Bet365 boss paid £276M despite falling profit"
+   ],
+   "details": [
+    "British household energy bills jump 26% tomorrow to £2,166 a year on average, and Cornwall Insight forecast Thursday that spring bills will dip by just 1%.",
+    "An internal system-operator report seen by the BBC revealed June 23 power exports to France left the U.K. grid short of nearly a sixth of demand, breaching security rules.",
+    "Separately, filings show Bet365 co-chief Denise Coates took £276 million in pay and dividends even as pre-tax profits fell."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, Ofgem's household energy price cap jumps twenty-six percent tomorrow to two thousand one hundred sixty-six pounds a year, with spring bills forecast to fall by just one percent.",
+     "show": "In the U.K., Ofgem's household energy price cap jumps 26% tomorrow to £2,166 a year, with spring bills forecast to fall by just 1%."
+    },
+    {
+     "say": "A B B C report also revealed June electricity exports to France breached British grid security limits, while Bet three-six-five boss Denise Coates took two hundred seventy-six million pounds in pay and dividends.",
+     "show": "A BBC report also revealed June electricity exports to France breached British grid security limits, while Bet365 boss Denise Coates took £276 million in pay and dividends."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+     "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+     "title": "Bet365 boss gets £276m payout but profits fall",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "site": "BBC News",
+    "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: AI bank hacks, 4.6% GDP & tech",
+   "points": [
+    "Police warn AI hackers hit over 50 payment links",
+    "2026 GDP grew 4.6% in Q1-Q3 amid weak demand",
+    "AI and software investment up 333% through August"
+   ],
+   "details": [
+    "China's Ministry of Public Security warned firms after hackers used AI tools on holidays to infiltrate corporate direct-banking connections at more than 50 third-party payment firms.",
+    "Official figures cited Thursday show 4.6% year-on-year GDP growth in the first three quarters and strong exports, though domestic consumption and property investment remained sluggish.",
+    "State media highlighted Beijing's East Data, West Computing expansion Thursday after mainland AI and software investment surged 333% year-on-year in the first eight months of 2026."
+   ],
+   "lines": [
+    {
+     "say": "In China, public security officials warned businesses this week after hackers used A I tools on weekends to breach corporate banking links at more than fifty third-party payment firms.",
+     "show": "In China, public security officials warned businesses this week after hackers used AI tools on weekends to breach corporate banking links at more than 50 third-party payment firms."
+    },
+    {
+     "say": "On the economy, analysts note four point six percent growth through the third quarter relied heavily on exports, while Beijing accelerates computing infrastructure after a three hundred thirty-three percent surge in A I investment.",
+     "show": "On the economy, analysts note 4.6% growth through Q3 relied heavily on exports, while Beijing accelerates computing infrastructure after a 333% surge in AI investment."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF5Io_jt9-X1Guiy5lNvILm0lm8F0RYaGsefG0WeB3p3RROPmANtcUnP3HtWs_-65BLkb68u91N7o5-6d2wN-NkO2C0WXg-yI-qChl8PltYlLgOQZ01xvLpkFgJ6a9bHVKhSr9_oSJkE55ZhMuTUE0WkpEhMItYifaf_OaeHxlvGFGJUFUmV_4IMBz9H85",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEijsCmaVNl20LMpb1Ibe5c3FGOmkZZcZLJQt8YLFUJywQHGpoe_I2tYyxWaDvWAx4ygzU7FhgUB68mMV2iD7NwgroKIihHKQZ7krD61c1PqiLSm4hzzd9LS0BmKA30ADns3HC8x-ePXsaWlLTEZg==",
+     "title": "China warns firms over AI-assisted attacks on corporate banking links",
+     "site": "China Biz Buzz"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqBfVGhk8b5O5wfvNjk9YjlvAVhj3hR_8YYLl21EoUeV29llXXNc2xlI2lZM_NpLzzzEHnOJLT9woHP6yaCuJ3Qoe7S0rEuEE-wBeHC5sDe-HAN0eTMhJXPZ7FecVDPdtyM-vlCmFadOmo6NK7Sj7y-m8fPOk098U=",
+     "title": "China pushes smart economy and East Data, West Computing buildout",
+     "site": "Science and Technology Daily"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF5Io_jt9-X1Guiy5lNvILm0lm8F0RYaGsefG0WeB3p3RROPmANtcUnP3HtWs_-65BLkb68u91N7o5-6d2wN-NkO2C0WXg-yI-qChl8PltYlLgOQZ01xvLpkFgJ6a9bHVKhSr9_oSJkE55ZhMuTUE0WkpEhMItYifaf_OaeHxlvGFGJUFUmV_4IMBz9H85",
+    "title": "China's 2026 Economy: Key Growth Trends and Headwinds",
+    "site": "China Briefing News",
+    "description": "China’s 2026 economy is on track to meet its growth target, with industrial output, high-tech, and foreign trade driving growth.",
+    "image": "https://www.china-briefing.com/news/wp-content/uploads/2026/12/Chinas-Economy-in-2026.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Nordics alerts, Mistral & RS",
+   "points": [
+    "Nordics & East: Finland meets Russia; Poland scrambles jets",
+    "Western Europe: Mistral breach; RS Group £100M hit",
+    "Mediterranean: At least 4,400 dead at sea in 2026"
+   ],
+   "details": [
+    "Finnish and Russian border chiefs met after a Russian cruise missile strayed into Finland on December 23, while Poland scrambled jets during Russia's Wednesday barrage on Ukraine.",
+    "French AI firm Mistral confirmed a November sandbox breach that may have exposed customer code, and U.K. distributor RS Group warned a cyberattack could cut revenue by up to £100 million.",
+    "In the Mediterranean, the U.N. refugee agency reported at least 4,400 migrants died or went missing at sea across 2026."
+   ],
+   "lines": [
+    {
+     "say": "Across Europe, Finland's border chief met his Russian counterpart after a Russian missile entered Finnish airspace, while Poland scrambled fighter jets during Wednesday's barrage on Ukraine.",
+     "show": "Across Europe, Finland's border chief met his Russian counterpart after a Russian missile entered Finnish airspace, while Poland scrambled fighter jets during Wednesday's barrage on Ukraine."
+    },
+    {
+     "say": "In business and migration, Britain's R S Group warned a cyberattack could cost up to one hundred million pounds in revenue, and the United Nations counted forty-four hundred migrant deaths at sea in twenty twenty-six.",
+     "show": "In business and migration, Britain's RS Group warned a cyberattack could cost up to £100 million in revenue, and the U.N. counted 4,400 migrant deaths at sea in 2026."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiNxlfN0DSArzRuNl_JK0gCNbMkg-bMoaBPGSKcpGF9gpT-tmHRBBi5G9OJHcwD3Ace34iLd9tk77NGYbp56M_tjAxcLZSmUtZ2SjVhJo2kmMLiuYKZQfNIHmj5fj90zhbAh-t92ek5bwpqCVwb_13SsyZptiXcwWH4yJ9NocVNtMwREBzDMO1DoyW15V_ub_ha5mHZzWpU_mZJyE0kUv6_nEBv0_DmjmGAGFtoNoqxJppxIU9Gw47wKSSnf9Q5kGvEZoV2A==",
+     "title": "Poland scrambles jets; Finland and Russia border chiefs meet over missile incursion",
+     "site": "NewsBreak"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrBBPrBFiziE2uI5VjfDS3W4Qb3QbTxe8VNzP2ZVIan8p97D6PX4DjFksxUE1I7Nz1nSGmap6WI5JKbX5fbUZOROmBds9LaCLA8agkqGvJcOglFPbp1FJrszkVYlEfkColKVwlfRiugbmMoNLsxIF7e0BdsvSxBTKWswIKoO7qPQwQ_KdqE6vmeJtd_MunHmnZD1ClJfUUCw24bRvTYu-r6086eaFdEU3CpzC0R-J0kSwHFHMaZCYg6Om1SMLRAShi",
+     "title": "RS Group warns cyberattack could cut revenue by up to £100m",
+     "site": "Morningstar"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+    "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+    "site": "Al Jazeera",
+    "description": "UN reports over 4,400 migrants dead or missing at sea in 2026, marking a grim global toll on migration routes.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-11T210521Z_1661834573_RC2ULOA7P0UB_RTRMADP_3_MIGRATION-EUROPE-SPAIN-CANARY-ISLANDS-1795041763.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Hormuz",
+   "points": [
+    "Gulf: Trump weighs Iran strikes amid tanker fires",
+    "Arabian Peninsula: Riyadh blast alert & Jazan strike",
+    "Levant & Iraq: UNIFIL mandate ends; marshes recover"
+   ],
+   "details": [
+    "U.S. media report Trump met advisers at Mar-a-Lago Wednesday to consider new strikes on Iran as Tehran claimed seven tankers caught fire in the Strait of Hormuz.",
+    "An explosion was heard in Riyadh early Thursday after a 10-minute aerial alert following a Houthi evacuation threat against Al Majdoul Tower and claims of strikes on Saudi energy sites.",
+    "In Lebanon, UNIFIL's 48-year peacekeeping mandate expires today with no replacement agreed, while NPR reports drought-hit marshes in central Iraq are recovering."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East, U S media report President Trump met advisers Wednesday to weigh fresh strikes on Iran after Tehran claimed seven tankers caught fire in the Strait of Hormuz.",
+     "show": "In the Middle East, U.S. media report President Trump met advisers Wednesday to weigh fresh strikes on Iran after Tehran claimed seven tankers caught fire in the Strait of Hormuz."
+    },
+    {
+     "say": "An explosion also sounded in Riyadh early Thursday during an aerial alert following Houthi threats, while in Lebanon, the forty-eight-year U N peacekeeping mandate formally expires today.",
+     "show": "An explosion also sounded in Riyadh early Thursday during an aerial alert following Houthi threats, while in Lebanon, the 48-year UNIFIL peacekeeping mandate formally expires today."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4IWt0a06NgMwAit8rL96yTyZCNUxpLj4gQt3r5i0ppJ3oqd9VMN227FUxVMnSat7RidRyoelpd2elzX6wSI9rJGKMtRf6ibxHvXGvTUWmurkGBtRXKsxAIq2y6tU8NRenQbYkp5bWo2U9-6xn8rJHbXu1LMd28wY9Ge98FCZGBCwbs_kXB2ehGg7HwU_6i483pO8=",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNysHkuZO7M5Nh9-vjKsz_YjMKi9dhwzL2rEQmSe2UtVMYuoOH6zN9T2O2ZPcynm3F1gRpQWqOyBmfAcr2glvpHJK-QGAmC4uEGPRNx3IcbmLhBReSGrtsbM_Y4f5wahZ0J-9pTpVbDrtnzS6NUBbH5WXBYtWOlMNUaUAo2qXw0ACtddi-J_lf-VlHjOGesk8wcNpJRzK1_zVEdJPdVAD3v2eN3mdn9yWu_ob-g2bsdHoeQgOS-pSCCg==",
+     "title": "UNIFIL mandate ends in southern Lebanon after 48 years",
+     "site": "Anadolu Agency"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+     "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4IWt0a06NgMwAit8rL96yTyZCNUxpLj4gQt3r5i0ppJ3oqd9VMN227FUxVMnSat7RidRyoelpd2elzX6wSI9rJGKMtRf6ibxHvXGvTUWmurkGBtRXKsxAIq2y6tU8NRenQbYkp5bWo2U9-6xn8rJHbXu1LMd28wY9Ge98FCZGBCwbs_kXB2ehGg7HwU_6i483pO8=",
+    "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
+    "site": "WKZO | Everything Kalamazoo | 590 AM · 106.9 FM · 930 AM · 102.7 FM",
+    "description": "By Anna Hirtenstein LONDON, Dec 31 (Reuters) - Oil prices rose 5% on Thursday after the New York Times reported that US President Donald Trump was weighing a fresh round of attacks on Iran, adding...",
+    "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/31/2026-12-31T015302Z_1_LYNXMPEMBU01K_RTROPTP_3_EXXONMOBIL-PERMIANBASIN.JPG",
+    "icon": "https://media-cdn.socastsrm.com/uploads/station/2165/squareIcon.png?r=58913"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Sudan & Liberia",
+   "points": [
+    "East Africa: Sudan hotel drone strike kills journalist",
+    "West Africa: Ex-Liberia VP ordered back to prison",
+    "Sahel: 37,000 Mahamid Arabs flee Niger expulsion"
+   ],
+   "details": [
+    "A dawn drone strike on a hotel in Gedaref, Sudan killed Al Jazeera cameraman Eltayib Hassan and two civilians; Khartoum blamed the RSF and Ethiopia, which Addis Ababa denies.",
+    "A Liberian court on Wednesday revoked medical house arrest for former Vice President Jewel Howard-Taylor in a $317 million cocaine-trafficking case.",
+    "Ahead of Niger's December 31 expulsion deadline, roughly 27,000 Mahamid Arabs have fled into Nigeria and 10,000 into Chad."
+   ],
+   "lines": [
+    {
+     "say": "In Sudan, a dawn drone strike on a hotel in Gedaref today killed Al Jazeera cameraman Eltayib Hassan and two civilians, with Khartoum accusing Ethiopia of aiding R S F launches, which Addis Ababa denies.",
+     "show": "In Sudan, a dawn drone strike on a hotel in Gedaref today killed Al Jazeera cameraman Eltayib Hassan and two civilians, with Khartoum accusing Ethiopia of aiding RSF launches, which Addis Ababa denies."
+    },
+    {
+     "say": "In West Africa, a Liberian court sent former vice president Jewel Howard-Taylor back to prison over a cocaine case, while thirty-seven thousand Mahamid Arabs fled Niger ahead of today's expulsion deadline.",
+     "show": "In West Africa, a Liberian court sent former VP Jewel Howard-Taylor back to prison over a cocaine case, while 37,000 Mahamid Arabs fled Niger ahead of today's expulsion deadline."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+     "title": "Former Liberia vice-president ordered back to prison over drug charges",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_SrUyFX3L4sMqB2llIbv9TPpewo-HxkC8VKmxfW5musgTzTb9YmhtTfPpVwT73_k7g0JHjols5CB7BNAJObl1GrbE__HGgg6PJcYuhTH-4NzphgKXuKSD_EEewH6C3MQaZ8zL476gZUALbGoeTp7v-aWPX2mcEAstuUU2MuUm8PQluDkQcFIJxhlYBjMzDk1SYOQc7q0=",
+     "title": "Tens of thousands of Mahamid Arabs flee Niger ahead of Dec 31 expulsion",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+    "site": "BBC News",
+    "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Kashmir & banks",
+   "points": [
+    "Kashmir avalanche leaves at least 28 dead, dozens missing",
+    "Bangladesh probes 12 banks over cyber threats",
+    "India's central bank orders cyberattack drills"
+   ],
+   "details": [
+    "A massive avalanche buried a village in Gurez in India-administered Kashmir amid heavy Himalayan snowfall, with 28 confirmed dead and officials fearing 60 or more dead or missing.",
+    "Bangladesh's central bank opened a probe across 12 lenders after at least 25 banks restricted digital services over cyber threats.",
+    "India's central bank also instructed financial institutions to conduct cyberattack simulations."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, at least twenty-eight people are confirmed dead and dozens remain missing after a massive avalanche buried a village in India-administered Kashmir amid heavy snowfall.",
+     "show": "In South Asia, at least 28 people are confirmed dead and dozens remain missing after a massive avalanche buried a village in India-administered Kashmir amid heavy snowfall."
+    },
+    {
+     "say": "In regional banking, Bangladesh's central bank opened an inquiry across twelve lenders after twenty-five banks curbed digital services over cyber threats, while India's central bank ordered cyber drills.",
+     "show": "In regional banking, Bangladesh's central bank opened an inquiry across 12 lenders after 25 banks curbed digital services over cyber threats, while India's central bank ordered cyber drills."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+     "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6oryVaGtJtE3g07Go3px9XMFIzAAiWWfjmmvajc2kVueGLnYGSxsafNdht6O1Uvts51UQz62H5U3DuLZljODIoyoBBD9pjMf6ApUwEEpDftDDpZYNRTslPvME2jndHRMK2UcQbiwiyCOmlQi2t6W3biFFcy9thG8pXX3UbHiVcQG-sHs8c6j6frtrjpf7SY9qhI9dPg5xD14XOtvljIjIGQ==",
+     "title": "South Asian central banks tighten cyber defenses amid festive threat wave",
+     "site": "TMC Insight"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+    "site": "BBC News",
+    "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Woolworths & Singapore",
+   "points": [
+    "Australia: Woolworths pegs cyber hit at $647M",
+    "Singapore: Maybank 2FA bypass & Megaspeed charge",
+    "Korea: Kim Jong Un calls Japan top regional threat"
+   ],
+   "details": [
+    "Australian grocer Woolworths reported Thursday that December cyberattacks cost $647 million in lost sales, leaving online shopping offline until late January.",
+    "Singapore blamed authentication flaws for a December 24 Maybank breach affecting 1,160 customers, and criminally charged Megaspeed over $161.8 million in diverted Nvidia chip servers.",
+    "On the Korean Peninsula, North Korea's Kim Jong Un labeled Japan the region's most serious security threat while pledging closer ties with China in 2027."
+   ],
+   "lines": [
+    {
+     "say": "In Asia-Pacific, Australian supermarket giant Woolworths said today December cyberattacks cost six hundred forty-seven million U S dollars in lost sales, with online orders down until late January.",
+     "show": "In Asia-Pacific, Australian supermarket giant Woolworths said today December cyberattacks cost US$647 million in lost sales, with online orders down until late January."
+    },
+    {
+     "say": "Meanwhile, Singapore linked a Maybank breach to authentication flaws and charged Megaspeed in an Nvidia chip case, as North Korea's Kim Jong Un called Japan the top regional threat.",
+     "show": "Meanwhile, Singapore linked a Maybank breach to authentication flaws and charged Megaspeed in an Nvidia chip case, as North Korea's Kim Jong Un called Japan the top regional threat."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPk2xece2HUNsKBjihuBNyFgmqRc66bzIk2hc9OCMW9psoL8MYU4GI6hYx2dj3IhpBUATeqKNxHz1tXEC23sR9USu85ORRWcFqCYr4JBfvzaMlSiA7zq-Yj4cWOy3V2il5ulu3r5ymn8oqp40xkzZOoJBcE11c1bxOdx8lkS3ym0PxkBcyDB7VFexyAG3a0XskKgoTn9XV8m705EJmqpEEX9dlfnY=",
+     "title": "MAS and CSA outline authentication flaws behind Maybank Singapore hack",
+     "site": "CNA"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "title": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack",
+    "site": "BBC News",
+    "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Cuba & trade",
+   "points": [
+    "13 nations back US over Cuba in Shield bloc",
+    "Guatemala logs nearly 73,000 US deportees in 2026",
+    "Chile faces 15% US tariff on refined copper"
+   ],
+   "details": [
+    "Thirteen members of the U.S.-led Shield of the Americas coalition signed a Wednesday declaration supporting Washington's security stance on Cuba, though Chile abstained.",
+    "In Central America, Guatemala received its final U.S. deportation flights of the year, bringing total migrant returns in 2026 to nearly 73,000.",
+    "In the Andes, Chile—which supplies 46% of U.S. refined copper imports—faces direct trade exposure to Washington's 15% copper tariff starting tomorrow."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America, thirteen regional nations signed a U S-backed declaration supporting Washington's security concerns on Cuba, while Chile abstained and now faces tomorrow's fifteen percent U S copper tariff.",
+     "show": "In Latin America, 13 regional nations signed a U.S.-backed declaration supporting Washington's security concerns on Cuba, while Chile abstained and now faces tomorrow's 15% U.S. copper tariff."
+    },
+    {
+     "say": "In Central America, Guatemala received its final U S deportation flights of the year, bringing total migrant returns in twenty twenty-six to nearly seventy-three thousand.",
+     "show": "In Central America, Guatemala received its final U.S. deportation flights of the year, bringing total migrant returns in 2026 to nearly 73,000."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjCFu-kgLOzlrk5ZnbmKV9qpr-vHqaKXx9mLJ05ihVJqMo5xHgjf2CzukXQhPe8J1Vu24Uyv6wH2ia-FyEyP3hHuxnSUG5km-CfzCFOLFgkBapHs1km2qWhCKnF2nb1g8lZv-3x-uqUPeggBptjurTJQmWcsV0jdOdY3k4FiiGe9y0jcWYA0rrHI_y7mWak-mczG8FYRFiYV1jQIJlD4xcrmQZrd17",
+     "title": "Shield of the Americas Joint Declaration on Cuba",
+     "site": "The White House"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+    "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+    "site": "Al Jazeera",
+    "description": "Guatemala receives final US deportees as 73,000 return in 2026",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798708437.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine-Russia New Year truce",
+   "points": [
+    "48-hour all-domain truce holding since 21:01 GMT",
+    "Ukraine reports 55 missiles, 350 drones pre-truce",
+    "Unverified Russian claim of 15-18 dead in Kursk"
+   ],
+   "details": [
+    "No major violations have been reported since the U.S.-brokered truce began Wednesday evening across all Ukrainian territory and the Black Sea.",
+    "Ukraine's Air Force said it downed 38 missiles and 310 drones in Russia's pre-truce barrage on energy sites; Russia said it struck military-industrial infrastructure.",
+    "Russian regional officials claimed a Ukrainian drone strike on Lgov in Kursk killed 15 to 18 and wounded 25 to 40, figures that remain unverified."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. No major violations have been reported in the first hours of the forty-eight-hour Ukraine-Russia ceasefire across land, air, and the Black Sea.",
+     "show": "Now to part two: war and conflict. No major violations have been reported in the first hours of the 48-hour Ukraine-Russia ceasefire across land, air, and the Black Sea."
+    },
+    {
+     "say": "Ukraine says Russia launched fifty-five missiles and three hundred fifty drones before the truce, while Russian officials report fifteen to eighteen dead in Kursk in an unverified Ukrainian strike.",
+     "show": "Ukraine says Russia launched 55 missiles and 350 drones before the truce, while Russian officials report 15 to 18 dead in Kursk in an unverified Ukrainian strike."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc81FKi6Ex9_pmmKaU7ayeXoSWGPiubn7XGnOrGz3iOG3TZfjgEvS8FeGmvoxE1A_TdTqx7-96f5mRGHalIn8-1DWFncZDTicqIcUWsc0tqWNimPQ39vNn9crUS_lNwwSDBOriHkp0YuYoJ7LWPdY2LKimOWncwyocje5grPRE1IaNt2ycDeCms9L8PXh-IDj1-bj1y-fUJ6w6N-lzV0xf0fgj0P1EBBlbMslD44UCHs7N1T5KY34=",
+     "title": "Russia launches massive pre-truce missile and drone barrage on Ukraine",
+     "site": "Kyiv Independent"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "site": "NPR",
+    "description": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x4860+0+450/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Sudan hotel hit & Hormuz",
+   "points": [
+    "9-drone strike hits Gedaref hotel in eastern Sudan",
+    "Houthis claim Saudi strikes; tanker hit off Jazan",
+    "Iran claims 7 tankers burned in Hormuz in 24 hours"
+   ],
+   "details": [
+    "Sudanese military sources attributed the nine-drone attack on Gedaref's Al-Rabwa hotel to the RSF; three were killed and 18 wounded, while the RSF has not commented.",
+    "A maritime agency reported a projectile struck a tanker off Saudi Aramco's Jazan refinery as Yemen's Houthis claimed attacks on four Saudi sites and shelled Taiz.",
+    "In the Strait of Hormuz, Iran claimed seven tankers caught fire over 24 hours, prompting Israel to raise military readiness as Washington weighs options."
+   ],
+   "lines": [
+    {
+     "say": "In eastern Sudan, military sources say nine attack drones struck a hotel in Gedaref, killing three people including an Al Jazeera cameraman; the R S F has not commented.",
+     "show": "In eastern Sudan, military sources say nine attack drones struck a hotel in Gedaref, killing three people including an Al Jazeera cameraman; the RSF has not commented."
+    },
+    {
+     "say": "In the Red Sea and Gulf, a tanker was struck off Saudi Arabia's Jazan refinery as Houthis claimed four strikes, while Iran claimed seven tankers caught fire in Hormuz.",
+     "show": "In the Red Sea and Gulf, a tanker was struck off Saudi Arabia's Jazan refinery as Houthis claimed four strikes, while Iran claimed seven tankers caught fire in Hormuz."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoCySEfBv16olFKeSC6IoDCa6zE0-TXrdbICkGwYvKp1Z04Qk-mvy3duJyAFBZ4gNqObpX8a9aqy5RBBKFJiOXx69hYf8sYiMlXk4XJh5gZyB5kmD24Av25xJmWTs1sOPqgQDIhKw-kfYyKFpu47nyCzWP4FHlToppqgc88M1INNIj3NgJmUk=",
+     "title": "Gulf and Red Sea escalation as Trump weighs Iran strikes and Houthis claim Saudi hits",
+     "site": "The New Arab"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+    "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+    "site": "Al Jazeera",
+    "description": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b36314feb-1798713679.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: UNIFIL mandate ends in Lebanon",
+   "points": [
+    "48-year U.N. Lebanon mission expires Dec 31",
+    "7,500 peacekeepers begin 12-month drawdown Jan 1",
+    "Trump submits War Powers notice on Cuba strikes"
+   ],
+   "details": [
+    "Under U.N. Resolution 2844, roughly 7,500 UNIFIL troops from 45 nations begin a year-long withdrawal tomorrow, leaving southern Lebanon without an agreed international buffer.",
+    "Lebanese authorities report 4,397 people killed in Israeli strikes since March 2 as Israeli forces continue holding positions in the south.",
+    "Separately, Trump formally notified Congress under the War Powers Resolution that Monday's stealth airstrikes on Havana's shipyard were limited to destroying an offensive drone site."
+   ],
+   "lines": [
+    {
+     "say": "In Lebanon, the forty-eight-year U N peacekeeping mandate formally expires today, starting a twelve-month withdrawal of seven thousand five hundred troops tomorrow with no replacement force agreed.",
+     "show": "In Lebanon, the 48-year UNIFIL peacekeeping mandate formally expires today, starting a 12-month withdrawal of 7,500 troops tomorrow with no replacement force agreed."
+    },
+    {
+     "say": "Meanwhile, President Trump sent Congress a formal War Powers notice defending Monday's stealth airstrikes on Havana's shipyard as limited to dismantling a Cuban drone site.",
+     "show": "Meanwhile, President Trump sent Congress a formal War Powers notice defending Monday's stealth airstrikes on Havana's shipyard as limited to dismantling a Cuban drone site."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNysHkuZO7M5Nh9-vjKsz_YjMKi9dhwzL2rEQmSe2UtVMYuoOH6zN9T2O2ZPcynm3F1gRpQWqOyBmfAcr2glvpHJK-QGAmC4uEGPRNx3IcbmLhBReSGrtsbM_Y4f5wahZ0J-9pTpVbDrtnzS6NUBbH5WXBYtWOlMNUaUAo2qXw0ACtddi-J_lf-VlHjOGesk8wcNpJRzK1_zVEdJPdVAD3v2eN3mdn9yWu_ob-g2bsdHoeQgOS-pSCCg==",
+   "sources": [
+    {
+     "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+     "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+     "site": "PBS NewsHour"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNysHkuZO7M5Nh9-vjKsz_YjMKi9dhwzL2rEQmSe2UtVMYuoOH6zN9T2O2ZPcynm3F1gRpQWqOyBmfAcr2glvpHJK-QGAmC4uEGPRNx3IcbmLhBReSGrtsbM_Y4f5wahZ0J-9pTpVbDrtnzS6NUBbH5WXBYtWOlMNUaUAo2qXw0ACtddi-J_lf-VlHjOGesk8wcNpJRzK1_zVEdJPdVAD3v2eN3mdn9yWu_ob-g2bsdHoeQgOS-pSCCg==",
+    "title": "FACTBOX - UNIFIL mandate ends after 48 years in Lebanon as yearlong withdrawal set to begin",
+    "site": "Anadolu",
+    "description": "UN peacekeeping force to begin phased withdrawal Friday, with departure expected to be completed by end of 2027\n | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_6b21525c4a7f0b27f1b008ed84c73dd1.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: NSA crypto alert & AI breaches",
+   "points": [
+    "NSA, CISA, NIST urge immediate crypto upgrades",
+    "Unreleased AI models found public-key weaknesses",
+    "Google rolls out post-quantum TLS for Android"
+   ],
+   "details": [
+    "U.S. intelligence and cyber agencies warned Wednesday to drop DSA and weak Diffie-Hellman systems immediately and moved P-256 and Ed25519 deprecation up eight years to end-2027.",
+    "Officials said unreleased OpenAI and Anthropic models uncovered mathematical weaknesses in classical cryptography, though no active exploitation has been seen.",
+    "Google responded Thursday by rolling out hybrid post-quantum TLS encryption for Android 12 and newer devices, alongside disclosures of code theft at Gemini 4 and blocked probes at Anthropic."
+   ],
+   "lines": [
+    {
+     "say": "The N S A, C I S A, and NIST urged organizations to replace vulnerable cryptographic systems immediately and cut P two-fifty-six deadlines to twenty twenty-seven after A I found math weaknesses.",
+     "show": "The NSA, CISA, and NIST urged organizations to replace vulnerable cryptographic systems immediately and cut P-256 deadlines to 2027 after AI found math weaknesses."
+    },
+    {
+     "say": "Officials say those math breaks are not known to be exploited yet, while Google rolled out post-quantum encryption for Android today after disclosing its Gemini four code theft.",
+     "show": "Officials say those math breaks are not known to be exploited yet, while Google rolled out post-quantum encryption for Android today after disclosing its Gemini 4 code theft."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDnFMB-IL8VAfzdcrvYT7wY8yC7gtiNidMNlBpG51d4tPeqhFTK-CW57a-MuZ8pdQB_xAD9lcR0GQZCa4F2UoHXONpC0zuH6RlT1iwB8L7kIP8FLNv78fLE9zOIcHMZwiaFuBLN3vjU06uRFy-ctI7EfP_YZ-T1-8bGIQulrBZvJ99j43tq8YNU4QB77rm23xE9gpEkQVoRPPNoqiQTuwm3-tNZsJaoXNo_0PlJy0K_LyRABvPxlx-b4umAPFIL9yFEjqn8UkfY0HPbsODvw==",
+     "title": "Joint Advisory on Cryptographic Migration Following AI Mathematical Discoveries",
+     "site": "NSA"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "site": "The Hacker News",
+    "description": "NIST will disallow new P-256 and Ed25519 signatures and P-256 key establishment after 2027, eight years earlier than planned.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: CISA 8 flaws & AI intrusions",
+   "points": [
+    "CISA flags 8 exploited bugs in Trellix, PaperCut, VMware",
+    "AI agents probed HaloPSA API 24 days before disclosure",
+    "Zoho confirms social-engineered customer data theft"
+   ],
+   "details": [
+    "CISA added three Trellix HX zero-days, four PaperCut flaws targeted by AI-assisted hackers, and a VMware vCenter bug to its exploited catalog on December 30.",
+    "Security firm Lupovis revealed Thursday that an AI agent crew probed HaloPSA's API weeks before the Halo2Shell zero-day disclosure.",
+    "Separately, Zoho confirmed attackers compromised two employee accounts via social engineering to copy customer contact and billing records."
+   ],
+   "lines": [
+    {
+     "say": "C I S A flagged eight actively exploited flaws in Trellix, PaperCut, and VMware vCenter this week, giving federal agencies until early January to patch.",
+     "show": "CISA flagged eight actively exploited flaws in Trellix, PaperCut, and VMware vCenter this week, giving federal agencies until early January to patch."
+    },
+    {
+     "say": "Meanwhile, researchers caught an A I agent crew probing HaloPSA weeks before a zero-day leak, and Zoho confirmed hackers stole customer billing records via two compromised employee accounts.",
+     "show": "Meanwhile, researchers caught an AI agent crew probing HaloPSA weeks before a zero-day leak, and Zoho confirmed hackers stole customer billing records via two compromised employee accounts."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "site": "The Hacker News",
+    "description": "CISA added eight actively exploited flaws in Trellix HX Console, VMware vCenter, and PaperCut to its KEV catalog, urging federal agencies to patch.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: US-Cuba intel & info war",
+   "points": [
+    "CIA drone range assessment clashes with White House",
+    "Washington calls Cuba the 'Houthis of the Caribbean'",
+    "China denies US claims of spy bases on island"
+   ],
+   "details": [
+    "Leaked CIA findings reported by CNN say Cuban drones could not reach the U.S. mainland, undercutting administration claims of an imminent domestic threat.",
+    "U.S. Ambassador Mike Waltz told the U.N. Cuba was stockpiling Iran-linked weapons, framing the strikes as preventative containment backed by 13 regional states.",
+    "China's envoy rejected U.S. allegations of Chinese and Russian intelligence sites in Cuba, while Havana denied Trump's assertion that talks are underway."
+   ],
+   "lines": [
+    {
+     "say": "An information battle has widened around the U S strikes on Cuba, after C N N reported a C I A assessment that Cuba's drones cannot reach the U S mainland.",
+     "show": "An information battle has widened around the U.S. strikes on Cuba, after CNN reported a CIA assessment that Cuba's drones cannot reach the U.S. mainland."
+    },
+    {
+     "say": "While Washington dubbed Havana the Houthis of the Caribbean and lined up thirteen regional allies, Beijing denied claims of spy bases and Cuba denied any talks exist.",
+     "show": "While Washington dubbed Havana the 'Houthis of the Caribbean' and lined up 13 regional allies, Beijing denied claims of spy bases and Cuba denied any talks exist."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0hdalRet7DnqHoACop_Mq6y0p1gQNQbA7_mxb3rfXGqfRKJIiuuolJtNSQGbyzx40iOOGo9JuNw_vo5D6Ue2UsKByuYgX1IiNXIm59yEaL76QcMbpwedkZjzDYGcacVH_OQIJQ7gujDL8frR17xd82x0uwEZSp6fAbGcO1ySc",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0hdalRet7DnqHoACop_Mq6y0p1gQNQbA7_mxb3rfXGqfRKJIiuuolJtNSQGbyzx40iOOGo9JuNw_vo5D6Ue2UsKByuYgX1IiNXIm59yEaL76QcMbpwedkZjzDYGcacVH_OQIJQ7gujDL8frR17xd82x0uwEZSp6fAbGcO1ySc",
+    "title": "Cuban diplomat says there is ‘no negotiation’ with the US after Havana strikes | CNN Politics",
+    "site": "CNN",
+    "description": "Cuban officials are “less willing to take any kind of deal” with the US following its strikes, CNN’s correspondent in Havana reports.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2311282196.jpg?c=16x9&q=w_800,c_fill",
+    "icon": "https://www.cnn.com/media/sites/cnn/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Houthi threat, DPRK & Niger",
+   "points": [
+    "Houthi threat to Riyadh tower triggers 10-minute alert",
+    "Cambodia arrests North Korean in $1.2B crypto ring",
+    "Niger junta enforces mass expulsion of Mahamid Arabs"
+   ],
+   "details": [
+    "Houthis issued an evacuation warning against Riyadh's 54-storey Al Majdoul Tower early Thursday, triggering a brief civil defense alert and blast in the Saudi capital.",
+    "Cambodian authorities charged a 25-year-old North Korean linked to a $1.2 billion cryptocurrency laundering and fraud network evading international sanctions.",
+    "In the Sahel, Niger's junta enforced a December 31 expulsion of Mahamid Arabs into Nigeria and Chad after accusing the minority of militant ties, which leaders deny."
+   ],
+   "lines": [
+    {
+     "say": "Yemen's Houthis paired strikes with psychological pressure early Thursday, issuing an evacuation warning against Riyadh's Al Majdoul Tower that triggered a brief alert and audible blast.",
+     "show": "Yemen's Houthis paired strikes with psychological pressure early Thursday, issuing an evacuation warning against Riyadh's Al Majdoul Tower that triggered a brief alert and audible blast."
+    },
+    {
+     "say": "Elsewhere, Cambodia charged a North Korean national in a one point two billion dollar crypto-laundering ring, and Niger enforced a mass expulsion of Mahamid Arabs over unverified militant claims.",
+     "show": "Elsewhere, Cambodia charged a North Korean national in a $1.2 billion crypto-laundering ring, and Niger enforced a mass expulsion of Mahamid Arabs over unverified militant claims."
+    }
+   ],
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKtktkjLPWStLZ0DTMzejEiNwppq66c7LoKM_HT7F2kwkbkKtdf75a4rCA7dY3MA-aSHmgNnuPL_Ts8AIfZVfBIRs4USo4-VTYdVFMI_Bi_2_fx0BeIW15kGAJzIu5ExTnD3D0rk4oe3xzbOfLZUOM3q4G_AR66zp0LG6dX5mwzUyRn7RAZR8WIaYqs4EpvlwjPnduzyTmDprbWaMAF_B9_s4TcrglMVk8v4HSkUdTvOMEdzTDn4s1hNZHSeh4hQ==",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgDaRKbF1DaQ_h3_HdPimvJoWJ60lncYhrD-TwUPe-o2q15HOnWszKiNLE5fblfU4BtKA6u_jpa9tMpc_NiP1akICHh4m_AyK9PTd69opEztrshCIwgaLSXHLktCbwNfgtwK_kDGISUTKzSQAZnMHc6ekPbd_0ZJystucRwE4RHr1xxrw9vfBwzAYGxafGLmAkVS8dMfJIQbmJCUA=",
+     "title": "Cambodia arrests North Korean over $1.2bn crypto laundering scheme",
+     "site": "AsiaNews"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_SrUyFX3L4sMqB2llIbv9TPpewo-HxkC8VKmxfW5musgTzTb9YmhtTfPpVwT73_k7g0JHjols5CB7BNAJObl1GrbE__HGgg6PJcYuhTH-4NzphgKXuKSD_EEewH6C3MQaZ8zL476gZUALbGoeTp7v-aWPX2mcEAstuUU2MuUm8PQluDkQcFIJxhlYBjMzDk1SYOQc7q0=",
+     "title": "Mahamid Arabs flee Niger under junta expulsion order",
+     "site": "The Guardian"
+    }
+   ],
+   "link": {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKtktkjLPWStLZ0DTMzejEiNwppq66c7LoKM_HT7F2kwkbkKtdf75a4rCA7dY3MA-aSHmgNnuPL_Ts8AIfZVfBIRs4USo4-VTYdVFMI_Bi_2_fx0BeIW15kGAJzIu5ExTnD3D0rk4oe3xzbOfLZUOM3q4G_AR66zp0LG6dX5mwzUyRn7RAZR8WIaYqs4EpvlwjPnduzyTmDprbWaMAF_B9_s4TcrglMVk8v4HSkUdTvOMEdzTDn4s1hNZHSeh4hQ==",
+    "title": "Oil jumps more than 5% on final trading day of 2026 as Trump weighs new Iran strikes | The National",
+    "site": "The National",
+    "description": "Benchmarks on track for biggest annual gain since 2021 as Houthi attacks on Saudi Arabia add to supply concerns",
+    "image": "https://www.thenationalnews.com/resizer/v2/PCOPJMIR4BCJFFEJJOGVAJ7MHA.jpg?auth=72e7c0a8d2de26d879f3d79553b6eea043b3000550b249668b44b42dca5639a7&smart=true&width=1200&height=630",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: AI cyberwar & crypto rush",
+   "points": [
+    "AI agents automate intrusions during holiday lulls",
+    "AI math discoveries force 8-year crypto speedup",
+    "Dual race hits banks, retailers, and AI labs alike",
+    "Watch 2027 P-256 cutoff and Feb 9 Congress rules"
+   ],
+   "details": [
+    "Autonomous probing of HaloPSA, AI-assisted PaperCut exploits, and holiday waves hitting Woolworths, Canadian Blood Services, and Asian banks show AI scaling real-world disruption.",
+    "Simultaneously, mathematical weaknesses found by unreleased frontier models led U.S. agencies to accelerate the P-256 and Ed25519 cryptographic phase-out from 2035 to end-2027.",
+    "Defenders now face a compressed two-front challenge: hardening internet-facing software against autonomous agents while migrating legacy encryption before harvest-now-decrypt-later risks mature.",
+    "Key indicators ahead include enterprise readiness for December 2027 cryptographic cutoffs, fallout from Gemini 4 code theft, and potential statutory guardrails from February's U.S. House hearing."
+   ],
+   "lines": [
+    {
+     "say": "For our deep dive, the past forty-eight hours revealed an inflection point in A I-driven cyberwarfare and cryptographic security.",
+     "show": "For our deep dive, the past 48 hours revealed an inflection point in AI-driven cyberwarfare and cryptographic security."
+    },
+    {
+     "say": "On the offensive side, researchers documented an A I agent crew systematically probing HaloPSA weeks before disclosure, while A I-assisted attacks hit PaperCut servers, Chinese payment links, and Singapore healthcare.",
+     "show": "On the offensive side, researchers documented an AI agent crew systematically probing HaloPSA weeks before disclosure, while AI-assisted attacks hit PaperCut servers, Chinese payment links, and Singapore healthcare."
+    },
+    {
+     "say": "Holiday staffing lulls amplified the damage, contributing to six hundred forty-seven million dollars in lost sales at Woolworths and disruptions at Canadian Blood Services and Asian banks.",
+     "show": "Holiday staffing lulls amplified the damage, contributing to $647 million in lost sales at Woolworths and disruptions at Canadian Blood Services and Asian banks."
+    },
+    {
+     "say": "Meanwhile, unreleased frontier models at OpenAI and Anthropic uncovered mathematical weaknesses in classical encryption, prompting U S agencies to move P two-fifty-six phase-out deadlines up eight years to late twenty twenty-seven.",
+     "show": "Meanwhile, unreleased frontier models at OpenAI and Anthropic uncovered mathematical weaknesses in classical encryption, prompting U.S. agencies to move P-256 phase-out deadlines up eight years to late 2027."
+    },
+    {
+     "say": "This matters because defenders must now patch internet-facing software against autonomous probes while executing an emergency post-quantum upgrade across global digital trust.",
+     "show": "This matters because defenders must now patch internet-facing software against autonomous probes while executing an emergency post-quantum upgrade across global digital trust."
+    },
+    {
+     "say": "Going into twenty twenty-seven, watch whether firms can meet that compressed December cryptographic cutoff, whether stolen Gemini four code speeds adversary tooling, and whether Congress mandates strict breach rules in February.",
+     "show": "Going into 2027, watch whether firms can meet that compressed December cryptographic cutoff, whether stolen Gemini 4 code speeds adversary tooling, and whether Congress mandates strict breach rules in February."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "sources": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_1GCzjx2Xp7OaFckq_UVac0vW1KrpY2E5bHC7O4MvoxtXxvUMt_I3mri33Cuc2LFQXozflR_CcDX0mMUzRLFfcF6nV14koc43EOu89jJ_gb2w-8oybsQiu1YXXvRSIRpPB9YmDnWyZRFwq4b8BUdo8_5ItD4_7csHchT0VUTNLY-KWwn3C-aBtZ4u-ls=",
+     "title": "Asia hit by Christmas wave of AI-powered cyberattacks",
+     "site": "Fortune"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "site": "The Hacker News",
+    "description": "NIST will disallow new P-256 and Ed25519 signatures and P-256 key establishment after 2027, eight years earlier than planned.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "For one story worth reading in depth today, take a closer look at our tech report on frontier A I labs under cyber siege.",
+   "show": "For one story worth reading in depth today, take a closer look at our tech report on frontier AI labs under cyber siege."
+  },
+  {
+   "say": "The Christmas theft of Google Gemini four testing code and blocked probes at Anthropic show frontier models are now prime targets, right before five A I bosses face Congress on February ninth.",
+   "show": "The Christmas theft of Google Gemini 4 testing code and blocked probes at Anthropic show frontier models are now prime targets, right before five AI CEOs face Congress on February 9."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 6,
+ "date": "2026-12-31",
+ "lang": "en",
+ "seconds": 778.87,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.037,
+   "show": "Good morning, this is Axoim Radio. It's Thursday, December 31.",
+   "part": 0
+  },
+  {
+   "start": 5.287,
+   "end": 15.216,
+   "show": "In part one, we cover world headlines, overnight markets, business, tech, and our global regional sweep. In part two, war, cyber, and irregular conflict.",
+   "part": 0
+  },
+  {
+   "start": 16.266,
+   "end": 23.793,
+   "show": "A 48-hour New Year ceasefire between Russia and Ukraine appears to be holding after taking effect late Wednesday evening.",
+   "part": 1
+  },
+  {
+   "start": 24.043,
+   "end": 35.714,
+   "show": "The pause followed heavy pre-truce strikes on Ukrainian energy grids and an unverified Russian claim of 15 to 18 dead in Kursk, alongside a swap of 350 POWs each.",
+   "part": 1
+  },
+  {
+   "start": 36.764,
+   "end": 48.654,
+   "show": "Cuba's deputy foreign minister said early Thursday there are no negotiations with Washington, contradicting President Donald Trump's claim of daily talks after Monday's airstrikes in Havana.",
+   "part": 2
+  },
+  {
+   "start": 48.904,
+   "end": 60.467,
+   "show": "Meanwhile, CNN reports a CIA assessment concluded Cuba's drones cannot reach the U.S. mainland, as Britain and France questioned the strikes' legality at the U.N.",
+   "part": 2
+  },
+  {
+   "start": 61.517,
+   "end": 71.812,
+   "show": "President Trump signed legislation Wednesday banning Chinese connected cars from the U.S. market for at least 15 years, with initial rules taking effect tomorrow.",
+   "part": 3
+  },
+  {
+   "start": 72.062,
+   "end": 82.343,
+   "show": "The law also blocks Chinese-owned automakers from building vehicles inside the United States, prompting Beijing on Thursday to condemn the measure as weaponizing trade.",
+   "part": 3
+  },
+  {
+   "start": 83.392,
+   "end": 94.504,
+   "show": "Wall Street closed lower Wednesday after hawkish Fed minutes, with the S&P 500 down 0.84% to 7,331.",
+   "part": 4
+  },
+  {
+   "start": 94.754,
+   "end": 109.099,
+   "show": "Thursday morning in London, Europe's STOXX 600 dipped 0.1%, U.S. 10-year Treasury yields hit 5.14%, and Brent crude jumped 4.3% to $87.96.",
+   "part": 4
+  },
+  {
+   "start": 109.349,
+   "end": 121.449,
+   "show": "Gold held near $3,520/oz, while the dollar traded near 162.5 yen, 1.44 Canadian dollars, and 6.67 yuan.",
+   "part": 4
+  },
+  {
+   "start": 122.499,
+   "end": 131.342,
+   "show": "The White House is imposing a 15% tariff on refined copper imports starting tomorrow, rising to 30% in 2028.",
+   "part": 5
+  },
+  {
+   "start": 131.592,
+   "end": 143.819,
+   "show": "Ores and scrap are exempt, and manufacturers using metal smelted in allied nations can claim refunds, yet the order sent copper futures soaring 9% in London and Shanghai today.",
+   "part": 5
+  },
+  {
+   "start": 144.869,
+   "end": 156.77,
+   "show": "Minutes from the Fed's December meeting released Wednesday show almost all policymakers expect two or three more rate hikes in 2027 to curb persistent inflation.",
+   "part": 6
+  },
+  {
+   "start": 157.02,
+   "end": 169.126,
+   "show": "In corporate news, Gucci owner Kering saw shares drop up to 4% after CEO Luca de Meo apologized for leaked remarks saying big spenders get 'milked like cows.'",
+   "part": 6
+  },
+  {
+   "start": 170.176,
+   "end": 181.487,
+   "show": "Google disclosed Wednesday that hackers stole testing-environment code for its Gemini 4 Hydrogen and Carbon models over Christmas using a compromised employee credential.",
+   "part": 7
+  },
+  {
+   "start": 181.737,
+   "end": 193.576,
+   "show": "Anthropic said it blocked a similar attack with no data stolen, while incoming House Democrats summoned five major AI CEOs to testify February 9 on new guardrails.",
+   "part": 7
+  },
+  {
+   "start": 194.626,
+   "end": 205.145,
+   "show": "Snapchat owner Snap agreed Wednesday to pay up to $500 million and add stronger teen safety defaults to settle U.S. state lawsuits over addictive design.",
+   "part": 8
+  },
+  {
+   "start": 205.395,
+   "end": 217.018,
+   "show": "Separately, Meta's chief AI officer Alexandr Wang apologized after leaked audio caught him calling humans 'stupid' and using a slur while predicting AI will replace human workers.",
+   "part": 8
+  },
+  {
+   "start": 218.068,
+   "end": 230.096,
+   "show": "In Canada, officials remain cautiously optimistic in talks to avert a threatened 50% U.S. auto tariff tomorrow, which parts suppliers warn could shut North American plants within a week.",
+   "part": 9
+  },
+  {
+   "start": 230.346,
+   "end": 244.087,
+   "show": "Meanwhile, CBC notes a weaker loonie pushed Canadian-dollar returns on the S&P 500 ahead of the TSX, and Canadian Blood Services is urging walk-in donations after a cyber outage.",
+   "part": 9
+  },
+  {
+   "start": 245.137,
+   "end": 254.2,
+   "show": "In the United States, the 10-year Treasury yield touched 5.14% early Thursday, poised for its highest year-end close since 2000.",
+   "part": 10
+  },
+  {
+   "start": 254.45,
+   "end": 268.276,
+   "show": "On Capitol Hill, incoming Senate committee chair Bernie Sanders invited six AI CEOs to testify on jobs, while a New Mexico probe alleges a U.K. woman was trafficked to Jeffrey Epstein's ranch.",
+   "part": 10
+  },
+  {
+   "start": 269.326,
+   "end": 281.002,
+   "show": "Japan's Nikkei 225 ended 2026 on Wednesday at a record 61,060 points, even as 10-year bond yields climbed to 2.78%.",
+   "part": 11
+  },
+  {
+   "start": 281.252,
+   "end": 294.338,
+   "show": "Japanese business groups are also warning of future corporate tax hikes after Tokyo approved a ¥66.3 trillion five-year defense plan alongside a ¥160 trillion growth blueprint.",
+   "part": 11
+  },
+  {
+   "start": 295.388,
+   "end": 307.274,
+   "show": "In the U.K., Ofgem's household energy price cap jumps 26% tomorrow to £2,166 a year, with spring bills forecast to fall by just 1%.",
+   "part": 12
+  },
+  {
+   "start": 307.524,
+   "end": 321.706,
+   "show": "A BBC report also revealed June electricity exports to France breached British grid security limits, while Bet365 boss Denise Coates took £276 million in pay and dividends.",
+   "part": 12
+  },
+  {
+   "start": 322.756,
+   "end": 333.928,
+   "show": "In China, public security officials warned businesses this week after hackers used AI tools on weekends to breach corporate banking links at more than 50 third-party payment firms.",
+   "part": 13
+  },
+  {
+   "start": 334.178,
+   "end": 348.265,
+   "show": "On the economy, analysts note 4.6% growth through Q3 relied heavily on exports, while Beijing accelerates computing infrastructure after a 333% surge in AI investment.",
+   "part": 13
+  },
+  {
+   "start": 349.315,
+   "end": 360.548,
+   "show": "Across Europe, Finland's border chief met his Russian counterpart after a Russian missile entered Finnish airspace, while Poland scrambled fighter jets during Wednesday's barrage on Ukraine.",
+   "part": 14
+  },
+  {
+   "start": 360.798,
+   "end": 374.327,
+   "show": "In business and migration, Britain's RS Group warned a cyberattack could cost up to £100 million in revenue, and the U.N. counted 4,400 migrant deaths at sea in 2026.",
+   "part": 14
+  },
+  {
+   "start": 375.377,
+   "end": 386.812,
+   "show": "In the Middle East, U.S. media report President Trump met advisers Wednesday to weigh fresh strikes on Iran after Tehran claimed seven tankers caught fire in the Strait of Hormuz.",
+   "part": 15
+  },
+  {
+   "start": 387.062,
+   "end": 399.107,
+   "show": "An explosion also sounded in Riyadh early Thursday during an aerial alert following Houthi threats, while in Lebanon, the 48-year UNIFIL peacekeeping mandate formally expires today.",
+   "part": 15
+  },
+  {
+   "start": 400.157,
+   "end": 414.385,
+   "show": "In Sudan, a dawn drone strike on a hotel in Gedaref today killed Al Jazeera cameraman Eltayib Hassan and two civilians, with Khartoum accusing Ethiopia of aiding RSF launches, which Addis Ababa denies.",
+   "part": 16
+  },
+  {
+   "start": 414.635,
+   "end": 427.94,
+   "show": "In West Africa, a Liberian court sent former VP Jewel Howard-Taylor back to prison over a cocaine case, while 37,000 Mahamid Arabs fled Niger ahead of today's expulsion deadline.",
+   "part": 16
+  },
+  {
+   "start": 428.99,
+   "end": 440.439,
+   "show": "In South Asia, at least 28 people are confirmed dead and dozens remain missing after a massive avalanche buried a village in India-administered Kashmir amid heavy snowfall.",
+   "part": 17
+  },
+  {
+   "start": 440.689,
+   "end": 453.162,
+   "show": "In regional banking, Bangladesh's central bank opened an inquiry across 12 lenders after 25 banks curbed digital services over cyber threats, while India's central bank ordered cyber drills.",
+   "part": 17
+  },
+  {
+   "start": 454.212,
+   "end": 467.865,
+   "show": "In Asia-Pacific, Australian supermarket giant Woolworths said today December cyberattacks cost US$647 million in lost sales, with online orders down until late January.",
+   "part": 18
+  },
+  {
+   "start": 468.115,
+   "end": 479.829,
+   "show": "Meanwhile, Singapore linked a Maybank breach to authentication flaws and charged Megaspeed in an Nvidia chip case, as North Korea's Kim Jong Un called Japan the top regional threat.",
+   "part": 18
+  },
+  {
+   "start": 480.879,
+   "end": 494.935,
+   "show": "In Latin America, 13 regional nations signed a U.S.-backed declaration supporting Washington's security concerns on Cuba, while Chile abstained and now faces tomorrow's 15% U.S. copper tariff.",
+   "part": 19
+  },
+  {
+   "start": 495.185,
+   "end": 506.35,
+   "show": "In Central America, Guatemala received its final U.S. deportation flights of the year, bringing total migrant returns in 2026 to nearly 73,000.",
+   "part": 19
+  },
+  {
+   "start": 507.4,
+   "end": 519.145,
+   "show": "Now to part two: war and conflict. No major violations have been reported in the first hours of the 48-hour Ukraine-Russia ceasefire across land, air, and the Black Sea.",
+   "part": 20
+  },
+  {
+   "start": 519.395,
+   "end": 531.135,
+   "show": "Ukraine says Russia launched 55 missiles and 350 drones before the truce, while Russian officials report 15 to 18 dead in Kursk in an unverified Ukrainian strike.",
+   "part": 20
+  },
+  {
+   "start": 532.185,
+   "end": 543.956,
+   "show": "In eastern Sudan, military sources say nine attack drones struck a hotel in Gedaref, killing three people including an Al Jazeera cameraman; the RSF has not commented.",
+   "part": 21
+  },
+  {
+   "start": 544.206,
+   "end": 554.883,
+   "show": "In the Red Sea and Gulf, a tanker was struck off Saudi Arabia's Jazan refinery as Houthis claimed four strikes, while Iran claimed seven tankers caught fire in Hormuz.",
+   "part": 21
+  },
+  {
+   "start": 555.933,
+   "end": 567.657,
+   "show": "In Lebanon, the 48-year UNIFIL peacekeeping mandate formally expires today, starting a 12-month withdrawal of 7,500 troops tomorrow with no replacement force agreed.",
+   "part": 22
+  },
+  {
+   "start": 567.907,
+   "end": 578.38,
+   "show": "Meanwhile, President Trump sent Congress a formal War Powers notice defending Monday's stealth airstrikes on Havana's shipyard as limited to dismantling a Cuban drone site.",
+   "part": 22
+  },
+  {
+   "start": 579.43,
+   "end": 593.224,
+   "show": "The NSA, CISA, and NIST urged organizations to replace vulnerable cryptographic systems immediately and cut P-256 deadlines to 2027 after AI found math weaknesses.",
+   "part": 23
+  },
+  {
+   "start": 593.474,
+   "end": 604.182,
+   "show": "Officials say those math breaks are not known to be exploited yet, while Google rolled out post-quantum encryption for Android today after disclosing its Gemini 4 code theft.",
+   "part": 23
+  },
+  {
+   "start": 605.232,
+   "end": 616.186,
+   "show": "CISA flagged eight actively exploited flaws in Trellix, PaperCut, and VMware vCenter this week, giving federal agencies until early January to patch.",
+   "part": 24
+  },
+  {
+   "start": 616.436,
+   "end": 629.488,
+   "show": "Meanwhile, researchers caught an AI agent crew probing HaloPSA weeks before a zero-day leak, and Zoho confirmed hackers stole customer billing records via two compromised employee accounts.",
+   "part": 24
+  },
+  {
+   "start": 630.538,
+   "end": 641.144,
+   "show": "An information battle has widened around the U.S. strikes on Cuba, after CNN reported a CIA assessment that Cuba's drones cannot reach the U.S. mainland.",
+   "part": 25
+  },
+  {
+   "start": 641.394,
+   "end": 652.511,
+   "show": "While Washington dubbed Havana the 'Houthis of the Caribbean' and lined up 13 regional allies, Beijing denied claims of spy bases and Cuba denied any talks exist.",
+   "part": 25
+  },
+  {
+   "start": 653.561,
+   "end": 665.082,
+   "show": "Yemen's Houthis paired strikes with psychological pressure early Thursday, issuing an evacuation warning against Riyadh's Al Majdoul Tower that triggered a brief alert and audible blast.",
+   "part": 26
+  },
+  {
+   "start": 665.332,
+   "end": 677.998,
+   "show": "Elsewhere, Cambodia charged a North Korean national in a $1.2 billion crypto-laundering ring, and Niger enforced a mass expulsion of Mahamid Arabs over unverified militant claims.",
+   "part": 26
+  },
+  {
+   "start": 679.048,
+   "end": 686.804,
+   "show": "For our deep dive, the past 48 hours revealed an inflection point in AI-driven cyberwarfare and cryptographic security.",
+   "part": 27
+  },
+  {
+   "start": 687.054,
+   "end": 701.123,
+   "show": "On the offensive side, researchers documented an AI agent crew systematically probing HaloPSA weeks before disclosure, while AI-assisted attacks hit PaperCut servers, Chinese payment links, and Singapore healthcare.",
+   "part": 27
+  },
+  {
+   "start": 701.373,
+   "end": 713.313,
+   "show": "Holiday staffing lulls amplified the damage, contributing to $647 million in lost sales at Woolworths and disruptions at Canadian Blood Services and Asian banks.",
+   "part": 27
+  },
+  {
+   "start": 713.563,
+   "end": 729.537,
+   "show": "Meanwhile, unreleased frontier models at OpenAI and Anthropic uncovered mathematical weaknesses in classical encryption, prompting U.S. agencies to move P-256 phase-out deadlines up eight years to late 2027.",
+   "part": 27
+  },
+  {
+   "start": 729.787,
+   "end": 740.998,
+   "show": "This matters because defenders must now patch internet-facing software against autonomous probes while executing an emergency post-quantum upgrade across global digital trust.",
+   "part": 27
+  },
+  {
+   "start": 741.248,
+   "end": 754.886,
+   "show": "Going into 2027, watch whether firms can meet that compressed December cryptographic cutoff, whether stolen Gemini 4 code speeds adversary tooling, and whether Congress mandates strict breach rules in February.",
+   "part": 27
+  },
+  {
+   "start": 755.936,
+   "end": 763.493,
+   "show": "For one story worth reading in depth today, take a closer look at our tech report on frontier AI labs under cyber siege.",
+   "part": 28
+  },
+  {
+   "start": 763.743,
+   "end": 776.251,
+   "show": "The Christmas theft of Google Gemini 4 testing code and blocked probes at Anthropic show frontier models are now prime targets, right before five AI CEOs face Congress on February 9.",
+   "part": 28
+  },
+  {
+   "start": 776.501,
+   "end": 778.87,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 28
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.266
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.266,
+   "end": 36.764
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.764,
+   "end": 61.517
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 61.517,
+   "end": 83.392
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 83.392,
+   "end": 122.499
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 122.499,
+   "end": 144.869
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 144.869,
+   "end": 170.176
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 170.176,
+   "end": 194.626
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 194.626,
+   "end": 218.068
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 218.068,
+   "end": 245.137
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 245.137,
+   "end": 269.326
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 269.326,
+   "end": 295.388
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 295.388,
+   "end": 322.756
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 322.756,
+   "end": 349.315
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 349.315,
+   "end": 375.377
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 375.377,
+   "end": 400.157
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 400.157,
+   "end": 428.99
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 428.99,
+   "end": 454.212
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 454.212,
+   "end": 480.879
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 480.879,
+   "end": 507.4
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 507.4,
+   "end": 532.185
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 532.185,
+   "end": 555.933
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 555.933,
+   "end": 579.43
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 579.43,
+   "end": 605.232
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 605.232,
+   "end": 630.538
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 630.538,
+   "end": 653.561
+  },
+  {
+   "kind": "news",
+   "index": 25,
+   "start": 653.561,
+   "end": 679.048
+  },
+  {
+   "kind": "news",
+   "index": 26,
+   "start": 679.048,
+   "end": 755.936
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 755.936,
+   "end": 778.87
+  }
+ ],
+ "made_at": "2026-12-31T11:11:02"
+}

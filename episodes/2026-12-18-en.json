@@ -1,0 +1,1561 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Congress Overrides Epstein Veto; Hormuz Clash & Central Banks Split",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Friday, December eighteenth.",
+   "show": "Good morning, this is Axoim Radio. It's Friday, December 18."
+  },
+  {
+   "say": "In part one: world, business, and tech news, led by Congress overriding a presidential veto, Britain's Lords overhaul, and diverging central banks.",
+   "show": "In Part 1: world, business, and tech news, led by Congress overriding a presidential veto, Britain's Lords overhaul, and diverging central banks."
+  },
+  {
+   "say": "In part two: war and conflict, covering a strike on the Crimean Bridge, tanker warnings in the Strait of Hormuz, and fast-moving cyberattacks.",
+   "show": "In Part 2: war and conflict, covering a strike on the Crimean Bridge, tanker warnings in the Strait of Hormuz, and fast-moving cyberattacks."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Congress Overrides Epstein Veto",
+   "points": [
+    "House votes 415-5, Senate 98-1 to override",
+    "First veto override of Trump's second term",
+    "DOJ faces mandate to release remaining files"
+   ],
+   "details": [
+    "Thursday's House vote marked the largest veto-override margin since the 1800s, followed hours later by an overwhelming Senate vote.",
+    "President Donald Trump vetoed the Epstein Files Transparency Act II late Wednesday, citing executive confidentiality and victim privacy.",
+    "Trump says he has nothing to hide, though the Justice Department signaled it could challenge compliance penalties in court."
+   ],
+   "lines": [
+    {
+     "say": "On Thursday, the U S Congress overwhelmingly overrode President Donald Trump's veto of the Epstein Files Transparency Act Two, making it law.",
+     "show": "On Thursday, the U.S. Congress overwhelmingly overrode President Donald Trump's veto of the Epstein Files Transparency Act II, making it law."
+    },
+    {
+     "say": "The House voted four hundred fifteen to five and the Senate voted ninety-eight to one, marking the first veto override of Trump's second term.",
+     "show": "The House voted 415-5 and the Senate voted 98-1, marking the first veto override of Trump's second term."
+    },
+    {
+     "say": "According to the B B C, Trump says he has nothing to hide, while the Justice Department could challenge enforcement provisions in court.",
+     "show": "According to the BBC, Trump says he has nothing to hide, while the Justice Department could challenge enforcement provisions in court."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://globalnews.ca/news/12196204/epstein-files-bill-veto-trump/",
+     "title": "U.S. Congress overrides Trump's veto of Epstein files bill",
+     "site": "Global News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+    "site": "BBC News",
+    "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK Moves to Abolish House of Lords",
+   "points": [
+    "PM Andy Burnham proposes elected Senate",
+    "Aims to replace 700-year-old chamber by 2029",
+    "Buckingham Palace urges scrutiny safeguards"
+   ],
+   "details": [
+    "Burnham unveiled plans on Thursday to abolish the unelected upper chamber of more than 800 life peers and create a smaller Senate of the Nations and Regions.",
+    "Under the 10-year plan, the new chamber would be formed after the next general election and could not override the House of Commons.",
+    "Buckingham Palace issued a rare statement saying it is discussing practicalities with ministers while stressing the value of legislative scrutiny."
+   ],
+   "lines": [
+    {
+     "say": "In Britain, Prime Minister Andy Burnham unveiled plans on Thursday to abolish the seven-hundred-year-old unelected House of Lords.",
+     "show": "In Britain, Prime Minister Andy Burnham unveiled plans on Thursday to abolish the 700-year-old unelected House of Lords."
+    },
+    {
+     "say": "He proposes replacing the chamber of over eight hundred peers with a smaller elected Senate of the Nations and Regions after the next election.",
+     "show": "He proposes replacing the chamber of over 800 peers with a smaller elected Senate of the Nations and Regions after the next election."
+    },
+    {
+     "say": "Buckingham Palace says it is discussing practicalities with the government, and Burnham told the B B C he will work closely with King Charles.",
+     "show": "Buckingham Palace says it is discussing practicalities with the government, and Burnham told the BBC he will work closely with King Charles."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+     "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+     "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+     "site": "PBS NewsHour"
+    },
+    {
+     "url": "https://globalnews.ca/news/12196549/house-of-lords-uk-andy-burnham/",
+     "title": "UK PM Andy Burnham proposes abolishing unelected House of Lords",
+     "site": "Global News"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
+    "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+    "site": "Al Jazeera",
+    "description": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-17T141749Z_1582957956_RC2AYGABNQ57_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-PARLIAMENT-1797580928.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Philippines Ousts VP Sara Duterte",
+   "points": [
+    "Senate convicts Duterte 15-4 on wealth charge",
+    "First Philippine vice president removed by trial",
+    "Duterte says Friday she accepts the verdict"
+   ],
+   "details": [
+    "Following a 51-day impeachment trial, senators found Duterte guilty Thursday of holding unexplained wealth and permanently barred her from public office.",
+    "She had also faced allegations of misusing public funds and making threats against President Ferdinand Marcos Jr.",
+    "After receiving formal notice of judgment on Friday morning, Duterte told reporters in Davao City she would not contest the outcome."
+   ],
+   "lines": [
+    {
+     "say": "Former Philippine Vice President Sara Duterte said on Friday she accepts the Senate's fifteen-to-four impeachment conviction removing her from office.",
+     "show": "Former Philippine Vice President Sara Duterte said on Friday she accepts the Senate's 15-4 impeachment conviction removing her from office."
+    },
+    {
+     "say": "Senators found her guilty Thursday of holding unexplained wealth, making her the first Philippine vice president ousted and permanently barred from office by impeachment.",
+     "show": "Senators found her guilty Thursday of holding unexplained wealth, making her the first Philippine vice president ousted and permanently barred from office by impeachment."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+    "site": "BBC News",
+    "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets: Wall Street Surges; Oil Near $90",
+   "points": [
+    "S&P 500 +3.19%, Nasdaq +4.14% at Thursday close",
+    "Nikkei +1.09%, Euro Stoxx +1.72%; Nasdaq futures -0.9%",
+    "Brent ~$89.35, gold ~$3,699, 10-yr yield 4.98%"
+   ],
+   "details": [
+    "Wall Street rallied Thursday as Nvidia jumped nearly 12 percent, before Micron slid 7 percent after hours on cautious guidance.",
+    "Tokyo's Nikkei 225 closed up 1.09 percent Friday while Hong Kong's Hang Seng gained 0.82 percent; London's FTSE 100 rose 0.95 percent Thursday.",
+    "The U.S. dollar traded near 161.30 yen, 1.2815 per pound, 1.4387 Canadian dollars, and an official Chinese fixing of 6.7060 yuan."
+   ],
+   "lines": [
+    {
+     "say": "Wall Street surged on Thursday as the S and P five hundred gained three point one nine percent to seven thousand one hundred ninety-six point six zero.",
+     "show": "Wall Street surged on Thursday as the S&P 500 gained 3.19% to 7,196.60."
+    },
+    {
+     "say": "The Nasdaq rose four point one four percent on an Nvidia rally, though Nasdaq futures slipped zero point nine percent early Friday after Micron fell on soft guidance.",
+     "show": "The Nasdaq rose 4.14% on an Nvidia rally, though Nasdaq futures slipped 0.9% early Friday after Micron fell on soft guidance."
+    },
+    {
+     "say": "In Asia Friday, Tokyo's Nikkei climbed one point zero nine percent to sixty thousand four hundred fifteen, while London's FTSE one hundred closed up zero point nine five percent Thursday.",
+     "show": "In Asia Friday, Tokyo's Nikkei climbed 1.09% to 60,415, while London's FTSE 100 closed up 0.95% Thursday."
+    },
+    {
+     "say": "Brent crude traded near eighty-nine dollars and thirty-five cents a barrel, spot gold hovered near three thousand six hundred ninety-nine dollars, and ten-year Treasury yields hit four point nine eight percent.",
+     "show": "Brent crude traded near $89.35 a barrel, spot gold hovered near $3,699, and 10-year Treasury yields hit 4.98%."
+    }
+   ],
+   "url": "https://edition.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+   "sources": null,
+   "link": {
+    "url": "https://edition.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+    "title": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade | CNN Business",
+    "site": "CNN",
+    "description": "US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&q=w_800,c_fill",
+    "icon": "https://edition.cnn.com/media/sites/cnn/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Crypto Thefts Top $9 Billion",
+   "points": [
+    "Researchers tally $9B to $10B stolen in 2026",
+    "October's Binance heist drove ~86% of losses",
+    "FBI attributes major thefts to North Korea"
+   ],
+   "details": [
+    "T R M Labs estimates nearly $9 billion stolen this year—up 210 percent from 2025—while Chainalysis puts total losses at $10 billion.",
+    "An October heist at Binance exceeding $6.3 billion accounted for the vast majority of funds taken across more than 40 incidents.",
+    "The FBI attributed the Binance breach and roughly $8 billion in total thefts to North Korea's TraderTraitor group, which Pyongyang denies."
+   ],
+   "lines": [
+    {
+     "say": "Blockchain researchers report that cryptocurrency thefts surged to a record nine to ten billion dollars in two thousand twenty-six.",
+     "show": "Blockchain researchers report that cryptocurrency thefts surged to a record $9B to $10B in 2026."
+    },
+    {
+     "say": "Chainalysis and T R M Labs say an October heist of over six point three billion dollars at Binance drove most of the losses.",
+     "show": "Chainalysis and TRM Labs say an October heist of over $6.3 billion at Binance drove most of the losses."
+    },
+    {
+     "say": "The F B I attributes roughly eighty-six percent of this year's stolen crypto to North Korea's TraderTraitor hacking group, which Pyongyang denies.",
+     "show": "The FBI attributes roughly 86% of this year's stolen crypto to North Korea's TraderTraitor hacking group, which Pyongyang denies."
+    }
+   ],
+   "url": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+     "title": "Crypto thefts soar past $9bn to new high, researchers say",
+     "site": "BBC Business"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Business: Amazon vs. Walmart Delivery",
+   "points": [
+    "Retail giants escalate ultra-fast shipping race",
+    "Central banks split: ECB hikes, BoE holds 4%",
+    "Apple commits $8.5B to U.S. Micron memory"
+   ],
+   "details": [
+    "A B B C analysis Friday examined how Amazon and Walmart are expanding automated logistics and local hubs to cut delivery times.",
+    "On Thursday, the European Central Bank raised its deposit rate 25 basis points to 2.75 percent on energy inflation, while the Bank of England held at 4.00 percent in a 5-4 vote.",
+    "Meanwhile, Apple agreed to buy $8.5 billion in U.S.-made memory chips from Micron's Virginia plant starting in 2028."
+   ],
+   "lines": [
+    {
+     "say": "In corporate business, a B B C report Friday examines how Amazon and Walmart are expanding automated hubs to win the race for ultra-fast delivery.",
+     "show": "In corporate business, a BBC report Friday examines how Amazon and Walmart are expanding automated hubs to win the race for ultra-fast delivery."
+    },
+    {
+     "say": "Meanwhile, central banks diverged Thursday as the European Central Bank hiked its deposit rate to two point seven five percent on energy shocks.",
+     "show": "Meanwhile, central banks diverged Thursday as the European Central Bank hiked its deposit rate to 2.75% on energy shocks."
+    },
+    {
+     "say": "The Bank of England surprised economists by holding at four percent in a five-to-four vote, though it flagged a possible hike in February.",
+     "show": "The Bank of England surprised economists by holding at 4.00% in a 5-4 vote, though it flagged a possible hike in February."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "site": "BBC News",
+    "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: EU Fines TikTok €1.91 Billion",
+   "points": [
+    "Largest penalty ever under Digital Services Act",
+    "Brussels orders end to infinite scroll, autoplay",
+    "TikTok strongly disagrees and plans court appeal"
+   ],
+   "details": [
+    "Thursday's €1.91 billion, or roughly $2.04 billion, fine nearly quadrupled the previous DSA penalty levied against AliExpress in July.",
+    "EU tech chief Henna Virkkunen said TikTok acts like a 24-hour slot machine for minors, giving the app five months to submit a fix plan.",
+    "TikTok, which counts 189 million users in the European Union, argues the decision ignores existing safety tools and says it will appeal."
+   ],
+   "lines": [
+    {
+     "say": "The European Commission hit TikTok on Thursday with a record one point nine one billion euro fine under the Digital Services Act.",
+     "show": "The European Commission hit TikTok on Thursday with a record €1.91 billion fine under the Digital Services Act."
+    },
+    {
+     "say": "Regulators said the platform's infinite scroll and autoplay act like an addictive slot machine for minors, giving TikTok five months to change its design.",
+     "show": "Regulators said the platform's infinite scroll and autoplay act like an addictive slot machine for minors, giving TikTok five months to change its design."
+    },
+    {
+     "say": "TikTok says it strongly disagrees with the two-billion-dollar penalty and plans to challenge the ruling in European courts.",
+     "show": "TikTok says it strongly disagrees with the $2 billion penalty and plans to challenge the ruling in European courts."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "site": "BBC News",
+    "description": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tech: Anthropic Biological AI Leads",
+   "points": [
+    "Claude Conjectures shares 270 unproven leads",
+    "$100M grant program to fund lab validation",
+    "Report says Anthropic eyes $17B chip financing"
+   ],
+   "details": [
+    "Thousands of Claude AI agents spent two months scanning public genomic and protein databases to produce 270 curated biological hypotheses.",
+    "Starting in January 2027, external researchers can apply for $120,000 in cash plus $100,000 in AI credits per project to test the leads.",
+    "Separately, Disruption Banking reports Anthropic is in early talks with Wall Street lenders for $17 billion to finance Nvidia AI chips."
+   ],
+   "lines": [
+    {
+     "say": "Anthropic unveiled Claude Conjectures, an open catalog of two hundred seventy unproven biological hypotheses generated by its A I agents from public genomic data.",
+     "show": "Anthropic unveiled Claude Conjectures, an open catalog of 270 unproven biological hypotheses generated by its AI agents from public genomic data."
+    },
+    {
+     "say": "The company is committing up to one hundred million dollars in grants and computing credits starting in January so independent labs can test whether the leads hold up.",
+     "show": "The company is committing up to $100 million in grants and computing credits starting in January so independent labs can test whether the leads hold up."
+    },
+    {
+     "say": "Separately, reports Thursday say Anthropic is in early talks with major lenders for seventeen billion dollars in financing to acquire Nvidia chips.",
+     "show": "Separately, reports Thursday say Anthropic is in early talks with major lenders for $17 billion in financing to acquire Nvidia chips."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.disruptionbanking.com/2026/12/17/anthropic-in-early-talks-for-17-billion-nvidia-chip-financing-under-500-billion-platform/",
+     "title": "Anthropic in Early Talks for $17 Billion Nvidia Chip Financing Under $500 Billion Platform",
+     "site": "Disruption Banking"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "title": "Anthropic offers $100m in grants to test AI-generated biology",
+    "site": "BBC News",
+    "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Cyber Readiness & Cash Alerts",
+   "points": [
+    "PM Carney cites tenfold jump in AI cyberattacks",
+    "Ottawa and BoC advise keeping emergency cash",
+    "CSIS links Iran to Toronto shootings; Wong visits"
+   ],
+   "details": [
+    "Speaking in Ottawa Thursday, Prime Minister Mark Carney urged routine preparedness—including 72-hour supplies and paper backups—saying there is no imminent threat.",
+    "Bank of Canada Governor Tiff Macklem also encouraged Canadians to hold modest cash reserves in case digital payment networks face temporary disruption.",
+    "Separately, Canada's spy agency linked Tehran to contracting local criminals in Toronto shootings, as Singapore's prime minister visited Ottawa for AI and trade talks."
+   ],
+   "lines": [
+    {
+     "say": "In Canada, Prime Minister Mark Carney warned Thursday that A I-enabled cyberattacks have surged tenfold in recent months and could temporarily disrupt city services.",
+     "show": "In Canada, Prime Minister Mark Carney warned Thursday that AI-enabled cyberattacks have surged tenfold in recent months and could temporarily disrupt city services."
+    },
+    {
+     "say": "Both Ottawa's new digital disruption checklist and the Bank of Canada governor encouraged Canadians to keep modest emergency cash on hand as a precaution.",
+     "show": "Both Ottawa's new digital disruption checklist and the Bank of Canada governor encouraged Canadians to keep modest emergency cash on hand as a precaution."
+    },
+    {
+     "say": "Meanwhile, Canada's intelligence chief linked Iran to contracting criminals for Toronto shootings, and Singapore's prime minister met Carney in Ottawa for trade talks.",
+     "show": "Meanwhile, Canada's intelligence chief linked Iran to contracting criminals for Toronto shootings, and Singapore's prime minister met Carney in Ottawa for trade talks."
+    }
+   ],
+   "url": "https://globalnews.ca/video/12195490/business-matters-bank-of-canada-governor-encourages-canadians-to-keep-cash-on-hand-in-case-of-cyber-attack/",
+   "sources": null,
+   "link": {
+    "url": "https://globalnews.ca/video/12195490/business-matters-bank-of-canada-governor-encourages-canadians-to-keep-cash-on-hand-in-case-of-cyber-attack/",
+    "title": "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack | Watch News Videos Online",
+    "site": "Global News",
+    "description": "Watch Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack Video Online, on GlobalNews.ca",
+    "image": "https://i0.wp.com/media.globalnews.ca/videostatic/news/ztguowfge5-wd156n1ebz/BUSINESS_MATTERS_DEC_16TH_ONLINE_thumbnail_1280x720_.jpg?w=500&quality=70&strip=all",
+    "icon": "https://globalnews.ca/wp-content/themes/shaw-globalnews/_img/pwa/news_square-144.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Lutnick Grilled on Chip Smuggling",
+   "points": [
+    "Senators press Lutnick over Megaspeed delays",
+    "Four states sue AI giants over safety harms",
+    "Holmes appeals conviction; Mangione sentenced"
+   ],
+   "details": [
+    "Commerce Secretary Howard Lutnick faced calls to resign in a fiery Thursday hearing over delays in blacklisting Singapore-based Megaspeed for alleged Nvidia chip diversion to China.",
+    "New Mexico and three other states are suing major AI companies over child safety, while Theranos founder Elizabeth Holmes moved Thursday to vacate her fraud conviction.",
+    "In New York, Luigi Mangione faces up to life in prison at his sentencing hearing on Friday."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, Commerce Secretary Howard Lutnick faced calls to quit at a fiery Thursday Senate hearing over delayed blacklisting of a firm accused of smuggling Nvidia chips.",
+     "show": "In the United States, Commerce Secretary Howard Lutnick faced calls to quit at a fiery Thursday Senate hearing over delayed blacklisting of a firm accused of smuggling Nvidia chips."
+    },
+    {
+     "say": "Lutnick deflected blame onto other cabinet officials and said Commerce will soon propose mandatory tracking software to shut down diverted A I chips.",
+     "show": "Lutnick deflected blame onto other cabinet officials and said Commerce will soon propose mandatory tracking software to shut down diverted AI chips."
+    },
+    {
+     "say": "Elsewhere, four states are suing A I giants over safety, Elizabeth Holmes is appealing her conviction over alleged withheld files, and Luigi Mangione faces Friday sentencing.",
+     "show": "Elsewhere, four states are suing AI giants over safety, Elizabeth Holmes is appealing her conviction over alleged withheld files, and Luigi Mangione faces Friday sentencing."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/",
+     "title": "5 takeaways from Commerce Secretary Lutnick's Senate testimony",
+     "site": "OPB / NPR"
+    },
+    {
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+     "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+     "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+     "site": "BBC World"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+     "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+     "site": "BBC World"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "site": "BBC News",
+    "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Japan: Rates Hit 31-Year High & Defense",
+   "points": [
+    "Bank of Japan lifts benchmark rate to 1.50%",
+    "Cabinet backs 66.3T yen ($410B) defense plan",
+    "November core inflation holds at 2.6% YoY"
+   ],
+   "details": [
+    "The Bank of Japan voted 7-2 on Friday to hike 25 basis points, its third increase in 2026 and most hikes in a year since 1989.",
+    "Prime Minister Sanae Takaichi's Cabinet also approved a 54 percent jump in five-year defense spending and a 2027 review of nuclear-powered submarines.",
+    "Government data Friday morning showed November core consumer prices rose 2.6 percent from a year earlier, staying above the central bank's 2 percent target."
+   ],
+   "lines": [
+    {
+     "say": "In Japan, the central bank raised its key interest rate on Friday to one point five zero percent, a thirty-one-year high.",
+     "show": "In Japan, the central bank raised its key interest rate on Friday to 1.50%, a 31-year high."
+    },
+    {
+     "say": "It marks the Bank of Japan's third rate hike this year, supported by November core inflation holding at two point six percent and rising wholesale prices.",
+     "show": "It marks the Bank of Japan's third rate hike this year, supported by November core inflation holding at 2.6% and rising wholesale prices."
+    },
+    {
+     "say": "On security, Tokyo's cabinet also approved a record sixty-six point three trillion yen five-year defense buildup, drawing sharp criticism from North Korea.",
+     "show": "On security, Tokyo's cabinet also approved a record 66.3 trillion yen five-year defense buildup, drawing sharp criticism from North Korea."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "title": "Japan: BOJ lifts interest rate again, ending the year with most hikes since 1989",
+    "site": "BBC News",
+    "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: GTA 6 Lifts Retail Before Rate Test",
+   "points": [
+    "November retail volumes unexpectedly rise 0.3%",
+    "Console and GTA 6 sales boost non-food stores",
+    "Households face 26% January energy tariff jump"
+   ],
+   "details": [
+    "Official figures released Friday beat economists' expectations for a decline, lifted by a 1.1 percent rise in non-food sales and Black Friday deals.",
+    "Surging demand for gaming consoles tied to the November release of Grand Theft Auto VI drove much of the high-street gain.",
+    "Still, consumer surveys Friday showed caution ahead of a 26 percent jump in regulated energy bills next month linked to the Iran war."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, official data Friday showed November retail sales rose an unexpected zero point three percent as shoppers snapped up consoles for Grand Theft Auto Six.",
+     "show": "In the UK, official data Friday showed November retail sales rose an unexpected 0.3% as shoppers snapped up consoles for Grand Theft Auto VI."
+    },
+    {
+     "say": "However, consumer confidence remains fragile ahead of a twenty-six percent increase in regulated household energy bills taking effect in January.",
+     "show": "However, consumer confidence remains fragile ahead of a 26% increase in regulated household energy bills taking effect in January."
+    },
+    {
+     "say": "In Westminster, ministers also outlined housing, health, and welfare proposals under Prime Minister Andy Burnham's ten-year domestic plan.",
+     "show": "In Westminster, ministers also outlined housing, health, and welfare proposals under Prime Minister Andy Burnham's 10-year domestic plan."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+     "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+     "site": "BBC Business"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+    "site": "BBC News",
+    "description": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "China: U.S. Oil Talks & AI Chip Push",
+   "points": [
+    "Washington, Beijing in early crude export talks",
+    "Beijing signals extension of U.S. trade truce",
+    "Huawei targets 2M AI chips in 2027 amid crunch"
+   ],
+   "details": [
+    "U.S. Energy Secretary Chris Wright told Reuters Thursday that Washington is encouraging commercial crude shipments to China, suspended since early 2025.",
+    "China's Commerce Ministry separately indicated plans to extend the U.S.-China trade truce past its January 10 deadline.",
+    "Meanwhile, Reuters reports Huawei aims to make over 2 million AI chips in 2027, though global memory shortages could constrain output."
+   ],
+   "lines": [
+    {
+     "say": "In China, Washington and Beijing are holding early talks to let private companies resume exporting U S crude oil to Chinese refineries, Energy Secretary Chris Wright told Reuters Thursday.",
+     "show": "In China, Washington and Beijing are holding early talks to let private companies resume exporting U.S. crude oil to Chinese refineries, Energy Secretary Chris Wright told Reuters Thursday."
+    },
+    {
+     "say": "The talks come as China signals plans to extend its U S trade truce past January tenth while seeking alternatives to blockaded Iranian oil.",
+     "show": "The talks come as China signals plans to extend its U.S. trade truce past January 10 while seeking alternatives to blockaded Iranian oil."
+    },
+    {
+     "say": "On technology, Reuters reports Huawei is targeting more than two million A I chips in twenty twenty-seven, though global memory shortages threaten that goal.",
+     "show": "On technology, Reuters reports Huawei is targeting more than two million AI chips in 2027, though global memory shortages threaten that goal."
+    }
+   ],
+   "url": "https://www.reuters.com/business/energy/us-early-talks-send-oil-china-refining-energy-secretary-says-2026-12-17/",
+   "sources": null,
+   "link": {
+    "url": "https://www.reuters.com/business/energy/us-early-talks-send-oil-china-refining-energy-secretary-says-2026-12-17/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Unrest",
+   "points": [
+    "Israel arrests 11 in violent pro-Netanyahu rallies",
+    "Syria shelling kills 4 Nepalese UN peacekeepers",
+    "Hormuz tensions push regional shipping risk"
+   ],
+   "details": [
+    "Clashes erupted during right-wing protests days after Prime Minister Gadi Eisenkot replaced Benjamin Netanyahu, Al Jazeera reported Friday.",
+    "Israel suspended northern artillery fire Thursday pending an investigation after an errant shell hit a U.N. peacekeeping post near Mount Hermon.",
+    "Across the Gulf, Iranian threats to break a U.S. naval blockade kept crude markets near $90 a barrel."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East and North Africa, Israeli police arrested eleven people after right-wing protests supporting former premier Benjamin Netanyahu turned violent.",
+     "show": "In the Middle East and North Africa, Israeli police arrested 11 people after right-wing protests supporting former premier Benjamin Netanyahu turned violent."
+    },
+    {
+     "say": "In southern Syria, Israel halted northern shelling Thursday to investigate a strike that killed four Nepalese U N peacekeepers, as the Security Council renewed the mission's mandate.",
+     "show": "In southern Syria, Israel halted northern shelling Thursday to investigate a strike that killed four Nepalese UN peacekeepers, as the Security Council renewed the mission's mandate."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+    "title": "Journalists, police attacked as pro-Netanyahu protests turn violent",
+    "site": "Al Jazeera",
+    "description": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24e4773fa0-1797579895.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: India Mine Toll",
+   "points": [
+    "West Bengal coal mine explosion toll reaches 42",
+    "Rescue halted by toxic carbon monoxide levels",
+    "Clashes in Bangladesh injure 15 near border"
+   ],
+   "details": [
+    "Rescuers located six more bodies Friday at the Chinakuri No. 3 mine before halting underground searches due to damaged ventilation and gas levels 40 times safe limits.",
+    "Indian police have arrested three officials of the private mine operator on negligence charges as families wait outside the site.",
+    "In southwestern Bangladesh, 15 people including five police officers were injured Friday when banned Awami League activists tried to besiege a police station."
+   ],
+   "lines": [
+    {
+     "say": "In South and Central Asia, the death toll from a coal mine explosion in eastern India climbed to forty-two on Friday after six more bodies were found.",
+     "show": "In South and Central Asia, the death toll from a coal mine explosion in eastern India climbed to 42 on Friday after six more bodies were found."
+    },
+    {
+     "say": "Authorities halted underground rescue work because toxic carbon monoxide exceeded safe limits by forty times, and police arrested three private mine officials.",
+     "show": "Authorities halted underground rescue work because toxic carbon monoxide exceeded safe limits by 40 times, and police arrested three private mine officials."
+    },
+    {
+     "say": "In neighboring Bangladesh, fifteen people including five police officers were injured Friday in clashes involving banned Awami League activists.",
+     "show": "In neighboring Bangladesh, 15 people including five police officers were injured Friday in clashes involving banned Awami League activists."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+    "title": "‘I want my brother back’: Families of missing Indian miners despair",
+    "site": "Al Jazeera",
+    "description": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sunil-PrasadAnil-Prasads-brother-1797588394.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Bondi Report & Mergers",
+   "points": [
+    "Australia inquiry clears Bondi intelligence work",
+    "Finds enduring antisemitism and gun-law flaws",
+    "Korean Air and Asiana begin unified operations"
+   ],
+   "details": [
+    "Australia's Royal Commission reported Friday that extra counter-terror resources could not have prevented last year's Bondi Beach massacre, which killed 15 people.",
+    "The panel warned Jewish Australians face an enduring threat and flagged gaps in firearm licensing.",
+    "In East Asia, Korean Air and Asiana Airlines formally merged flight operations under the single K E code on Thursday."
+   ],
+   "lines": [
+    {
+     "say": "In the Asia-Pacific, Australia's Royal Commission on the Bondi Beach attack reported Friday that extra counter-terror resources could not have prevented the massacre.",
+     "show": "In the Asia-Pacific, Australia's Royal Commission on the Bondi Beach attack reported Friday that extra counter-terror resources could not have prevented the massacre."
+    },
+    {
+     "say": "The inquiry cleared intelligence agencies of systemic failure but warned of an enduring antisemitic threat and cited flaws in firearm licensing.",
+     "show": "The inquiry cleared intelligence agencies of systemic failure but warned of an enduring antisemitic threat and cited flaws in firearm licensing."
+    },
+    {
+     "say": "In South Korea, Korean Air and Asiana Airlines formally unified flight operations on Thursday, retiring the Asiana code across roughly two hundred thirty aircraft.",
+     "show": "In South Korea, Korean Air and Asiana Airlines formally unified flight operations on Thursday, retiring the Asiana code across roughly 230 aircraft."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+    "title": "Bondi shooting: Extra counter-terror resources could not have prevented attack, antisemitism inquiry says",
+    "site": "BBC News",
+    "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Data & Cuba",
+   "points": [
+    "Brazil data center boom stirs climate concern",
+    "U.S. draws contingency plans amid Cuba crisis",
+    "ICC unseals warrants for Venezuelan officials"
+   ],
+   "details": [
+    "U.S. tech firms are driving natural-gas-powered data center growth in Brazil, alongside a newly signed 5 percent digital services tax.",
+    "U.S. military planners are preparing tightly guarded contingencies for Cuba as energy shortages deepen, while Havana vows to defend its sovereignty.",
+    "In the Andes, the International Criminal Court unsealed arrest warrants Thursday for two former Venezuelan security officials over alleged 2017-to-2020 abuses."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America and the Caribbean, N P R reports Friday that a U S-driven boom in gas-powered data centers in Brazil is raising local climate concerns.",
+     "show": "In Latin America and the Caribbean, NPR reports Friday that a U.S.-driven boom in gas-powered data centers in Brazil is raising local climate concerns."
+    },
+    {
+     "say": "In the Caribbean, C N N reports U S military commanders are drafting contingency plans for Cuba as Washington ramps up pressure on Havana's energy-strapped government.",
+     "show": "In the Caribbean, CNN reports U.S. military commanders are drafting contingency plans for Cuba as Washington ramps up pressure on Havana's energy-strapped government."
+    },
+    {
+     "say": "And in the Andes, the International Criminal Court unsealed arrest warrants Thursday for two former Venezuelan security officials accused of crimes against humanity.",
+     "show": "And in the Andes, the International Criminal Court unsealed arrest warrants Thursday for two former Venezuelan security officials accused of crimes against humanity."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+     "title": "Is Cuba next? Trump ramps up pressure on Havana",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+    "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+    "site": "NPR",
+    "description": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country bac...",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+157/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Ukraine Strikes Crimean Bridge",
+   "points": [
+    "Moscow-installed head confirms strike on bridge",
+    "Rail traffic halted ~5 hours; road still closed",
+    "Putin reaffirms military goals ahead of truce"
+   ],
+   "details": [
+    "Russian-appointed Crimean official Sergey Aksyonov said rail traffic across the Kerch Bridge was temporarily suspended overnight into Friday with no injuries reported.",
+    "Ukraine made no immediate comment, while unverified channels claimed rail track damage; the road span has been closed since November strikes.",
+    "Ahead of a U.S.-brokered holiday truce, the Institute for the Study of War noted Putin reaffirmed maximalist war aims while Russian defense spending jumped 54 percent over budget."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Moscow-installed officials in Crimea say Ukrainian forces struck the Kerch Bridge connecting Russia with occupied Crimea overnight into Friday.",
+     "show": "Now to part two: war and conflict. Moscow-installed officials in Crimea say Ukrainian forces struck the Kerch Bridge connecting Russia with occupied Crimea overnight into Friday."
+    },
+    {
+     "say": "Russian transport authorities suspended railway traffic for roughly five hours before reopening the line, with no injuries reported by Moscow and no immediate comment from Kyiv.",
+     "show": "Russian transport authorities suspended railway traffic for roughly five hours before reopening the line, with no injuries reported by Moscow and no immediate comment from Kyiv."
+    },
+    {
+     "say": "Meanwhile, ahead of a U S-brokered holiday ceasefire, analysts say President Vladimir Putin reaffirmed all original war aims as Russian military spending hit two hundred twenty-three billion dollars.",
+     "show": "Meanwhile, ahead of a U.S.-brokered holiday ceasefire, analysts say President Vladimir Putin reaffirmed all original war aims as Russian military spending hit $223 billion."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+     "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "site": "BBC News",
+    "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Hormuz Tanker & Mine Clash",
+   "points": [
+    "Iran claims tankers hit mines in Hormuz lanes",
+    "Tehran orders forces to break U.S. blockade",
+    "Reuters unable to verify Iranian mine claims"
+   ],
+   "details": [
+    "Iranian commanders said Thursday that multiple tankers struck naval mines after switching off transponders in unauthorized Strait of Hormuz routes.",
+    "Maritime security sources told Reuters up to eight vessels were struck across West Asia in 24 hours, though Iran's mine claims remain unverified.",
+    "Tehran also made an unconfirmed claim of downing a U.S. drone near Qeshm Island and warned of pre-emptive action against American warships."
+   ],
+   "lines": [
+    {
+     "say": "In the Strait of Hormuz, confrontation escalated as Iran's security leadership ordered armed forces to break the five-month-old U S naval blockade of Iranian ports.",
+     "show": "In the Strait of Hormuz, confrontation escalated as Iran's security leadership ordered armed forces to break the five-month-old U.S. naval blockade of Iranian ports."
+    },
+    {
+     "say": "Iran's navy claimed on Thursday that several oil tankers using unauthorized routes hit sea mines, though Reuters could not independently verify those claims.",
+     "show": "Iran's navy claimed on Thursday that several oil tankers using unauthorized routes hit sea mines, though Reuters could not independently verify those claims."
+    },
+    {
+     "say": "Maritime security sources reported multiple vessel strikes across West Asia, while Tehran also made an unverified claim of downing an American drone.",
+     "show": "Maritime security sources reported multiple vessel strikes across West Asia, while Tehran also made an unverified claim of downing an American drone."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+    "site": "Al Jazeera",
+    "description": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: AI-Speed Hacks & Federal Breach",
+   "points": [
+    "U.S. State Department takes systems offline",
+    "AI-driven Microsoft bug hits ~80 agencies",
+    "CISA flags 21 flaws; ServiceNow patches bug"
+   ],
+   "details": [
+    "An internal memo seen by Reuters Thursday showed the State Department investigating a potential second security incident in two weeks.",
+    "Researchers say attackers using AI tools exploited a December 9 Microsoft IIS vulnerability to breach roughly 80 federal and state government bodies.",
+    "On Friday, CISA flagged 21 flaws under active attack—including PingAM and Barracuda ESG—while ServiceNow urged patching a critical AI platform flaw."
+   ],
+   "lines": [
+    {
+     "say": "In cyber warfare, Reuters reports the U S State Department deactivated several systems Thursday to investigate a potential second security breach in two weeks.",
+     "show": "In cyber warfare, Reuters reports the U.S. State Department deactivated several systems Thursday to investigate a potential second security breach in two weeks."
+    },
+    {
+     "say": "Researchers warn attackers using A I tools have rapidly exploited a December ninth Microsoft server flaw to compromise roughly eighty government bodies, including NASA and Justice.",
+     "show": "Researchers warn attackers using AI tools have rapidly exploited a December 9 Microsoft server flaw to compromise roughly 80 government bodies, including NASA and Justice."
+    },
+    {
+     "say": "On Friday, C I S A flagged twenty-one actively exploited vulnerabilities, while ServiceNow patched a critical bug in its A I platform.",
+     "show": "On Friday, CISA flagged 21 actively exploited vulnerabilities, while ServiceNow patched a critical bug in its AI platform."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "title": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+    "site": "BBC News",
+    "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: 1Password Hack & Fake Job Lures",
+   "points": [
+    "1Password traces breach to fake job interview",
+    "Customer account data taken; vaults safe",
+    "FBI warns of North Korea front firm CITA Lab"
+   ],
+   "details": [
+    "1Password disclosed Friday that an attacker tricked an engineer during a sham job interview in November to steal a developer token and push rogue code.",
+    "Customer account metadata was downloaded, though the firm says encrypted vaults and master keys were not exposed.",
+    "Separately, the FBI warned Friday that North Korea's TraderTraitor created a bogus blockchain firm called CITA Lab to lure developers with malware-rigged tests."
+   ],
+   "lines": [
+    {
+     "say": "Password manager OnePassword revealed Friday that its November breach began with a fake job interview used to steal a developer token and access customer account records.",
+     "show": "Password manager 1Password revealed Friday that its November breach began with a fake job interview used to steal a developer token and access customer account records."
+    },
+    {
+     "say": "The company says encrypted password vaults were unaffected, while the F B I separately warned that North Korean hackers built a fake firm named CITA Lab to target engineers.",
+     "show": "The company says encrypted password vaults were unaffected, while the FBI separately warned that North Korean hackers built a fake firm named CITA Lab to target engineers."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "sources": null,
+   "link": {
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "site": "The Hacker News",
+    "description": "1Password reveals how a fake job interview and stolen GitHub token enabled an attacker to bypass code review and steal customer account records.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Hormuz Blockade Strategy",
+   "points": [
+    "Iran pairs sea-denial with overseas proxies",
+    "Energy shock drives ECB and BoJ rate hikes",
+    "Watch tanker verification and U.S.-China oil"
+   ],
+   "details": [
+    "Tehran is challenging a five-month U.S. naval blockade with mines, drones, and traffic warnings in Hormuz alongside suspected criminal proxy plots in Canada and Britain.",
+    "Meanwhile, Yemen's Houthis are sourcing Chinese dual-use drone parts, reducing their dependence on blockaded Iranian supply routes.",
+    "Keep watch on independent verification of Gulf tanker strikes, whether Brent breaks sustainably past $90, and whether U.S.-China crude talks materialize."
+   ],
+   "lines": [
+    {
+     "say": "For our deep dive, we look at the strategic standoff in the Strait of Hormuz after five months under a re-imposed U S naval blockade.",
+     "show": "For our deep dive, we look at the strategic standoff in the Strait of Hormuz after five months under a re-imposed U.S. naval blockade."
+    },
+    {
+     "say": "Iran's leadership has now ordered forces to break that blockade, claiming tankers hit mines in unauthorized lanes while warning of pre-emptive strikes on American warships.",
+     "show": "Iran's leadership has now ordered forces to break that blockade, claiming tankers hit mines in unauthorized lanes while warning of pre-emptive strikes on American warships."
+    },
+    {
+     "say": "At the same time, intelligence agencies in Canada and Britain link Iranian operatives to criminal proxy plots abroad, while Houthi allies source dual-use drone parts from China.",
+     "show": "At the same time, intelligence agencies in Canada and Britain link Iranian operatives to criminal proxy plots abroad, while Houthi allies source dual-use drone parts from China."
+    },
+    {
+     "say": "This matters because asymmetric sea-denial keeps Brent crude near ninety dollars a barrel without requiring a conventional fleet battle.",
+     "show": "This matters because asymmetric sea-denial keeps Brent crude near $90 a barrel without requiring a conventional fleet battle."
+    },
+    {
+     "say": "That energy shock cascaded straight into this week's rate hikes from the European Central Bank and Bank of Japan, plus Britain's looming January tariff surge.",
+     "show": "That energy shock cascaded straight into this week's rate hikes from the European Central Bank and Bank of Japan, plus Britain's looming January tariff surge."
+    },
+    {
+     "say": "Watch whether maritime monitors confirm mines or missiles hit tankers, and whether Washington's new crude oil talks with Beijing ease global refining pressure.",
+     "show": "Watch whether maritime monitors confirm mines or missiles hit tankers, and whether Washington's new crude oil talks with Beijing ease global refining pressure."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+    "site": "Al Jazeera",
+    "description": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Before we go, today's story worth reading in depth is the B B C's look at Anthropic's Claude Conjectures project and its one hundred million dollars in biology grants.",
+   "show": "Before we go, today's story worth reading in depth is the BBC's look at Anthropic's Claude Conjectures project and its $100 million in biology grants."
+  },
+  {
+   "say": "With markets whipsawing on chip bets and regulators cracking down on platforms, putting two hundred seventy A I-generated scientific leads up for real lab testing asks whether A I can deliver genuine discovery.",
+   "show": "With markets whipsawing on chip bets and regulators cracking down on platforms, putting 270 AI-generated scientific leads up for real lab testing asks whether AI can deliver genuine discovery."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 7,
+ "date": "2026-12-18",
+ "lang": "en",
+ "seconds": 752.45,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.685,
+   "show": "Good morning, this is Axoim Radio. It's Friday, December 18.",
+   "part": 0
+  },
+  {
+   "start": 4.935,
+   "end": 14.544,
+   "show": "In Part 1: world, business, and tech news, led by Congress overriding a presidential veto, Britain's Lords overhaul, and diverging central banks.",
+   "part": 0
+  },
+  {
+   "start": 14.794,
+   "end": 23.742,
+   "show": "In Part 2: war and conflict, covering a strike on the Crimean Bridge, tanker warnings in the Strait of Hormuz, and fast-moving cyberattacks.",
+   "part": 0
+  },
+  {
+   "start": 24.792,
+   "end": 33.9,
+   "show": "On Thursday, the U.S. Congress overwhelmingly overrode President Donald Trump's veto of the Epstein Files Transparency Act II, making it law.",
+   "part": 1
+  },
+  {
+   "start": 34.15,
+   "end": 42.283,
+   "show": "The House voted 415-5 and the Senate voted 98-1, marking the first veto override of Trump's second term.",
+   "part": 1
+  },
+  {
+   "start": 42.533,
+   "end": 50.416,
+   "show": "According to the BBC, Trump says he has nothing to hide, while the Justice Department could challenge enforcement provisions in court.",
+   "part": 1
+  },
+  {
+   "start": 51.466,
+   "end": 59.825,
+   "show": "In Britain, Prime Minister Andy Burnham unveiled plans on Thursday to abolish the 700-year-old unelected House of Lords.",
+   "part": 2
+  },
+  {
+   "start": 60.075,
+   "end": 68.611,
+   "show": "He proposes replacing the chamber of over 800 peers with a smaller elected Senate of the Nations and Regions after the next election.",
+   "part": 2
+  },
+  {
+   "start": 68.861,
+   "end": 76.839,
+   "show": "Buckingham Palace says it is discussing practicalities with the government, and Burnham told the BBC he will work closely with King Charles.",
+   "part": 2
+  },
+  {
+   "start": 77.889,
+   "end": 86.558,
+   "show": "Former Philippine Vice President Sara Duterte said on Friday she accepts the Senate's 15-4 impeachment conviction removing her from office.",
+   "part": 3
+  },
+  {
+   "start": 86.808,
+   "end": 96.943,
+   "show": "Senators found her guilty Thursday of holding unexplained wealth, making her the first Philippine vice president ousted and permanently barred from office by impeachment.",
+   "part": 3
+  },
+  {
+   "start": 97.993,
+   "end": 107.692,
+   "show": "Wall Street surged on Thursday as the S&P 500 gained 3.19% to 7,196.60.",
+   "part": 4
+  },
+  {
+   "start": 107.942,
+   "end": 118.973,
+   "show": "The Nasdaq rose 4.14% on an Nvidia rally, though Nasdaq futures slipped 0.9% early Friday after Micron fell on soft guidance.",
+   "part": 4
+  },
+  {
+   "start": 119.223,
+   "end": 131.616,
+   "show": "In Asia Friday, Tokyo's Nikkei climbed 1.09% to 60,415, while London's FTSE 100 closed up 0.95% Thursday.",
+   "part": 4
+  },
+  {
+   "start": 131.866,
+   "end": 144.058,
+   "show": "Brent crude traded near $89.35 a barrel, spot gold hovered near $3,699, and 10-year Treasury yields hit 4.98%.",
+   "part": 4
+  },
+  {
+   "start": 145.108,
+   "end": 153.387,
+   "show": "Blockchain researchers report that cryptocurrency thefts surged to a record $9B to $10B in 2026.",
+   "part": 5
+  },
+  {
+   "start": 153.637,
+   "end": 162.364,
+   "show": "Chainalysis and TRM Labs say an October heist of over $6.3 billion at Binance drove most of the losses.",
+   "part": 5
+  },
+  {
+   "start": 162.614,
+   "end": 171.515,
+   "show": "The FBI attributes roughly 86% of this year's stolen crypto to North Korea's TraderTraitor hacking group, which Pyongyang denies.",
+   "part": 5
+  },
+  {
+   "start": 172.565,
+   "end": 182.523,
+   "show": "In corporate business, a BBC report Friday examines how Amazon and Walmart are expanding automated hubs to win the race for ultra-fast delivery.",
+   "part": 6
+  },
+  {
+   "start": 182.773,
+   "end": 192.406,
+   "show": "Meanwhile, central banks diverged Thursday as the European Central Bank hiked its deposit rate to 2.75% on energy shocks.",
+   "part": 6
+  },
+  {
+   "start": 192.656,
+   "end": 200.742,
+   "show": "The Bank of England surprised economists by holding at 4.00% in a 5-4 vote, though it flagged a possible hike in February.",
+   "part": 6
+  },
+  {
+   "start": 201.792,
+   "end": 209.924,
+   "show": "The European Commission hit TikTok on Thursday with a record €1.91 billion fine under the Digital Services Act.",
+   "part": 7
+  },
+  {
+   "start": 210.174,
+   "end": 219.557,
+   "show": "Regulators said the platform's infinite scroll and autoplay act like an addictive slot machine for minors, giving TikTok five months to change its design.",
+   "part": 7
+  },
+  {
+   "start": 219.807,
+   "end": 227.169,
+   "show": "TikTok says it strongly disagrees with the $2 billion penalty and plans to challenge the ruling in European courts.",
+   "part": 7
+  },
+  {
+   "start": 228.219,
+   "end": 239.872,
+   "show": "Anthropic unveiled Claude Conjectures, an open catalog of 270 unproven biological hypotheses generated by its AI agents from public genomic data.",
+   "part": 8
+  },
+  {
+   "start": 240.122,
+   "end": 249.895,
+   "show": "The company is committing up to $100 million in grants and computing credits starting in January so independent labs can test whether the leads hold up.",
+   "part": 8
+  },
+  {
+   "start": 250.145,
+   "end": 259.681,
+   "show": "Separately, reports Thursday say Anthropic is in early talks with major lenders for $17 billion in financing to acquire Nvidia chips.",
+   "part": 8
+  },
+  {
+   "start": 260.731,
+   "end": 271.498,
+   "show": "In Canada, Prime Minister Mark Carney warned Thursday that AI-enabled cyberattacks have surged tenfold in recent months and could temporarily disrupt city services.",
+   "part": 9
+  },
+  {
+   "start": 271.748,
+   "end": 281.812,
+   "show": "Both Ottawa's new digital disruption checklist and the Bank of Canada governor encouraged Canadians to keep modest emergency cash on hand as a precaution.",
+   "part": 9
+  },
+  {
+   "start": 282.062,
+   "end": 292.393,
+   "show": "Meanwhile, Canada's intelligence chief linked Iran to contracting criminals for Toronto shootings, and Singapore's prime minister met Carney in Ottawa for trade talks.",
+   "part": 9
+  },
+  {
+   "start": 293.443,
+   "end": 304.627,
+   "show": "In the United States, Commerce Secretary Howard Lutnick faced calls to quit at a fiery Thursday Senate hearing over delayed blacklisting of a firm accused of smuggling Nvidia chips.",
+   "part": 10
+  },
+  {
+   "start": 304.877,
+   "end": 314.654,
+   "show": "Lutnick deflected blame onto other cabinet officials and said Commerce will soon propose mandatory tracking software to shut down diverted AI chips.",
+   "part": 10
+  },
+  {
+   "start": 314.904,
+   "end": 326.408,
+   "show": "Elsewhere, four states are suing AI giants over safety, Elizabeth Holmes is appealing her conviction over alleged withheld files, and Luigi Mangione faces Friday sentencing.",
+   "part": 10
+  },
+  {
+   "start": 327.458,
+   "end": 335.45,
+   "show": "In Japan, the central bank raised its key interest rate on Friday to 1.50%, a 31-year high.",
+   "part": 11
+  },
+  {
+   "start": 335.7,
+   "end": 345.425,
+   "show": "It marks the Bank of Japan's third rate hike this year, supported by November core inflation holding at 2.6% and rising wholesale prices.",
+   "part": 11
+  },
+  {
+   "start": 345.675,
+   "end": 355.59,
+   "show": "On security, Tokyo's cabinet also approved a record 66.3 trillion yen five-year defense buildup, drawing sharp criticism from North Korea.",
+   "part": 11
+  },
+  {
+   "start": 356.64,
+   "end": 367.761,
+   "show": "In the UK, official data Friday showed November retail sales rose an unexpected 0.3% as shoppers snapped up consoles for Grand Theft Auto VI.",
+   "part": 12
+  },
+  {
+   "start": 368.011,
+   "end": 377.204,
+   "show": "However, consumer confidence remains fragile ahead of a 26% increase in regulated household energy bills taking effect in January.",
+   "part": 12
+  },
+  {
+   "start": 377.454,
+   "end": 386.29,
+   "show": "In Westminster, ministers also outlined housing, health, and welfare proposals under Prime Minister Andy Burnham's 10-year domestic plan.",
+   "part": 12
+  },
+  {
+   "start": 387.34,
+   "end": 399.656,
+   "show": "In China, Washington and Beijing are holding early talks to let private companies resume exporting U.S. crude oil to Chinese refineries, Energy Secretary Chris Wright told Reuters Thursday.",
+   "part": 13
+  },
+  {
+   "start": 399.906,
+   "end": 409.363,
+   "show": "The talks come as China signals plans to extend its U.S. trade truce past January 10 while seeking alternatives to blockaded Iranian oil.",
+   "part": 13
+  },
+  {
+   "start": 409.613,
+   "end": 419.25,
+   "show": "On technology, Reuters reports Huawei is targeting more than two million AI chips in 2027, though global memory shortages threaten that goal.",
+   "part": 13
+  },
+  {
+   "start": 420.3,
+   "end": 430.995,
+   "show": "In the Middle East and North Africa, Israeli police arrested 11 people after right-wing protests supporting former premier Benjamin Netanyahu turned violent.",
+   "part": 14
+  },
+  {
+   "start": 431.245,
+   "end": 442.516,
+   "show": "In southern Syria, Israel halted northern shelling Thursday to investigate a strike that killed four Nepalese UN peacekeepers, as the Security Council renewed the mission's mandate.",
+   "part": 14
+  },
+  {
+   "start": 443.566,
+   "end": 452.734,
+   "show": "In South and Central Asia, the death toll from a coal mine explosion in eastern India climbed to 42 on Friday after six more bodies were found.",
+   "part": 15
+  },
+  {
+   "start": 452.984,
+   "end": 463.359,
+   "show": "Authorities halted underground rescue work because toxic carbon monoxide exceeded safe limits by 40 times, and police arrested three private mine officials.",
+   "part": 15
+  },
+  {
+   "start": 463.609,
+   "end": 472.657,
+   "show": "In neighboring Bangladesh, 15 people including five police officers were injured Friday in clashes involving banned Awami League activists.",
+   "part": 15
+  },
+  {
+   "start": 473.707,
+   "end": 483.649,
+   "show": "In the Asia-Pacific, Australia's Royal Commission on the Bondi Beach attack reported Friday that extra counter-terror resources could not have prevented the massacre.",
+   "part": 16
+  },
+  {
+   "start": 483.899,
+   "end": 493.276,
+   "show": "The inquiry cleared intelligence agencies of systemic failure but warned of an enduring antisemitic threat and cited flaws in firearm licensing.",
+   "part": 16
+  },
+  {
+   "start": 493.526,
+   "end": 504.449,
+   "show": "In South Korea, Korean Air and Asiana Airlines formally unified flight operations on Thursday, retiring the Asiana code across roughly 230 aircraft.",
+   "part": 16
+  },
+  {
+   "start": 505.499,
+   "end": 516.378,
+   "show": "In Latin America and the Caribbean, NPR reports Friday that a U.S.-driven boom in gas-powered data centers in Brazil is raising local climate concerns.",
+   "part": 17
+  },
+  {
+   "start": 516.628,
+   "end": 528.063,
+   "show": "In the Caribbean, CNN reports U.S. military commanders are drafting contingency plans for Cuba as Washington ramps up pressure on Havana's energy-strapped government.",
+   "part": 17
+  },
+  {
+   "start": 528.313,
+   "end": 538.926,
+   "show": "And in the Andes, the International Criminal Court unsealed arrest warrants Thursday for two former Venezuelan security officials accused of crimes against humanity.",
+   "part": 17
+  },
+  {
+   "start": 539.976,
+   "end": 552.377,
+   "show": "Now to part two: war and conflict. Moscow-installed officials in Crimea say Ukrainian forces struck the Kerch Bridge connecting Russia with occupied Crimea overnight into Friday.",
+   "part": 18
+  },
+  {
+   "start": 552.627,
+   "end": 563.669,
+   "show": "Russian transport authorities suspended railway traffic for roughly five hours before reopening the line, with no injuries reported by Moscow and no immediate comment from Kyiv.",
+   "part": 18
+  },
+  {
+   "start": 563.919,
+   "end": 576.855,
+   "show": "Meanwhile, ahead of a U.S.-brokered holiday ceasefire, analysts say President Vladimir Putin reaffirmed all original war aims as Russian military spending hit $223 billion.",
+   "part": 18
+  },
+  {
+   "start": 577.905,
+   "end": 589.125,
+   "show": "In the Strait of Hormuz, confrontation escalated as Iran's security leadership ordered armed forces to break the five-month-old U.S. naval blockade of Iranian ports.",
+   "part": 19
+  },
+  {
+   "start": 589.375,
+   "end": 599.312,
+   "show": "Iran's navy claimed on Thursday that several oil tankers using unauthorized routes hit sea mines, though Reuters could not independently verify those claims.",
+   "part": 19
+  },
+  {
+   "start": 599.562,
+   "end": 609.377,
+   "show": "Maritime security sources reported multiple vessel strikes across West Asia, while Tehran also made an unverified claim of downing an American drone.",
+   "part": 19
+  },
+  {
+   "start": 610.427,
+   "end": 620.757,
+   "show": "In cyber warfare, Reuters reports the U.S. State Department deactivated several systems Thursday to investigate a potential second security breach in two weeks.",
+   "part": 20
+  },
+  {
+   "start": 621.007,
+   "end": 632.741,
+   "show": "Researchers warn attackers using AI tools have rapidly exploited a December 9 Microsoft server flaw to compromise roughly 80 government bodies, including NASA and Justice.",
+   "part": 20
+  },
+  {
+   "start": 632.991,
+   "end": 641.737,
+   "show": "On Friday, CISA flagged 21 actively exploited vulnerabilities, while ServiceNow patched a critical bug in its AI platform.",
+   "part": 20
+  },
+  {
+   "start": 642.787,
+   "end": 654.035,
+   "show": "Password manager 1Password revealed Friday that its November breach began with a fake job interview used to steal a developer token and access customer account records.",
+   "part": 21
+  },
+  {
+   "start": 654.285,
+   "end": 664.921,
+   "show": "The company says encrypted password vaults were unaffected, while the FBI separately warned that North Korean hackers built a fake firm named CITA Lab to target engineers.",
+   "part": 21
+  },
+  {
+   "start": 665.971,
+   "end": 674.095,
+   "show": "For our deep dive, we look at the strategic standoff in the Strait of Hormuz after five months under a re-imposed U.S. naval blockade.",
+   "part": 22
+  },
+  {
+   "start": 674.345,
+   "end": 684.916,
+   "show": "Iran's leadership has now ordered forces to break that blockade, claiming tankers hit mines in unauthorized lanes while warning of pre-emptive strikes on American warships.",
+   "part": 22
+  },
+  {
+   "start": 685.166,
+   "end": 696.617,
+   "show": "At the same time, intelligence agencies in Canada and Britain link Iranian operatives to criminal proxy plots abroad, while Houthi allies source dual-use drone parts from China.",
+   "part": 22
+  },
+  {
+   "start": 696.867,
+   "end": 704.908,
+   "show": "This matters because asymmetric sea-denial keeps Brent crude near $90 a barrel without requiring a conventional fleet battle.",
+   "part": 22
+  },
+  {
+   "start": 705.158,
+   "end": 714.716,
+   "show": "That energy shock cascaded straight into this week's rate hikes from the European Central Bank and Bank of Japan, plus Britain's looming January tariff surge.",
+   "part": 22
+  },
+  {
+   "start": 714.966,
+   "end": 724.685,
+   "show": "Watch whether maritime monitors confirm mines or missiles hit tankers, and whether Washington's new crude oil talks with Beijing ease global refining pressure.",
+   "part": 22
+  },
+  {
+   "start": 725.735,
+   "end": 736.178,
+   "show": "Before we go, today's story worth reading in depth is the BBC's look at Anthropic's Claude Conjectures project and its $100 million in biology grants.",
+   "part": 23
+  },
+  {
+   "start": 736.428,
+   "end": 749.828,
+   "show": "With markets whipsawing on chip bets and regulators cracking down on platforms, putting 270 AI-generated scientific leads up for real lab testing asks whether AI can deliver genuine discovery.",
+   "part": 23
+  },
+  {
+   "start": 750.078,
+   "end": 752.447,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 23
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 24.792
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 24.792,
+   "end": 51.466
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 51.466,
+   "end": 77.889
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 77.889,
+   "end": 97.993
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 97.993,
+   "end": 145.108
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 145.108,
+   "end": 172.565
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 172.565,
+   "end": 201.792
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 201.792,
+   "end": 228.219
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 228.219,
+   "end": 260.731
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 260.731,
+   "end": 293.443
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 293.443,
+   "end": 327.458
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 327.458,
+   "end": 356.64
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 356.64,
+   "end": 387.34
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 387.34,
+   "end": 420.3
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 420.3,
+   "end": 443.566
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 443.566,
+   "end": 473.707
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 473.707,
+   "end": 505.499
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 505.499,
+   "end": 539.976
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 539.976,
+   "end": 577.905
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 577.905,
+   "end": 610.427
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 610.427,
+   "end": 642.787
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 642.787,
+   "end": 665.971
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 665.971,
+   "end": 725.735
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 725.735,
+   "end": 752.447
+  }
+ ],
+ "made_at": "2026-12-18T11:10:00"
+}

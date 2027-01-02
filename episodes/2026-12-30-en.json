@@ -1,0 +1,1757 @@
+{
+ "format": "monoradio/news-1",
+ "title": "US-Cuba Talks After Strikes, Gemini 4 Hack & Ukraine Grid Blackout",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Wednesday, December thirtieth.",
+   "show": "Good morning, this is Axoim Radio. It's Wednesday, December 30."
+  },
+  {
+   "say": "Coming up in part one, world, business, and tech news, plus country and regional briefs. Then in part two, war and conflict.",
+   "show": "Coming up in Part 1: world, business, and tech news, plus country and regional briefs. Then in Part 2: war and conflict."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "U.S.-Cuba Talks After Strikes",
+   "points": [
+    "Trump says Rubio holds daily Cuba talks",
+    "U.N. chief condemns Monday Havana strikes",
+    "Reuters cites Israeli drone intel briefing"
+   ],
+   "details": [
+    "President Donald Trump said Wednesday that Secretary of State Marco Rubio is speaking with Cuban figures on a daily basis while warning U.S. patience is limited.",
+    "U.N. Secretary-General Antonio Guterres called Monday's U.S. strikes on a Havana naval facility a violation of international law during an emergency Security Council session.",
+    "Reuters reported Trump was briefed last year on Israeli intelligence claiming Iran sent drones to Cuba, though weapons experts questioned whether any imminent threat existed."
+   ],
+   "lines": [
+    {
+     "say": "President Donald Trump said today that Secretary of State Marco Rubio is holding daily talks with Cuban figures, two days after U S airstrikes hit a naval facility in Havana.",
+     "show": "President Donald Trump said today that Secretary of State Marco Rubio is holding daily talks with Cuban figures, two days after U.S. airstrikes hit a naval facility in Havana."
+    },
+    {
+     "say": "U N Secretary General Antonio Guterres condemned the strikes as a violation of international law during an emergency Security Council meeting requested by Cuba, Russia, and China.",
+     "show": "U.N. Secretary-General António Guterres condemned the strikes as a violation of international law during an emergency Security Council meeting requested by Cuba, Russia, and China."
+    },
+    {
+     "say": "U S Ambassador Mike Waltz defended the attack with images of alleged drone boats, while Reuters reported Trump had seen Israeli intelligence on Iranian drones.",
+     "show": "U.S. Ambassador Mike Waltz defended the attack with images of alleged drone boats, while Reuters reported Trump had seen Israeli intelligence on Iranian drones."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+     "title": "Trump was briefed on Israeli intelligence asserting Cuba drone threat, sources say",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "site": "BBC News",
+    "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Google Confirms Gemini 4 Code Theft",
+   "points": [
+    "Christmas breach hit standalone cloud test bed",
+    "Gemini 4 Hydrogen and Carbon code copied",
+    "No user data or unreleased models accessed"
+   ],
+   "details": [
+    "Google disclosed Tuesday that an unknown attacker exploited an employee-credential flaw on December 24 and 25 to enter an isolated testing environment.",
+    "The intruder copied code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon, before security teams blocked access.",
+    "Google said there is no evidence of model tampering, insider involvement, or access to customer data or unreleased models, while Alphabet shares slipped 1.6 percent."
+   ],
+   "lines": [
+    {
+     "say": "Google confirmed Tuesday that hackers stole code from two Gemini four artificial intelligence models during a Christmas cyberattack on a standalone cloud testing environment.",
+     "show": "Google confirmed Tuesday that hackers stole code from two Gemini 4 AI models during a Christmas cyberattack on a standalone cloud testing environment."
+    },
+    {
+     "say": "Security executives said an intruder exploited an employee credential flaw to copy code from Gemini four Hydrogen and Carbon before Google blocked access.",
+     "show": "Security executives said an intruder exploited an employee credential flaw to copy code from Gemini 4 Hydrogen and Carbon before Google blocked access."
+    },
+    {
+     "say": "Google said customer data and unreleased models were untouched and law enforcement is investigating, while Alphabet shares closed down one point six percent Tuesday.",
+     "show": "Google said customer data and unreleased models were untouched and law enforcement is investigating, while Alphabet shares closed down 1.6% Tuesday."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "title": "Unauthorized exfiltration from a testing environment",
+     "site": "Google"
+    },
+    {
+     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+     "title": "Google says attacker stole code for two Gemini AI models in testing environment breach",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "site": "BBC News",
+    "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Russia Strikes Ukraine Grid Pre-Truce",
+   "points": [
+    "Overnight grid failure hits Kyiv and nine regions",
+    "223 miners trapped underground in Kryvyi Rih",
+    "Barrage precedes 48-hour New Year truce"
+   ],
+   "details": [
+    "A systemic failure in Ukraine's unified power grid at 2:55 a.m. local time Wednesday triggered emergency blackouts across Kyiv and nine other regions.",
+    "Blackouts in Kryvyi Rih trapped 223 miners underground, with 146 still awaiting evacuation around 8:20 a.m. according to city defense officials.",
+    "The missile and drone strikes hit hours before a U.S.-brokered 48-hour New Year's ceasefire was set to take effect, leaving casualties still being tallied."
+   ],
+   "lines": [
+    {
+     "say": "Early Wednesday, Russian missile and drone strikes triggered a systemic failure across Ukraine's power grid, causing emergency blackouts in Kyiv and nine other regions.",
+     "show": "Early Wednesday, Russian missile and drone strikes triggered a systemic failure across Ukraine's power grid, causing emergency blackouts in Kyiv and nine other regions."
+    },
+    {
+     "say": "In Kryvyi Rih, the outage trapped two hundred twenty three miners underground, with rescue crews still bringing workers up this morning.",
+     "show": "In Kryvyi Rih, the outage trapped 223 miners underground, with rescue crews still bringing workers up this morning."
+    },
+    {
+     "say": "Al Jazeera reported at least one person killed, while regional officials continued tallying casualties hours before a planned forty eight hour New Year truce.",
+     "show": "Al Jazeera reported at least one person killed, while regional officials continued tallying casualties hours before a planned 48-hour New Year truce."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
+     "title": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
+     "site": "Euronews"
+    },
+    {
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+     "title": "Russia attacks Kyiv with ballistic missiles, strikes building",
+     "site": "The Kyiv Independent"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+    "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+    "site": "Al Jazeera",
+    "description": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Markets Overnight",
+   "points": [
+    "Wall Street slips on tech and 5.06% yields",
+    "Nikkei finishes 2026 at record 61,060",
+    "Oil falls 1.1% on U.S. crude build; gold dips"
+   ],
+   "details": [
+    "At Tuesday's 4:00 p.m. ET close, the S&P 500 fell 0.34% to 7,393.40, the Nasdaq lost 0.61% to 24,936.33, and the Dow edged down 0.05% as 10-year Treasury yields hit 5.06%.",
+    "Tokyo's Nikkei 225 rose 0.5% Wednesday to a record year-end close of 61,060.46, while Europe's FTSE 100 ended Tuesday up 0.27% and the Stoxx 600 rose early Wednesday.",
+    "Early Wednesday, Brent fell 1.1% to $88.35 and WTI dropped 1.1% to $78.08 after an 8.5-million-barrel U.S. crude build; gold held near $3,556 an ounce."
+   ],
+   "lines": [
+    {
+     "say": "On Wall Street Tuesday, the S and P five hundred fell zero point three four percent, the Nasdaq dropped zero point six one percent, and the Dow slipped slightly.",
+     "show": "On Wall Street Tuesday, the S&P 500 fell 0.34%, the Nasdaq dropped 0.61%, and the Dow slipped slightly."
+    },
+    {
+     "say": "The U S ten year yield held at five point zero six percent early Wednesday, while Japan's Nikkei closed its final session of the year up zero point five percent at a record.",
+     "show": "The U.S. 10-year yield held at 5.06% early Wednesday, while Japan's Nikkei closed its final session of the year up 0.5% at a record."
+    },
+    {
+     "say": "In currencies and commodities, the dollar traded near one hundred sixty two point five yen, Brent crude fell one point one percent to eighty eight dollars thirty five cents, and gold stood near three thousand five hundred fifty six dollars.",
+     "show": "In currencies and commodities, the dollar traded near 162.5 yen, Brent crude fell 1.1% to $88.35, and gold stood near $3,556."
+    }
+   ],
+   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+     "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
+     "title": "US stock market closes lower as Treasury yields climb",
+     "site": "AP News"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Poundstretcher Protection & Pharma Deals",
+   "points": [
+    "Poundstretcher threatens 3,000 U.K. jobs",
+    "Moderna wins $1.3B U.S. patent appeal",
+    "J&J closes $2.2B Ollin Biosciences buy"
+   ],
+   "details": [
+    "Discount chain Poundstretcher filed notice to appoint administrators Tuesday, putting roughly 3,000 jobs and 300 stores at risk while seeking a buyer during a 10-day protection window.",
+    "A U.S. appeals ruling handed Moderna a legal victory Tuesday, allowing the vaccine maker to avoid a potential $1.3 billion payment to Arbutus Biopharma.",
+    "Johnson & Johnson announced Tuesday it completed its $2.2 billion acquisition of Ollin Biosciences to expand its ophthalmology pipeline."
+   ],
+   "lines": [
+    {
+     "say": "British discounter Poundstretcher filed notice to appoint administrators Tuesday, putting three thousand jobs and three hundred stores at risk while adviser Teneo seeks a buyer.",
+     "show": "British discounter Poundstretcher filed notice to appoint administrators Tuesday, putting 3,000 jobs and 300 stores at risk while adviser Teneo seeks a buyer."
+    },
+    {
+     "say": "In healthcare deals, Moderna won a U S patent appeal avoiding a one point three billion dollar payout, while Johnson and Johnson closed its two point two billion dollar Ollin purchase.",
+     "show": "In healthcare deals, Moderna won a U.S. patent appeal avoiding a $1.3 billion payout, while Johnson & Johnson closed its $2.2 billion Ollin purchase."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/",
+     "title": "Moderna wins US appeal, avoids $1.3 billion payment in Arbutus patent case",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+     "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences",
+     "site": "Johnson & Johnson"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "title": "Discount retailer Poundstretcher on brink of administration",
+    "site": "BBC News",
+    "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "India Dollar Shift & Chip Export Clash",
+   "points": [
+    "Indian refiners return to open FX market",
+    "U.S. AI chip bill advances without signature",
+    "Singapore charges Megaspeed over 576 servers"
+   ],
+   "details": [
+    "India's two largest state-run oil refiners shifted crude dollar purchases back to the open foreign-exchange market Wednesday after an informal central bank request.",
+    "President Trump declined to sign a unanimous U.S. bill tightening AI chip exports to protect China relations, though without a veto it becomes law January 1.",
+    "Singapore charged Megaspeed over the alleged illegal transfer of 576 Nvidia-chip servers, becoming the first country to prosecute the case."
+   ],
+   "lines": [
+    {
+     "say": "India's top two state oil refiners shifted crude dollar buying back to the open market Wednesday following an informal Reserve Bank of India request.",
+     "show": "India's top two state oil refiners shifted crude dollar buying back to the open market Wednesday following an informal Reserve Bank of India request."
+    },
+    {
+     "say": "Meanwhile, a U S bill tightening artificial intelligence chip exports is set to take effect January first without President Trump's signature, following Singapore's charges against Megaspeed.",
+     "show": "Meanwhile, a U.S. bill tightening AI chip exports is set to take effect January 1 without President Trump's signature, following Singapore's charges against Megaspeed."
+    }
+   ],
+   "url": "https://www.reuters.com/business/energy/indian-state-oil-refiners-shift-bulk-dollar-purchases-back-open-market-sources-2026-12-30/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/business/energy/indian-state-oil-refiners-shift-bulk-dollar-purchases-back-open-market-sources-2026-12-30/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Anthropic Pulls Hidden Device Tracker",
+   "points": [
+    "Claude Desktop fingerprinting code removed",
+    "Test ran Dec 15–27 on under 10% of users",
+    "Firm says chats untouched, data being deleted"
+   ],
+   "details": [
+    "Anthropic confirmed Tuesday it removed an encrypted fingerprinting module named Umber Finch from Claude Desktop and is disabling similar code in mobile apps.",
+    "Discovered by developers over the weekend, the module ran 153 system queries on fewer than 10 percent of consumer accounts to fight subscription resellers.",
+    "Anthropic apologized, stressed that conversations and typed text were never read, and said all collected telemetry is being deleted."
+   ],
+   "lines": [
+    {
+     "say": "Artificial intelligence firm Anthropic confirmed Tuesday it removed a hidden device fingerprinting module from Claude Desktop and is disabling similar mobile app code.",
+     "show": "AI firm Anthropic confirmed Tuesday it removed a hidden device fingerprinting module from Claude Desktop and is disabling similar mobile app code."
+    },
+    {
+     "say": "Anthropic said the anti fraud test ran on fewer than ten percent of consumer accounts, did not read user chats, and all collected data is being deleted.",
+     "show": "Anthropic said the anti-fraud test ran on fewer than 10% of consumer accounts, did not read user chats, and all collected data is being deleted."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "site": "The Hacker News",
+    "description": "Anthropic removes a Claude Desktop device fingerprinting module after disclosure and disables similar data collection on iOS and Android.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Global iPhone Spyware & CISA Warnings",
+   "points": [
+    "iPhone spyware hides C2 in brand logos",
+    "CISA flags four flaws tied to W3C breach",
+    "Apache Foundation breached via public demo"
+   ],
+   "details": [
+    "Researchers revealed Wednesday a spyware campaign infecting thousands of iPhones across more than 90 countries by hiding command servers inside Nike, Facebook, and Telegram logos.",
+    "U.S. cyber agency CISA added four actively exploited flaws to its urgent catalog, including a Nu.Validator vulnerability linked to a W3C breach and CAREL industrial controllers.",
+    "Separately, the Apache Software Foundation disclosed an intrusion through a public Apache Syncope demo instance that exposed internal backups and credentials."
+   ],
+   "lines": [
+    {
+     "say": "Security researchers reported Wednesday that spyware has infected thousands of iPhones across over ninety countries by hiding server addresses inside Nike, Facebook, and Telegram logos.",
+     "show": "Security researchers reported Wednesday that spyware has infected thousands of iPhones across over 90 countries by hiding server addresses inside Nike, Facebook, and Telegram logos."
+    },
+    {
+     "say": "Separately, U S agency C I S A flagged four actively exploited software flaws, and the Apache Software Foundation disclosed a breach via a public demo server.",
+     "show": "Separately, U.S. agency CISA flagged four actively exploited software flaws, and the Apache Software Foundation disclosed a breach via a public demo server."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "site": "The Hacker News",
+    "description": "P7 has infected thousands of iPhones and hides its command-and-control server list in the pixels of Nike, Facebook, and Telegram logos.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Canada: Blood Services Cyber Outage",
+   "points": [
+    "Walk-in donors urged after Dec 21 cyberattack",
+    "U.S. Southern Command ties questioned over Cuba",
+    "B.C. privacy watchdog logs 38% rise in breaches"
+   ],
+   "details": [
+    "With online appointment systems offline since a December 21 cyber incident, Canadian Blood Services urged walk-in donors nationwide, especially those with O-negative blood.",
+    "A former top foreign policy adviser urged Prime Minister Mark Carney's government to review military cooperation with U.S. Southern Command after Monday's strikes on Cuba.",
+    "CBC reported British Columbia's privacy commissioner logged a 38 percent jump in cyber breach reports this fiscal year amid warnings over malicious AI tools."
+   ],
+   "lines": [
+    {
+     "say": "Canadian Blood Services is urging walk in donors across the country after a December twenty first cyber incident knocked its online booking systems offline.",
+     "show": "Canadian Blood Services is urging walk-in donors across the country after a December 21 cyber incident knocked its online booking systems offline."
+    },
+    {
+     "say": "In Ottawa, a former senior adviser urged Prime Minister Mark Carney to review military ties with U S Southern Command after Washington's airstrikes on Cuba.",
+     "show": "In Ottawa, a former senior adviser urged Prime Minister Mark Carney to review military ties with U.S. Southern Command after Washington's airstrikes on Cuba."
+    },
+    {
+     "say": "Meanwhile, British Columbia's privacy watchdog reported a thirty eight percent jump in cyber breach notifications this fiscal year.",
+     "show": "Meanwhile, British Columbia's privacy watchdog reported a 38% jump in cyber breach notifications this fiscal year."
+    }
+   ],
+   "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
+   "sources": [
+    {
+     "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
+     "title": "Canadian Blood Services calls for walk-in donors after cybersecurity incident",
+     "site": "Global News"
+    },
+    {
+     "url": "https://globalnews.ca/news/12208845/us-strikes-cuba-reasons/",
+     "title": "U.S. strikes on Cuba prompt questions over military cooperation",
+     "site": "Global News"
+    }
+   ],
+   "link": {
+    "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
+    "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident | CBC News",
+    "site": "CBC",
+    "description": "Forced to take its booking systems off-line, the agency said it has \"lost visibility needed to plan effectively\" and needs walk-in donors.",
+    "image": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3BResize%3D620",
+    "icon": "https://www.cbc.ca/a/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: Deadly Storms & Wyoming Emergency",
+   "points": [
+    "Northeast storm kills four; West braces for rain",
+    "Wyoming declares cyber emergency after four attacks",
+    "Fed minutes due at 2:00 p.m.; Tucson jet crash"
+   ],
+   "details": [
+    "At least four people died and over 600,000 customers lost power after a powerful nor'easter hit the U.S. Northeast, while California braced for heavy atmospheric-river storms.",
+    "Wyoming Governor Mark Gordon activated National Guard cyber teams after four December intrusions, including a suspected AI-assisted Christmas attack tied to a 25-state campaign.",
+    "Investors await the Federal Reserve's December meeting minutes later today, while two Taiwanese fighter jets collided on the runway in Tucson, Arizona."
+   ],
+   "lines": [
+    {
+     "say": "In the United States, at least four people died after a fierce storm hit the Northeast as California braced for severe atmospheric river weather.",
+     "show": "In the United States, at least four people died after a fierce storm hit the Northeast as California braced for severe atmospheric river weather."
+    },
+    {
+     "say": "Wyoming became the fourth state this month to declare a cyber emergency, activating its National Guard after a suspected artificial intelligence assisted Christmas attack.",
+     "show": "Wyoming became the fourth state this month to declare a cyber emergency, activating its National Guard after a suspected AI-assisted Christmas attack."
+    },
+    {
+     "say": "Markets also await Federal Reserve minutes later today, while two Taiwanese military fighter jets collided on a runway at Tucson airport.",
+     "show": "Markets also await Federal Reserve minutes later today, while two Taiwanese military fighter jets collided on a runway at Tucson airport."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+     "title": "Powerful winter storm batters U.S. East Coast",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+     "title": "Two US fighter jets collide on airport runway",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "title": "4 dead in US northeast storms as West Coast braces for severe weather",
+    "site": "BBC News",
+    "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Britain Rejects Cuba Strike Support",
+   "points": [
+    "Miliband says no evidence backs Cuba strikes",
+    "Met Office issues Scotland snow and ice warning",
+    "Small boat Channel arrivals drop nearly 40%"
+   ],
+   "details": [
+    "British Foreign Secretary Ed Miliband and Prime Minister Andy Burnham said Tuesday the U.K. has seen no evidence justifying U.S. strikes on Cuba and cannot support them.",
+    "Forecasters issued a Wednesday snow and ice alert for central Scotland and the Highlands, warning of up to 20 centimeters on high ground and a New Year's storm.",
+    "Official figures reported Wednesday show migrant arrivals across the English Channel in small boats dropped nearly 40 percent over 2026."
+   ],
+   "lines": [
+    {
+     "say": "In the U K, Foreign Secretary Ed Miliband said Britain has seen no evidence justifying Washington's strikes on Cuba and cannot support the action.",
+     "show": "In the U.K., Foreign Secretary Ed Miliband said Britain has seen no evidence justifying Washington's strikes on Cuba and cannot support the action."
+    },
+    {
+     "say": "Meanwhile, forecasters issued snow and ice warnings across Scotland for Wednesday, as figures showed small boat migrant arrivals fell nearly forty percent in twenty twenty six.",
+     "show": "Meanwhile, forecasters issued snow and ice warnings across Scotland for Wednesday, as figures showed small boat migrant arrivals fell nearly 40% in 2026."
+    }
+   ],
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "link": {
+    "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+    "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+    "site": "the Guardian",
+    "description": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response",
+    "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7279e0041f7a77975e412c8431d855f2",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe",
+   "points": [
+    "Nordics: Finland buys €80M anti-drone radar",
+    "West: France parliament hit; EU Cuba flight ban",
+    "South: Italy pauses new Ukraine arms; Greece ban"
+   ],
+   "details": [
+    "Finland approved an 80-million-euro anti-drone radar purchase Tuesday after Russian President Vladimir Putin apologized for a Russian cruise missile crossing Finnish airspace.",
+    "France's National Assembly website went down after a cyberattack Wednesday, protesters rallied in Amsterdam over Cuba, and European regulators advised airlines to avoid Cuban airspace.",
+    "In southern Europe, Italy paused new Ukraine weapons deliveries until upcoming elections, while Greece enacted a social media ban for children under 15."
+   ],
+   "lines": [
+    {
+     "say": "In northern Europe, Finland approved an eighty million euro anti drone radar purchase after Russian President Vladimir Putin apologized for a stray Russian cruise missile.",
+     "show": "In northern Europe, Finland approved an €80 million anti-drone radar purchase after Russian President Vladimir Putin apologized for a stray Russian cruise missile."
+    },
+    {
+     "say": "In western Europe, France's National Assembly website went offline after a cyberattack, Amsterdam protesters condemned the Cuba strikes, and European regulators advised against flying over Cuba.",
+     "show": "In western Europe, France's National Assembly website went offline after a cyberattack, Amsterdam protesters condemned the Cuba strikes, and European regulators advised against flying over Cuba."
+    },
+    {
+     "say": "Further south, Italy suspended new Ukraine weapons shipments until elections, while Greece banned social media for children under fifteen.",
+     "show": "Further south, Italy suspended new Ukraine weapons shipments until elections, while Greece banned social media for children under 15."
+    }
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+     "title": "Amsterdam protesters condemn US military strikes on Cuba",
+     "site": "Al Jazeera"
+    },
+    {
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
+     "title": "Conflict Zone Information Bulletin: Cuba Airspace",
+     "site": "EASA"
+    }
+   ],
+   "link": {
+    "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+    "site": "the Guardian",
+    "description": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations",
+    "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8564227f6cf37719ac2afbefbc18ddca",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa",
+   "points": [
+    "Turkey says Russian S-400 systems have left",
+    "Gulf: Tanker hit near Saudi Jazan refinery",
+    "Levant: Heavy rains flood Gaza displacement camps"
+   ],
+   "details": [
+    "Turkey's Defense Ministry announced Wednesday that its Russian S-400 air defense systems have left the country, potentially clearing a path back to the U.S. F-35 program.",
+    "Maritime monitors said an unidentified projectile hit an oil tanker near Saudi Aramco's Jazan refinery Wednesday, while Houthi forces claimed wider strikes on Saudi energy sites.",
+    "The U.N. warned Wednesday that heavy winter rains are flooding Gaza's displacement tents for a second day as the territory's health ministry reported deaths reaching 75,000."
+   ],
+   "lines": [
+    {
+     "say": "Turkey's Defense Ministry announced Wednesday that its Russian made S four hundred air defense systems have left the country, notifying Washington in a bid to rejoin the F thirty five program.",
+     "show": "Turkey's Defense Ministry announced Wednesday that its Russian-made S-400 air defense systems have left the country, notifying Washington in a bid to rejoin the F-35 program."
+    },
+    {
+     "say": "In the Red Sea, maritime officials said a projectile hit an oil tanker near Saudi Aramco's Jazan refinery, with all crew safe.",
+     "show": "In the Red Sea, maritime officials said a projectile hit an oil tanker near Saudi Aramco's Jazan refinery, with all crew safe."
+    },
+    {
+     "say": "And in Gaza, the United Nations warned that heavy winter rains are flooding displacement camps as the local health ministry reported the war's death toll hit seventy five thousand.",
+     "show": "And in Gaza, the United Nations warned that heavy winter rains are flooding displacement camps as the local health ministry reported the war's death toll hit 75,000."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+     "title": "Death toll rising in Gaza despite change of government in Israel",
+     "site": "The Guardian"
+    },
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+     "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+     "site": "Middle East Eye"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+    "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+    "site": "Al Jazeera",
+    "description": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363498152564-1798614580.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa",
+   "points": [
+    "West: Co-pilot dies after Nigeria plane crash",
+    "Central: DR Congo Ebola outbreak tops 14,000",
+    "East: Ethiopia border blasts; South Sudan clinics shut"
+   ],
+   "details": [
+    "The co-pilot who initially survived an Embraer 145 jet crash near Owerri, Nigeria died in hospital Wednesday, leaving all five crew dead as investigators examine the black box.",
+    "Health authorities in Democratic Republic of Congo reported over 14,000 confirmed Bundibugyo Ebola cases and more than 7,000 deaths with no approved vaccine available.",
+    "Witnesses heard explosions near western Ethiopia's border with Sudan amid cross-border accusations, while Doctors Without Borders suspended two South Sudan clinics after armed threats."
+   ],
+   "lines": [
+    {
+     "say": "In West Africa, the co pilot who survived a civilian jet crash near Owerri in Nigeria died in hospital Wednesday, bringing the crew death toll to five.",
+     "show": "In West Africa, the co-pilot who survived a civilian jet crash near Owerri in Nigeria died in hospital Wednesday, bringing the crew death toll to five."
+    },
+    {
+     "say": "Elsewhere, Congo's rare Ebola outbreak passed fourteen thousand confirmed cases, explosions shook western Ethiopia near Sudan's border, and Doctors Without Borders shut two South Sudan clinics.",
+     "show": "Elsewhere, Congo's rare Ebola outbreak passed 14,000 confirmed cases, explosions shook western Ethiopia near Sudan's border, and Doctors Without Borders shut two South Sudan clinics."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+    "title": "Owerri plane crash: Nigerian co-pilot Benita Ndoms dies after Imo crash",
+    "site": "BBC News",
+    "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia",
+   "points": [
+    "Bangladesh protests to India over Hasina bid",
+    "Hasina's son says no return until government shift",
+    "BBC reviews India's major 2026 corporate feuds"
+   ],
+   "details": [
+    "Dhaka summoned India's envoy Tuesday to protest ousted leader Sheikh Hasina's attempted border return, insisting any handover must follow their extradition treaty.",
+    "Hasina's son told Reuters she is unlikely to attempt another return to Bangladesh until the current government changes, after border clashes left at least seven dead.",
+    "Meanwhile, Indian business coverage Wednesday examined high-profile boardroom feuds from 2026 alongside state refiners' shift back to open-market dollar purchases."
+   ],
+   "lines": [
+    {
+     "say": "Bangladesh summoned India's envoy Tuesday to protest ousted Prime Minister Sheikh Hasina's attempted return across the border, insisting she can only re enter under an extradition treaty.",
+     "show": "Bangladesh summoned India's envoy Tuesday to protest ousted Prime Minister Sheikh Hasina's attempted return across the border, insisting she can only re-enter under an extradition treaty."
+    },
+    {
+     "say": "Hasina's son told Reuters another return attempt is unlikely until Bangladesh's government changes, while Indian business outlets reviewed major corporate boardroom disputes from twenty twenty six.",
+     "show": "Hasina's son told Reuters another return attempt is unlikely until Bangladesh's government changes, while Indian business outlets reviewed major corporate boardroom disputes from 2026."
+    }
+   ],
+   "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-unlikely-attempt-another-return-bangladesh-until-government-2026-12-28/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+     "title": "India's biggest corporate feuds that went public in 2026",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-unlikely-attempt-another-return-bangladesh-until-government-2026-12-28/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific",
+   "points": [
+    "South Korea ends 2026 with zero foreign adoptions",
+    "Mongolia enthrones 11-year-old Buddhist leader",
+    "Southeast Asia: Indonesia imposes 60% mining levy"
+   ],
+   "details": [
+    "South Korea is set to finish 2026 without a single foreign adoption for the first time in 70 years, as Seoul also warned cyberattacks may have exposed immigration records.",
+    "Mongolia enthroned an 11-year-old boy endorsed by the Dalai Lama as its highest Buddhist spiritual leader, drawing criticism from Beijing over religious succession.",
+    "In Southeast Asia, Indonesia issued a regulation raising the state's take to 60 percent of designated miners' total benefits, dragging mining shares sharply lower."
+   ],
+   "lines": [
+    {
+     "say": "South Korea is set to end twenty twenty six with no foreign adoptions for the first time in seventy years, as Seoul also warned of an immigration cyber breach.",
+     "show": "South Korea is set to end 2026 with no foreign adoptions for the first time in 70 years, as Seoul also warned of an immigration cyber breach."
+    },
+    {
+     "say": "In Mongolia, officials enthroned an eleven year old boy endorsed by the Dalai Lama as the nation's top Buddhist leader, drawing criticism from Beijing.",
+     "show": "In Mongolia, officials enthroned an 11-year-old boy endorsed by the Dalai Lama as the nation's top Buddhist leader, drawing criticism from Beijing."
+    },
+    {
+     "say": "And in Southeast Asia, Indonesia unveiled a sixty percent state benefit levy on designated miners, while the Philippines secured one point eight five billion dollars from the World Bank.",
+     "show": "And in Southeast Asia, Indonesia unveiled a 60% state benefit levy on designated miners, while the Philippines secured $1.85 billion from the World Bank."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+     "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+    "site": "BBC News",
+    "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean",
+   "points": [
+    "Mexico open to offering refuge to Cuban officials",
+    "Ivory Coast deploys 750 troops to Haiti force",
+    "Reuters tracks $12.11B in Venezuela oil revenues"
+   ],
+   "details": [
+    "Mexican sources told Reuters President Claudia Sheinbaum's government could offer refuge to Cuban officials if it helps resolve the post-strike crisis alongside Washington.",
+    "Ivory Coast began deploying 750 troops to Haiti on Tuesday for a U.N.-backed anti-gang mission, marking its first military deployment outside Africa.",
+    "A Reuters investigation found $12.11 billion in Venezuelan resource revenues flowed through U.S. Treasury accounts over nine months, while South America split over the Cuba strikes."
+   ],
+   "lines": [
+    {
+     "say": "Two Mexican government sources told Reuters that Mexico would consider offering refuge to Cuban officials to help ease the crisis following Monday's U S strikes.",
+     "show": "Two Mexican government sources told Reuters that Mexico would consider offering refuge to Cuban officials to help ease the crisis following Monday's U.S. strikes."
+    },
+    {
+     "say": "In the Caribbean, Ivory Coast began deploying seven hundred fifty troops to join the U N backed anti gang mission in Haiti.",
+     "show": "In the Caribbean, Ivory Coast began deploying 750 troops to join the U.N.-backed anti-gang mission in Haiti."
+    },
+    {
+     "say": "In South America, Brazil condemned the Cuba strikes as Argentina backed Washington, while Reuters tracked twelve point one one billion dollars in Venezuelan revenues passing through U S Treasury accounts.",
+     "show": "In South America, Brazil condemned the Cuba strikes as Argentina backed Washington, while Reuters tracked $12.11 billion in Venezuelan revenues passing through U.S. Treasury accounts."
+    }
+   ],
+   "url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/",
+   "sources": [
+    {
+     "url": "https://www.reuters.com/investigations/inside-trumps-circles-scramble-spoils-venezuela-2026-12-29/",
+     "title": "Inside Trump's circles, a scramble for the spoils of Venezuela",
+     "site": "Reuters"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+     "site": "BBC News"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Pre-Truce Strikes Hit Ukraine",
+   "points": [
+    "Russian barrage targets Kyiv and energy grid",
+    "Unconfirmed reports of Kinzhal and Bryansk fire",
+    "Ukrainian emergency crews tally regional casualties"
+   ],
+   "details": [
+    "Russian ballistic missiles and drones struck Kyiv and energy infrastructure early Wednesday ahead of the planned 48-hour New Year's ceasefire.",
+    "Open-source monitors reported Kinzhal missiles targeting a substation in Lviv and Ukrainian cruise missiles over Russia's Bryansk region, though neither side confirmed full interception tallies.",
+    "Ukraine's emergency service confirmed two injured in the Kyiv region alongside at least one fatality, while broader monitoring counts remain unverified."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict. Russian ballistic missiles and drones struck Kyiv and Ukraine's power grid early Wednesday, hours before a planned forty eight hour New Year ceasefire.",
+     "show": "Now to part two: war and conflict. Russian ballistic missiles and drones struck Kyiv and Ukraine's power grid early Wednesday, hours before a planned 48-hour New Year ceasefire."
+    },
+    {
+     "say": "Ukrainian emergency officials confirmed injuries in the Kyiv region, while unverified monitor reports cited Kinzhal strikes toward Lviv and Ukrainian missiles over Russia's Bryansk region.",
+     "show": "Ukrainian emergency officials confirmed injuries in the Kyiv region, while unverified monitor reports cited Kinzhal strikes toward Lviv and Ukrainian missiles over Russia's Bryansk region."
+    }
+   ],
+   "url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
+   "sources": [
+    {
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+     "title": "Russia attacks Kyiv with ballistic missiles, strikes building",
+     "site": "The Kyiv Independent"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+     "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
+    "title": "Russia fired over 50 missiles at Ukraine ahead of New Year truce",
+    "site": "euronews",
+    "description": "Despite the agreement to temporarily halt attacks, there has been no progress towards a long-term ceasefire or deal to end the war, Europe's bloodiest since World War II. #EuropeNews",
+    "image": "https://images.euronews.com/articles/stories/10/05/23/27/1200x675_cmsv2_da4de224-1137-531c-9adc-6a2c91ba6c1c-10052327.jpg",
+    "icon": "https://www.euronews.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Tanker Hit Near Saudi Jazan",
+   "points": [
+    "UKMTO confirms strike on tanker near Jazan",
+    "Houthis claim unverified Saudi energy attacks",
+    "Saudi-led coalition hits Houthi weapon workshops"
+   ],
+   "details": [
+    "The U.K. Maritime Trade Operations agency reported Wednesday a projectile hit an oil tanker near Saudi Aramco's Jazan refinery, with all crew safe and no pollution.",
+    "Houthi spokesman Yahya Saree claimed retaliatory strikes on Najran, Jazan, Yanbu, and Abha airport and ordered ships out of seven Saudi Red Sea ports, claims unconfirmed by Riyadh.",
+    "The Saudi-led coalition said it destroyed Houthi missile and drone assembly sites, while Houthi health officials claimed unverified civilian deaths in Mocha strikes."
+   ],
+   "lines": [
+    {
+     "say": "In the Red Sea, British maritime monitors confirmed an unidentified projectile struck an oil tanker near Saudi Aramco's Jazan refinery Wednesday, leaving the crew safe.",
+     "show": "In the Red Sea, British maritime monitors confirmed an unidentified projectile struck an oil tanker near Saudi Aramco's Jazan refinery Wednesday, leaving the crew safe."
+    },
+    {
+     "say": "Yemen's Houthis claimed wider attacks on Saudi oil sites and Abha airport and warned ships from seven Red Sea ports, claims Riyadh has not confirmed.",
+     "show": "Yemen's Houthis claimed wider attacks on Saudi oil sites and Abha airport and warned ships from seven Red Sea ports, claims Riyadh has not confirmed."
+    },
+    {
+     "say": "Meanwhile, the Saudi led coalition said it destroyed Houthi drone workshops, as coalition and Houthi officials disputed casualty claims from earlier Yemen strikes.",
+     "show": "Meanwhile, the Saudi-led coalition said it destroyed Houthi drone workshops, as coalition and Houthi officials disputed casualty claims from earlier Yemen strikes."
+    }
+   ],
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+   "sources": [
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports",
+     "title": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
+     "site": "Middle East Eye"
+    },
+    {
+     "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+     "title": "Oil edges up as Hormuz attacks stoke supply concern",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+    "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+    "site": "Middle East Eye",
+    "description": null,
+    "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UW__v2__HighRes__IranUsIsraelWarBillboard.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Havana Damage & Cuba Air Ban",
+   "points": [
+    "Satellite images show two port buildings ruined",
+    "U.S. and European regulators restrict Cuba skies",
+    "Turkey removes S-400 systems from its soil"
+   ],
+   "details": [
+    "AFP analysis of Planet Labs imagery confirmed at least two port buildings in Havana were destroyed or partially demolished in Monday's U.S. airstrikes, with one Cuban reported injured.",
+    "The U.S. FAA barred U.S. carriers from Cuban airspace and Europe's aviation agency advised airlines to avoid the island through January 4.",
+    "In a separate military development, Turkey confirmed Wednesday its Russian S-400 air defense batteries have left the country after notifying the Pentagon."
+   ],
+   "lines": [
+    {
+     "say": "Commercial satellite imagery reviewed Tuesday confirmed Monday's U S airstrikes destroyed or heavily damaged at least two buildings at Havana's naval port, with one injury reported.",
+     "show": "Commercial satellite imagery reviewed Tuesday confirmed Monday's U.S. airstrikes destroyed or heavily damaged at least two buildings at Havana's naval port, with one injury reported."
+    },
+    {
+     "say": "Skies over Cuba remained largely empty under U S and European aviation warnings, while Turkey confirmed its Russian S four hundred missiles have left Turkish soil.",
+     "show": "Skies over Cuba remained largely empty under U.S. and European aviation warnings, while Turkey confirmed its Russian S-400 missiles have left Turkish soil."
+    }
+   ],
+   "url": "https://www.reuters.com/world/americas/skies-over-cuba-empty-after-us-strikes-airspace-bans-2026-12-28/",
+   "sources": [
+    {
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
+     "title": "Conflict Zone Information Bulletin: Cuba Airspace",
+     "site": "EASA"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/americas/skies-over-cuba-empty-after-us-strikes-airspace-bans-2026-12-28/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: State Alerts, CISA & Apache",
+   "points": [
+    "25-state U.S. web campaign triggers Wyoming Guard",
+    "CISA lists active W3C and CAREL exploits",
+    "France parliament and South Korea report attacks"
+   ],
+   "details": [
+    "Wyoming's governor linked four December breaches to a nationwide web-application campaign hitting over 25 U.S. states, though no threat actor has been publicly attributed.",
+    "CISA ordered federal fixes for four exploited flaws, including a critical Nu.Validator bug behind a W3C breach and CAREL industrial refrigeration controllers.",
+    "France's National Assembly went offline after a cyberattack Wednesday, South Korea warned of potential immigration record exposure, and Apache disclosed a Syncope demo breach."
+   ],
+   "lines": [
+    {
+     "say": "In cyber operations, Wyoming activated National Guard cyber units over a twenty five state campaign targeting government web portals, though officials have not attributed the intrusions.",
+     "show": "In cyber operations, Wyoming activated National Guard cyber units over a 25-state campaign targeting government web portals, though officials have not attributed the intrusions."
+    },
+    {
+     "say": "U S agency C I S A flagged active exploits in W three C and industrial controller software, as France's parliament, South Korea, and Apache reported breaches.",
+     "show": "U.S. agency CISA flagged active exploits in W3C and industrial controller software, as France's parliament, South Korea, and Apache reported breaches."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "site": "The Hacker News",
+    "description": "CISA added four actively exploited flaws to its KEV catalog, including the Nu HTML Checker flaw used to breach W3C.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Logo Spyware & Model Theft",
+   "points": [
+    "iPhone spyware hides servers inside brand logos",
+    "90+ countries affected across crypto and chats",
+    "Google probes holiday theft of Gemini 4 code"
+   ],
+   "details": [
+    "Researchers found a mobile exploit campaign pulling command addresses hidden inside legitimate brand logos to steal iCloud Keychain, 62 crypto wallets, and encrypted chat data.",
+    "Thousands of devices across more than 90 countries were compromised via DarkSword-derived and Coruna exploit kits without confirmed attribution.",
+    "Google said law enforcement is investigating who used a compromised employee credential to steal Gemini 4 code, warning of growing industry attempts at model theft."
+   ],
+   "lines": [
+    {
+     "say": "On mobile devices, researchers uncovered spyware infecting thousands of iPhones across over ninety countries by reading command server lists hidden inside legitimate brand logos.",
+     "show": "On mobile devices, researchers uncovered spyware infecting thousands of iPhones across over 90 countries by reading command server lists hidden inside legitimate brand logos."
+    },
+    {
+     "say": "Attribution remains unconfirmed, just as investigators probe who used a staff credential over Christmas to steal Gemini four code from a Google testing environment.",
+     "show": "Attribution remains unconfirmed, just as investigators probe who used a staff credential over Christmas to steal Gemini 4 code from a Google testing environment."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "sources": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "title": "Unauthorized exfiltration from a testing environment",
+     "site": "Google"
+    },
+    {
+     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+     "title": "Google says attacker stole code for two Gemini AI models in testing environment breach",
+     "site": "Reuters"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "site": "The Hacker News",
+    "description": "P7 has infected thousands of iPhones and hides its command-and-control server list in the pixels of Nike, Facebook, and Telegram logos.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Cuba Strike Psy-Op Claims",
+   "points": [
+    "Former U.S. envoy calls strike pretext a psy-op",
+    "Havana witness says struck shipyard was disused",
+    "Protests hit 70+ U.S. cities and global capitals"
+   ],
+   "details": [
+    "Reuters cited Israeli intelligence claims of Iranian drones in Cuba, yet weapons experts and former envoy Elliott Abrams called the strike narrative a psychological operation against Havana.",
+    "A Havana resident told BBC Mundo the targeted naval yard was non-operational and in disrepair, contrasting with U.S. claims of an active missile and drone threat.",
+    "Demonstrations against the strikes spread to more than 70 U.S. cities alongside Amsterdam, Seoul, and New Delhi as Trump claimed hourly talks with Cuban figures."
+   ],
+   "lines": [
+    {
+     "say": "Sharp disputes have emerged over Washington's rationale for striking Cuba, with former envoy Elliott Abrams calling the threat claims a psychological operation against Havana.",
+     "show": "Sharp disputes have emerged over Washington's rationale for striking Cuba, with former envoy Elliott Abrams calling the threat claims a psychological operation against Havana."
+    },
+    {
+     "say": "A Havana resident told B B C the struck yard was disused, while protests hit over seventy U S cities and Trump claimed hourly talks with Cuban figures.",
+     "show": "A Havana resident told BBC the struck yard was disused, while protests hit over 70 U.S. cities and Trump claimed hourly talks with Cuban figures."
+    }
+   ],
+   "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "site": "NPR"
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+     "title": "Amsterdam protesters condemn US military strikes on Cuba",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+    "title": null,
+    "site": "www.reuters.com",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Baltic Jamming & Bogd Vote",
+   "points": [
+    "Finland warns Russian jamming raises airspace risk",
+    "Hormuz transits stay 80% down amid info war",
+    "Mongolia Buddhist succession challenges Beijing"
+   ],
+   "details": [
+    "Despite Putin's apology blaming a malfunction for a downed missile, Finnish intelligence warned Russian GPS jamming near Baltic oil ports creates ongoing airspace incursion dangers.",
+    "In the Strait of Hormuz, competing Iranian mine claims and U.S. sea-drone strikes leave verified commercial transits roughly 80 percent below pre-war levels.",
+    "Meanwhile, Mongolia's enthronement of a Dalai Lama-endorsed 11-year-old spiritual leader directly challenges Beijing's claimed authority over Tibetan Buddhist reincarnations."
+   ],
+   "lines": [
+    {
+     "say": "In the Baltic, Finnish intelligence warned that Russian G P S jamming near oil ports keeps airspace risks high despite Moscow's apology for a stray missile.",
+     "show": "In the Baltic, Finnish intelligence warned that Russian GPS jamming near oil ports keeps airspace risks high despite Moscow's apology for a stray missile."
+    },
+    {
+     "say": "Elsewhere, Hormuz shipping transits remain eighty percent down amid conflicting military claims, and Mongolia's enthronement of a young Buddhist leader challenges Beijing's religious control.",
+     "show": "Elsewhere, Hormuz shipping transits remain 80% down amid conflicting military claims, and Mongolia's enthronement of a young Buddhist leader challenges Beijing's religious control."
+    }
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+    "site": "the Guardian",
+    "description": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations",
+    "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8564227f6cf37719ac2afbefbc18ddca",
+    "icon": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon.svg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: AI Cyber Ops & Model Theft",
+   "points": [
+    "Holiday breaches hit Gemini 4 and state portals",
+    "Automated scanning turns test beds into targets",
+    "Export law and trade diplomacy pull opposite ways",
+    "Watch attribution, Jan 1 rules, and industrial flaws"
+   ],
+   "details": [
+    "Between December 24 and 30, hackers stole Gemini 4 code from Google while a suspected AI-assisted intrusion pushed Wyoming to mobilize its National Guard.",
+    "Offensive AI tooling accelerates discovery of forgotten test servers, exposed credentials, and state web portals, turning routine staging environments into high-impact choke points.",
+    "Strict U.S. chip export legislation takes effect January 1 without President Trump's signature, highlighting friction between national security safeguards and trade talks with Beijing.",
+    "Key indicators ahead include whether Google links its breach to state actors, how Beijing responds to January 1 controls, and whether CISA patches stop critical infrastructure pivots."
+   ],
+   "lines": [
+    {
+     "say": "For today's deep dive, we examine how artificial intelligence became both a weapon and a prime target during this week's holiday cyber offensive.",
+     "show": "For today's deep dive, we examine how AI became both a weapon and a prime target during this week's holiday cyber offensive."
+    },
+    {
+     "say": "Over Christmas, intruders stole Gemini four code from a Google testing environment, while a suspected artificial intelligence assisted attack triggered Wyoming's fourth state cyber emergency.",
+     "show": "Over Christmas, intruders stole Gemini 4 code from a Google testing environment, while a suspected AI-assisted attack triggered Wyoming's fourth state cyber emergency."
+    },
+    {
+     "say": "This matters because automated tools rapidly locate forgotten test servers and unpatched web portals, giving smaller operators disproportionate reach across public and commercial systems.",
+     "show": "This matters because automated tools rapidly locate forgotten test servers and unpatched web portals, giving smaller operators disproportionate reach across public and commercial systems."
+    },
+    {
+     "say": "At the same time, frontier models have become strategic assets, fueling attempts to steal model code or extract capabilities as U S export rules tighten.",
+     "show": "At the same time, frontier models have become strategic assets, fueling attempts to steal model code or extract capabilities as U.S. export rules tighten."
+    },
+    {
+     "say": "Notice the policy friction in Washington, where Congress passed strict chip export rules unanimously, yet President Trump withheld his signature to avoid harming China relations.",
+     "show": "Notice the policy friction in Washington, where Congress passed strict chip export rules unanimously, yet President Trump withheld his signature to avoid harming China relations."
+    },
+    {
+     "say": "In the days ahead, watch whether investigators attribute the Gemini breach, how Beijing reacts on January first, and whether critical industrial flaws get patched in time.",
+     "show": "In the days ahead, watch whether investigators attribute the Gemini breach, how Beijing reacts on January 1, and whether critical industrial flaws get patched in time."
+    }
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "site": "BBC News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "site": "Google",
+    "description": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "The story worth reading in depth today is Google's disclosure of the Christmas Gemini four code theft.",
+   "show": "The story worth reading in depth today is Google's disclosure of the Christmas Gemini 4 code theft."
+  },
+  {
+   "say": "It shows how a single employee credential flaw in an isolated test environment can expose frontier artificial intelligence assets just as global chip rules tighten.",
+   "show": "It shows how a single employee credential flaw in an isolated test environment can expose frontier AI assets just as global chip rules tighten."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 1,
+ "date": "2026-12-30",
+ "lang": "en",
+ "seconds": 771.74,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.874,
+   "show": "Good morning, this is Axoim Radio. It's Wednesday, December 30.",
+   "part": 0
+  },
+  {
+   "start": 5.124,
+   "end": 12.898,
+   "show": "Coming up in Part 1: world, business, and tech news, plus country and regional briefs. Then in Part 2: war and conflict.",
+   "part": 0
+  },
+  {
+   "start": 13.948,
+   "end": 25.418,
+   "show": "President Donald Trump said today that Secretary of State Marco Rubio is holding daily talks with Cuban figures, two days after U.S. airstrikes hit a naval facility in Havana.",
+   "part": 1
+  },
+  {
+   "start": 25.668,
+   "end": 38.015,
+   "show": "U.N. Secretary-General António Guterres condemned the strikes as a violation of international law during an emergency Security Council meeting requested by Cuba, Russia, and China.",
+   "part": 1
+  },
+  {
+   "start": 38.265,
+   "end": 48.92,
+   "show": "U.S. Ambassador Mike Waltz defended the attack with images of alleged drone boats, while Reuters reported Trump had seen Israeli intelligence on Iranian drones.",
+   "part": 1
+  },
+  {
+   "start": 49.97,
+   "end": 61.342,
+   "show": "Google confirmed Tuesday that hackers stole code from two Gemini 4 AI models during a Christmas cyberattack on a standalone cloud testing environment.",
+   "part": 2
+  },
+  {
+   "start": 61.592,
+   "end": 71.994,
+   "show": "Security executives said an intruder exploited an employee credential flaw to copy code from Gemini 4 Hydrogen and Carbon before Google blocked access.",
+   "part": 2
+  },
+  {
+   "start": 72.244,
+   "end": 82.851,
+   "show": "Google said customer data and unreleased models were untouched and law enforcement is investigating, while Alphabet shares closed down 1.6% Tuesday.",
+   "part": 2
+  },
+  {
+   "start": 83.901,
+   "end": 94.229,
+   "show": "Early Wednesday, Russian missile and drone strikes triggered a systemic failure across Ukraine's power grid, causing emergency blackouts in Kyiv and nine other regions.",
+   "part": 3
+  },
+  {
+   "start": 94.479,
+   "end": 101.935,
+   "show": "In Kryvyi Rih, the outage trapped 223 miners underground, with rescue crews still bringing workers up this morning.",
+   "part": 3
+  },
+  {
+   "start": 102.185,
+   "end": 111.608,
+   "show": "Al Jazeera reported at least one person killed, while regional officials continued tallying casualties hours before a planned 48-hour New Year truce.",
+   "part": 3
+  },
+  {
+   "start": 112.658,
+   "end": 122.724,
+   "show": "On Wall Street Tuesday, the S&P 500 fell 0.34%, the Nasdaq dropped 0.61%, and the Dow slipped slightly.",
+   "part": 4
+  },
+  {
+   "start": 122.974,
+   "end": 133.997,
+   "show": "The U.S. 10-year yield held at 5.06% early Wednesday, while Japan's Nikkei closed its final session of the year up 0.5% at a record.",
+   "part": 4
+  },
+  {
+   "start": 134.247,
+   "end": 148.569,
+   "show": "In currencies and commodities, the dollar traded near 162.5 yen, Brent crude fell 1.1% to $88.35, and gold stood near $3,556.",
+   "part": 4
+  },
+  {
+   "start": 149.619,
+   "end": 160.222,
+   "show": "British discounter Poundstretcher filed notice to appoint administrators Tuesday, putting 3,000 jobs and 300 stores at risk while adviser Teneo seeks a buyer.",
+   "part": 5
+  },
+  {
+   "start": 160.472,
+   "end": 171.932,
+   "show": "In healthcare deals, Moderna won a U.S. patent appeal avoiding a $1.3 billion payout, while Johnson & Johnson closed its $2.2 billion Ollin purchase.",
+   "part": 5
+  },
+  {
+   "start": 172.982,
+   "end": 182.627,
+   "show": "India's top two state oil refiners shifted crude dollar buying back to the open market Wednesday following an informal Reserve Bank of India request.",
+   "part": 6
+  },
+  {
+   "start": 182.877,
+   "end": 195.382,
+   "show": "Meanwhile, a U.S. bill tightening AI chip exports is set to take effect January 1 without President Trump's signature, following Singapore's charges against Megaspeed.",
+   "part": 6
+  },
+  {
+   "start": 196.432,
+   "end": 207.431,
+   "show": "AI firm Anthropic confirmed Tuesday it removed a hidden device fingerprinting module from Claude Desktop and is disabling similar mobile app code.",
+   "part": 7
+  },
+  {
+   "start": 207.681,
+   "end": 217.426,
+   "show": "Anthropic said the anti-fraud test ran on fewer than 10% of consumer accounts, did not read user chats, and all collected data is being deleted.",
+   "part": 7
+  },
+  {
+   "start": 218.476,
+   "end": 230.733,
+   "show": "Security researchers reported Wednesday that spyware has infected thousands of iPhones across over 90 countries by hiding server addresses inside Nike, Facebook, and Telegram logos.",
+   "part": 8
+  },
+  {
+   "start": 230.983,
+   "end": 242.138,
+   "show": "Separately, U.S. agency CISA flagged four actively exploited software flaws, and the Apache Software Foundation disclosed a breach via a public demo server.",
+   "part": 8
+  },
+  {
+   "start": 243.188,
+   "end": 253.181,
+   "show": "Canadian Blood Services is urging walk-in donors across the country after a December 21 cyber incident knocked its online booking systems offline.",
+   "part": 9
+  },
+  {
+   "start": 253.431,
+   "end": 263.939,
+   "show": "In Ottawa, a former senior adviser urged Prime Minister Mark Carney to review military ties with U.S. Southern Command after Washington's airstrikes on Cuba.",
+   "part": 9
+  },
+  {
+   "start": 264.189,
+   "end": 272.626,
+   "show": "Meanwhile, British Columbia's privacy watchdog reported a 38% jump in cyber breach notifications this fiscal year.",
+   "part": 9
+  },
+  {
+   "start": 273.676,
+   "end": 282.522,
+   "show": "In the United States, at least four people died after a fierce storm hit the Northeast as California braced for severe atmospheric river weather.",
+   "part": 10
+  },
+  {
+   "start": 282.772,
+   "end": 293.554,
+   "show": "Wyoming became the fourth state this month to declare a cyber emergency, activating its National Guard after a suspected AI-assisted Christmas attack.",
+   "part": 10
+  },
+  {
+   "start": 293.804,
+   "end": 302.306,
+   "show": "Markets also await Federal Reserve minutes later today, while two Taiwanese military fighter jets collided on a runway at Tucson airport.",
+   "part": 10
+  },
+  {
+   "start": 303.356,
+   "end": 312.615,
+   "show": "In the U.K., Foreign Secretary Ed Miliband said Britain has seen no evidence justifying Washington's strikes on Cuba and cannot support the action.",
+   "part": 11
+  },
+  {
+   "start": 312.865,
+   "end": 323.974,
+   "show": "Meanwhile, forecasters issued snow and ice warnings across Scotland for Wednesday, as figures showed small boat migrant arrivals fell nearly 40% in 2026.",
+   "part": 11
+  },
+  {
+   "start": 325.024,
+   "end": 336.014,
+   "show": "In northern Europe, Finland approved an €80 million anti-drone radar purchase after Russian President Vladimir Putin apologized for a stray Russian cruise missile.",
+   "part": 12
+  },
+  {
+   "start": 336.264,
+   "end": 348.792,
+   "show": "In western Europe, France's National Assembly website went offline after a cyberattack, Amsterdam protesters condemned the Cuba strikes, and European regulators advised against flying over Cuba.",
+   "part": 12
+  },
+  {
+   "start": 349.042,
+   "end": 357.281,
+   "show": "Further south, Italy suspended new Ukraine weapons shipments until elections, while Greece banned social media for children under 15.",
+   "part": 12
+  },
+  {
+   "start": 358.331,
+   "end": 370.361,
+   "show": "Turkey's Defense Ministry announced Wednesday that its Russian-made S-400 air defense systems have left the country, notifying Washington in a bid to rejoin the F-35 program.",
+   "part": 13
+  },
+  {
+   "start": 370.611,
+   "end": 378.797,
+   "show": "In the Red Sea, maritime officials said a projectile hit an oil tanker near Saudi Aramco's Jazan refinery, with all crew safe.",
+   "part": 13
+  },
+  {
+   "start": 379.047,
+   "end": 390.035,
+   "show": "And in Gaza, the United Nations warned that heavy winter rains are flooding displacement camps as the local health ministry reported the war's death toll hit 75,000.",
+   "part": 13
+  },
+  {
+   "start": 391.085,
+   "end": 401.266,
+   "show": "In West Africa, the co-pilot who survived a civilian jet crash near Owerri in Nigeria died in hospital Wednesday, bringing the crew death toll to five.",
+   "part": 14
+  },
+  {
+   "start": 401.516,
+   "end": 414.106,
+   "show": "Elsewhere, Congo's rare Ebola outbreak passed 14,000 confirmed cases, explosions shook western Ethiopia near Sudan's border, and Doctors Without Borders shut two South Sudan clinics.",
+   "part": 14
+  },
+  {
+   "start": 415.156,
+   "end": 427.475,
+   "show": "Bangladesh summoned India's envoy Tuesday to protest ousted Prime Minister Sheikh Hasina's attempted return across the border, insisting she can only re-enter under an extradition treaty.",
+   "part": 15
+  },
+  {
+   "start": 427.725,
+   "end": 440.542,
+   "show": "Hasina's son told Reuters another return attempt is unlikely until Bangladesh's government changes, while Indian business outlets reviewed major corporate boardroom disputes from 2026.",
+   "part": 15
+  },
+  {
+   "start": 441.592,
+   "end": 451.949,
+   "show": "South Korea is set to end 2026 with no foreign adoptions for the first time in 70 years, as Seoul also warned of an immigration cyber breach.",
+   "part": 16
+  },
+  {
+   "start": 452.199,
+   "end": 462.107,
+   "show": "In Mongolia, officials enthroned an 11-year-old boy endorsed by the Dalai Lama as the nation's top Buddhist leader, drawing criticism from Beijing.",
+   "part": 16
+  },
+  {
+   "start": 462.357,
+   "end": 473.806,
+   "show": "And in Southeast Asia, Indonesia unveiled a 60% state benefit levy on designated miners, while the Philippines secured $1.85 billion from the World Bank.",
+   "part": 16
+  },
+  {
+   "start": 474.856,
+   "end": 485.139,
+   "show": "Two Mexican government sources told Reuters that Mexico would consider offering refuge to Cuban officials to help ease the crisis following Monday's U.S. strikes.",
+   "part": 17
+  },
+  {
+   "start": 485.389,
+   "end": 493.17,
+   "show": "In the Caribbean, Ivory Coast began deploying 750 troops to join the U.N.-backed anti-gang mission in Haiti.",
+   "part": 17
+  },
+  {
+   "start": 493.42,
+   "end": 506.159,
+   "show": "In South America, Brazil condemned the Cuba strikes as Argentina backed Washington, while Reuters tracked $12.11 billion in Venezuelan revenues passing through U.S. Treasury accounts.",
+   "part": 17
+  },
+  {
+   "start": 507.209,
+   "end": 518.972,
+   "show": "Now to part two: war and conflict. Russian ballistic missiles and drones struck Kyiv and Ukraine's power grid early Wednesday, hours before a planned 48-hour New Year ceasefire.",
+   "part": 18
+  },
+  {
+   "start": 519.222,
+   "end": 531.777,
+   "show": "Ukrainian emergency officials confirmed injuries in the Kyiv region, while unverified monitor reports cited Kinzhal strikes toward Lviv and Ukrainian missiles over Russia's Bryansk region.",
+   "part": 18
+  },
+  {
+   "start": 532.827,
+   "end": 543.865,
+   "show": "In the Red Sea, British maritime monitors confirmed an unidentified projectile struck an oil tanker near Saudi Aramco's Jazan refinery Wednesday, leaving the crew safe.",
+   "part": 19
+  },
+  {
+   "start": 544.115,
+   "end": 553.75,
+   "show": "Yemen's Houthis claimed wider attacks on Saudi oil sites and Abha airport and warned ships from seven Red Sea ports, claims Riyadh has not confirmed.",
+   "part": 19
+  },
+  {
+   "start": 554.0,
+   "end": 564.461,
+   "show": "Meanwhile, the Saudi-led coalition said it destroyed Houthi drone workshops, as coalition and Houthi officials disputed casualty claims from earlier Yemen strikes.",
+   "part": 19
+  },
+  {
+   "start": 565.511,
+   "end": 577.376,
+   "show": "Commercial satellite imagery reviewed Tuesday confirmed Monday's U.S. airstrikes destroyed or heavily damaged at least two buildings at Havana's naval port, with one injury reported.",
+   "part": 20
+  },
+  {
+   "start": 577.626,
+   "end": 588.572,
+   "show": "Skies over Cuba remained largely empty under U.S. and European aviation warnings, while Turkey confirmed its Russian S-400 missiles have left Turkish soil.",
+   "part": 20
+  },
+  {
+   "start": 589.622,
+   "end": 601.129,
+   "show": "In cyber operations, Wyoming activated National Guard cyber units over a 25-state campaign targeting government web portals, though officials have not attributed the intrusions.",
+   "part": 21
+  },
+  {
+   "start": 601.379,
+   "end": 613.211,
+   "show": "U.S. agency CISA flagged active exploits in W3C and industrial controller software, as France's parliament, South Korea, and Apache reported breaches.",
+   "part": 21
+  },
+  {
+   "start": 614.261,
+   "end": 626.235,
+   "show": "On mobile devices, researchers uncovered spyware infecting thousands of iPhones across over 90 countries by reading command server lists hidden inside legitimate brand logos.",
+   "part": 22
+  },
+  {
+   "start": 626.485,
+   "end": 637.377,
+   "show": "Attribution remains unconfirmed, just as investigators probe who used a staff credential over Christmas to steal Gemini 4 code from a Google testing environment.",
+   "part": 22
+  },
+  {
+   "start": 638.427,
+   "end": 649.677,
+   "show": "Sharp disputes have emerged over Washington's rationale for striking Cuba, with former envoy Elliott Abrams calling the threat claims a psychological operation against Havana.",
+   "part": 23
+  },
+  {
+   "start": 649.927,
+   "end": 659.942,
+   "show": "A Havana resident told BBC the struck yard was disused, while protests hit over 70 U.S. cities and Trump claimed hourly talks with Cuban figures.",
+   "part": 23
+  },
+  {
+   "start": 660.992,
+   "end": 671.53,
+   "show": "In the Baltic, Finnish intelligence warned that Russian GPS jamming near oil ports keeps airspace risks high despite Moscow's apology for a stray missile.",
+   "part": 24
+  },
+  {
+   "start": 671.78,
+   "end": 683.238,
+   "show": "Elsewhere, Hormuz shipping transits remain 80% down amid conflicting military claims, and Mongolia's enthronement of a young Buddhist leader challenges Beijing's religious control.",
+   "part": 24
+  },
+  {
+   "start": 684.288,
+   "end": 693.332,
+   "show": "For today's deep dive, we examine how AI became both a weapon and a prime target during this week's holiday cyber offensive.",
+   "part": 25
+  },
+  {
+   "start": 693.582,
+   "end": 705.969,
+   "show": "Over Christmas, intruders stole Gemini 4 code from a Google testing environment, while a suspected AI-assisted attack triggered Wyoming's fourth state cyber emergency.",
+   "part": 25
+  },
+  {
+   "start": 706.219,
+   "end": 717.995,
+   "show": "This matters because automated tools rapidly locate forgotten test servers and unpatched web portals, giving smaller operators disproportionate reach across public and commercial systems.",
+   "part": 25
+  },
+  {
+   "start": 718.245,
+   "end": 728.552,
+   "show": "At the same time, frontier models have become strategic assets, fueling attempts to steal model code or extract capabilities as U.S. export rules tighten.",
+   "part": 25
+  },
+  {
+   "start": 728.802,
+   "end": 739.881,
+   "show": "Notice the policy friction in Washington, where Congress passed strict chip export rules unanimously, yet President Trump withheld his signature to avoid harming China relations.",
+   "part": 25
+  },
+  {
+   "start": 740.131,
+   "end": 750.931,
+   "show": "In the days ahead, watch whether investigators attribute the Gemini breach, how Beijing reacts on January 1, and whether critical industrial flaws get patched in time.",
+   "part": 25
+  },
+  {
+   "start": 751.981,
+   "end": 758.114,
+   "show": "The story worth reading in depth today is Google's disclosure of the Christmas Gemini 4 code theft.",
+   "part": 26
+  },
+  {
+   "start": 758.364,
+   "end": 769.124,
+   "show": "It shows how a single employee credential flaw in an isolated test environment can expose frontier AI assets just as global chip rules tighten.",
+   "part": 26
+  },
+  {
+   "start": 769.374,
+   "end": 771.743,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 26
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.948
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.948,
+   "end": 49.97
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 49.97,
+   "end": 83.901
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 83.901,
+   "end": 112.658
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 112.658,
+   "end": 149.619
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 149.619,
+   "end": 172.982
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 172.982,
+   "end": 196.432
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 196.432,
+   "end": 218.476
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 218.476,
+   "end": 243.188
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 243.188,
+   "end": 273.676
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 273.676,
+   "end": 303.356
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 303.356,
+   "end": 325.024
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 325.024,
+   "end": 358.331
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 358.331,
+   "end": 391.085
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 391.085,
+   "end": 415.156
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 415.156,
+   "end": 441.592
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 441.592,
+   "end": 474.856
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 474.856,
+   "end": 507.209
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 507.209,
+   "end": 532.827
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 532.827,
+   "end": 565.511
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 565.511,
+   "end": 589.622
+  },
+  {
+   "kind": "news",
+   "index": 20,
+   "start": 589.622,
+   "end": 614.261
+  },
+  {
+   "kind": "news",
+   "index": 21,
+   "start": 614.261,
+   "end": 638.427
+  },
+  {
+   "kind": "news",
+   "index": 22,
+   "start": 638.427,
+   "end": 660.992
+  },
+  {
+   "kind": "news",
+   "index": 23,
+   "start": 660.992,
+   "end": 684.288
+  },
+  {
+   "kind": "news",
+   "index": 24,
+   "start": 684.288,
+   "end": 751.981
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 751.981,
+   "end": 771.743
+  }
+ ],
+ "made_at": "2026-12-30T11:09:41"
+}

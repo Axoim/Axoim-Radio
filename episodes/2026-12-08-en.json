@@ -1,0 +1,1458 @@
+{
+ "format": "monoradio/news-1",
+ "title": "Pentagon Plans Europe Pullout Ahead of Possible Shutdown",
+ "opening": [
+  {
+   "say": "Good morning, this is Axoim Radio. It's Tuesday, December eighth.",
+   "show": "Good morning, this is Axoim Radio. It's Tuesday, December 8."
+  },
+  {
+   "say": "In part one today, world headlines, business, and technology, followed by country and regional updates.",
+   "show": "In part one today, world headlines, business, and technology, followed by country and regional updates."
+  },
+  {
+   "say": "In part two, our daily intelligence brief covering kinetic, cyber, and irregular warfare.",
+   "show": "In part two, our daily intelligence brief covering kinetic, cyber, and irregular warfare."
+  }
+ ],
+ "news": [
+  {
+   "section": "Business & Tech",
+   "label": "Pentagon plans Europe, Ukraine halt",
+   "points": [
+    "Contingency plans for government shutdown",
+    "Potential pullout of troops from Europe",
+    "Possible pause in Ukraine assistance"
+   ],
+   "details": [
+    "The Pentagon is drafting emergency measures in case US lawmakers fail to avert a federal shutdown.",
+    "According to the BBC, those contingency plans include pulling American troops out of Europe.",
+    "Military assistance to Ukraine would also be halted if the shutdown takes effect."
+   ],
+   "lines": [
+    {
+     "say": "Our lead story comes from Washington, where the B B C reports the Pentagon is preparing shutdown contingency plans.",
+     "show": "Our lead story comes from Washington, where the BBC reports the Pentagon is preparing shutdown contingency plans."
+    },
+    {
+     "say": "Defense officials are preparing to pull U S troops from Europe if a federal government shutdown occurs.",
+     "show": "Defense officials are preparing to pull US troops from Europe if a federal government shutdown occurs."
+    },
+    {
+     "say": "According to the report, the Pentagon is also preparing to halt military aid to Ukraine under a shutdown.",
+     "show": "According to the report, the Pentagon is also preparing to halt military aid to Ukraine under a shutdown."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "site": "BBC News",
+    "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Germany's AfD nears state power",
+   "points": [
+    "Pivotal vote in eastern Germany",
+    "First potential state government for AfD",
+    "Public resistance growing ahead of vote"
+   ],
+   "details": [
+    "Lawmakers in an eastern German state parliament are holding a decisive vote that could bring the far-right AfD into power.",
+    "NPR reports the party is preparing to govern its first state, Saxony-Anhalt, under candidate Ulrich Siegmund.",
+    "Opponents and civic groups are mobilizing growing resistance as the vote approaches."
+   ],
+   "lines": [
+    {
+     "say": "In Germany, the far right A f D party is close to taking power in an eastern state for the first time.",
+     "show": "In Germany, the far-right AfD party is close to taking power in an eastern state for the first time."
+    },
+    {
+     "say": "The B B C reports that state lawmakers in eastern Germany are holding a pivotal vote on the leadership.",
+     "show": "The BBC reports that state lawmakers in eastern Germany are holding a pivotal vote on the leadership."
+    },
+    {
+     "say": "N P R notes that resistance is growing in Saxony Anhalt as the party prepares to govern.",
+     "show": "NPR notes that resistance is growing in Saxony-Anhalt as the party prepares to govern."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "title": "Germany’s far-right AfD nears real power as Saxony-Anhalt elects state premier",
+    "site": "BBC News",
+    "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Syria two years after Assad's fall",
+   "points": [
+    "Second anniversary of regime's collapse",
+    "Early optimism giving way to realism",
+    "Post-Assad governance challenges persist"
+   ],
+   "details": [
+    "Syria marks two years since the fall of Bashar al-Assad's long-standing government.",
+    "A new BBC assessment reports that initial post-Assad optimism is giving way to realism.",
+    "Two years after the transition, Syrians continue to confront long-term political and economic challenges."
+   ],
+   "lines": [
+    {
+     "say": "Turning to the Middle East, Syria is marking two years since the fall of the Assad regime.",
+     "show": "Turning to the Middle East, Syria is marking two years since the fall of the Assad regime."
+    },
+    {
+     "say": "The B B C reports that much of the early post Assad optimism across the country is giving way to realism.",
+     "show": "The BBC reports that much of the early post-Assad optimism across the country is giving way to realism."
+    },
+    {
+     "say": "Observers note that long term political and economic recovery remains difficult two years after the transition.",
+     "show": "Observers note that long-term political and economic recovery remains difficult two years after the transition."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+    "title": "Two years after Assad, optimism gives way to realism in Syria",
+    "site": "BBC News",
+    "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Tesla and SpaceX end merger talks",
+   "points": [
+    "Mega-merger discussions called off",
+    "Both companies led by Elon Musk",
+    "Companies remain separate corporate entities"
+   ],
+   "details": [
+    "BBC Business reports that electric automaker Tesla and aerospace firm SpaceX have called off talks over a mega-merger.",
+    "Both the publicly traded automaker and the private rocket company are led by Elon Musk.",
+    "Ending the discussions leaves Tesla and SpaceX operating as separate corporate entities."
+   ],
+   "lines": [
+    {
+     "say": "In corporate news, Elon Musk's Tesla and SpaceX have called off talks over a mega merger.",
+     "show": "In corporate news, Elon Musk's Tesla and SpaceX have called off talks over a mega-merger."
+    },
+    {
+     "say": "B B C Business reported the decision on Monday, ending speculation over combining the automaker and rocket company.",
+     "show": "BBC Business reported the decision on Monday, ending speculation over combining the automaker and rocket company."
+    },
+    {
+     "say": "Specific financial terms of the aborted discussions were not disclosed in the initial summary.",
+     "show": "Specific financial terms of the aborted discussions were not disclosed in the initial summary."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "site": "BBC News",
+    "description": "A combination of the two companies would have marked one of the largest mergers in history.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Wall Street hours, Nvidia slide",
+   "points": [
+    "Wall Street extending trading hours",
+    "Move targets international investors",
+    "Nvidia stock drops amid filing delay"
+   ],
+   "details": [
+    "Al Jazeera reports that Wall Street is extending its trading hours to appeal to international investors across global time zones.",
+    "Separately, BBC Business notes that Nvidia shares have fallen further on market concern over corporate governance.",
+    "The chipmaker's financial filing has been delayed amid fallout from chief executive Jensen Huang's affair."
+   ],
+   "lines": [
+    {
+     "say": "In market structure news, Al Jazeera reports Wall Street is extending trading hours to attract international investors.",
+     "show": "In market structure news, Al Jazeera reports Wall Street is extending trading hours to attract international investors."
+    },
+    {
+     "say": "Meanwhile, B B C Business reports that Nvidia shares have fallen further following a corporate governance disclosure.",
+     "show": "Meanwhile, BBC Business reports that Nvidia shares have fallen further following a corporate governance disclosure."
+    },
+    {
+     "say": "The report says an affair involving chief executive Jensen Huang has delayed an Nvidia financial filing.",
+     "show": "The report says an affair involving chief executive Jensen Huang has delayed an Nvidia financial filing."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+    "title": "Wall Street extends trading hours in appeal to international investors",
+    "site": "Al Jazeera",
+    "description": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796721573.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Nvidia discloses China deal",
+   "points": [
+    "Non-public deal agreed with China",
+    "Disclosed by company lawyer to Congress",
+    "Heightens scrutiny on US chipmaker"
+   ],
+   "details": [
+    "Nvidia reached a previously undisclosed agreement with China, according to testimony reported by the BBC.",
+    "A lawyer for the chipmaker told members of the US Congress about the non-public arrangement.",
+    "The disclosure adds political pressure on Nvidia alongside its separate financial filing delay."
+   ],
+   "lines": [
+    {
+     "say": "In technology policy, Nvidia agreed to a non public deal with China, the firm's lawyer told Congress.",
+     "show": "In technology policy, Nvidia agreed to a 'non-public' deal with China, the firm's lawyer told Congress."
+    },
+    {
+     "say": "The B B C reported the congressional disclosure earlier today as U S lawmakers scrutinize semiconductor ties with Beijing.",
+     "show": "The BBC reported the congressional disclosure earlier today as US lawmakers scrutinize semiconductor ties with Beijing."
+    },
+    {
+     "say": "The revelation comes as Nvidia faces separate investor scrutiny over a delayed financial filing.",
+     "show": "The revelation comes as Nvidia faces separate investor scrutiny over a delayed financial filing."
+    },
+    {
+     "say": "Exact terms of the agreement with China have not yet been made public.",
+     "show": "Exact terms of the agreement with China have not yet been made public."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+    "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+    "site": "BBC News",
+    "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "AI security and WhatsApp scam tool",
+   "points": [
+    "Concerns over AI breaking digital privacy",
+    "WhatsApp adds on-device scam detection",
+    "US government seeks closer AI security ties"
+   ],
+   "details": [
+    "Al Jazeera examines the risks that artificial intelligence could undermine personal encryption and unlock private digital secrets.",
+    "The Hacker News reports WhatsApp is rolling out on-device scam detection while keeping end-to-end encryption intact.",
+    "OpenAI's chief executive told BBC Tech on Monday that Washington wants closer ties with AI developers on security risks."
+   ],
+   "lines": [
+    {
+     "say": "Across artificial intelligence and privacy, Al Jazeera examines whether A I tools could unlock private digital secrets.",
+     "show": "Across artificial intelligence and privacy, Al Jazeera examines whether AI tools could unlock private digital secrets."
+    },
+    {
+     "say": "In messaging security, The Hacker News reports WhatsApp is rolling out on device scam detection.",
+     "show": "In messaging security, The Hacker News reports WhatsApp is rolling out on-device scam detection."
+    },
+    {
+     "say": "WhatsApp says the feature runs locally on phones so end to end encryption remains intact.",
+     "show": "WhatsApp says the feature runs locally on phones so end-to-end encryption remains intact."
+    },
+    {
+     "say": "Meanwhile, Open A I's boss told B B C Tech the U S government wants closer ties over security risks.",
+     "show": "Meanwhile, OpenAI's boss told BBC Tech the US government wants closer ties over security risks."
+    }
+   ],
+   "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+     "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
+    "title": "Could AI unlock your digital secrets? What’s at stake",
+    "site": "Al Jazeera",
+    "description": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b17b6e3-1796716259.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "USA: NASA images and Senate exit",
+   "points": [
+    "First images from new NASA telescope",
+    "Senator Chuck Schumer not seeking reelection"
+   ],
+   "details": [
+    "NASA published its first images of the Universe captured by a new space telescope, BBC World reports.",
+    "In US politics, NPR notes that Senate Democratic leader Chuck Schumer will not seek reelection."
+   ],
+   "lines": [
+    {
+     "say": "In United States news, N A S A has published the first images of the universe from a new space telescope.",
+     "show": "In United States news, NASA has published the first images of the universe from a new space telescope."
+    },
+    {
+     "say": "The B B C reported the release late Monday, highlighting the observatory's initial deep space views.",
+     "show": "The BBC reported the release late Monday, highlighting the observatory's initial deep-space views."
+    },
+    {
+     "say": "Separately, N P R reports that Senate Democratic leader Chuck Schumer will not seek reelection.",
+     "show": "Separately, NPR reports that Senate Democratic leader Chuck Schumer will not seek reelection."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+    "title": "First photos of space from Nasa's Nancy Grace Roman telescope",
+    "site": "BBC News",
+    "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "UK: Teen social ban and flood homes",
+   "points": [
+    "Under-16 social media ban starts May",
+    "Key enforcement questions raised over ban",
+    "Over 10,000 homes built on flood-risk land"
+   ],
+   "details": [
+    "The UK will prohibit social media access for children under sixteen starting in May, according to BBC reporting.",
+    "BBC Tech notes several unresolved questions remain about age verification and platform enforcement.",
+    "Separately, BBC Business reports more than ten thousand UK homes were built on flood-risk land this year."
+   ],
+   "lines": [
+    {
+     "say": "In the United Kingdom, social media will be banned for users under sixteen starting in May, the B B C reports.",
+     "show": "In the United Kingdom, social media will be banned for users under 16 starting in May, the BBC reports."
+    },
+    {
+     "say": "B B C Tech notes several major questions remain over how platforms will verify ages and enforce the rule.",
+     "show": "BBC Tech notes several major questions remain over how platforms will verify ages and enforce the rule."
+    },
+    {
+     "say": "In housing, B B C Business reports more than ten thousand homes were built on flood risk land this year.",
+     "show": "In housing, BBC Business reports more than 10,000 homes were built on flood-risk land this year."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+     "title": "Seven key questions about the UK's social media ban for under-16s",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+     "title": "More than 10,000 homes built on flood-risk land this year",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+    "title": "Social media to be banned for under-16s from May",
+    "site": "BBC News",
+    "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Europe: Court assault, airline risks",
+   "points": [
+    "French billionaire slapped outside court",
+    "Budget airline collapse could raise fares"
+   ],
+   "details": [
+    "BBC Business published video showing a French billionaire being slapped in the face upon arriving at court.",
+    "Industry observers also warn that airfares could rise if further European budget airlines collapse."
+   ],
+   "lines": [
+    {
+     "say": "In Europe, B B C Business reports a French billionaire was slapped in the face as he arrived at court.",
+     "show": "In Europe, BBC Business reports a French billionaire was slapped in the face as he arrived at court."
+    },
+    {
+     "say": "Meanwhile, industry analysts warned Monday morning that airfares will rise if more budget airlines collapse.",
+     "show": "Meanwhile, industry analysts warned Monday morning that airfares will rise if more budget airlines collapse."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "title": "Warning ticket prices will rise if more budget airlines collapse",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+    "title": "Moment French billionaire is slapped in the face as he arrives at court",
+    "site": "BBC News",
+    "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/474e/live/148c60a0-f2e6-11f1-a094-5fdc692f3e33.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Middle East & North Africa: Israel",
+   "points": [
+    "Gadi Eisenkot set to be Israeli prime minister",
+    "Ultra-Orthodox parties hold coalition spotlight"
+   ],
+   "details": [
+    "NPR reports that Gadi Eisenkot is set to become Israel's new prime minister.",
+    "Al Jazeera reports that ultra-Orthodox parties hold a central spotlight in the newly formed Israeli government."
+   ],
+   "lines": [
+    {
+     "say": "In the Middle East and North Africa, attention is focused on Israel's incoming governing coalition.",
+     "show": "In the Middle East and North Africa, attention is focused on Israel's incoming governing coalition."
+    },
+    {
+     "say": "N P R reports that Gadi Eisenkot is set to become Israel's next prime minister.",
+     "show": "NPR reports that Gadi Eisenkot is set to become Israel's next prime minister."
+    },
+    {
+     "say": "Al Jazeera notes that ultra Orthodox parties hold the spotlight in shaping the new government.",
+     "show": "Al Jazeera notes that ultra-Orthodox parties hold the spotlight in shaping the new government."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+    "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+    "site": "Al Jazeera",
+    "description": "Israel’s ultra-Orthodox United Torah Judaism party  is in talks with Gadi Eisenkot to join his government.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796725979.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Sub-Saharan Africa: Zimbabwe, Gambia",
+   "points": [
+    "Zimbabwe repatriates 12 ancestors from UK",
+    "Ethiopian runner Frehiwot Gesese dies at 20",
+    "Gambia commentary urges deeper reforms"
+   ],
+   "details": [
+    "Zimbabwe has brought home the remains of twelve ancestors from the United Kingdom, BBC World reports.",
+    "In East Africa, Ethiopian athlete Frehiwot Gesese was found dead at age twenty.",
+    "In West Africa, an Al Jazeera commentary argues The Gambia shows nations must reform institutions, not only presidents."
+   ],
+   "lines": [
+    {
+     "say": "In Sub Saharan Africa, the B B C reports Zimbabwe has brought home the remains of twelve ancestors from the U K.",
+     "show": "In Sub-Saharan Africa, the BBC reports Zimbabwe has brought home the remains of 12 ancestors from the UK."
+    },
+    {
+     "say": "In East Africa, the B B C reports Ethiopian athlete Frehiwot Gesese has been found dead at age twenty.",
+     "show": "In East Africa, the BBC reports Ethiopian athlete Frehiwot Gesese has been found dead at age 20."
+    },
+    {
+     "say": "In West Africa, an Al Jazeera opinion piece argues The Gambia shows Africa must change institutions, not just presidents.",
+     "show": "In West Africa, an Al Jazeera opinion piece argues The Gambia shows Africa must change institutions, not just presidents."
+    }
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+     "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+     "site": "BBC"
+    },
+    {
+     "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
+     "title": "The Gambia shows why Africa must change more than its presidents",
+     "site": "Al Jazeera"
+    }
+   ],
+   "link": {
+    "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+    "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+    "site": "BBC News",
+    "description": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7d3f/live/61945760-f2da-11f1-8a46-a7ae3d829d66.jpg",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "South & Central Asia: Ganges treaty",
+   "points": [
+    "Ganges water treaty nears expiry",
+    "India and Bangladesh face diplomatic test"
+   ],
+   "details": [
+    "Al Jazeera reports that Bangladesh and India are confronting a major water-sharing dilemma.",
+    "Their longstanding Ganges River treaty is nearing its expiration date, raising stakes for downstream management."
+   ],
+   "lines": [
+    {
+     "say": "In South Asia, Bangladesh and India face a water sharing dilemma as their Ganges treaty nears expiry.",
+     "show": "In South Asia, Bangladesh and India face a water-sharing dilemma as their Ganges treaty nears expiry."
+    },
+    {
+     "say": "Al Jazeera reports that both governments must navigate the approaching deadline on managing river flows.",
+     "show": "Al Jazeera reports that both governments must navigate the approaching deadline on managing river flows."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+    "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+    "site": "Al Jazeera",
+    "description": "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-04T123303Z_350500428_RC2C2LA53QNT_RTRMADP_3_BANGLADESH-DAILYLIFE-1796717792.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Asia-Pacific: Papua and Myanmar",
+   "points": [
+    "Indonesia evacuates 3,600 from Papua city",
+    "Malaysia deports 1,450 Myanmar nationals"
+   ],
+   "details": [
+    "Indonesia has evacuated more than three thousand six hundred people from a riot-hit city in Papua, Al Jazeera reports.",
+    "Meanwhile, NPR reports Malaysia deported one thousand four hundred fifty Myanmar nationals, including children, despite safety fears."
+   ],
+   "lines": [
+    {
+     "say": "In Asia Pacific, Al Jazeera reports Indonesia has evacuated over three thousand six hundred people from a riot hit city in Papua.",
+     "show": "In Asia-Pacific, Al Jazeera reports Indonesia has evacuated over 3,600 people from a riot-hit city in Papua."
+    },
+    {
+     "say": "Elsewhere in Southeast Asia, N P R reports Malaysia deported one thousand four hundred fifty Myanmar nationals.",
+     "show": "Elsewhere in Southeast Asia, NPR reports Malaysia deported 1,450 Myanmar nationals."
+    },
+    {
+     "say": "Rights advocates raised safety concerns because children were among those sent back to Myanmar.",
+     "show": "Rights advocates raised safety concerns because children were among those sent back to Myanmar."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+     "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+     "site": "NPR"
+    }
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+    "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+    "site": "Al Jazeera",
+    "description": "More than 60 people were killed when student protests turned violent last week.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e954f1a-1796222613.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "Business & Tech",
+   "label": "Latin America & Caribbean: Brazil tax",
+   "points": [
+    "Brazil proposes Big Tech company tax",
+    "Targets major global technology firms"
+   ],
+   "details": [
+    "Al Jazeera reports that the Brazilian government has proposed a new tax aimed at large technology companies.",
+    "Details on the proposed rate and legislative timeline were not yet specified in the initial summary."
+   ],
+   "lines": [
+    {
+     "say": "In Latin America, Brazil has proposed a new tax targeting large technology companies, Al Jazeera reports.",
+     "show": "In Latin America, Brazil has proposed a new tax targeting large technology companies, Al Jazeera reports."
+    },
+    {
+     "say": "The proposal places Brazil among governments seeking higher domestic tax contributions from global tech platforms.",
+     "show": "The proposal places Brazil among governments seeking higher domestic tax contributions from global tech platforms."
+    }
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+    "title": "Brazil proposes tax on Big Tech companies",
+    "site": "Al Jazeera",
+    "description": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b17aee619-1796714214.jpg?resize=1920%2C1440",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Kinetic: Afghan-Pakistani border",
+   "points": [
+    "Afghanistan reports Pakistani strike",
+    "At least three soldiers reportedly killed",
+    "Claim not independently verified"
+   ],
+   "details": [
+    "Afghan officials say a Pakistani strike hit inside Afghan territory, Al Jazeera reports.",
+    "Kabul claims at least three Afghan soldiers were killed in the incident.",
+    "Independent confirmation and Islamabad's official response were not immediately verified in the report."
+   ],
+   "lines": [
+    {
+     "say": "Now to part two: war and conflict.",
+     "show": "Now to part two: war and conflict."
+    },
+    {
+     "say": "In South Asia, Al Jazeera reports Afghanistan says at least three of its soldiers were killed in a Pakistani strike.",
+     "show": "In South Asia, Al Jazeera reports Afghanistan says at least three of its soldiers were killed in a Pakistani strike."
+    },
+    {
+     "say": "The casualty figure comes from Afghan authorities and has not been independently verified in initial coverage.",
+     "show": "The casualty figure comes from Afghan authorities and has not been independently verified in initial coverage."
+    }
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+   "sources": null,
+   "link": {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+    "site": "Al Jazeera",
+    "description": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/8_12_Afghanistan_Pakistan-air-strike-killed-three-soldiers_WIDE-THUMB-1796716823.jpg?resize=1920%2C1080&quality=80",
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: Exchange flaw and HashiCorp",
+   "points": [
+    "CISA warns of active Exchange exploitation",
+    "HashiCorp pauses upgrades after CI attack",
+    "TeamViewer flags CVSS 10.0 RCE flaw"
+   ],
+   "details": [
+    "CISA added a new Known Exploited Vulnerability on Monday, with The Hacker News warning hackers are exploiting a critical Microsoft Exchange flaw to target email.",
+    "HashiCorp urged users to pause automated Terraform and Vault upgrades following a continuous integration supply-chain attack.",
+    "TeamViewer separately warned of a critical severity ten point zero flaw that could allow remote code execution."
+   ],
+   "lines": [
+    {
+     "say": "In cyber operations, the U S cybersecurity agency C I S A added a newly exploited flaw to its catalog on Monday.",
+     "show": "In cyber operations, the US cybersecurity agency CISA added a newly exploited flaw to its catalog on Monday."
+    },
+    {
+     "say": "The Hacker News reports C I S A warned that attackers are exploiting a critical Microsoft Exchange flaw to target email accounts.",
+     "show": "The Hacker News reports CISA warned that attackers are exploiting a critical Microsoft Exchange flaw to target email accounts."
+    },
+    {
+     "say": "Separately, HashiCorp urged users to pause automated Terraform and Vault upgrades following a continuous integration attack.",
+     "show": "Separately, HashiCorp urged users to pause automated Terraform and Vault upgrades following a CI attack."
+    },
+    {
+     "say": "TeamViewer also warned administrators of a maximum ten point zero severity flaw allowing remote code execution.",
+     "show": "TeamViewer also warned administrators of a maximum 10.0 severity flaw allowing remote code execution."
+    }
+   ],
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "sources": [
+    {
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+     "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+     "site": "The Hacker News"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "site": "The Hacker News"
+    }
+   ],
+   "link": {
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog | CISA",
+    "site": "Cybersecurity and Infrastructure Security Agency CISA",
+    "description": "CISA has added one new vulnerability to its KEV Catalog, based on evidence of active exploitation.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Cyber: AI MFA breach and Woolworths",
+   "points": [
+    "AI-assisted hacker steals 9,000 MFA secrets",
+    "Apereo CAS authentication servers breached",
+    "Woolworths websites hit by suspected attack"
+   ],
+   "details": [
+    "The Hacker News reports an AI-assisted attacker breached Apereo CAS servers and stole roughly nine thousand multi-factor authentication secrets.",
+    "Separately, BBC reports retail giant Woolworths' websites went down following a new suspected cyberattack.",
+    "Attribution for both the authentication breach and the retail outage remains unconfirmed."
+   ],
+   "lines": [
+    {
+     "say": "The Hacker News reports an A I assisted hacker breached Apereo authentication servers and stole about nine thousand M F A secrets.",
+     "show": "The Hacker News reports an AI-assisted hacker breached Apereo CAS servers and stole about 9,000 MFA secrets."
+    },
+    {
+     "say": "In commercial disruption, the B B C reports retail giant Woolworths websites went down after a new suspected cyber attack.",
+     "show": "In commercial disruption, the BBC reports retail giant Woolworths websites went down after a new suspected cyber-attack."
+    },
+    {
+     "say": "Investigators have not publicly attributed either incident to a specific state or criminal group.",
+     "show": "Investigators have not publicly attributed either incident to a specific state or criminal group."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "site": "The Hacker News",
+    "description": "An AI-assisted attacker compromised Apereo CAS across three organizations, stealing about 9,000 TOTP seeds and cryptographic keys.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Irregular: Pegasus and warship app",
+   "points": [
+    "Poland PM cites NSO access to Pegasus data",
+    "Spyware vendor data exposure concerns",
+    "North Koreans told to fund warships via app"
+   ],
+   "details": [
+    "Poland's prime minister said Israeli vendor NSO Group had full access to intelligence gathered using Pegasus spyware, The Hacker News reports.",
+    "The claim highlights counterintelligence risks for governments relying on commercial surveillance tools.",
+    "In North Korea, BBC World reports citizens are being instructed to use a mobile app to donate funds for warships."
+   ],
+   "lines": [
+    {
+     "say": "In irregular and intelligence affairs, Poland's prime minister says N S O Group had full access to Pegasus spyware data.",
+     "show": "In irregular and intelligence affairs, Poland's prime minister says NSO Group had full access to Pegasus spyware data."
+    },
+    {
+     "say": "The Hacker News reported the prime minister's remarks on Monday, underscoring counterintelligence risks around commercial spyware.",
+     "show": "The Hacker News reported the prime minister's remarks on Monday, underscoring counterintelligence risks around commercial spyware."
+    },
+    {
+     "say": "Separately, the B B C reports North Koreans are being told to use an app to donate money for warships.",
+     "show": "Separately, the BBC reports North Koreans are being told to use an app to donate money for warships."
+    }
+   ],
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+     "title": "North Koreans told to use app to donate for warships",
+     "site": "BBC"
+    }
+   ],
+   "link": {
+    "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "site": "The Hacker News",
+    "description": "Poland's prime minister says NSO Group had full access to data collected through Pegasus spyware used to surveil political opponents.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQQyjwPYjJP0wddSEB8Dlpr3dlnQUs52-WmlrZfqJoBPeOvv2Zoqlq-FhEAz_Xeprj_mtrI1MGCW1JS840JUjVEK6VoNe6zCNNTw_7YmyvNmf3E5pprZ3zqP8lszq74Wt97SvbJo5yeuyep0U6-nGs0vdarg4_WUrc5r6L0ML0xE-BsPipJd2-1PMHTvO1/s76-e365/thn.jpg"
+   }
+  },
+  {
+   "section": "War & Conflict",
+   "label": "Deep dive: Foreign fighters in Sudan",
+   "points": [
+    "Report links UAE to Colombian mercenaries",
+    "Fighters trained for Sudan's RSF militia",
+    "External backing reshapes civil war",
+    "Watch diplomatic responses and sanctions"
+   ],
+   "details": [
+    "NPR reports a new investigation found the United Arab Emirates trained Colombian mercenaries to fight for Sudan's Rapid Support Forces.",
+    "Hiring experienced foreign fighters lets armed militias expand specialized capabilities without building local units from scratch.",
+    "Using third-country mercenaries also insulates external sponsors from direct battlefield attribution while prolonging internal wars.",
+    "Observers will watch responses from Abu Dhabi, Bogota, and Sudan's military authorities, plus potential sanctions scrutiny."
+   ],
+   "lines": [
+    {
+     "say": "Finally, our deep dive looks at a new report on foreign mercenaries in Sudan's civil war.",
+     "show": "Finally, our deep dive looks at a new report on foreign mercenaries in Sudan's civil war."
+    },
+    {
+     "say": "N P R reports today that an investigation found the United Arab Emirates trained Colombian mercenaries for Sudan's R S F militia.",
+     "show": "NPR reports today that an investigation found the United Arab Emirates trained Colombian mercenaries for Sudan's RSF militia."
+    },
+    {
+     "say": "Strategically, recruiting experienced foreign fighters illustrates how proxy warfare is evolving beyond local borders.",
+     "show": "Strategically, recruiting experienced foreign fighters illustrates how proxy warfare is evolving beyond local borders."
+    },
+    {
+     "say": "Deploying third country contractors lets militias add combat skills while insulating outside backers from direct attribution.",
+     "show": "Deploying third-country contractors lets militias add combat skills while insulating outside backers from direct attribution."
+    },
+    {
+     "say": "In Sudan, external supply of trained manpower can shift local balances and sustain fighting across protracted fronts.",
+     "show": "In Sudan, external supply of trained manpower can shift local balances and sustain fighting across protracted fronts."
+    },
+    {
+     "say": "Going forward, watch how the U A E, Colombia, and international sanctions monitors respond to the report's findings.",
+     "show": "Going forward, watch how the UAE, Colombia, and international sanctions monitors respond to the report's findings."
+    }
+   ],
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+   "sources": null,
+   "link": {
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+    "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+    "site": "NPR",
+    "description": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
+    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "icon": "https://media.npr.org/chrome/favicon/favicon-180x180.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "For our story worth reading in depth today, revisit the B B C report on Nvidia's non public China deal.",
+   "show": "For our story worth reading in depth today, revisit the BBC report on Nvidia's 'non-public' China deal."
+  },
+  {
+   "say": "The disclosure to Congress sits at the intersection of semiconductor competition, national security controls, and corporate transparency.",
+   "show": "The disclosure to Congress sits at the intersection of semiconductor competition, national security controls, and corporate transparency."
+  },
+  {
+   "say": "Paired with Nvidia's delayed financial filing, the story helps explain why lawmakers and investors are watching the chipmaker closely.",
+   "show": "Paired with Nvidia's delayed financial filing, the story helps explain why lawmakers and investors are watching the chipmaker closely."
+  },
+  {
+   "say": "That's Axoim Radio. See you tomorrow.",
+   "show": "That's Axoim Radio. See you tomorrow."
+  }
+ ],
+ "highlight": 5,
+ "date": "2026-12-08",
+ "lang": "en",
+ "seconds": 503.99,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.586,
+   "show": "Good morning, this is Axoim Radio. It's Tuesday, December 8.",
+   "part": 0
+  },
+  {
+   "start": 4.836,
+   "end": 11.245,
+   "show": "In part one today, world headlines, business, and technology, followed by country and regional updates.",
+   "part": 0
+  },
+  {
+   "start": 11.495,
+   "end": 16.935,
+   "show": "In part two, our daily intelligence brief covering kinetic, cyber, and irregular warfare.",
+   "part": 0
+  },
+  {
+   "start": 17.985,
+   "end": 25.419,
+   "show": "Our lead story comes from Washington, where the BBC reports the Pentagon is preparing shutdown contingency plans.",
+   "part": 1
+  },
+  {
+   "start": 25.669,
+   "end": 31.723,
+   "show": "Defense officials are preparing to pull US troops from Europe if a federal government shutdown occurs.",
+   "part": 1
+  },
+  {
+   "start": 31.973,
+   "end": 37.969,
+   "show": "According to the report, the Pentagon is also preparing to halt military aid to Ukraine under a shutdown.",
+   "part": 1
+  },
+  {
+   "start": 39.019,
+   "end": 45.304,
+   "show": "In Germany, the far-right AfD party is close to taking power in an eastern state for the first time.",
+   "part": 2
+  },
+  {
+   "start": 45.554,
+   "end": 51.919,
+   "show": "The BBC reports that state lawmakers in eastern Germany are holding a pivotal vote on the leadership.",
+   "part": 2
+  },
+  {
+   "start": 52.169,
+   "end": 57.888,
+   "show": "NPR notes that resistance is growing in Saxony-Anhalt as the party prepares to govern.",
+   "part": 2
+  },
+  {
+   "start": 58.938,
+   "end": 63.873,
+   "show": "Turning to the Middle East, Syria is marking two years since the fall of the Assad regime.",
+   "part": 3
+  },
+  {
+   "start": 64.123,
+   "end": 71.267,
+   "show": "The BBC reports that much of the early post-Assad optimism across the country is giving way to realism.",
+   "part": 3
+  },
+  {
+   "start": 71.517,
+   "end": 78.204,
+   "show": "Observers note that long-term political and economic recovery remains difficult two years after the transition.",
+   "part": 3
+  },
+  {
+   "start": 79.254,
+   "end": 84.788,
+   "show": "In corporate news, Elon Musk's Tesla and SpaceX have called off talks over a mega-merger.",
+   "part": 4
+  },
+  {
+   "start": 85.038,
+   "end": 92.553,
+   "show": "BBC Business reported the decision on Monday, ending speculation over combining the automaker and rocket company.",
+   "part": 4
+  },
+  {
+   "start": 92.803,
+   "end": 98.433,
+   "show": "Specific financial terms of the aborted discussions were not disclosed in the initial summary.",
+   "part": 4
+  },
+  {
+   "start": 99.483,
+   "end": 107.03,
+   "show": "In market structure news, Al Jazeera reports Wall Street is extending trading hours to attract international investors.",
+   "part": 5
+  },
+  {
+   "start": 107.28,
+   "end": 114.498,
+   "show": "Meanwhile, BBC Business reports that Nvidia shares have fallen further following a corporate governance disclosure.",
+   "part": 5
+  },
+  {
+   "start": 114.748,
+   "end": 121.553,
+   "show": "The report says an affair involving chief executive Jensen Huang has delayed an Nvidia financial filing.",
+   "part": 5
+  },
+  {
+   "start": 122.603,
+   "end": 129.324,
+   "show": "In technology policy, Nvidia agreed to a 'non-public' deal with China, the firm's lawyer told Congress.",
+   "part": 6
+  },
+  {
+   "start": 129.574,
+   "end": 137.836,
+   "show": "The BBC reported the congressional disclosure earlier today as US lawmakers scrutinize semiconductor ties with Beijing.",
+   "part": 6
+  },
+  {
+   "start": 138.086,
+   "end": 144.423,
+   "show": "The revelation comes as Nvidia faces separate investor scrutiny over a delayed financial filing.",
+   "part": 6
+  },
+  {
+   "start": 144.673,
+   "end": 148.62,
+   "show": "Exact terms of the agreement with China have not yet been made public.",
+   "part": 6
+  },
+  {
+   "start": 149.67,
+   "end": 157.289,
+   "show": "Across artificial intelligence and privacy, Al Jazeera examines whether AI tools could unlock private digital secrets.",
+   "part": 7
+  },
+  {
+   "start": 157.539,
+   "end": 163.248,
+   "show": "In messaging security, The Hacker News reports WhatsApp is rolling out on-device scam detection.",
+   "part": 7
+  },
+  {
+   "start": 163.498,
+   "end": 169.309,
+   "show": "WhatsApp says the feature runs locally on phones so end-to-end encryption remains intact.",
+   "part": 7
+  },
+  {
+   "start": 169.559,
+   "end": 176.674,
+   "show": "Meanwhile, OpenAI's boss told BBC Tech the US government wants closer ties over security risks.",
+   "part": 7
+  },
+  {
+   "start": 177.724,
+   "end": 184.134,
+   "show": "In United States news, NASA has published the first images of the universe from a new space telescope.",
+   "part": 8
+  },
+  {
+   "start": 184.384,
+   "end": 190.632,
+   "show": "The BBC reported the release late Monday, highlighting the observatory's initial deep-space views.",
+   "part": 8
+  },
+  {
+   "start": 190.882,
+   "end": 196.565,
+   "show": "Separately, NPR reports that Senate Democratic leader Chuck Schumer will not seek reelection.",
+   "part": 8
+  },
+  {
+   "start": 197.615,
+   "end": 204.429,
+   "show": "In the United Kingdom, social media will be banned for users under 16 starting in May, the BBC reports.",
+   "part": 9
+  },
+  {
+   "start": 204.679,
+   "end": 212.22,
+   "show": "BBC Tech notes several major questions remain over how platforms will verify ages and enforce the rule.",
+   "part": 9
+  },
+  {
+   "start": 212.47,
+   "end": 218.866,
+   "show": "In housing, BBC Business reports more than 10,000 homes were built on flood-risk land this year.",
+   "part": 9
+  },
+  {
+   "start": 219.916,
+   "end": 225.891,
+   "show": "In Europe, BBC Business reports a French billionaire was slapped in the face as he arrived at court.",
+   "part": 10
+  },
+  {
+   "start": 226.141,
+   "end": 232.848,
+   "show": "Meanwhile, industry analysts warned Monday morning that airfares will rise if more budget airlines collapse.",
+   "part": 10
+  },
+  {
+   "start": 233.898,
+   "end": 239.747,
+   "show": "In the Middle East and North Africa, attention is focused on Israel's incoming governing coalition.",
+   "part": 11
+  },
+  {
+   "start": 239.997,
+   "end": 245.801,
+   "show": "NPR reports that Gadi Eisenkot is set to become Israel's next prime minister.",
+   "part": 11
+  },
+  {
+   "start": 246.051,
+   "end": 251.838,
+   "show": "Al Jazeera notes that ultra-Orthodox parties hold the spotlight in shaping the new government.",
+   "part": 11
+  },
+  {
+   "start": 252.888,
+   "end": 260.611,
+   "show": "In Sub-Saharan Africa, the BBC reports Zimbabwe has brought home the remains of 12 ancestors from the UK.",
+   "part": 12
+  },
+  {
+   "start": 260.861,
+   "end": 268.202,
+   "show": "In East Africa, the BBC reports Ethiopian athlete Frehiwot Gesese has been found dead at age 20.",
+   "part": 12
+  },
+  {
+   "start": 268.452,
+   "end": 276.701,
+   "show": "In West Africa, an Al Jazeera opinion piece argues The Gambia shows Africa must change institutions, not just presidents.",
+   "part": 12
+  },
+  {
+   "start": 277.751,
+   "end": 284.61,
+   "show": "In South Asia, Bangladesh and India face a water-sharing dilemma as their Ganges treaty nears expiry.",
+   "part": 13
+  },
+  {
+   "start": 284.86,
+   "end": 291.087,
+   "show": "Al Jazeera reports that both governments must navigate the approaching deadline on managing river flows.",
+   "part": 13
+  },
+  {
+   "start": 292.137,
+   "end": 300.747,
+   "show": "In Asia-Pacific, Al Jazeera reports Indonesia has evacuated over 3,600 people from a riot-hit city in Papua.",
+   "part": 14
+  },
+  {
+   "start": 300.997,
+   "end": 308.415,
+   "show": "Elsewhere in Southeast Asia, NPR reports Malaysia deported 1,450 Myanmar nationals.",
+   "part": 14
+  },
+  {
+   "start": 308.665,
+   "end": 314.09,
+   "show": "Rights advocates raised safety concerns because children were among those sent back to Myanmar.",
+   "part": 14
+  },
+  {
+   "start": 315.14,
+   "end": 322.321,
+   "show": "In Latin America, Brazil has proposed a new tax targeting large technology companies, Al Jazeera reports.",
+   "part": 15
+  },
+  {
+   "start": 322.571,
+   "end": 329.681,
+   "show": "The proposal places Brazil among governments seeking higher domestic tax contributions from global tech platforms.",
+   "part": 15
+  },
+  {
+   "start": 330.731,
+   "end": 333.047,
+   "show": "Now to part two: war and conflict.",
+   "part": 16
+  },
+  {
+   "start": 333.297,
+   "end": 340.5,
+   "show": "In South Asia, Al Jazeera reports Afghanistan says at least three of its soldiers were killed in a Pakistani strike.",
+   "part": 16
+  },
+  {
+   "start": 340.75,
+   "end": 347.271,
+   "show": "The casualty figure comes from Afghan authorities and has not been independently verified in initial coverage.",
+   "part": 16
+  },
+  {
+   "start": 348.321,
+   "end": 356.836,
+   "show": "In cyber operations, the US cybersecurity agency CISA added a newly exploited flaw to its catalog on Monday.",
+   "part": 17
+  },
+  {
+   "start": 357.086,
+   "end": 365.302,
+   "show": "The Hacker News reports CISA warned that attackers are exploiting a critical Microsoft Exchange flaw to target email accounts.",
+   "part": 17
+  },
+  {
+   "start": 365.552,
+   "end": 373.206,
+   "show": "Separately, HashiCorp urged users to pause automated Terraform and Vault upgrades following a CI attack.",
+   "part": 17
+  },
+  {
+   "start": 373.456,
+   "end": 381.167,
+   "show": "TeamViewer also warned administrators of a maximum 10.0 severity flaw allowing remote code execution.",
+   "part": 17
+  },
+  {
+   "start": 382.217,
+   "end": 390.601,
+   "show": "The Hacker News reports an AI-assisted hacker breached Apereo CAS servers and stole about 9,000 MFA secrets.",
+   "part": 18
+  },
+  {
+   "start": 390.851,
+   "end": 399.239,
+   "show": "In commercial disruption, the BBC reports retail giant Woolworths websites went down after a new suspected cyber-attack.",
+   "part": 18
+  },
+  {
+   "start": 399.489,
+   "end": 405.521,
+   "show": "Investigators have not publicly attributed either incident to a specific state or criminal group.",
+   "part": 18
+  },
+  {
+   "start": 406.571,
+   "end": 414.41,
+   "show": "In irregular and intelligence affairs, Poland's prime minister says NSO Group had full access to Pegasus spyware data.",
+   "part": 19
+  },
+  {
+   "start": 414.66,
+   "end": 422.295,
+   "show": "The Hacker News reported the prime minister's remarks on Monday, underscoring counterintelligence risks around commercial spyware.",
+   "part": 19
+  },
+  {
+   "start": 422.545,
+   "end": 428.685,
+   "show": "Separately, the BBC reports North Koreans are being told to use an app to donate money for warships.",
+   "part": 19
+  },
+  {
+   "start": 429.735,
+   "end": 435.392,
+   "show": "Finally, our deep dive looks at a new report on foreign mercenaries in Sudan's civil war.",
+   "part": 20
+  },
+  {
+   "start": 435.642,
+   "end": 445.236,
+   "show": "NPR reports today that an investigation found the United Arab Emirates trained Colombian mercenaries for Sudan's RSF militia.",
+   "part": 20
+  },
+  {
+   "start": 445.486,
+   "end": 452.969,
+   "show": "Strategically, recruiting experienced foreign fighters illustrates how proxy warfare is evolving beyond local borders.",
+   "part": 20
+  },
+  {
+   "start": 453.219,
+   "end": 461.015,
+   "show": "Deploying third-country contractors lets militias add combat skills while insulating outside backers from direct attribution.",
+   "part": 20
+  },
+  {
+   "start": 461.265,
+   "end": 468.995,
+   "show": "In Sudan, external supply of trained manpower can shift local balances and sustain fighting across protracted fronts.",
+   "part": 20
+  },
+  {
+   "start": 469.245,
+   "end": 476.568,
+   "show": "Going forward, watch how the UAE, Colombia, and international sanctions monitors respond to the report's findings.",
+   "part": 20
+  },
+  {
+   "start": 477.618,
+   "end": 484.601,
+   "show": "For our story worth reading in depth today, revisit the BBC report on Nvidia's 'non-public' China deal.",
+   "part": 21
+  },
+  {
+   "start": 484.851,
+   "end": 492.911,
+   "show": "The disclosure to Congress sits at the intersection of semiconductor competition, national security controls, and corporate transparency.",
+   "part": 21
+  },
+  {
+   "start": 493.161,
+   "end": 501.375,
+   "show": "Paired with Nvidia's delayed financial filing, the story helps explain why lawmakers and investors are watching the chipmaker closely.",
+   "part": 21
+  },
+  {
+   "start": 501.625,
+   "end": 503.993,
+   "show": "That's Axoim Radio. See you tomorrow.",
+   "part": 21
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 17.985
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 17.985,
+   "end": 39.019
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.019,
+   "end": 58.938
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 58.938,
+   "end": 79.254
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 79.254,
+   "end": 99.483
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 99.483,
+   "end": 122.603
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 122.603,
+   "end": 149.67
+  },
+  {
+   "kind": "news",
+   "index": 6,
+   "start": 149.67,
+   "end": 177.724
+  },
+  {
+   "kind": "news",
+   "index": 7,
+   "start": 177.724,
+   "end": 197.615
+  },
+  {
+   "kind": "news",
+   "index": 8,
+   "start": 197.615,
+   "end": 219.916
+  },
+  {
+   "kind": "news",
+   "index": 9,
+   "start": 219.916,
+   "end": 233.898
+  },
+  {
+   "kind": "news",
+   "index": 10,
+   "start": 233.898,
+   "end": 252.888
+  },
+  {
+   "kind": "news",
+   "index": 11,
+   "start": 252.888,
+   "end": 277.751
+  },
+  {
+   "kind": "news",
+   "index": 12,
+   "start": 277.751,
+   "end": 292.137
+  },
+  {
+   "kind": "news",
+   "index": 13,
+   "start": 292.137,
+   "end": 315.14
+  },
+  {
+   "kind": "news",
+   "index": 14,
+   "start": 315.14,
+   "end": 330.731
+  },
+  {
+   "kind": "news",
+   "index": 15,
+   "start": 330.731,
+   "end": 348.321
+  },
+  {
+   "kind": "news",
+   "index": 16,
+   "start": 348.321,
+   "end": 382.217
+  },
+  {
+   "kind": "news",
+   "index": 17,
+   "start": 382.217,
+   "end": 406.571
+  },
+  {
+   "kind": "news",
+   "index": 18,
+   "start": 406.571,
+   "end": 429.735
+  },
+  {
+   "kind": "news",
+   "index": 19,
+   "start": 429.735,
+   "end": 477.618
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 477.618,
+   "end": 503.993
+  }
+ ],
+ "made_at": "2026-12-08T11:06:13"
+}
